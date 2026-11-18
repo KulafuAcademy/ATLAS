@@ -26,18 +26,24 @@ function jsonError(status: number, detail: string) {
 }
 
 /**
- * Returns an error response unless the caller has a staff session.
- * Re-wraps requireStaff's { error } body as { detail }, the field the
- * client reads.
+ * Checks for a staff session. Returns the verified user, or an error
+ * response. Re-wraps requireStaff's { error } body as { detail }, the field
+ * the client reads.
  */
 async function staffGuard() {
-  const { response } = await requireStaff();
-  if (!response) return null;
+  const { user, response } = await requireStaff();
+  if (!response) return { user: user!, denied: null };
 
   const body = (await response.json().catch(() => null)) as {
     error?: string;
   } | null;
-  return jsonError(response.status, body?.error ?? "Staff access is required.");
+  return {
+    user: null,
+    denied: jsonError(
+      response.status,
+      body?.error ?? "Staff access is required.",
+    ),
+  };
 }
 
 /** Copies the upstream status and body back to the browser. */
@@ -54,7 +60,7 @@ async function relay(upstream: Response) {
 
 /** GET /health on the real server. */
 export async function proxyHealth() {
-  const denied = await staffGuard();
+  const { denied } = await staffGuard();
   if (denied) return denied;
 
   const config = upstreamConfig();
@@ -75,12 +81,15 @@ export async function proxyHealth() {
  * POST /analyze or /analyze-word on the real server, with the API key added.
  * Returns 503 when the server can't be reached, which the client treats
  * like "offline".
+ *
+ * Adds userId (the staff user's auth.users.id) from the verified session
+ * cookie. Any userId the browser sent is overwritten, so it can't be faked.
  */
 export async function proxyAnalyze(
   request: Request,
   path: "/analyze" | "/analyze-word",
 ) {
-  const denied = await staffGuard();
+  const { user, denied } = await staffGuard();
   if (denied) return denied;
 
   const config = upstreamConfig();
@@ -95,6 +104,9 @@ export async function proxyAnalyze(
   } catch {
     return jsonError(400, "Expected multipart/form-data.");
   }
+
+  // set() replaces every existing userId entry, including one from the browser.
+  form.set("userId", user.id);
 
   try {
     // No Content-Type: fetch adds it with the multipart boundary.
