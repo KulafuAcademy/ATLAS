@@ -2,19 +2,17 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 
 export default function StaffLoginPage() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const router = useRouter();
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault(); setBusy(true); setError("");
     try {
       const form = new FormData(event.currentTarget);
       const response = await fetch("/staff/session", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: form.get("email"), password: form.get("password") }) });
       const result = await response.json().catch(() => ({}));
-      if (response.ok) { router.replace("/"); router.refresh(); } else { setBusy(false); setError(result.error || "Unable to sign in."); }
+      if (response.ok) { window.location.replace("/"); } else { setBusy(false); setError(result.error || "Unable to sign in."); }
     } catch {
       setBusy(false);
       setError("Unable to contact the staff sign-in service. Please try again.");
