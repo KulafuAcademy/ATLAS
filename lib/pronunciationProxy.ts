@@ -11,15 +11,16 @@
  */
 
 import { requireStaff } from "@/lib/staff-auth";
+import {
+  fetchWithFailover,
+  healthWithFailover,
+  upstreams,
+} from "@/lib/pronunciationUpstream";
 
 const upstreamTimeoutMs = 60_000;
 
-function upstreamConfig() {
-  const url = process.env.ZIPA_API_URL?.replace(/\/+$/, "");
-  const key = process.env.ZIPA_API_KEY;
-
-  return url && key ? { url, key } : null;
-}
+/** Must stay under the browser's health timeout (8s in pronunciationApi.ts). */
+const healthTimeoutMs = 7000;
 
 function jsonError(status: number, detail: string) {
   return Response.json({ detail }, { status });
@@ -46,35 +47,16 @@ async function staffGuard() {
   };
 }
 
-/** Copies the upstream status and body back to the browser. */
-async function relay(upstream: Response) {
-  return new Response(await upstream.arrayBuffer(), {
-    status: upstream.status,
-    headers: {
-      "Content-Type":
-        upstream.headers.get("Content-Type") ?? "application/json",
-      "Cache-Control": "no-store",
-    },
-  });
-}
-
 /** GET /health on the real server. */
 export async function proxyHealth() {
   const { denied } = await staffGuard();
   if (denied) return denied;
 
-  const config = upstreamConfig();
-  if (!config) return Response.json({ ok: false }, { status: 503 });
+  const servers = upstreams();
+  if (servers.length === 0) return Response.json({ ok: false }, { status: 503 });
 
-  try {
-    const upstream = await fetch(`${config.url}/health`, {
-      cache: "no-store",
-      signal: AbortSignal.timeout(8000),
-    });
-    return relay(upstream);
-  } catch {
-    return Response.json({ ok: false }, { status: 503 });
-  }
+  const upstream = await healthWithFailover(servers, healthTimeoutMs);
+  return upstream ?? Response.json({ ok: false }, { status: 503 });
 }
 
 /**
@@ -92,9 +74,11 @@ export async function proxyAnalyze(
   const { user, denied } = await staffGuard();
   if (denied) return denied;
 
-  const config = upstreamConfig();
-  if (!config) {
-    console.error("ZIPA_API_URL or ZIPA_API_KEY is not set.");
+  const servers = upstreams();
+  if (servers.length === 0) {
+    console.error(
+      "Neither ZIPA_API_URL/ZIPA_API_KEY nor BACKUP_ZIPA_API_URL/BACKUP_ZIPA_API_KEY is set.",
+    );
     return jsonError(500, "The pronunciation server is not configured.");
   }
 
@@ -108,26 +92,40 @@ export async function proxyAnalyze(
   // set() replaces every existing userId entry, including one from the browser.
   form.set("userId", user.id);
 
+  let upstream: Response | null;
   try {
     // No Content-Type: fetch adds it with the multipart boundary.
-    const upstream = await fetch(`${config.url}${path}`, {
-      method: "POST",
-      headers: { "X-API-Key": config.key },
-      body: form,
-      cache: "no-store",
-      signal: AbortSignal.any([
-        request.signal,
-        AbortSignal.timeout(upstreamTimeoutMs),
-      ]),
-    });
-
-    if (upstream.status === 401) {
-      // The browser can't fix this, so make it visible in the server logs.
-      console.error("Pronunciation server rejected ZIPA_API_KEY (401).");
-    }
-
-    return relay(upstream);
+    // FormData is re-encoded on each fetch, so it can be sent to the backup too.
+    upstream = await fetchWithFailover(
+      servers,
+      path,
+      (server) => ({
+        method: "POST",
+        headers: { "X-API-Key": server.key },
+        body: form,
+        cache: "no-store",
+        signal: AbortSignal.any([
+          request.signal,
+          AbortSignal.timeout(upstreamTimeoutMs),
+        ]),
+      }),
+      request.signal,
+    );
   } catch {
+    // The browser cancelled the request.
+    return jsonError(499, "Request cancelled.");
+  }
+
+  if (!upstream) {
     return jsonError(503, "Could not reach the pronunciation server.");
   }
+
+  if (upstream.status === 401) {
+    // The browser can't fix this, so make it visible in the server logs.
+    console.error(
+      "Pronunciation server rejected the API key (401). Check ZIPA_API_KEY / BACKUP_ZIPA_API_KEY.",
+    );
+  }
+
+  return upstream;
 }
