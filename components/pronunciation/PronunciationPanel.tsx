@@ -427,27 +427,21 @@ function AssessmentResults({
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const selectedWord =
     selectedIndex === null ? undefined : result.words[selectedIndex];
-  // Older servers send no `focus`; fall back to their per-sound `issues`,
-  // leaving out words that already scored 100.
-  const fixableIssues = result.focus
-    ? []
-    : result.issues.filter(
-        (issue) => !isPerfect(findWord(result.words, issue.word)),
-      );
+  // The ATLAS Assessment box is the only text feedback; praise, focus and
+  // moreCount are not shown here.
+  const feedback =
+    language === "ja" ? result.feedbackJa || result.feedback : result.feedback;
 
   return (
     <div className="space-y-5">
-      <div className="min-w-0 space-y-1">
-        <ResultHeadline result={result} copy={copy} language={language} />
-        {target ? (
-          <p className="break-words text-xs text-white/40">
-            {copy.target(target)}
-          </p>
-        ) : null}
-      </div>
+      {target ? (
+        <p className="min-w-0 break-words text-xs text-white/40">
+          {copy.target(target)}
+        </p>
+      ) : null}
 
-      {result.feedback ? (
-        <AiAssessmentBox label={copy.aiAssessment} text={result.feedback} />
+      {feedback ? (
+        <AiAssessmentBox label={copy.aiAssessment} text={feedback} />
       ) : null}
 
       <ResultSection title={copy.wordByWord}>
@@ -467,36 +461,6 @@ function AssessmentResults({
         </div>
         {selectedWord ? <WordDetail word={selectedWord} copy={copy} /> : null}
       </ResultSection>
-
-      {result.focus ? (
-        // An empty `focus` means nothing to fix: the praise says it all.
-        result.focus.length > 0 ? (
-          <ResultSection title={copy.whatToFix}>
-            <FocusList
-              focus={result.focus}
-              copy={copy}
-              language={language}
-            />
-          </ResultSection>
-        ) : null
-      ) : (
-        <ResultSection title={copy.whatToFix}>
-          {fixableIssues.length > 0 ? (
-            <ul className="space-y-2">
-              {fixableIssues.map((issue, index) => (
-                <IssueItem
-                  key={`${issue.word}-${index}`}
-                  issue={issue}
-                  words={result.words}
-                  copy={copy}
-                />
-              ))}
-            </ul>
-          ) : (
-            <p className="text-sm leading-6 text-white/70">{copy.nothingToFix}</p>
-          )}
-        </ResultSection>
-      )}
 
       {result.words.some((word) => word.phonemes?.length) ? (
         <div className="border-t border-white/10 pt-5">
@@ -818,6 +782,18 @@ export function Verdict({ text, color }: { text: string; color: string }) {
   );
 }
 
+/**
+ * A word's chip colours, on the same scale as its sound tiles: white when
+ * skipped, `scoreToColor(word.score)` when the server sent per-sound scores,
+ * otherwise the older status colour (`wordStatusColor()`).
+ */
+function wordColors(word: PronunciationWord): TileColors {
+  if (word.status === "skipped") return skippedTileColors;
+  if (phonemeScoresFor(word)) return scoreToColor(word.score);
+  const color = wordStatusColor(word.status);
+  return { text: color, border: color, background: "#000000" };
+}
+
 function WordChip({
   word,
   copy,
@@ -829,7 +805,7 @@ function WordChip({
   selected: boolean;
   onClick: () => void;
 }) {
-  const color = wordStatusColor(word.status);
+  const colors = wordColors(word);
   // Colour alone doesn't tell a screen reader anything, so name the status.
   const statusLabel =
     word.status && Object.hasOwn(copy.wordStatusLabels, word.status)
@@ -845,7 +821,7 @@ function WordChip({
       className={`min-h-11 border border-b-4 px-3 text-xl font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
         selected ? "bg-white/[0.09]" : "bg-black hover:bg-white/[0.04]"
       }`}
-      style={{ color, borderColor: color }}
+      style={{ color: colors.text, borderColor: colors.border }}
     >
       {word.word}
     </button>
@@ -859,7 +835,7 @@ function WordDetail({
   word: PronunciationWord;
   copy: PanelCopy;
 }) {
-  const color = wordStatusColor(word.status);
+  const color = wordColors(word).text;
   const expectedIpa = formatIpa(word.ipa, word.phonemes);
 
   return (

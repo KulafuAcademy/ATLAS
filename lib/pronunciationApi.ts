@@ -121,6 +121,8 @@ export type AnalyzeSuccess = {
   moreCount?: number;
   /** AI coach feedback; null when the coach is offline. */
   feedback: string | null;
+  /** Japanese version of `feedback`. Missing on older servers. */
+  feedbackJa?: string | null;
 };
 
 /** Returned with HTTP 200 when the audio couldn't be scored. */
