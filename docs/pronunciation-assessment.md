@@ -138,7 +138,7 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 - `moreCount`: practice items left out of `focus`. **Not shown**, so children only see what to work on now.
 - `words[].status`: from the word's sound-by-sound alignment. `"great"` = every sound right, nothing extra. `"practice"` = at least one sound wrong, missing or extra. `"skipped"` = the word wasn't said at all. `"ok"` is only sent by older servers. Every word in `focus[].wordIndexes` is `"practice"` or `"skipped"`, but there can be more amber words than `focus` shows (it holds at most 2), so don't assume amber means "in focus".
 
-All four are optional: an older server that doesn't send them gets the verdict headline, the per-issue list and white word chips. Word colour never comes from `score`.
+All four are optional: an older server that doesn't send them gets the verdict headline, the per-issue list and white word chips. With `phonemeScores`, word chips are coloured from `score` (see Results panel).
 
 Nullable fields:
 
@@ -177,13 +177,12 @@ Nullable fields:
 Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
 
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
-2. **Headline** (`ResultHeadline`): "🌟" + `praise.message`. Without `praise` (older server): the verdict in large text, green for A/B and amber for C/D, plus "🌟 Every sound was correct" when `allWordsCorrect`. The numeric `score` and the grade letter are **not shown** anywhere. Then `Target: "…"`.
-3. **ATLAS Assessment:** the `feedback` text in a rounded box labelled "ATLAS Assessment". Hidden when `feedback` is `null`.
-4. **Word by word:** a chip per word, coloured by `words[].status` only (`wordStatusColor()`), with the status read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
-5. **What to fix** (`FocusList`): a card per `focus` item, with the `sound` in an amber box, then the message and tip. The section is hidden when `focus` is empty. Older servers without `focus` get the old list: `issues`, excluding words that scored 100, or "Nothing to fix…".
-6. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Skipped words (`status: "skipped"`, whose scores are all near 0) get white tiles like their white word chip. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
+2. **Target:** `Target: "…"`. There is no headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
+3. **ATLAS Assessment:** the only text feedback. Shows `feedback`, or `feedbackJa` when the app is in Japanese (falling back to `feedback` if `feedbackJa` is missing). Hidden when there is no feedback text.
+4. **Word by word:** a chip per word, coloured on the same scale as its sound tiles (`wordColors()`): white when `status` is `"skipped"`, otherwise `scoreToColor(words[].score)` when the word has `phonemeScores`. Older servers without `phonemeScores` keep the `status` colour (`wordStatusColor()`). The status is read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
+5. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Skipped words (`status: "skipped"`, whose scores are all near 0) get white tiles like their white word chip. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
 
-The practice-page modal (`WordAssessmentModal.tsx`) uses the same headline, the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
+The practice-page modal (`WordAssessmentModal.tsx`) still uses the headline (`ResultHeadline`), the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
 
 ## Grade bands and colours
 
