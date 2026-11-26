@@ -83,3 +83,18 @@ export function wordStatusColor(status: string | undefined): string {
 export function childVerdictColor(letter: string, color: string) {
   return letter === "A" || letter === "B" ? color : practiceColor;
 }
+
+/**
+ * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a
+ * smooth yellow (0) to green (100) hue scale. Out-of-range scores are clamped.
+ */
+export function scoreToColor(score: number) {
+  const clamped = Math.min(100, Math.max(0, Number.isFinite(score) ? score : 0));
+  const hue = 50 + (clamped / 100) * 100;
+
+  return {
+    text: `hsl(${hue}, 75%, 65%)`,
+    border: `hsl(${hue}, 60%, 45%)`,
+    background: `hsl(${hue}, 60%, 45%, 0.18)`,
+  };
+}

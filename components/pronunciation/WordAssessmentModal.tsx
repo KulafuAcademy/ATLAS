@@ -441,11 +441,7 @@ function WordResult({
       ) : null}
 
       {result.words.some((item) => item.phonemes?.length) ? (
-        <IpaDetails
-          words={result.words}
-          heardPhonemes={result.heard?.phonemes}
-          copy={copy}
-        />
+        <IpaDetails words={result.words} copy={copy} />
       ) : null}
     </div>
   );
