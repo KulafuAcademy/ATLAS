@@ -657,10 +657,23 @@ function phonemeScoresFor(word: PronunciationWord) {
     : null;
 }
 
+type TileColors = { text: string; border: string; background: string };
+
+/**
+ * A skipped word's tiles are drawn white like its word chip: its scores are
+ * all near 0 only because it wasn't said, so a yellow scale would mislead.
+ */
+const skippedTileColors: TileColors = {
+  text: wordStatusColor("skipped"),
+  border: wordStatusColor("skipped"),
+  background: "#000000",
+};
+
 /**
  * One box per word with a tile per expected sound. Each tile is coloured
- * from the server's `phonemeScores[i].score` (`scoreToColor()`); words
- * without scores keep the neutral tiles. No number is shown on a tile.
+ * from the server's `phonemeScores[i].score` (`scoreToColor()`); skipped
+ * words are white, and words without scores keep the neutral tiles. No
+ * number is shown on a tile.
  */
 export function IpaComparison({
   words,
@@ -669,7 +682,9 @@ export function IpaComparison({
   words: PronunciationWord[];
   copy: PanelCopy;
 }) {
-  const hasScores = words.some((word) => phonemeScoresFor(word));
+  const hasScores = words.some(
+    (word) => word.status !== "skipped" && phonemeScoresFor(word),
+  );
 
   return (
     <div className="space-y-3">
@@ -677,6 +692,7 @@ export function IpaComparison({
       <div className="flex flex-wrap gap-2">
         {words.map((word, index) => {
           const scores = phonemeScoresFor(word);
+          const skipped = word.status === "skipped";
 
           return (
             <div
@@ -692,7 +708,7 @@ export function IpaComparison({
                   <SoundTile
                     key={phonemeIndex}
                     phoneme={phoneme}
-                    score={scores?.[phonemeIndex]?.score}
+                    colors={tileColors(skipped, scores?.[phonemeIndex]?.score)}
                   />
                 ))}
               </div>
@@ -705,8 +721,19 @@ export function IpaComparison({
   );
 }
 
-function SoundTile({ phoneme, score }: { phoneme: string; score?: number }) {
-  const colors = typeof score === "number" ? scoreToColor(score) : null;
+/** White for a skipped word, the score colour otherwise, null for neutral. */
+function tileColors(skipped: boolean, score: number | undefined) {
+  if (skipped) return skippedTileColors;
+  return typeof score === "number" ? scoreToColor(score) : null;
+}
+
+function SoundTile({
+  phoneme,
+  colors,
+}: {
+  phoneme: string;
+  colors: TileColors | null;
+}) {
 
   return (
     <span
