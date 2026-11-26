@@ -44,15 +44,22 @@ export type PronunciationWord = {
   /** Not sent by the current server; derive IPA from `phonemes`. */
   ipa?: string;
   /**
-   * What was heard for this word. Not sent by the current server (undefined);
-   * null would mean the word wasn't heard at all.
+   * One score per entry of `phonemes`, same order and length. Missing on
+   * older servers or when the word couldn't be scored.
    */
-  heardIpa?: string | null;
+  phonemeScores?: PhonemeScore[];
   /**
    * Child-facing judgement from the word's sound-by-sound alignment. The
    * only thing that colours the word (see `wordStatusColor()`).
    */
   status?: WordStatus;
+};
+
+export type PhonemeScore = {
+  phoneme: string;
+  /** 0–100: how close the sound was to the target sound. */
+  score: number;
+  // The server may also send `heard`; it is deliberately not typed or shown.
 };
 
 /**

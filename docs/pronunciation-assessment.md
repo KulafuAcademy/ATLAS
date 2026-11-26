@@ -146,10 +146,10 @@ Nullable fields:
 - `praise.word`, `focus[].sound`: `null` when there's no single word or sound to name.
 - `feedback`: `null` when the AI coach is offline. The "ATLAS Assessment" box is hidden.
 
-**IPA.** The server sends **no `ipa` or `heardIpa` fields**. `phonemes` are IPA symbols, and the UI builds the IPA by joining them (`formatIpa(ipa, phonemes)` in `PronunciationPanel.tsx`). The types also accept optional `ipa` / `words[].heardIpa`, in case the server adds them later:
+**IPA.** The server sends **no `ipa` field**. `phonemes` are IPA symbols, and the UI builds the IPA by joining them (`formatIpa(ipa, phonemes)` in `PronunciationPanel.tsx`). The types also accept an optional `ipa`, in case the server adds it later:
 
 - `ipa` (on `expected`, `heard`, or a word): used instead of the joined `phonemes` when present. Any surrounding slashes are stripped, so it never shows as `//laɪt//`.
-- `words[].heardIpa`: when the field is present, the word detail shows a "We heard" column, and `null` there means "We didn't hear this word". The current server doesn't send it, so the column is hidden. The only per-word feedback is the score and `issues`.
+- `words[].phonemeScores`: `[{ "phoneme": "θ", "score": 15 }, ...]`, same order and length as `phonemes`; `score` is 0-100 (how close the sound was to the target). Optional: older servers, or a word the server couldn't score, leave it out. Some entries also carry `heard`; the UI ignores it and never shows what a sound was heard as.
 
 **Too short / too quiet** (HTTP 200)
 
@@ -179,9 +179,9 @@ Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
 2. **Headline** (`ResultHeadline`): "🌟" + `praise.message`. Without `praise` (older server): the verdict in large text, green for A/B and amber for C/D, plus "🌟 Every sound was correct" when `allWordsCorrect`. The numeric `score` and the grade letter are **not shown** anywhere. Then `Target: "…"`.
 3. **ATLAS Assessment:** the `feedback` text in a rounded box labelled "ATLAS Assessment". Hidden when `feedback` is `null`.
-4. **Word by word:** a chip per word, coloured by `words[].status` only (`wordStatusColor()`), with the status read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`), and "We heard" only if the server sends `heardIpa`.
+4. **Word by word:** a chip per word, coloured by `words[].status` only (`wordStatusColor()`), with the status read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
 5. **What to fix** (`FocusList`): a card per `focus` item, with the `sound` in an amber box, then the message and tip. The section is hidden when `focus` is empty. Older servers without `focus` get the old list: `issues`, excluding words that scored 100, or "Nothing to fix…".
-6. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with the expected IPA (`words[].phonemes`) and below it what was heard. The server sends `heard.phonemes` as one flat list with no word breaks, so `lib/phonemeAlignment.ts` matches it to the expected phonemes with an edit-distance (Levenshtein) alignment and splits it back into words. **Green** = correct, **amber** = a different sound, **dotted-underlined grey** = an extra sound, **struck-through grey** = missing. The legend shows a sample of each. Hidden if no word has phonemes.
+6. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
 
 The practice-page modal (`WordAssessmentModal.tsx`) uses the same headline, the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
 
