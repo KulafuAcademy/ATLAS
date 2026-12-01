@@ -53,6 +53,7 @@ export const panelCopy = {
     shouldBe: "Should be",
     ipaHint: "Each box is one sound. The greener it is, the clearer you said it.",
     soundScale: { low: "Needs work", high: "Clear" },
+    addedSound: "Added sound",
     whatToFix: "What to fix",
     nothingToFix: "Nothing to fix. Try it again at normal speed to lock it in.",
     tip: "Tip",
@@ -116,6 +117,7 @@ export const panelCopy = {
     shouldBe: "正しい発音",
     ipaHint: "1つの箱が1つの音です。緑に近いほど、はっきり言えています。",
     soundScale: { low: "れんしゅうしよう", high: "はっきり" },
+    addedSound: "よけいな音",
     whatToFix: "直すところ",
     nothingToFix: "直すところはありません。普通の速さでもう一度言って、身につけよう。",
     tip: "コツ",
@@ -649,6 +651,7 @@ export function IpaComparison({
   const hasScores = words.some(
     (word) => word.status !== "skipped" && phonemeScoresFor(word),
   );
+  const hasExtras = words.some((word) => extrasFor(word).length > 0);
 
   return (
     <div className="space-y-3">
@@ -657,6 +660,19 @@ export function IpaComparison({
         {words.map((word, index) => {
           const scores = phonemeScoresFor(word);
           const skipped = word.status === "skipped";
+          const extras = extrasFor(word);
+          const phonemes = word.phonemes ?? [];
+          const extraChips = (position: number) =>
+            extras
+              .filter((extra) => extra.before === position)
+              .map((extra, extraIndex) => (
+                <span
+                  key={`extra-${position}-${extraIndex}`}
+                  className="flex flex-col items-center gap-0.5"
+                >
+                  <AddedSoundTile sound={extra.sound} />
+                </span>
+              ));
 
           return (
             <div
@@ -666,12 +682,16 @@ export function IpaComparison({
               <p className="text-xs text-white/50">{word.word}</p>
               <p className="sr-only">
                 {copy.shouldBe}: {formatIpa(word.ipa, word.phonemes)}
+                {extras.length
+                  ? `. ${copy.addedSound}: ${extras.map((extra) => extra.sound).join(", ")}`
+                  : null}
               </p>
               <div aria-hidden="true" className="mt-1 flex flex-wrap gap-1">
-                {word.phonemes?.map((phoneme, phonemeIndex) => {
+                {phonemes.map((phoneme, phonemeIndex) => {
                   const score = scores?.[phonemeIndex]?.score;
 
-                  return (
+                  return [
+                    ...extraChips(phonemeIndex),
                     <span
                       key={phonemeIndex}
                       className="flex flex-col items-center gap-0.5"
@@ -686,16 +706,63 @@ export function IpaComparison({
                           {Math.round(score)}
                         </span>
                       ) : null}
-                    </span>
-                  );
+                    </span>,
+                  ];
                 })}
+                {extraChips(phonemes.length)}
               </div>
             </div>
           );
         })}
       </div>
-      {hasScores ? <SoundScaleLegend copy={copy} /> : null}
+      {hasScores || hasExtras ? (
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          {hasScores ? <SoundScaleLegend copy={copy} /> : null}
+          {hasExtras ? (
+            <div className="flex items-center gap-2 text-xs text-white/60">
+              <span aria-hidden="true">
+                <AddedSoundTile sound="ʊ" small />
+              </span>
+              <span>{copy.addedSound}</span>
+            </div>
+          ) : null}
+        </div>
+      ) : null}
     </div>
+  );
+}
+
+/**
+ * The sounds the server says the child added to a word, keeping only those
+ * whose `before` is a usable position (0 to the number of sounds; equal to
+ * it means after the last sound). Skipped words never show any.
+ */
+function extrasFor(word: PronunciationWord) {
+  if (word.status === "skipped" || !word.extras?.length) return [];
+  const count = word.phonemeScores?.length ?? word.phonemes?.length ?? 0;
+  return word.extras.filter(
+    (extra) =>
+      typeof extra?.sound === "string" &&
+      extra.sound.length > 0 &&
+      Number.isInteger(extra.before) &&
+      extra.before >= 0 &&
+      extra.before <= count,
+  );
+}
+
+/**
+ * A sound the child added: a gray dashed "+ʊ" chip. No colour, so it can't
+ * be read as a score on the yellow-to-green scale.
+ */
+function AddedSoundTile({ sound, small = false }: { sound: string; small?: boolean }) {
+  return (
+    <span
+      className={`grid place-items-center border border-dashed border-white/50 bg-black font-mono font-semibold text-white/60 ${
+        small ? "h-5 min-w-5 px-1 text-xs" : "h-9 min-w-9 px-1.5 text-lg"
+      }`}
+    >
+      +{sound}
+    </span>
   );
 }
 

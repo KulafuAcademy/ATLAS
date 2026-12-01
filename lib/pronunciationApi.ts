@@ -49,6 +49,11 @@ export type PronunciationWord = {
    */
   phonemeScores?: PhonemeScore[];
   /**
+   * Sounds the child added that aren't in the word, e.g. the "ʊ" in "book"
+   * said as "bukku". Empty or missing when nothing was added.
+   */
+  extras?: PhonemeExtra[];
+  /**
    * Child-facing judgement from the word's sound-by-sound alignment. The
    * only thing that colours the word (see `wordStatusColor()`).
    */
@@ -60,6 +65,16 @@ export type PhonemeScore = {
   /** 0–100: how close the sound was to the target sound. */
   score: number;
   // The server may also send `heard`; it is deliberately not typed or shown.
+};
+
+export type PhonemeExtra = {
+  /** The added sound in IPA, e.g. "ʊ" or "oʊ". */
+  sound: string;
+  /**
+   * Index in `phonemeScores` the added sound comes before; equal to its
+   * length when the sound was added at the end of the word.
+   */
+  before: number;
 };
 
 /**
