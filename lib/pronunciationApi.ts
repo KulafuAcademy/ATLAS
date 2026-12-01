@@ -49,8 +49,8 @@ export type PronunciationWord = {
    */
   phonemeScores?: PhonemeScore[];
   /**
-   * Sounds the child added that aren't in the word, e.g. the "ʊ" in "book"
-   * said as "bukku". Empty or missing when nothing was added.
+   * Vowels the child added after the word's last sound, e.g. the "u" in
+   * "right" said as "right-u". Empty or missing when nothing was added.
    */
   extras?: PhonemeExtra[];
   /**
@@ -68,11 +68,14 @@ export type PhonemeScore = {
 };
 
 export type PhonemeExtra = {
-  /** The added sound in IPA, e.g. "ʊ" or "oʊ". */
+  /**
+   * The added vowel in IPA, one of ɑ æ ɔ aʊ aɪ ɛ ɚ ɝ eɪ ɪ i oʊ ɔɪ ʊ u ʌ ə.
+   * Never a consonant. Shown as received.
+   */
   sound: string;
   /**
-   * Index in `phonemeScores` the added sound comes before; equal to its
-   * length when the sound was added at the end of the word.
+   * Position counted in sounds across the whole text, not within the word.
+   * Not used: an extra always comes after its word's last sound.
    */
   before: number;
 };

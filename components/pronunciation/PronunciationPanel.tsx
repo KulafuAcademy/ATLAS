@@ -651,7 +651,7 @@ export function IpaComparison({
   const hasScores = words.some(
     (word) => word.status !== "skipped" && phonemeScoresFor(word),
   );
-  const hasExtras = words.some((word) => extrasFor(word).length > 0);
+  const legendExtra = words.flatMap(extrasFor)[0]?.sound;
 
   return (
     <div className="space-y-3">
@@ -661,18 +661,6 @@ export function IpaComparison({
           const scores = phonemeScoresFor(word);
           const skipped = word.status === "skipped";
           const extras = extrasFor(word);
-          const phonemes = word.phonemes ?? [];
-          const extraChips = (position: number) =>
-            extras
-              .filter((extra) => extra.before === position)
-              .map((extra, extraIndex) => (
-                <span
-                  key={`extra-${position}-${extraIndex}`}
-                  className="flex flex-col items-center gap-0.5"
-                >
-                  <AddedSoundTile sound={extra.sound} />
-                </span>
-              ));
 
           return (
             <div
@@ -687,11 +675,10 @@ export function IpaComparison({
                   : null}
               </p>
               <div aria-hidden="true" className="mt-1 flex flex-wrap gap-1">
-                {phonemes.map((phoneme, phonemeIndex) => {
+                {word.phonemes?.map((phoneme, phonemeIndex) => {
                   const score = scores?.[phonemeIndex]?.score;
 
-                  return [
-                    ...extraChips(phonemeIndex),
+                  return (
                     <span
                       key={phonemeIndex}
                       className="flex flex-col items-center gap-0.5"
@@ -706,22 +693,24 @@ export function IpaComparison({
                           {Math.round(score)}
                         </span>
                       ) : null}
-                    </span>,
-                  ];
+                    </span>
+                  );
                 })}
-                {extraChips(phonemes.length)}
+                {extras.map((extra, extraIndex) => (
+                  <AddedSoundTile key={`extra-${extraIndex}`} sound={extra.sound} />
+                ))}
               </div>
             </div>
           );
         })}
       </div>
-      {hasScores || hasExtras ? (
+      {hasScores || legendExtra ? (
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           {hasScores ? <SoundScaleLegend copy={copy} /> : null}
-          {hasExtras ? (
+          {legendExtra ? (
             <div className="flex items-center gap-2 text-xs text-white/60">
               <span aria-hidden="true">
-                <AddedSoundTile sound="ʊ" small />
+                <AddedSoundTile sound={legendExtra} small />
               </span>
               <span>{copy.addedSound}</span>
             </div>
@@ -733,20 +722,15 @@ export function IpaComparison({
 }
 
 /**
- * The sounds the server says the child added to a word, keeping only those
- * whose `before` is a usable position (0 to the number of sounds; equal to
- * it means after the last sound). Skipped words never show any.
+ * The sounds the server says the child added to a word. The server only
+ * adds them at the end of a word, so they are always drawn after its last
+ * sound; `before` is ignored because it counts sounds across the whole
+ * text, not within the word. Skipped words never show any.
  */
 function extrasFor(word: PronunciationWord) {
   if (word.status === "skipped" || !word.extras?.length) return [];
-  const count = word.phonemeScores?.length ?? word.phonemes?.length ?? 0;
   return word.extras.filter(
-    (extra) =>
-      typeof extra?.sound === "string" &&
-      extra.sound.length > 0 &&
-      Number.isInteger(extra.before) &&
-      extra.before >= 0 &&
-      extra.before <= count,
+    (extra) => typeof extra?.sound === "string" && extra.sound.length > 0,
   );
 }
 
