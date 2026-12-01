@@ -150,6 +150,7 @@ Nullable fields:
 
 - `ipa` (on `expected`, `heard`, or a word): used instead of the joined `phonemes` when present. Any surrounding slashes are stripped, so it never shows as `//laɪt//`.
 - `words[].phonemeScores`: `[{ "phoneme": "θ", "score": 15 }, ...]`, same order and length as `phonemes`; `score` is 0-100 (how close the sound was to the target). Optional: older servers, or a word the server couldn't score, leave it out. Some entries also carry `heard`; the UI ignores it and never shows what a sound was heard as.
+- `words[].extras`: `[{ "sound": "ʊ", "before": 3 }]`, sounds the child added that aren't in the word (e.g. "book" said as "bukku"). `sound` is IPA (end-of-word vowels are `"ʊ"` or `"oʊ"`); `before` is the index in `phonemeScores` it comes before, equal to `phonemeScores.length` when added at the end. Each is drawn in the per-sound display as a gray dashed `+ʊ` chip in that position (`AddedSoundTile`), with an "Added sound" legend entry. Optional; empty or missing shows nothing extra, and skipped words or out-of-range `before` values are ignored.
 
 **Too short / too quiet** (HTTP 200)
 
