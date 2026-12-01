@@ -17,7 +17,7 @@ import {
   childVerdictColor,
   gradeByLetter,
   practiceColor,
-  soundLevel,
+  scoreToColor,
   wordStatusColor,
 } from "@/lib/pronunciationGrades";
 
@@ -51,11 +51,8 @@ export const panelCopy = {
     ipa: "IPA",
     ipaDetails: "Details (IPA)",
     shouldBe: "Should be",
-    ipaHint: "Each box is one sound. Practice the white ones with a dot.",
-    soundMarks: {
-      fix: "Practice this sound",
-      skipped: "Not said",
-    } satisfies Record<TileMark, string>,
+    ipaHint: "Each box is one sound. The greener it is, the clearer you said it.",
+    soundScale: { low: "Needs work", high: "Clear" },
     whatToFix: "What to fix",
     nothingToFix: "Nothing to fix. Try it again at normal speed to lock it in.",
     tip: "Tip",
@@ -117,11 +114,8 @@ export const panelCopy = {
     ipa: "IPA",
     ipaDetails: "くわしく（IPA）",
     shouldBe: "正しい発音",
-    ipaHint: "1つの箱が1つの音です。点のついた白い箱の音を練習しよう。",
-    soundMarks: {
-      fix: "この音を練習しよう",
-      skipped: "言えていない",
-    } satisfies Record<TileMark, string>,
+    ipaHint: "1つの箱が1つの音です。緑に近いほど、はっきり言えています。",
+    soundScale: { low: "れんしゅうしよう", high: "はっきり" },
     whatToFix: "直すところ",
     nothingToFix: "直すところはありません。普通の速さでもう一度言って、身につけよう。",
     tip: "コツ",
@@ -627,32 +621,23 @@ function phonemeScoresFor(word: PronunciationWord) {
     : null;
 }
 
-/**
- * How a sound tile or word chip is marked. Only what needs work stands out:
- * "fix" for a sound scored in the needs-work band (`soundLevel()` is
- * "practice", below 50), "skipped" for a word that wasn't said (its scores
- * are all near 0 only because of that). Everything else stays plain.
- */
-type TileMark = "fix" | "skipped";
+type TileColors = { text: string; border: string; background: string };
 
-/** Black, white and gray only: a sound to fix is an inverted white tile. */
-const tileMarkClasses: Record<TileMark, string> = {
-  fix: "border-white bg-white text-black",
-  skipped: "border-dotted border-white/25 bg-black text-white/40",
+/**
+ * A skipped word's tiles are drawn white like its word chip: its scores are
+ * all near 0 only because it wasn't said, so a yellow scale would mislead.
+ */
+const skippedTileColors: TileColors = {
+  text: wordStatusColor("skipped"),
+  border: wordStatusColor("skipped"),
+  background: "#000000",
 };
 
-const plainTileClasses = "border-white/10 bg-black text-white";
-
-/** True when a 0-100 sound score is in the needs-work band. */
-function needsWork(score: number | undefined) {
-  return typeof score === "number" && soundLevel(score) === "practice";
-}
-
 /**
- * One box per word with a tile per expected sound. Sounds the server scored
- * in the needs-work band (`phonemeScores[i].score`) are inverted white tiles
- * with a dot above; skipped words get faint dotted tiles; every other sound
- * stays plain. No number is shown on a tile.
+ * One box per word with a tile per expected sound. Each tile is coloured
+ * from the server's `phonemeScores[i].score` (`scoreToColor()`); skipped
+ * words are white, and words without scores keep the neutral tiles. No
+ * number is shown on a tile.
  */
 export function IpaComparison({
   words,
@@ -661,18 +646,13 @@ export function IpaComparison({
   words: PronunciationWord[];
   copy: PanelCopy;
 }) {
-  const hasFix = words.some(
-    (word) =>
-      word.status !== "skipped" &&
-      phonemeScoresFor(word)?.some((entry) => needsWork(entry.score)),
-  );
-  const hasSkipped = words.some(
-    (word) => word.status === "skipped" && word.phonemes?.length,
+  const hasScores = words.some(
+    (word) => word.status !== "skipped" && phonemeScoresFor(word),
   );
 
   return (
     <div className="space-y-3">
-      {hasFix ? <p className="text-sm text-white/50">{copy.ipaHint}</p> : null}
+      {hasScores ? <p className="text-sm text-white/50">{copy.ipaHint}</p> : null}
       <div className="flex flex-wrap gap-2">
         {words.map((word, index) => {
           const scores = phonemeScoresFor(word);
@@ -687,84 +667,93 @@ export function IpaComparison({
               <p className="sr-only">
                 {copy.shouldBe}: {formatIpa(word.ipa, word.phonemes)}
               </p>
-              <div aria-hidden="true" className="mt-1 flex flex-wrap gap-1 pt-2">
-                {word.phonemes?.map((phoneme, phonemeIndex) => (
-                  <SoundTile
-                    key={phonemeIndex}
-                    phoneme={phoneme}
-                    mark={tileMark(skipped, scores?.[phonemeIndex]?.score)}
-                  />
-                ))}
+              <div aria-hidden="true" className="mt-1 flex flex-wrap gap-1">
+                {word.phonemes?.map((phoneme, phonemeIndex) => {
+                  const score = scores?.[phonemeIndex]?.score;
+
+                  return (
+                    <span
+                      key={phonemeIndex}
+                      className="flex flex-col items-center gap-0.5"
+                    >
+                      <SoundTile
+                        phoneme={phoneme}
+                        colors={tileColors(skipped, score)}
+                      />
+                      {/* TEMPORARY: per-sound score for checking the server. */}
+                      {showSoundScores && typeof score === "number" ? (
+                        <span className="font-mono text-[10px] leading-none text-white/50">
+                          {Math.round(score)}
+                        </span>
+                      ) : null}
+                    </span>
+                  );
+                })}
               </div>
             </div>
           );
         })}
       </div>
-      {hasFix || hasSkipped ? (
-        <SoundMarkLegend copy={copy} showFix={hasFix} showSkipped={hasSkipped} />
-      ) : null}
+      {hasScores ? <SoundScaleLegend copy={copy} /> : null}
     </div>
   );
 }
 
-/** Skipped for a skipped word, fix for a needs-work score, null for plain. */
-function tileMark(skipped: boolean, score: number | undefined): TileMark | null {
-  if (skipped) return "skipped";
-  return needsWork(score) ? "fix" : null;
+/**
+ * TEMPORARY: shows each sound's 0–100 score under its tile while the
+ * server's phoneme scoring is being checked. Set to false (or delete it and
+ * its use above) to go back to colour only.
+ */
+const showSoundScores = true;
+
+/** White for a skipped word, the score colour otherwise, null for neutral. */
+function tileColors(skipped: boolean, score: number | undefined) {
+  if (skipped) return skippedTileColors;
+  return typeof score === "number" ? scoreToColor(score) : null;
 }
 
 function SoundTile({
   phoneme,
-  mark,
-  small = false,
+  colors,
 }: {
   phoneme: string;
-  mark: TileMark | null;
-  small?: boolean;
+  colors: TileColors | null;
 }) {
+
   return (
     <span
-      className={`relative grid place-items-center border font-mono font-semibold ${
-        small ? "h-5 min-w-5 px-1 text-xs" : "h-9 min-w-9 px-1.5 text-lg"
-      } ${mark ? tileMarkClasses[mark] : plainTileClasses}`}
+      className={`grid h-9 min-w-9 place-items-center border px-1.5 font-mono text-lg font-semibold ${
+        colors ? "" : "border-white/10 bg-black text-white"
+      }`}
+      style={
+        colors
+          ? {
+              color: colors.text,
+              borderColor: colors.border,
+              backgroundColor: colors.background,
+            }
+          : undefined
+      }
     >
-      {mark === "fix" ? (
-        <span
-          className={`absolute left-1/2 -translate-x-1/2 rounded-full bg-white ${
-            small ? "-top-1.5 size-1" : "-top-2 size-1.5"
-          }`}
-        />
-      ) : null}
       {phoneme}
     </span>
   );
 }
 
-/** A small sample tile and label for each mark shown on the page. */
-function SoundMarkLegend({
-  copy,
-  showFix,
-  showSkipped,
-}: {
-  copy: PanelCopy;
-  showFix: boolean;
-  showSkipped: boolean;
-}) {
-  const marks = (["fix", "skipped"] as const).filter((mark) =>
-    mark === "fix" ? showFix : showSkipped,
-  );
-
+/** The tiles' continuous colour scale: yellow ("Needs work") to green ("Clear"). */
+function SoundScaleLegend({ copy }: { copy: PanelCopy }) {
   return (
-    <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1 text-xs text-white/60">
-      {marks.map((mark) => (
-        <li key={mark} className="flex items-center gap-1.5">
-          <span aria-hidden="true">
-            <SoundTile phoneme="a" mark={mark} small />
-          </span>
-          {copy.soundMarks[mark]}
-        </li>
-      ))}
-    </ul>
+    <div className="flex items-center gap-2 text-xs text-white/60">
+      <span>{copy.soundScale.low}</span>
+      <span
+        aria-hidden="true"
+        className="h-2 w-24 rounded-full"
+        style={{
+          background: `linear-gradient(to right, ${scoreToColor(0).border}, ${scoreToColor(50).border}, ${scoreToColor(100).border})`,
+        }}
+      />
+      <span>{copy.soundScale.high}</span>
+    </div>
   );
 }
 
@@ -794,15 +783,15 @@ export function Verdict({ text, color }: { text: string; color: string }) {
 }
 
 /**
- * A word chip's mark, matching its sound tiles: skipped when skipped, fix
- * when any of its scored sounds needs work, otherwise plain. Older servers
- * send no per-sound scores, so their "practice" status marks the chip.
+ * A word's chip colours, on the same scale as its sound tiles: white when
+ * skipped, `scoreToColor(word.score)` when the server sent per-sound scores,
+ * otherwise the older status colour (`wordStatusColor()`).
  */
-function wordMark(word: PronunciationWord): TileMark | null {
-  if (word.status === "skipped") return "skipped";
-  const scores = phonemeScoresFor(word);
-  if (scores) return scores.some((entry) => needsWork(entry.score)) ? "fix" : null;
-  return word.status === "practice" ? "fix" : null;
+function wordColors(word: PronunciationWord): TileColors {
+  if (word.status === "skipped") return skippedTileColors;
+  if (phonemeScoresFor(word)) return scoreToColor(word.score);
+  const color = wordStatusColor(word.status);
+  return { text: color, border: color, background: "#000000" };
 }
 
 function WordChip({
@@ -816,27 +805,23 @@ function WordChip({
   selected: boolean;
   onClick: () => void;
 }) {
-  const mark = wordMark(word);
-  // The style alone doesn't tell a screen reader anything, so name it. A
-  // plain chip reads as the server's "great", or "okay" otherwise.
+  const colors = wordColors(word);
+  // Colour alone doesn't tell a screen reader anything, so name the status.
   const statusLabel =
-    mark === "fix"
-      ? copy.wordStatusLabels.practice
-      : mark === "skipped"
-        ? copy.wordStatusLabels.skipped
-        : word.status === "great"
-          ? copy.wordStatusLabels.great
-          : copy.wordStatusLabels.ok;
+    word.status && Object.hasOwn(copy.wordStatusLabels, word.status)
+      ? copy.wordStatusLabels[word.status]
+      : null;
 
   return (
     <button
       type="button"
       aria-pressed={selected}
-      aria-label={`${word.word}: ${statusLabel}`}
+      aria-label={statusLabel ? `${word.word}: ${statusLabel}` : undefined}
       onClick={onClick}
-      className={`min-h-11 border border-b-4 px-3 text-xl font-semibold transition hover:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
-        mark ? tileMarkClasses[mark] : plainTileClasses
-      } ${selected ? "ring-2 ring-white/70 ring-offset-2 ring-offset-black" : ""}`}
+      className={`min-h-11 border border-b-4 px-3 text-xl font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
+        selected ? "bg-white/[0.09]" : "bg-black hover:bg-white/[0.04]"
+      }`}
+      style={{ color: colors.text, borderColor: colors.border }}
     >
       {word.word}
     </button>
@@ -850,11 +835,14 @@ function WordDetail({
   word: PronunciationWord;
   copy: PanelCopy;
 }) {
+  const color = wordColors(word).text;
   const expectedIpa = formatIpa(word.ipa, word.phonemes);
 
   return (
     <div className="grid gap-3 border border-white/10 bg-white/[0.02] p-3">
-      <p className="text-xl font-semibold text-white">{word.word}</p>
+      <p className="text-xl font-semibold" style={{ color }}>
+        {word.word}
+      </p>
       <div>
         <p className={labelClassName}>{copy.sayItLike}</p>
         <p className="mt-1 text-lg font-semibold text-white">{word.soundsLike}</p>

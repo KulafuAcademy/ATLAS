@@ -84,19 +84,17 @@ export function childVerdictColor(letter: string, color: string) {
   return letter === "A" || letter === "B" ? color : practiceColor;
 }
 
-/** The three bands a sound (or word) score is shown in. */
-export type SoundLevel = "clear" | "almost" | "practice";
-
-/** Lowest score for each band; anything below `almost` is "practice". */
-export const soundLevelCutoffs = { clear: 80, almost: 50 } as const;
-
 /**
- * The band for a 0–100 `phonemeScores[].score` (or word `score`). A missing
- * or non-finite score counts as 0.
+ * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a
+ * smooth yellow (0) to green (100) hue scale. Out-of-range scores are clamped.
  */
-export function soundLevel(score: number): SoundLevel {
-  const value = Number.isFinite(score) ? score : 0;
-  if (value >= soundLevelCutoffs.clear) return "clear";
-  if (value >= soundLevelCutoffs.almost) return "almost";
-  return "practice";
+export function scoreToColor(score: number) {
+  const clamped = Math.min(100, Math.max(0, Number.isFinite(score) ? score : 0));
+  const hue = 50 + (clamped / 100) * 100;
+
+  return {
+    text: `hsl(${hue}, 75%, 65%)`,
+    border: `hsl(${hue}, 60%, 45%)`,
+    background: `hsl(${hue}, 60%, 45%, 0.18)`,
+  };
 }
