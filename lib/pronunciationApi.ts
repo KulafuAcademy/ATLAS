@@ -211,6 +211,7 @@ export async function analyzePronunciation({
   fileName,
   text,
   soundFocus,
+  pronunciations,
   signal,
 }: {
   audio: Blob;
@@ -220,6 +221,8 @@ export async function analyzePronunciation({
   text: string;
   /** The sound being practiced, e.g. "R vs L". */
   soundFocus: string;
+  /** Word -> IPA for words in `text` (see getPronunciations). */
+  pronunciations: Record<string, string>;
   signal?: AbortSignal;
 }): Promise<AnalyzeResponse> {
   if (audio.size > maxAudioBytes) {
@@ -230,6 +233,9 @@ export async function analyzePronunciation({
   form.append("audio", audio, fileName);
   form.append("text", text);
   form.append("soundFocus", soundFocus);
+  if (Object.keys(pronunciations).length > 0) {
+    form.append("pronunciations", JSON.stringify(pronunciations));
+  }
 
   let response: Response;
   try {

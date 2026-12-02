@@ -13,6 +13,7 @@ import {
 import { twisterGlossary } from "@/data/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
 import { gradeByLetter } from "@/lib/pronunciationGrades";
+import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
 import { getPublicAudioPath } from "./audio";
@@ -658,13 +659,21 @@ function PairPracticeCard({
         : copy.saySentenceAfterCountdown,
     );
 
-    void assessment.prepare(target, pair.soundFocus).then((ready) => {
-      if (ready) return;
+    const pronunciations = getPronunciations(
+      target,
+      pair,
+      kind === "pronunciation" ? "word" : "tongueTwister",
+    );
 
-      clearCountdown();
-      playIncorrectSound();
-      showFeedback(kind, "error", copy.micUnavailable);
-    });
+    void assessment
+      .prepare(target, pair.soundFocus, pronunciations)
+      .then((ready) => {
+        if (ready) return;
+
+        clearCountdown();
+        playIncorrectSound();
+        showFeedback(kind, "error", copy.micUnavailable);
+      });
 
     startCountdown(
       kind,

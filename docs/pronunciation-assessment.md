@@ -80,6 +80,7 @@ This drives the status badge: _Connecting..._ → _Checker is ready_ / _Checker 
 | `audio`      | The recording (server max 10 MB; the client caps at 4 MB because Vercel functions reject bodies over 4.5 MB) |
 | `text`       | The word or sentence the learner was asked to say               |
 | `soundFocus` | The sound being practiced, such as `R vs L` (`pair.soundFocus`) |
+| `pronunciations` | Optional. JSON object of word to IPA, such as `{"live":"/lɪv/"}`, from `getPronunciations()` in `lib/pronunciations.ts`. Words left out use the server's dictionary. Omitted when there is nothing to send |
 
 Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 
