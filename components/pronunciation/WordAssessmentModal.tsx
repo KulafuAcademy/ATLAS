@@ -67,6 +67,8 @@ type WordTarget = {
   ipa?: string;
   /** The sound being practiced, sent to the server with the clip. */
   soundFocus: string;
+  /** Word -> IPA, sent to the server with the clip. */
+  pronunciations: Record<string, string>;
   /** Recorded model pronunciation, played by the "Listen" button. */
   audioPath: string;
 };
@@ -129,12 +131,14 @@ export function useWordCheck() {
     clearCountdown();
     setTarget(next);
 
-    void assessment.prepare(next.word, next.soundFocus).then((ready) => {
-      if (ready) return;
+    void assessment
+      .prepare(next.word, next.soundFocus, next.pronunciations)
+      .then((ready) => {
+        if (ready) return;
 
-      clearCountdown();
-      playIncorrectSound();
-    });
+        clearCountdown();
+        playIncorrectSound();
+      });
 
     let phase: "prepare" | "answer" = "prepare";
     let remaining = prepareSeconds;

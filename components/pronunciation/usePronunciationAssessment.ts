@@ -23,12 +23,14 @@ export type AssessmentOutcome =
 type PendingCheck = {
   target: string;
   soundFocus: string;
+  pronunciations: Record<string, string>;
   onDone?: (outcome: AssessmentOutcome) => void;
 };
 
 /**
  * Record → POST /analyze → result, driven step by step by the caller:
- *   prepare(target, soundFocus) on the tap (asks for the mic, clears the last result)
+ *   prepare(target, soundFocus, pronunciations)
+ *                               on the tap (asks for the mic, clears the last result)
  *   startRecording()            when it's time to speak
  *   finish(onDone)              to stop and send the clip to the server
  *
@@ -45,6 +47,7 @@ export function usePronunciationAssessment({ enabled = true } = {}) {
   const attemptsByTargetRef = useRef(new Map<string, number>());
   const targetRef = useRef<string | null>(null);
   const soundFocusRef = useRef("");
+  const pronunciationsRef = useRef<Record<string, string>>({});
   const pendingRef = useRef<PendingCheck | null>(null);
   const requestRef = useRef<AbortController | null>(null);
 
@@ -83,6 +86,7 @@ export function usePronunciationAssessment({ enabled = true } = {}) {
         fileName: recording.fileName,
         text: pending.target,
         soundFocus: pending.soundFocus,
+        pronunciations: pending.pronunciations,
         signal: controller.signal,
       });
 
@@ -115,11 +119,16 @@ export function usePronunciationAssessment({ enabled = true } = {}) {
   }
 
   /** Starts a new attempt for `nextTarget`. Resolves to false if the mic is unavailable. */
-  function prepare(nextTarget: string, soundFocus: string) {
+  function prepare(
+    nextTarget: string,
+    soundFocus: string,
+    pronunciations: Record<string, string>,
+  ) {
     cancelRequest();
     pendingRef.current = null;
     targetRef.current = nextTarget;
     soundFocusRef.current = soundFocus;
+    pronunciationsRef.current = pronunciations;
     setTarget(nextTarget);
     setAttempts(attemptsByTargetRef.current.get(nextTarget) ?? 0);
     setResult(null);
@@ -139,6 +148,7 @@ export function usePronunciationAssessment({ enabled = true } = {}) {
     pendingRef.current = {
       target: targetRef.current,
       soundFocus: soundFocusRef.current,
+      pronunciations: pronunciationsRef.current,
       onDone,
     };
     recorder.stop();

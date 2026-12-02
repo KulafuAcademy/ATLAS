@@ -7,6 +7,11 @@ export type MinimalPair = {
       ja: string;
     };
     text: string;
+    /**
+     * Lowercase word -> IPA, for words in `text` that no pair covers, or
+     * exceptions to the pairs (see lib/pronunciations.ts).
+     */
+    pronunciations?: Record<string, string>;
   };
   wordA: string;
   wordB: string;

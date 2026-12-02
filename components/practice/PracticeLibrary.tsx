@@ -19,6 +19,7 @@ import {
   playIncorrectSound,
 } from "@/components/training/feedbackSounds";
 import type { TrainingSection } from "@/data/trainingSections";
+import { getPronunciations } from "@/lib/pronunciations";
 import { saveTestResult } from "@/lib/trainingProgress";
 import type { MinimalPair, TrainingCategory } from "@/types/training";
 
@@ -793,6 +794,7 @@ function PairCard({
                       word,
                       ipa,
                       soundFocus: pair.soundFocus,
+                      pronunciations: getPronunciations(word, pair, "word"),
                       audioPath,
                     })
                   }
@@ -830,6 +832,11 @@ function PairCard({
                   kind: "sentence",
                   word: pair.tongueTwister!.text,
                   soundFocus: pair.soundFocus,
+                  pronunciations: getPronunciations(
+                    pair.tongueTwister!.text,
+                    pair,
+                    "tongueTwister",
+                  ),
                   audioPath: twisterAudioPath,
                 })
               }
