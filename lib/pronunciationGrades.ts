@@ -1,4 +1,4 @@
-import type { WordStatus } from "@/lib/pronunciationApi";
+import type { AnalyzeSuccess, WordStatus } from "@/lib/pronunciationApi";
 
 /**
  * Grade bands for pronunciation scores. These match the bands the
@@ -39,7 +39,7 @@ export const pronunciationGrades = [
 
 export type PronunciationGradeBand = (typeof pronunciationGrades)[number];
 
-/** The A colour, also used for the "every word correct" celebration. */
+/** The A colour, also used for the perfect-result celebration. */
 export const excellentColor = pronunciationGrades[0].color;
 
 /** Maps a 0–100 score to its grade band. */
@@ -53,6 +53,16 @@ export function gradeFor(score: number): PronunciationGradeBand {
 /** Looks up a band by letter, e.g. to translate the server's verdict. */
 export function gradeByLetter(letter: string) {
   return pronunciationGrades.find((grade) => grade.letter === letter);
+}
+
+/**
+ * Whether a result gets the full celebration. `allWordsCorrect` alone isn't
+ * enough: it can be true below an A, where the server's feedback isn't "perfect".
+ */
+export function isPerfectResult(
+  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
+) {
+  return result.allWordsCorrect && result.grade.letter === "A";
 }
 
 /**

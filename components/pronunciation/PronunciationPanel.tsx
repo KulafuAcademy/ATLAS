@@ -16,6 +16,7 @@ import type {
 import {
   childVerdictColor,
   gradeByLetter,
+  isPerfectResult,
   practiceColor,
   scoreToColor,
   wordStatusColor,
@@ -439,7 +440,7 @@ function AssessmentResults({
 
   return (
     <div className="space-y-5">
-      {result.allWordsCorrect ? (
+      {isPerfectResult(result) ? (
         <Celebration target={target} verdict={copy.perfect} />
       ) : target ? (
         <p className="min-w-0 break-words text-xs text-white/40">

@@ -15,6 +15,7 @@ import {
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
+import { isPerfectResult } from "@/lib/pronunciationGrades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
@@ -107,7 +108,7 @@ export function useWordCheck() {
     assessment.finish((outcome) => {
       const letter = outcome.kind === "result" ? outcome.result.grade.letter : "";
 
-      if (outcome.kind === "result" && outcome.result.allWordsCorrect) {
+      if (outcome.kind === "result" && isPerfectResult(outcome.result)) {
         playPerfectSound();
       } else if (letter === "A" || letter === "B") {
         playCorrectSound();
@@ -402,7 +403,7 @@ function WordResult({
 
   return (
     <div className="space-y-4">
-      {result.allWordsCorrect ? (
+      {isPerfectResult(result) ? (
         <Celebration target={target.word} verdict={copy.perfect} />
       ) : null}
       <ResultHeadline result={result} copy={copy} language={language} />

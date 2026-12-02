@@ -12,7 +12,7 @@ import {
 } from "@/components/pronunciation/usePronunciationAssessment";
 import { twisterGlossary } from "@/data/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
-import { gradeByLetter } from "@/lib/pronunciationGrades";
+import { gradeByLetter, isPerfectResult } from "@/lib/pronunciationGrades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -704,7 +704,7 @@ function PairPracticeCard({
     const verdict =
       gradeByLetter(grade.letter)?.verdict[language] ?? grade.verdict;
 
-    if (outcome.result.allWordsCorrect) {
+    if (isPerfectResult(outcome.result)) {
       playPerfectSound();
     } else if (passed) {
       playCorrectSound();
