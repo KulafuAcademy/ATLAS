@@ -21,6 +21,7 @@ import {
   wordStatusColor,
 } from "@/lib/pronunciationGrades";
 
+import { Celebration } from "./Celebration";
 import type { PronunciationAssessmentState } from "./usePronunciationAssessment";
 import type { ServerStatus } from "./useServerStatus";
 import type { RecorderError } from "./useVoiceRecorder";
@@ -37,6 +38,7 @@ export const panelCopy = {
     stopListening: "Stop",
     checking: "Checking… this can take a few seconds.",
     everyCorrect: "Every sound was correct",
+    perfect: "You did it!",
     target: (target: string) => `Target: “${target}”`,
     aiAssessment: "ATLAS Assessment",
     wordByWord: "Word by word",
@@ -101,6 +103,7 @@ export const panelCopy = {
     stopListening: "とめる",
     checking: "チェック中… 数秒かかることがあります。",
     everyCorrect: "すべての音が正しく言えました",
+    perfect: "やったー！",
     target: (target: string) => `目標：「${target}」`,
     aiAssessment: "ATLAS評価",
     wordByWord: "単語ごと",
@@ -436,7 +439,9 @@ function AssessmentResults({
 
   return (
     <div className="space-y-5">
-      {target ? (
+      {result.allWordsCorrect ? (
+        <Celebration target={target} verdict={copy.perfect} />
+      ) : target ? (
         <p className="min-w-0 break-words text-xs text-white/40">
           {copy.target(target)}
         </p>

@@ -12,6 +12,28 @@ export function playCorrectSound() {
   playTone(audioContext, 880, 0.13, 0.16, "sine");
 }
 
+// Perfect result: a soft pop as the confetti leaves, four rising notes, then a
+// bright chord with a short twinkle as the star lands (see Celebration.tsx).
+// Uses the shared context, which the countdown already started from the tap.
+export function playPerfectSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  playTone(audioContext, 320, 0, 0.12, "sine", 0.2, 90);
+  [523.25, 659.25, 783.99, 1046.5].forEach((frequency, index) =>
+    playTone(audioContext, frequency, 0.06 + index * 0.09, 0.22, "triangle"),
+  );
+  [1046.5, 1318.5, 1568].forEach((frequency) =>
+    playTone(audioContext, frequency, 0.44, 0.85, "sine", 0.09),
+  );
+  [2093, 2637, 3136].forEach((frequency, index) =>
+    playTone(audioContext, frequency, 0.56 + index * 0.08, 0.3, "sine", 0.04),
+  );
+}
+
 export function playIncorrectSound() {
   const audioContext = createAudioContext();
 
@@ -39,6 +61,8 @@ export function playTone(
   startDelay: number,
   duration: number,
   type: OscillatorType,
+  volume = 0.16,
+  endFrequency = frequency,
 ) {
   const oscillator = audioContext.createOscillator();
   const gain = audioContext.createGain();
@@ -47,8 +71,11 @@ export function playTone(
 
   oscillator.type = type;
   oscillator.frequency.setValueAtTime(frequency, startsAt);
+  if (endFrequency !== frequency) {
+    oscillator.frequency.exponentialRampToValueAtTime(endFrequency, endsAt);
+  }
   gain.gain.setValueAtTime(0.0001, startsAt);
-  gain.gain.exponentialRampToValueAtTime(0.16, startsAt + 0.02);
+  gain.gain.exponentialRampToValueAtTime(volume, startsAt + 0.02);
   gain.gain.exponentialRampToValueAtTime(0.0001, endsAt);
 
   oscillator.connect(gain);

@@ -37,3 +37,79 @@ a {
   background: #ffffff;
   color: #000000;
 }
+
+/* Perfect result (components/pronunciation/Celebration.tsx). */
+.celebration-confetti {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .celebration-confetti {
+    animation: celebration-confetti 1.5s both;
+  }
+
+  .celebration-star {
+    animation: celebration-star 0.6s ease-out both;
+  }
+
+  .celebration-verdict {
+    animation: celebration-verdict 0.4s ease-out both;
+  }
+}
+
+@keyframes celebration-confetti {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+    animation-timing-function: cubic-bezier(0.1, 0.8, 0.3, 1);
+  }
+  5% {
+    opacity: 1;
+  }
+  35% {
+    left: var(--confetti-x);
+    top: var(--confetti-top);
+    opacity: 1;
+    transform: rotate(var(--confetti-turn));
+    animation-timing-function: ease-in;
+  }
+  100% {
+    left: var(--confetti-drift);
+    top: 110%;
+    opacity: 1;
+    transform: rotate(calc(var(--confetti-turn) * 2));
+  }
+}
+
+@keyframes celebration-star {
+  0% {
+    transform: rotate(-140deg) scale(0);
+  }
+  50% {
+    transform: rotate(12deg) scale(1.4);
+  }
+  75% {
+    transform: rotate(-6deg) scale(0.88);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes celebration-verdict {
+  0% {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.35);
+  }
+  82% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: none;
+  }
+}
