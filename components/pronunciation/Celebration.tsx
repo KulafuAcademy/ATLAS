@@ -23,7 +23,7 @@ const confetti = Array.from({ length: 44 }, (_, index) => ({
 })) as CSSProperties[];
 
 /**
- * Shown once when every word is correct: the verdict and star pop in over a
+ * Shown once for a perfect result (isPerfectResult): the verdict and star pop in over a
  * confetti burst. With reduced motion, only the still star and verdict show.
  * The matching sound is playPerfectSound(). Keyframes are in globals.css.
  */

@@ -58,7 +58,7 @@ The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`
 - **No client-side conversion.** The blob from MediaRecorder is uploaded as-is, and the server decodes it with ffmpeg (16 kHz mono). The mime type is the first one `MediaRecorder.isTypeSupported()` accepts from `audio/webm;codecs=opus`, `audio/webm`, `audio/mp4`, `audio/ogg;codecs=opus`, `audio/ogg`. The file name matches it: `recording.webm` / `.mp4` / `.ogg`.
 - **One attempt at a time.** From the tap until the result arrives, every "Say ..." button and the panel's "Try again" are disabled (`isBusy`), and the panel shows "Checking...". The first request after the server starts can take several seconds.
 - **Try again** in the panel re-runs the same word or sentence through the same countdown. Starting a new attempt cancels any request still in flight (`AbortController`), and so does leaving the page.
-- **Sounds:** a perfect result (`allWordsCorrect`) plays `playPerfectSound()`. Otherwise grade A or B plays the card's correct sound, and C or D plays the incorrect sound, like the other steps.
+- **Sounds:** a perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A) plays `playPerfectSound()`. Otherwise grade A or B plays the card's correct sound, and C or D plays the incorrect sound, like the other steps.
 - **"Listen to me"** in the panel plays back the last recording.
 
 ## Server API
@@ -111,9 +111,9 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
     }
   ],
   "praise": {
-    "word": "Rock",
-    "message": "Nice \"r\" in \"Rock\"!",
-    "messageJa": "「Rock」の 「r」、いいね！"
+    "word": null,
+    "message": "Great job! You're almost there.",
+    "messageJa": "..."
   },
   "focus": [
     {
@@ -179,7 +179,7 @@ Nullable fields:
 Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
 
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
-2. **Target:** `Target: "…"`. On a perfect result (`allWordsCorrect`), `Celebration.tsx` replaces this line: confetti, a star, the target and "You did it!" / 「やったー！」 (a still star and verdict with reduced motion). There is no other headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
+2. **Target:** `Target: "…"`. On a perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A), `Celebration.tsx` replaces this line: confetti, a star, the target and "You did it!" / 「やったー！」 (a still star and verdict with reduced motion). There is no other headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
 3. **ATLAS Assessment:** the only text feedback. Shows `feedback`, or `feedbackJa` when the app is in Japanese (falling back to `feedback` if `feedbackJa` is missing). Hidden when there is no feedback text.
 4. **Word by word:** a chip per word, coloured on the same scale as its sound tiles (`wordColors()`): white when `status` is `"skipped"`, otherwise `scoreToColor(words[].score)` when the word has `phonemeScores`. Older servers without `phonemeScores` keep the `status` colour (`wordStatusColor()`). The status is read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
 5. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Skipped words (`status: "skipped"`, whose scores are all near 0) get white tiles like their white word chip. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
@@ -237,7 +237,7 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 - [ ] "Say the sentence" records for the full 10 s window and scores every word.
 - [ ] Step 3/4 shows "verdict · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays the correct or incorrect sound.
 - [ ] No score number, grade letter or red (other than confetti) appears anywhere in the results panel or the practice-page modal.
-- [ ] A perfect word or sentence plays the confetti celebration and its sound once, and no other result does.
+- [ ] A perfect word or sentence plays the confetti celebration and its sound once, and no other result does, including one with every word correct below an A.
 - [ ] The praise is the headline, in Japanese when the app is in Japanese.
 - [ ] "Listen to me" plays the last recording (also on iOS Safari).
 - [ ] A silent clip shows the too-short/too-quiet notice.
