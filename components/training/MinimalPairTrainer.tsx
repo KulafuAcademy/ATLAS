@@ -24,6 +24,7 @@ import {
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
+  playPerfectSound,
 } from "./feedbackSounds";
 import type {
   BrowserSpeechRecognition,
@@ -703,7 +704,9 @@ function PairPracticeCard({
     const verdict =
       gradeByLetter(grade.letter)?.verdict[language] ?? grade.verdict;
 
-    if (passed) {
+    if (outcome.result.allWordsCorrect) {
+      playPerfectSound();
+    } else if (passed) {
       playCorrectSound();
     } else {
       playIncorrectSound();

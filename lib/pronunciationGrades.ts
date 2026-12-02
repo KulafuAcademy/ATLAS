@@ -5,7 +5,8 @@ import type { WordStatus } from "@/lib/pronunciationApi";
  * pronunciation server uses, so a word scored here and the overall grade
  * returned by the server always agree.
  *
- * These colours are the only colours outside the black-and-white theme.
+ * These colours are the only colours outside the black-and-white theme,
+ * apart from the perfect-result confetti (Celebration.tsx).
  * Use them only on score-related elements (score badge, word highlights,
  * issue score indicators).
  */

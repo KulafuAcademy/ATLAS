@@ -10,11 +10,13 @@ import {
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
+  playPerfectSound,
 } from "@/components/training/feedbackSounds";
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
 
+import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
 import {
   assessmentNoticeText,
@@ -105,7 +107,9 @@ export function useWordCheck() {
     assessment.finish((outcome) => {
       const letter = outcome.kind === "result" ? outcome.result.grade.letter : "";
 
-      if (letter === "A" || letter === "B") {
+      if (outcome.kind === "result" && outcome.result.allWordsCorrect) {
+        playPerfectSound();
+      } else if (letter === "A" || letter === "B") {
         playCorrectSound();
       } else {
         playIncorrectSound();
@@ -398,6 +402,9 @@ function WordResult({
 
   return (
     <div className="space-y-4">
+      {result.allWordsCorrect ? (
+        <Celebration target={target.word} verdict={copy.perfect} />
+      ) : null}
       <ResultHeadline result={result} copy={copy} language={language} />
 
       {scored?.soundsLike || expectedIpa ? (
