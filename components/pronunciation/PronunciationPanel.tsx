@@ -23,6 +23,7 @@ import {
 } from "@/lib/pronunciationGrades";
 
 import { Celebration } from "./Celebration";
+import { HoppingWord } from "./HoppingWord";
 import type { PronunciationAssessmentState } from "./usePronunciationAssessment";
 import type { ServerStatus } from "./useServerStatus";
 import type { RecorderError } from "./useVoiceRecorder";
@@ -241,7 +242,9 @@ export function PronunciationPanel({
 
       {recorder.isRecording ? <ListeningIndicator label={copy.listening} /> : null}
 
-      {isChecking ? <CheckingIndicator label={copy.checking} /> : null}
+      {isChecking ? (
+        <CheckingIndicator label={copy.checking} word={target} />
+      ) : null}
 
       {noticeText ? (
         <p
@@ -379,7 +382,32 @@ export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) 
   );
 }
 
-export function CheckingIndicator({ label }: { label: string }) {
+/**
+ * Shown while the server checks a recording: the target with a hopping ball
+ * (HoppingWord), or pulsing dots when there is no target.
+ */
+export function CheckingIndicator({
+  label,
+  word,
+}: {
+  label: string;
+  word?: string | null;
+}) {
+  const text = word?.trim();
+
+  if (text) {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        className="space-y-2 border border-white/10 bg-black px-4 pb-4 pt-2 text-center"
+      >
+        <HoppingWord text={text} />
+        <p className="text-sm font-medium text-white/70">{label}</p>
+      </div>
+    );
+  }
+
   return (
     <div
       role="status"

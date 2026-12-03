@@ -224,6 +224,7 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 
   Everything goes back to normal when checking starts, so "Checking..." and the results are fully visible.
 
+- **Waiting for the result:** while the server checks, `CheckingIndicator` shows the target with a gold ball hopping along it (`HoppingWord.tsx`): letter by letter for a word, word by word for a sentence. It falls back to pulsing dots when there is no target, and the ball rests still with reduced motion.
 - **Mic level meter:** while recording, `LevelMeter` (`components/pronunciation/LevelMeter.tsx`) shows under the step's "Speak now" bar. It uses the recording's own mic stream, so it also works on touch devices. The Results panel only says "Listening…", with no timer.
 - **Safety cap on recording length:** `maxRecordingSeconds` in `useVoiceRecorder.ts` (default 15 s). The answer windows are shorter, so this only matters if something goes wrong.
 - **Server URL and key:** set `ZIPA_API_URL` / `ZIPA_API_KEY` in `.env.local` and in Vercel. Neither has a fallback in code.
