@@ -322,7 +322,12 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
             </div>
           ) : null}
 
-          {isChecking ? <CheckingIndicator label={resultCopy.checking} /> : null}
+          {isChecking ? (
+            <CheckingIndicator
+              label={resultCopy.checking}
+              word={target?.word}
+            />
+          ) : null}
 
           {noticeText ? (
             <p

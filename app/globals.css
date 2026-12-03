@@ -76,6 +76,11 @@ a {
     animation: celebration-bounce 420ms ease-in-out both;
   }
 
+  /* Waiting for the server (components/pronunciation/HoppingWord.tsx). */
+  .checking-ball {
+    animation: checking-ball 320ms infinite;
+  }
+
   .celebration-star {
     animation: celebration-star 0.6s ease-out both;
   }
@@ -163,6 +168,20 @@ a {
   }
   75% {
     transform: scale(1.1, 0.88);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes checking-ball {
+  0% {
+    transform: none;
+    animation-timing-function: ease-out;
+  }
+  50% {
+    transform: translateY(-18px);
+    animation-timing-function: ease-in;
   }
   100% {
     transform: none;
