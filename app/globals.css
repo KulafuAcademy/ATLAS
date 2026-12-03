@@ -38,7 +38,7 @@ a {
   color: #000000;
 }
 
-/* Perfect result (components/pronunciation/Celebration.tsx). */
+/* Result celebrations (components/pronunciation/Celebration.tsx). */
 .celebration-confetti {
   position: absolute;
   left: 50%;
@@ -46,9 +46,34 @@ a {
   opacity: 0;
 }
 
+.celebration-petal {
+  position: absolute;
+  top: -20px;
+  opacity: 0;
+}
+
+.celebration-sparkle {
+  position: absolute;
+  transform: scale(0);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .celebration-confetti {
     animation: celebration-confetti 1.5s both;
+  }
+
+  /* Duration and delay are set per petal. */
+  .celebration-petal {
+    animation-name: celebration-petal;
+    animation-fill-mode: both;
+  }
+
+  .celebration-sparkle {
+    animation: celebration-sparkle 480ms ease-in-out both;
+  }
+
+  .celebration-bounce {
+    animation: celebration-bounce 420ms ease-in-out both;
   }
 
   .celebration-star {
@@ -81,6 +106,66 @@ a {
     top: 110%;
     opacity: 1;
     transform: rotate(calc(var(--confetti-turn) * 2));
+  }
+}
+
+@keyframes celebration-petal {
+  0% {
+    top: -20px;
+    opacity: 1;
+    transform: translateX(calc(var(--petal-sway) / -2)) rotate(var(--petal-turn));
+    animation-timing-function: ease-in-out;
+  }
+  25% {
+    top: calc(25% - 5px);
+    transform: translateX(calc(var(--petal-sway) + 5px))
+      rotate(calc(var(--petal-turn) + 50deg));
+    animation-timing-function: ease-in-out;
+  }
+  50% {
+    top: calc(50% - 5px);
+    transform: translateX(calc(var(--petal-sway) / -2 + 10px))
+      rotate(calc(var(--petal-turn) + 100deg));
+    animation-timing-function: ease-in-out;
+  }
+  75% {
+    top: calc(75% - 5px);
+    transform: translateX(calc(var(--petal-sway) + 15px))
+      rotate(calc(var(--petal-turn) + 150deg));
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    top: calc(100% + 20px);
+    opacity: 1;
+    transform: translateX(calc(var(--petal-sway) / -2 + 20px))
+      rotate(calc(var(--petal-turn) + 200deg));
+  }
+}
+
+@keyframes celebration-sparkle {
+  0% {
+    transform: rotate(0deg) scale(0);
+  }
+  50% {
+    transform: rotate(45deg) scale(1.15);
+  }
+  100% {
+    transform: rotate(90deg) scale(0);
+  }
+}
+
+@keyframes celebration-bounce {
+  0% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-24px) scale(1.06, 1.1);
+  }
+  75% {
+    transform: scale(1.1, 0.88);
+  }
+  100% {
+    transform: none;
   }
 }
 

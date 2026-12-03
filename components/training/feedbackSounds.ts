@@ -1,6 +1,9 @@
 // Short synthesized tones for answer feedback, built with the Web Audio API
 // so no audio files are needed.
 
+import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
+import { celebrationFor } from "@/lib/pronunciationGrades";
+
 export function playCorrectSound() {
   const audioContext = createAudioContext();
 
@@ -32,6 +35,82 @@ export function playPerfectSound() {
   [2093, 2637, 3136].forEach((frequency, index) =>
     playTone(audioContext, frequency, 0.56 + index * 0.08, 0.3, "sine", 0.04),
   );
+}
+
+// B, with the cherry petals: three soft rising bell notes settling into a
+// quiet chord.
+export function playPetalSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  [783.99, 987.77, 1174.66].forEach((frequency, index) =>
+    playTone(audioContext, frequency, index * 0.12, 0.4, "sine", 0.12),
+  );
+  [783.99, 1174.66, 1567.98].forEach((frequency) =>
+    playTone(audioContext, frequency, 0.36, 0.9, "sine", 0.05),
+  );
+}
+
+// C, with the sparkles: a warm note under light twinkles, one per sparkle.
+// Encouraging, not a "wrong" sound.
+export function playSparkleSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  playTone(audioContext, 523.25, 0, 0.5, "triangle", 0.1);
+  [1567.98, 2093, 1760, 2349.32, 2093, 2637].forEach((frequency, index) =>
+    playTone(audioContext, frequency, 0.04 + index * 0.064, 0.2, "sine", 0.05),
+  );
+}
+
+// D, with the bouncing word: three playful upward hops and a soft landing,
+// a cheerful "let's try again", never a buzzer.
+export function playBounceSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  [
+    [392, 523.25],
+    [440, 587.33],
+    [523.25, 783.99],
+  ].forEach(([from, to], index) =>
+    playTone(audioContext, from, index * 0.14, 0.13, "sine", 0.12, to),
+  );
+  playTone(audioContext, 659.25, 0.44, 0.3, "triangle", 0.1);
+}
+
+/**
+ * The sound for a graded pronunciation result, matching its animation
+ * (celebrationFor): perfect, a plain A, then B, C and D each their own.
+ */
+export function playResultSound(
+  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
+) {
+  switch (celebrationFor(result)) {
+    case "perfect":
+      playPerfectSound();
+      break;
+    case "petals":
+      playPetalSound();
+      break;
+    case "sparkles":
+      playSparkleSound();
+      break;
+    case "bounce":
+      playBounceSound();
+      break;
+    default:
+      playCorrectSound();
+  }
 }
 
 export function playIncorrectSound() {

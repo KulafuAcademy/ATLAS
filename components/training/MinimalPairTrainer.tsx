@@ -11,7 +11,7 @@ import {
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
 import type { LocalizedText } from "@/lib/i18n";
-import { gradeByLetter, isPerfectResult } from "@/lib/pronunciationGrades";
+import { gradeByLetter } from "@/lib/pronunciationGrades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -22,7 +22,7 @@ import {
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
-  playPerfectSound,
+  playResultSound,
 } from "./feedbackSounds";
 import type {
   BrowserSpeechRecognition,
@@ -702,13 +702,7 @@ function PairPracticeCard({
     const verdict =
       gradeByLetter(grade.letter)?.verdict[language] ?? grade.verdict;
 
-    if (isPerfectResult(outcome.result)) {
-      playPerfectSound();
-    } else if (passed) {
-      playCorrectSound();
-    } else {
-      playIncorrectSound();
-    }
+    playResultSound(outcome.result);
     // Not passing is "neutral", not "error": no ❌ for a child who tried.
     showFeedback(kind, passed ? "success" : "neutral", copy.aiResult(verdict));
   }

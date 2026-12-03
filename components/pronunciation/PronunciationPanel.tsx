@@ -16,7 +16,7 @@ import type {
 import {
   childVerdictColor,
   gradeByLetter,
-  isPerfectResult,
+  celebrationFor,
   practiceColor,
   scoreToColor,
   wordStatusColor,
@@ -437,11 +437,16 @@ function AssessmentResults({
   // moreCount are not shown here.
   const feedback =
     language === "ja" ? result.feedbackJa || result.feedback : result.feedback;
+  const celebration = celebrationFor(result);
 
   return (
     <div className="space-y-5">
-      {isPerfectResult(result) ? (
-        <Celebration target={target} verdict={copy.perfect} />
+      {celebration && (celebration === "perfect" || target) ? (
+        <Celebration
+          effect={celebration}
+          target={target}
+          verdict={celebration === "perfect" ? copy.perfect : undefined}
+        />
       ) : target ? (
         <p className="min-w-0 break-words text-xs text-white/40">
           {copy.target(target)}

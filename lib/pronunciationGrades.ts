@@ -6,7 +6,7 @@ import type { AnalyzeSuccess, WordStatus } from "@/lib/pronunciationApi";
  * returned by the server always agree.
  *
  * These colours are the only colours outside the black-and-white theme,
- * apart from the perfect-result confetti (Celebration.tsx).
+ * apart from the result celebrations (Celebration.tsx).
  * Use them only on score-related elements (score badge, word highlights,
  * issue score indicators).
  */
@@ -63,6 +63,30 @@ export function isPerfectResult(
   result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
 ) {
   return result.allWordsCorrect && result.grade.letter === "A";
+}
+
+export type CelebrationEffect = "perfect" | "petals" | "sparkles" | "bounce";
+
+/**
+ * Which animation a result gets (Celebration.tsx): confetti for a perfect
+ * result, cherry petals for B, sparkles for C and a bouncing word for D.
+ * An A that isn't perfect gets none.
+ */
+export function celebrationFor(
+  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
+): CelebrationEffect | null {
+  if (isPerfectResult(result)) return "perfect";
+
+  switch (result.grade.letter) {
+    case "B":
+      return "petals";
+    case "C":
+      return "sparkles";
+    case "D":
+      return "bounce";
+    default:
+      return null;
+  }
 }
 
 /**

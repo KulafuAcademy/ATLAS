@@ -6,16 +6,15 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { useRecordedAudio } from "@/components/training/audio";
 import {
-  playCorrectSound,
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
-  playPerfectSound,
+  playResultSound,
 } from "@/components/training/feedbackSounds";
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
-import { isPerfectResult } from "@/lib/pronunciationGrades";
+import { celebrationFor } from "@/lib/pronunciationGrades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
@@ -106,12 +105,8 @@ export function useWordCheck() {
   function endAnswer() {
     clearCountdown();
     assessment.finish((outcome) => {
-      const letter = outcome.kind === "result" ? outcome.result.grade.letter : "";
-
-      if (outcome.kind === "result" && isPerfectResult(outcome.result)) {
-        playPerfectSound();
-      } else if (letter === "A" || letter === "B") {
-        playCorrectSound();
+      if (outcome.kind === "result") {
+        playResultSound(outcome.result);
       } else {
         playIncorrectSound();
       }
@@ -400,11 +395,16 @@ function WordResult({
         (item) => !isPerfect(findWord(result.words, item.word)),
       );
   const issue = fixableIssues[0];
+  const celebration = celebrationFor(result);
 
   return (
     <div className="space-y-4">
-      {isPerfectResult(result) ? (
-        <Celebration target={target.word} verdict={copy.perfect} />
+      {celebration ? (
+        <Celebration
+          effect={celebration}
+          target={target.word}
+          verdict={celebration === "perfect" ? copy.perfect : undefined}
+        />
       ) : null}
       <ResultHeadline result={result} copy={copy} language={language} />
 
