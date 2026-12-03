@@ -179,12 +179,12 @@ Nullable fields:
 Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
 
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
-2. **Target:** `Target: "…"`. On a perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A), `Celebration.tsx` replaces this line: confetti, a star, the target and "You did it!" / 「やったー！」 (a still star and verdict with reduced motion). There is no other headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
+2. **Target:** `Target: "…"`. When the result has a celebration (`celebrationFor()`), `Celebration.tsx` replaces this line with the target in a black box. A perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A) gets confetti, a star and "You did it!" / 「やったー！」. B gets falling cherry petals, C sparkles and D a bouncing word. An A that isn't perfect gets none. With reduced motion only the still star, word and verdict show. There is no other headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
 3. **ATLAS Assessment:** the only text feedback. Shows `feedback`, or `feedbackJa` when the app is in Japanese (falling back to `feedback` if `feedbackJa` is missing). Hidden when there is no feedback text.
 4. **Word by word:** a chip per word, coloured on the same scale as its sound tiles (`wordColors()`): white when `status` is `"skipped"`, otherwise `scoreToColor(words[].score)` when the word has `phonemeScores`. Older servers without `phonemeScores` keep the `status` colour (`wordStatusColor()`). The status is read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
 5. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Skipped words (`status: "skipped"`, whose scores are all near 0) get white tiles like their white word chip. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
 
-The practice-page modal (`WordAssessmentModal.tsx`) shows the same `Celebration` on a perfect result, then the headline (`ResultHeadline`), the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
+The practice-page modal (`WordAssessmentModal.tsx`) shows the same `Celebration`, then the headline (`ResultHeadline`), the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
 
 ## Grade bands and colours
 
@@ -203,7 +203,7 @@ Rules:
   - `wordStatusColors` for words: great = A green, practice = soft amber `#fbbf24`, skipped and ok = theme white. A missing or unknown status is also white.
   - The same amber for the `focus` sound boxes, "different sound" in the IPA details, and the C/D verdict (`childVerdictColor`).
 - A step that didn't pass shows a neutral summary, not ❌.
-- The confetti and star in `Celebration.tsx` are the one exception (pink, white, red and gold).
+- The celebrations in `Celebration.tsx` are the one exception (confetti in pink, white, red and gold; a gold star; pink petals; pale gold sparkles).
 - Everything else uses the app's black and white theme (`white`, `white/NN`, `black`).
 - If the server's bands or status cutoffs ever change, update `pronunciationGrades.ts` to match.
 
@@ -235,9 +235,10 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 - [ ] Denying mic permission shows the friendly "allow the microphone" notice, and the page still works after allowing it.
 - [ ] "Say right" → countdown → panel shows "Listening..." with a moving level meter → "Checking..." → score.
 - [ ] "Say the sentence" records for the full 10 s window and scores every word.
-- [ ] Step 3/4 shows "verdict · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays the correct or incorrect sound.
-- [ ] No score number, grade letter or red (other than confetti) appears anywhere in the results panel or the practice-page modal.
+- [ ] Step 3/4 shows "verdict · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays its grade sound (`playResultSound()`).
+- [ ] No score number, grade letter or red (other than the confetti) appears anywhere in the results panel or the practice-page modal.
 - [ ] A perfect word or sentence plays the confetti celebration and its sound once, and no other result does, including one with every word correct below an A.
+- [ ] B plays cherry petals with soft bell notes, C sparkles with twinkles, D a bouncing word with upward hops. None of them sounds like a "wrong" buzzer; a plain A plays the correct sound with no animation.
 - [ ] The praise is the headline, in Japanese when the app is in Japanese.
 - [ ] "Listen to me" plays the last recording (also on iOS Safari).
 - [ ] A silent clip shows the too-short/too-quiet notice.
