@@ -1,11 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import type { FocusEvent, KeyboardEvent, MouseEvent, PointerEvent } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
+import { WordPicture } from "@/components/words/WordPicture";
 import { twisterWordTypeLabels } from "@/data/twisterGlossary";
 import type { TwisterGlossaryEntry } from "@/data/twisterGlossary";
 import { wordGlossary } from "@/data/wordGlossary";
@@ -201,12 +201,8 @@ function GlossedWord({
       >
         <span className="flex items-center gap-3">
           {entry.image ? (
-            <Image
+            <WordPicture
               src={entry.image}
-              alt=""
-              width={56}
-              height={56}
-              loading="eager"
               className="h-14 w-14 shrink-0 border border-white/10 bg-white/[0.03] p-1.5"
             />
           ) : null}

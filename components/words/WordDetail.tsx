@@ -1,12 +1,12 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { PageHeader } from "@/components/common/PageHeader";
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
+import { WordPicture } from "@/components/words/WordPicture";
 import { getPublicAudioPath, useExclusiveAudio } from "@/components/training/audio";
 import type { TrainingSection } from "@/data/trainingSections";
 import { twisterWordTypeLabels } from "@/data/twisterGlossary";
@@ -155,11 +155,8 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                   <p className="mt-1 text-lg text-white">{text(sense.meaning)}</p>
                 </div>
                 {sense.image ? (
-                  <Image
+                  <WordPicture
                     src={sense.image}
-                    alt=""
-                    width={64}
-                    height={64}
                     className="h-16 w-16 shrink-0 border border-white/10 bg-white/[0.03] p-1.5"
                   />
                 ) : null}
