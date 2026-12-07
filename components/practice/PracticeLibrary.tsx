@@ -56,7 +56,7 @@ const libraryCopy = {
 };
 
 const primaryButtonClassName =
-  "inline-flex h-11 shrink-0 items-center justify-center border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "inline-flex h-11 shrink-0 items-center justify-center border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 export function PracticeLibrary({
   categories,
@@ -116,7 +116,7 @@ export function PracticeLibrary({
             }}
             className={`h-10 shrink-0 border px-4 text-sm font-semibold transition focus:outline-none ${
               activeId === section.id
-                ? "border-white bg-white text-black"
+                ? "border-accent bg-accent text-on-accent"
                 : "border-white/10 text-white/60 hover:border-white/35 hover:text-white"
             }`}
           >
@@ -440,7 +440,7 @@ function ModeCard({
       onClick={onClick}
       className={`group border p-5 text-left transition focus:outline-none ${
         active
-          ? "border-white bg-white text-black"
+          ? "border-accent bg-accent text-on-accent"
           : "border-white/10 bg-black text-white hover:border-white/35"
       }`}
     >
@@ -609,7 +609,7 @@ function QuickTest({
         type="button"
         aria-label={copy.play}
         onClick={playTarget}
-        className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-white bg-white text-black transition hover:bg-black hover:text-white focus:outline-none"
+        className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-accent bg-accent text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
       >
         <SpeakerIcon className="h-8 w-8" />
       </button>
@@ -626,7 +626,7 @@ function QuickTest({
               onClick={() => choose(value)}
               className={`flex min-h-16 flex-col items-center justify-center gap-0.5 border py-2 text-xl font-semibold transition focus:outline-none disabled:cursor-not-allowed ${
                 isTarget
-                  ? "border-white bg-white text-black"
+                  ? "border-accent bg-accent text-on-accent"
                   : isWrongPick
                     ? "border-white/35 text-white/40 line-through"
                     : played && answer === null
@@ -798,7 +798,7 @@ function PairCard({
                       audioPath,
                     })
                   }
-                  className="flex h-9 items-center justify-center gap-1.5 border border-white bg-white px-2 text-xs font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                  className="flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
                 >
                   <MicIcon />
                   <span className="hidden sm:inline">{copy.say}</span>
@@ -840,7 +840,7 @@ function PairCard({
                   audioPath: twisterAudioPath,
                 })
               }
-              className="flex h-10 items-center gap-2 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+              className="flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
             >
               <MicIcon />
               {copy.saySentence}

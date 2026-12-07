@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { LanguageToggle } from "@/components/language/LanguageToggle";
+import { ThemePicker } from "@/components/theme/ThemePicker";
 import { navItems } from "@/lib/navigation";
 
 export function SiteHeader() {
@@ -49,6 +50,7 @@ export function SiteHeader() {
               </Link>
             ))}
           </nav>
+          <ThemePicker />
           <LanguageToggle />
           <a href="/staff/logout" className="hidden text-xs text-white/55 transition hover:text-white min-[500px]:inline">Sign out</a>
           {/* Phones: links move into a menu. */}

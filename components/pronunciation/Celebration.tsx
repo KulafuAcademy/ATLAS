@@ -5,11 +5,13 @@ import {
   type CelebrationEffect,
 } from "@/lib/pronunciationGrades";
 
-// Reward colours, used nowhere else (the rest of the app is black and white).
+// Reward colours, used nowhere else. Petals and sparkles are deeper on light
+// UI themes, and the confetti that was white takes the theme accent
+// (lib/themes.ts sets these variables).
 const starColor = "#ffc93c";
-const petalColor = "#ffb3cf";
-const sparkleColor = "#fff3c4";
-const confettiColors = [petalColor, "#ffffff", "#f0475a", starColor];
+const petalColor = "var(--petal-color)";
+const sparkleColor = "var(--sparkle-color)";
+const confettiColors = [petalColor, "var(--theme-accent)", "#f0475a", starColor];
 
 /** Evenly spread 0-1 values: scattered, but the same on every render. */
 function scatter(index: number, step: number) {
@@ -123,8 +125,8 @@ export function Celebration({
                 key={index}
                 viewBox="0 0 24 24"
                 className="celebration-petal"
-                style={style}
-                fill={petalColor}
+                // In style: an SVG fill attribute can't read a CSS variable.
+                style={{ ...style, fill: petalColor }}
               >
                 <path d="M12 23C2 17 2 7 9 1l3 4 3-4c7 6 7 16-3 22z" />
               </svg>
@@ -136,8 +138,7 @@ export function Celebration({
                 key={index}
                 viewBox="0 0 24 24"
                 className="celebration-sparkle"
-                style={style}
-                fill={sparkleColor}
+                style={{ ...style, fill: sparkleColor }}
               >
                 <path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z" />
               </svg>

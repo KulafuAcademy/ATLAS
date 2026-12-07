@@ -314,7 +314,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
                 <button
                   type="button"
                   onClick={check.stopEarly}
-                  className="h-11 w-full border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                  className="h-11 w-full border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
                 >
                   {copy.stopSpeaking}
                 </button>

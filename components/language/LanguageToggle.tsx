@@ -3,7 +3,7 @@
 import { useLanguage } from "@/components/language/LanguageProvider";
 
 const languageButtonClassName =
-  "h-9 shrink-0 whitespace-nowrap border border-white bg-white px-3 text-xs font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "h-9 shrink-0 whitespace-nowrap border border-accent bg-accent px-3 text-xs font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 export function LanguageToggle() {
   const { language, setLanguage } = useLanguage();

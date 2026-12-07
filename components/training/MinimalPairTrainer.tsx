@@ -1635,7 +1635,7 @@ function FeedbackMessage({
         : null;
   const feedbackClassName =
     feedback.tone === "success"
-      ? "border-white bg-white text-black"
+      ? "border-accent bg-accent text-on-accent"
       : feedback.tone === "error"
         ? "border-white/20 bg-white/[0.04] text-white"
         : "border-white/10 bg-white/[0.02] text-white/70";
@@ -1679,7 +1679,7 @@ function ActionButton({
   onClick: () => void;
 }) {
   const buttonClassName =
-    "h-11 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
+    "h-11 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
 
   return (
     <button

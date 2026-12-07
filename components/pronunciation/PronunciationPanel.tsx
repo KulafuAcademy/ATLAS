@@ -165,7 +165,7 @@ export const panelCopy = {
 export type PanelCopy = (typeof panelCopy)[Language];
 
 export const primaryButtonClassName =
-  "inline-flex h-11 items-center justify-center gap-2 border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
+  "inline-flex h-11 items-center justify-center gap-2 border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
 
 export const secondaryButtonClassName =
   "inline-flex h-11 items-center justify-center gap-2 border border-white/10 bg-black px-4 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none disabled:cursor-not-allowed disabled:text-white/30 disabled:hover:border-white/10";
@@ -671,7 +671,7 @@ type TileColors = { text: string; border: string; background: string };
 const skippedTileColors: TileColors = {
   text: wordStatusColor("skipped"),
   border: wordStatusColor("skipped"),
-  background: "#000000",
+  background: "var(--theme-background)",
 };
 
 /**
@@ -881,7 +881,7 @@ function wordColors(word: PronunciationWord): TileColors {
   if (word.status === "skipped") return skippedTileColors;
   if (phonemeScoresFor(word)) return scoreToColor(word.score);
   const color = wordStatusColor(word.status);
-  return { text: color, border: color, background: "#000000" };
+  return { text: color, border: color, background: "var(--theme-background)" };
 }
 
 function WordChip({

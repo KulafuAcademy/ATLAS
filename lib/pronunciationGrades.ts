@@ -92,13 +92,14 @@ export function celebrationFor(
 /**
  * Child-facing colours for `words[].status`. There is deliberately no red:
  * a word to practise is a soft amber, a skipped or "ok" word stays the theme
- * white.
+ * text colour. CSS variables, so they follow the UI theme (lib/themes.ts):
+ * the amber is darker on light themes.
  */
 export const wordStatusColors: Record<WordStatus, string> = {
   great: excellentColor,
-  ok: "#ffffff",
-  practice: "#fbbf24",
-  skipped: "#ffffff",
+  ok: "var(--theme-text)",
+  practice: "var(--practice-color)",
+  skipped: "var(--theme-text)",
 };
 
 /** The amber used for anything the child should practise. */
@@ -106,7 +107,7 @@ export const practiceColor = wordStatusColors.practice;
 
 /**
  * A word's colour, from its server `status` only (never its score). A
- * missing or unknown status falls back to the theme white.
+ * missing or unknown status falls back to the theme text colour.
  */
 export function wordStatusColor(status: string | undefined): string {
   return status && Object.hasOwn(wordStatusColors, status)
@@ -122,13 +123,14 @@ export function childVerdictColor(letter: string, color: string) {
 /**
  * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a
  * smooth yellow (0) to green (100) hue scale. Out-of-range scores are clamped.
+ * The text is darker on light UI themes (`--score-text-lightness`).
  */
 export function scoreToColor(score: number) {
   const clamped = Math.min(100, Math.max(0, Number.isFinite(score) ? score : 0));
   const hue = 50 + (clamped / 100) * 100;
 
   return {
-    text: `hsl(${hue}, 75%, 65%)`,
+    text: `hsl(${hue}, 75%, var(--score-text-lightness))`,
     border: `hsl(${hue}, 60%, 45%)`,
     background: `hsl(${hue}, 60%, 45%, 0.18)`,
   };

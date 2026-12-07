@@ -23,7 +23,7 @@ type TrainingCurriculumProps = {
 type PracticeMode = "all" | "daily";
 
 const smallButtonClassName =
-  "h-10 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "h-10 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 const curriculumCopy = {
   en: {
@@ -180,7 +180,7 @@ export function TrainingCurriculum({
                   );
                   setPendingScrollTargetId(section.id);
                 }}
-                className="h-10 shrink-0 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                className="h-10 shrink-0 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
               >
                 {text(section.title)}
               </button>

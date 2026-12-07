@@ -108,7 +108,7 @@ export function SoundDetail({ symbol, related, learningStep, next }: SoundDetail
                     }
                     className={`flex items-center justify-center gap-2 border p-4 text-lg transition ${
                       playing
-                        ? "border-white bg-white text-black"
+                        ? "border-accent bg-accent text-on-accent"
                         : `border-white/10 text-white ${locked ? "" : "hover:border-white/35"}`
                     }`}
                   >

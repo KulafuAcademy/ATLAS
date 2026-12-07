@@ -66,7 +66,7 @@ const listeningTestCopy = {
 };
 
 const buttonClassName =
-  "h-11 border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
+  "h-11 border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
 
 export function ListeningTestSession({
   onComplete,
@@ -316,7 +316,7 @@ function ListeningFeedback({
   const icon = tone === "success" ? "⭕️" : tone === "error" ? "❌" : null;
   const className =
     tone === "success"
-      ? "border-white bg-white text-black"
+      ? "border-accent bg-accent text-on-accent"
       : tone === "error"
         ? "border-white/20 bg-white/[0.04] text-white"
         : "border-white/10 bg-white/[0.02] text-white/70";

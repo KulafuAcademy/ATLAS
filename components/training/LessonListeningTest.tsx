@@ -48,7 +48,7 @@ export function LessonListeningTest({ section }: { section: TrainingSection }) {
         </div>
         <Link
           href={getTestHref(section.id)}
-          className="inline-flex h-11 shrink-0 items-center justify-center self-start border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none lg:self-auto"
+          className="inline-flex h-11 shrink-0 items-center justify-center self-start border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none lg:self-auto"
         >
           {copy.start}
         </Link>

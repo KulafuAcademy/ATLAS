@@ -94,7 +94,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
         aria-label={`${text(copy.listenTo)} ${label}`}
         disabled={activeId !== null && !playing}
         className={`inline-flex h-9 w-9 shrink-0 items-center justify-center border transition focus:outline-none focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-white/60 disabled:opacity-40 ${
-          playing ? "border-white bg-white text-black" : "border-white/20 text-white hover:border-white"
+          playing ? "border-accent bg-accent text-on-accent" : "border-white/20 text-white hover:border-white"
         }`}
       >
         <SpeakerIcon />
@@ -122,7 +122,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
             type="button"
             onClick={() => play("word", wordAudio(detail.word), detail.word)}
             disabled={activeId !== null && activeId !== "word"}
-            className="mt-8 inline-flex h-11 items-center gap-2 border border-white bg-white px-5 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none disabled:opacity-40"
+            className="mt-8 inline-flex h-11 items-center gap-2 border border-accent bg-accent px-5 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:opacity-40"
           >
             <SpeakerIcon />
             {text(copy.listen)}

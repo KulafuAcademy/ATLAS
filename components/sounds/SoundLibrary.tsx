@@ -76,7 +76,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
                 onClick={() => setCategory(value)}
                 className={`h-12 border px-4 text-sm font-medium capitalize transition ${
                   category === value
-                    ? "border-white bg-white text-black"
+                    ? "border-accent bg-accent text-on-accent"
                     : "border-white/10 text-white/60 hover:border-white/35 hover:text-white"
                 }`}
               >
@@ -146,7 +146,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
                           }
                           className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
                             playing
-                              ? "border-white bg-white text-black"
+                              ? "border-accent bg-accent text-on-accent"
                               : `border-white/10 text-white/65 ${
                                   locked ? "" : "hover:border-white/35 hover:text-white"
                                 }`

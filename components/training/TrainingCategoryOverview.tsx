@@ -43,7 +43,7 @@ const overviewCopy = {
 };
 
 const buttonClassName =
-  "flex h-11 items-center justify-center border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "flex h-11 items-center justify-center border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 export function TrainingCategoryOverview({
   categories,
@@ -115,7 +115,7 @@ export function TrainingCategoryOverview({
                   </div>
                   <div className="h-1.5 bg-white/10">
                     <div
-                      className="h-full bg-white"
+                      className="h-full bg-accent"
                       style={{ width: `${bestPercentage}%` }}
                     />
                   </div>
