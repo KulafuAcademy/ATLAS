@@ -113,12 +113,16 @@ export function gradeColor(grade: unknown): string {
 
 /**
  * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a
- * smooth yellow (0) to green (100) hue scale. Out-of-range scores are clamped.
- * The text is darker on light UI themes (`--score-text-lightness`).
+ * smooth yellow (0) to soft green (100) hue scale. Out-of-range scores are
+ * clamped. The text is darker on light UI themes (`--score-text-lightness`).
  */
+const yellowHue = 50;
+/** The hue for a score of 100; lower is less green. Every score scales to it. */
+const greenHue = 110;
+
 export function scoreToColor(score: number) {
   const clamped = Math.min(100, Math.max(0, Number.isFinite(score) ? score : 0));
-  const hue = 50 + (clamped / 100) * 100;
+  const hue = Math.round(yellowHue + (clamped / 100) * (greenHue - yellowHue));
 
   return {
     text: `hsl(${hue}, 75%, var(--score-text-lightness))`,
