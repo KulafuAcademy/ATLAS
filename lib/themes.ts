@@ -63,6 +63,7 @@ export const themes: Theme[] = [
   { id: "umi", name: { en: "Umi", ja: "うみ" }, group: "light", background: "#EEF8F6", text: "#163D3A", accent: "#23A08F" },
   { id: "daruma", name: { en: "Daruma", ja: "だるま" }, group: "light", background: "#FFFCF7", text: "#2A2A2A", accent: "#D94A3F" },
   { id: "kumo", name: { en: "Kumo", ja: "くも" }, group: "light", background: "#FAF9F6", text: "#2E3338", accent: "#FF7F66" },
+  { id: "hiyoko", name: { en: "Hiyoko", ja: "ひよこ" }, group: "light", background: "#FFFBEA", text: "#3A3220", accent: "#F2B705" },
 
   { id: "kon", name: { en: "Kon", ja: "こん" }, group: "dark", background: "#141B33", text: "#EEF0F7", accent: "#6FA8FF" },
   { id: "mori", name: { en: "Mori", ja: "もり" }, group: "dark", background: "#14261E", text: "#EAF2E6", accent: "#8BD17C" },
@@ -72,6 +73,8 @@ export const themes: Theme[] = [
   { id: "kuri", name: { en: "Kuri", ja: "くり" }, group: "dark", background: "#2A1E17", text: "#F6EEE4", accent: "#F2B04A" },
   { id: "yuyake", name: { en: "Yuyake", ja: "ゆうやけ" }, group: "dark", background: "#2B1A24", text: "#FBEFF2", accent: "#FF8FA3" },
   { id: "uchuu", name: { en: "Uchuu", ja: "うちゅう" }, group: "dark", background: "#0E1020", text: "#EDEBFF", accent: "#5CE1E6" },
+  { id: "kokuban", name: { en: "Kokuban", ja: "こくばん" }, group: "dark", background: "#1F3A30", text: "#F1F5EC", accent: "#F7E27A" },
+  { id: "hanabi", name: { en: "Hanabi", ja: "はなび" }, group: "dark", background: "#10162B", text: "#F3F1FF", accent: "#FF5FA2" },
 ];
 
 export function findTheme(id: string | null | undefined) {
