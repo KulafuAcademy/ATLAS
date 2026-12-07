@@ -90,7 +90,7 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 {
   "ok": true,
   "score": 87,
-  "grade": { "key": "good", "label": "Good", "labelJa": "いいね！", "color": "#4b5563" },
+  "grade": { "key": "good", "label": "Good", "labelJa": "いいね！" },
   "allWordsCorrect": false,
   "expected": { "phonemes": ["ɹ", "ɑ", "k"], "soundsLike": "r-ah-k ..." },
   "heard": { "phonemes": ["r", "ɔ", "k"], "soundsLike": "r-aw-k ..." },
@@ -190,15 +190,15 @@ The practice-page modal (`WordAssessmentModal.tsx`) shows the same `Celebration`
 
 ## Grades and colours
 
-The server sends one of three grades (`lib/pronunciationGrades.ts`). The app ignores the server's `grade.color` greys, which are for a light page, and uses `gradeColors` on its black background:
+The server sends one of three grades and no colour. The app picks every colour in `lib/pronunciationGrades.ts`, keyed by `grade.key` only (`gradeColor()`), keeping the look of the old A/B and C/D verdicts:
 
 | `grade.key` | `label` / `labelJa`       | Colour in the app       | Celebration    |
 | ----------- | ------------------------- | ----------------------- | -------------- |
 | `perfect`   | Perfect! / かんぺき！     | green `#16a34a`         | confetti, star |
-| `good`      | Good / いいね！           | white                   | cherry petals  |
+| `good`      | Good / いいね！           | green `#65a30d`         | cherry petals  |
 | `tryAgain`  | Try again / もう いちど！ | amber `#fbbf24`         | bouncing word  |
 
-A grade without a known `key` (an older server's `{ letter, verdict }`) is handled safely: no celebration, the plain correct sound, and the score ("Score: 72") instead of a label.
+A grade without a known `key` (an older server's `{ letter, verdict }`) is handled safely: no celebration, the plain correct sound, and the score ("Score: 72") in white instead of a label.
 
 Rules:
 

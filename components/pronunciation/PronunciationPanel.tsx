@@ -15,7 +15,7 @@ import type {
 } from "@/lib/pronunciationApi";
 import {
   celebrationFor,
-  gradeColors,
+  gradeColor,
   gradeKeyOf,
   gradeLabel,
   practiceColor,
@@ -555,15 +555,13 @@ export function ResultHeadline({
     );
   }
 
-  const key = gradeKeyOf(result.grade);
-
   return (
     <div className="space-y-1">
       <Verdict
         text={gradeText(result, copy, language)}
-        color={key ? gradeColors[key] : "#ffffff"}
+        color={gradeColor(result.grade)}
       />
-      {key === "perfect" ? (
+      {gradeKeyOf(result.grade) === "perfect" ? (
         <p className="flex items-center gap-1.5 text-sm text-white/60">
           <span aria-hidden="true">🌟</span>
           {copy.everyCorrect}
