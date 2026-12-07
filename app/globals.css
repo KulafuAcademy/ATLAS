@@ -52,11 +52,6 @@ a {
   opacity: 0;
 }
 
-.celebration-sparkle {
-  position: absolute;
-  transform: scale(0);
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .celebration-confetti {
     animation: celebration-confetti 1.5s both;
@@ -66,10 +61,6 @@ a {
   .celebration-petal {
     animation-name: celebration-petal;
     animation-fill-mode: both;
-  }
-
-  .celebration-sparkle {
-    animation: celebration-sparkle 480ms ease-in-out both;
   }
 
   .celebration-bounce {
@@ -144,18 +135,6 @@ a {
     opacity: 1;
     transform: translateX(calc(var(--petal-sway) / -2 + 20px))
       rotate(calc(var(--petal-turn) + 200deg));
-  }
-}
-
-@keyframes celebration-sparkle {
-  0% {
-    transform: rotate(0deg) scale(0);
-  }
-  50% {
-    transform: rotate(45deg) scale(1.15);
-  }
-  100% {
-    transform: rotate(90deg) scale(0);
   }
 }
 

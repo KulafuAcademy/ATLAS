@@ -1,88 +1,63 @@
-import type { AnalyzeSuccess, WordStatus } from "@/lib/pronunciationApi";
+import type {
+  GradeKey,
+  PronunciationGrade,
+  WordStatus,
+} from "@/lib/pronunciationApi";
 
 /**
- * Grade bands for pronunciation scores. These match the bands the
- * pronunciation server uses, so a word scored here and the overall grade
- * returned by the server always agree.
- *
- * These colours are the only colours outside the black-and-white theme,
- * apart from the result celebrations (Celebration.tsx).
- * Use them only on score-related elements (score badge, word highlights,
- * issue score indicators).
+ * The three grades the server sends in `grade.key`. The server decides the
+ * grade (perfect = no wrong, added, missing or skipped sound; good = a
+ * mistake but score >= 50; tryAgain = a mistake and score < 50): never
+ * recompute it here.
  */
-export const pronunciationGrades = [
-  {
-    letter: "A",
-    minScore: 90,
-    verdict: { en: "Excellent!", ja: "すばらしい！" },
-    color: "#16a34a",
-  },
-  {
-    letter: "B",
-    minScore: 75,
-    verdict: { en: "Good", ja: "いいね" },
-    color: "#65a30d",
-  },
-  {
-    letter: "C",
-    minScore: 55,
-    verdict: { en: "Needs some work", ja: "もう少し" },
-    color: "#d97706",
-  },
-  {
-    letter: "D",
-    minScore: 0,
-    verdict: { en: "Try again", ja: "もう一度" },
-    color: "#dc2626",
-  },
-] as const;
+export const gradeKeys = ["perfect", "good", "tryAgain"] as const satisfies readonly GradeKey[];
 
-export type PronunciationGradeBand = (typeof pronunciationGrades)[number];
+/** The green for a perfect result, also used for perfect words. */
+export const greatColor = "#16a34a";
 
-/** The A colour, also used for the perfect-result celebration. */
-export const excellentColor = pronunciationGrades[0].color;
-
-/** Maps a 0–100 score to its grade band. */
-export function gradeFor(score: number): PronunciationGradeBand {
-  return (
-    pronunciationGrades.find((grade) => score >= grade.minScore) ??
-    pronunciationGrades[pronunciationGrades.length - 1]
-  );
-}
-
-/** Looks up a band by letter, e.g. to translate the server's verdict. */
-export function gradeByLetter(letter: string) {
-  return pronunciationGrades.find((grade) => grade.letter === letter);
+/**
+ * The grade key of a result, or null for a grade this app doesn't know,
+ * e.g. an old `{ letter, verdict }` grade or a missing one. Callers then show
+ * the score without a grade label.
+ */
+export function gradeKeyOf(grade: unknown): GradeKey | null {
+  const key = (grade as { key?: unknown } | null | undefined)?.key;
+  return typeof key === "string" && (gradeKeys as readonly string[]).includes(key)
+    ? (key as GradeKey)
+    : null;
 }
 
 /**
- * Whether a result gets the full celebration. `allWordsCorrect` alone isn't
- * enough: it can be true below an A, where the server's feedback isn't "perfect".
+ * The server's grade label in the page language (`labelJa` falls back to
+ * `label`), or null for an unknown grade.
  */
-export function isPerfectResult(
-  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
-) {
-  return result.allWordsCorrect && result.grade.letter === "A";
+export function gradeLabel(grade: unknown, language: "en" | "ja"): string | null {
+  if (!gradeKeyOf(grade)) return null;
+
+  const { label, labelJa } = grade as PronunciationGrade;
+  const text = language === "ja" ? labelJa || label : label;
+  return typeof text === "string" && text ? text : null;
 }
 
-export type CelebrationEffect = "perfect" | "petals" | "sparkles" | "bounce";
+/** Whether a result gets the full celebration: only the "perfect" grade. */
+export function isPerfectResult(result: { grade?: unknown }) {
+  return gradeKeyOf(result.grade) === "perfect";
+}
+
+export type CelebrationEffect = "perfect" | "petals" | "bounce";
 
 /**
- * Which animation a result gets (Celebration.tsx): confetti for a perfect
- * result, cherry petals for B, sparkles for C and a bouncing word for D.
- * An A that isn't perfect gets none.
+ * Which animation a result gets (Celebration.tsx): confetti for "perfect",
+ * cherry petals for "good" and a bouncing word for "tryAgain". An unknown
+ * (e.g. old lettered) grade gets none.
  */
-export function celebrationFor(
-  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
-): CelebrationEffect | null {
-  if (isPerfectResult(result)) return "perfect";
-
-  switch (result.grade.letter) {
-    case "B":
+export function celebrationFor(result: { grade?: unknown }): CelebrationEffect | null {
+  switch (gradeKeyOf(result.grade)) {
+    case "perfect":
+      return "perfect";
+    case "good":
       return "petals";
-    case "C":
-      return "sparkles";
-    case "D":
+    case "tryAgain":
       return "bounce";
     default:
       return null;
@@ -95,7 +70,7 @@ export function celebrationFor(
  * white.
  */
 export const wordStatusColors: Record<WordStatus, string> = {
-  great: excellentColor,
+  great: greatColor,
   ok: "#ffffff",
   practice: "#fbbf24",
   skipped: "#ffffff",
@@ -114,10 +89,16 @@ export function wordStatusColor(status: string | undefined): string {
     : wordStatusColors.ok;
 }
 
-/** The verdict colour for children: A/B keep their green, C/D turn amber. */
-export function childVerdictColor(letter: string, color: string) {
-  return letter === "A" || letter === "B" ? color : practiceColor;
-}
+/**
+ * The grade label colour on this app's black background. The server's
+ * `grade.color` greys are meant for a light page and would vanish here, so
+ * they aren't used: perfect is green, good white, tryAgain amber (never red).
+ */
+export const gradeColors: Record<GradeKey, string> = {
+  perfect: greatColor,
+  good: "#ffffff",
+  tryAgain: practiceColor,
+};
 
 /**
  * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a

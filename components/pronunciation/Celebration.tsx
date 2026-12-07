@@ -1,14 +1,13 @@
 import type { CSSProperties } from "react";
 
 import {
-  excellentColor,
+  greatColor,
   type CelebrationEffect,
 } from "@/lib/pronunciationGrades";
 
 // Reward colours, used nowhere else (the rest of the app is black and white).
 const starColor = "#ffc93c";
 const petalColor = "#ffb3cf";
-const sparkleColor = "#fff3c4";
 const confettiColors = [petalColor, "#ffffff", "#f0475a", starColor];
 
 /** Evenly spread 0-1 values: scattered, but the same on every render. */
@@ -41,24 +40,6 @@ const petals = Array.from({ length: 18 }, (_, index) => {
     animationDelay: `${scatter(index, 0.271) * 400}ms`,
   };
 }) as CSSProperties[];
-
-// Six twinkles around the word: offset from the centre, top, size.
-const sparkles = (
-  [
-    [-74, 24, 22],
-    [60, 20, 26],
-    [-52, 59, 16],
-    [66, 53, 18],
-    [-20, 14, 16],
-    [22, 60, 14],
-  ] as const
-).map(([dx, top, size], index) => ({
-  width: size,
-  height: size,
-  left: `calc(50% + ${dx}px)`,
-  top: `${top}%`,
-  animationDelay: `${index * 64}ms`,
-})) as CSSProperties[];
 
 /** The target, each letter hopping in turn; words never break mid-word. */
 function BouncingWord({ text }: { text: string }) {
@@ -96,8 +77,7 @@ function BouncingWord({ text }: { text: string }) {
 
 /**
  * Shown once at the top of a result (see celebrationFor): confetti and a star
- * for a perfect result, cherry petals for B, sparkles for C, a bouncing word
- * for D. With reduced motion only the still star, word and verdict show.
+ * for "perfect", cherry petals for "good", a bouncing word for "tryAgain". With reduced motion only the still star, word and verdict show.
  * The perfect sound is playPerfectSound(). Keyframes are in globals.css.
  */
 export function Celebration({
@@ -130,19 +110,6 @@ export function Celebration({
               </svg>
             ))
           : null}
-        {effect === "sparkles"
-          ? sparkles.map((style, index) => (
-              <svg
-                key={index}
-                viewBox="0 0 24 24"
-                className="celebration-sparkle"
-                style={style}
-                fill={sparkleColor}
-              >
-                <path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z" />
-              </svg>
-            ))
-          : null}
       </div>
       {effect === "perfect" ? (
         <svg
@@ -165,7 +132,7 @@ export function Celebration({
       {verdict ? (
         <p
           className="celebration-verdict text-xl font-bold"
-          style={{ color: excellentColor }}
+          style={{ color: greatColor }}
         >
           {verdict}
         </p>

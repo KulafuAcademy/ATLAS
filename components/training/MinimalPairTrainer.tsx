@@ -5,14 +5,18 @@ import type { ReactNode } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { LevelMeter } from "@/components/pronunciation/LevelMeter";
-import { PronunciationPanel } from "@/components/pronunciation/PronunciationPanel";
+import {
+  gradeText,
+  panelCopy,
+  PronunciationPanel,
+} from "@/components/pronunciation/PronunciationPanel";
 import {
   usePronunciationAssessment,
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
 import { twisterGlossary } from "@/data/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
-import { gradeByLetter } from "@/lib/pronunciationGrades";
+import { gradeKeyOf } from "@/lib/pronunciationGrades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -699,10 +703,10 @@ function PairPracticeCard({
       return;
     }
 
-    const { grade } = outcome.result;
-    const passed = grade.letter === "A" || grade.letter === "B";
-    const verdict =
-      gradeByLetter(grade.letter)?.verdict[language] ?? grade.verdict;
+    const key = gradeKeyOf(outcome.result.grade);
+    const passed = key === "perfect" || key === "good";
+    // An unknown (old lettered) grade shows the score instead of a label.
+    const verdict = gradeText(outcome.result, panelCopy[language], language);
 
     playResultSound(outcome.result);
     // Not passing is "neutral", not "error": no ❌ for a child who tried.
