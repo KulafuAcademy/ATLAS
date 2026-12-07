@@ -144,14 +144,15 @@ export function ThemePicker() {
               </button>
             </div>
 
-            <div className="grid min-h-0 flex-1 overflow-y-auto md:grid-cols-[17rem_1fr] md:overflow-hidden">
-              <div className="space-y-5 border-white/10 p-4 md:overflow-y-auto md:border-r">
+            {/* minmax(0, ...) columns: long names wrap instead of widening the list. */}
+            <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] overflow-y-auto overflow-x-hidden md:grid-cols-[17rem_minmax(0,1fr)] md:overflow-hidden">
+              <div className="min-w-0 space-y-5 border-white/10 p-4 md:overflow-y-auto md:overflow-x-hidden md:border-r">
                 {themeGroups.map((group) => (
                   <section key={group.id} className="space-y-2">
                     <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
                       {text(group.label)}
                     </h2>
-                    <div className="grid gap-1.5">
+                    <div className="grid grid-cols-[minmax(0,1fr)] gap-1.5">
                       {themes
                         .filter((theme) => theme.group === group.id)
                         .map((theme) => (
@@ -170,7 +171,7 @@ export function ThemePicker() {
                 ))}
               </div>
 
-              <div className="space-y-3 p-4 md:overflow-y-auto">
+              <div className="min-w-0 space-y-3 p-4 md:overflow-y-auto">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
                   {copy.preview}: {text(previewTheme.name)}
                 </p>
@@ -235,7 +236,7 @@ function ThemeOption({
           />
         ))}
       </span>
-      <span className="min-w-0 flex-1 truncate">{label}</span>
+      <span className="min-w-0 flex-1 break-words">{label}</span>
       {isCurrent ? (
         <span className="shrink-0 text-xs text-white/50">{currentLabel}</span>
       ) : null}
