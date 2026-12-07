@@ -43,16 +43,16 @@ export const themes: Theme[] = [
   // Colours sampled from A Dictionary of Color Combinations (Sanzo Wada). The
   // accent is the book's colour; the background was lightened and the text
   // darkened (or lightened, for the dark ones) until text reads at 7:1.
-  { id: "book-nikuiro", name: "肉色・灰色・淡卵色", group: "book", background: "#EBE6CF", text: "#40403F", accent: "#C9A0B3" },
-  { id: "book-172", name: "納戸色・菖蒲色・代赭色", group: "book", background: "#D5B09D", text: "#341341", accent: "#075084" },
-  { id: "book-174", name: "濃色・薄色・肉色", group: "book", background: "#622946", text: "#D6CEDB", accent: "#C89BB3" },
-  { id: "book-178", name: "深川鼠・白茶・納戸鼠", group: "book", background: "#E6DFD0", text: "#084354", accent: "#97B5CE" },
-  { id: "book-184", name: "利久茶・白茶・紅梅色", group: "book", background: "#E3DBCB", text: "#3D3D2B", accent: "#B54C6B" },
-  { id: "book-188", name: "青磁色・松葉色・空色", group: "book", background: "#C5D9D0", text: "#353928", accent: "#8193BA" },
-  { id: "book-195", name: "紅梅色・淡卵色・銀鼠", group: "book", background: "#EAE6D6", text: "#3D4046", accent: "#B54F71" },
-  { id: "book-beniiro", name: "桑色白茶・紅色・老緑", group: "book", background: "#D7D8CC", text: "#2E3C33", accent: "#811422" },
-  { id: "book-202", name: "青磁色・石板色・白緑", group: "book", background: "#292B37", text: "#9BBFBC", accent: "#83B4A3" },
-  { id: "book-208", name: "納戸鼠・蒸栗色・納戸色", group: "book", background: "#E6E5DB", text: "#08436E", accent: "#216D7A" },
+  { id: "book-nikuiro", name: { en: "Theme 1", ja: "テーマ1" }, group: "book", background: "#EBE6CF", text: "#40403F", accent: "#C9A0B3" },
+  { id: "book-172", name: { en: "Theme 2", ja: "テーマ2" }, group: "book", background: "#D5B09D", text: "#341341", accent: "#075084" },
+  { id: "book-174", name: { en: "Theme 3", ja: "テーマ3" }, group: "book", background: "#622946", text: "#D6CEDB", accent: "#C89BB3" },
+  { id: "book-178", name: { en: "Theme 4", ja: "テーマ4" }, group: "book", background: "#E6DFD0", text: "#084354", accent: "#97B5CE" },
+  { id: "book-184", name: { en: "Theme 5", ja: "テーマ5" }, group: "book", background: "#E3DBCB", text: "#3D3D2B", accent: "#B54C6B" },
+  { id: "book-188", name: { en: "Theme 6", ja: "テーマ6" }, group: "book", background: "#C5D9D0", text: "#353928", accent: "#8193BA" },
+  { id: "book-195", name: { en: "Theme 7", ja: "テーマ7" }, group: "book", background: "#EAE6D6", text: "#3D4046", accent: "#B54F71" },
+  { id: "book-beniiro", name: { en: "Theme 8", ja: "テーマ8" }, group: "book", background: "#D7D8CC", text: "#2E3C33", accent: "#811422" },
+  { id: "book-202", name: { en: "Theme 9", ja: "テーマ9" }, group: "book", background: "#292B37", text: "#9BBFBC", accent: "#83B4A3" },
+  { id: "book-208", name: { en: "Theme 10", ja: "テーマ10" }, group: "book", background: "#E6E5DB", text: "#08436E", accent: "#216D7A" },
 
   { id: "sakura", name: { en: "Sakura", ja: "さくら" }, group: "light", background: "#FFF6F7", text: "#3B2B33", accent: "#E9798F" },
   { id: "matcha", name: { en: "Matcha", ja: "まっちゃ" }, group: "light", background: "#F5F7EC", text: "#2C3726", accent: "#7FA650" },
