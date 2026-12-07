@@ -14,7 +14,7 @@ import {
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
-import { celebrationFor } from "@/lib/pronunciationGrades";
+import { celebrationFor, isPerfectResult } from "@/lib/pronunciationGrades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
@@ -22,7 +22,7 @@ import {
   assessmentNoticeText,
   CheckingIndicator,
   findWord,
-  FocusList,
+  FocusTip,
   formatIpa,
   IpaDetails,
   IssueItem,
@@ -183,7 +183,7 @@ export type WordCheckState = ReturnType<typeof useWordCheck>;
 
 /**
  * A simplified version of PronunciationPanel in a modal: countdown, live
- * mic meter, then score, verdict, how the word should sound and one tip.
+ * mic meter, then the grade label, how the word should sound and one tip.
  */
 export function WordAssessmentModal({ check }: { check: WordCheckState }) {
   const { language } = useLanguage();
@@ -393,13 +393,14 @@ function WordResult({
       ? (findWord(result.words, target.word) ?? result.words[0])
       : undefined;
   const expectedIpa = scored ? formatIpa(scored.ipa, scored.phonemes) : null;
-  // Older servers send no `focus`; same fallback rule as the full panel.
-  const fixableIssues = result.focus
-    ? []
-    : result.issues.filter(
-        (item) => !isPerfect(findWord(result.words, item.word)),
-      );
-  const issue = fixableIssues[0];
+  // Older servers send no `focus`: fall back to the first fixable issue.
+  // A perfect result has nothing to fix, so it never shows a tip.
+  const issue =
+    result.focus || isPerfectResult(result)
+      ? undefined
+      : result.issues.find(
+          (item) => !isPerfect(findWord(result.words, item.word)),
+        );
   const celebration = celebrationFor(result);
 
   return (
@@ -427,23 +428,12 @@ function WordResult({
         </div>
       ) : null}
 
-      {/* One sound for a word; a sentence gets the full list like the panel. */}
+      {/* One tip, for a word or a sentence. */}
       {result.focus ? (
-        <FocusList
-          focus={target.kind === "word" ? result.focus.slice(0, 1) : result.focus}
-          copy={copy}
-          language={language}
-        />
-      ) : target.kind === "sentence" && fixableIssues.length > 0 ? (
-        <ul className="space-y-2">
-          {fixableIssues.map((item, index) => (
-            <IssueItem
-              key={`${item.word}-${index}`}
-              issue={item}
-              words={result.words}
-              copy={copy}
-            />
-          ))}
+        <FocusTip result={result} copy={copy} language={language} />
+      ) : issue && target.kind === "sentence" ? (
+        <ul>
+          <IssueItem issue={issue} words={result.words} copy={copy} />
         </ul>
       ) : issue ? (
         <div className="space-y-2 border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/70">

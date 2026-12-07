@@ -18,10 +18,24 @@ export const maxAudioBytes = 4 * 1024 * 1024;
 
 const healthTimeoutMs = 8000;
 
+/**
+ * Decided by the server, never recomputed here:
+ * - "perfect": no wrong, added, missing or skipped sound, whatever the score.
+ * - "good": at least one mistake, score >= 50.
+ * - "tryAgain": at least one mistake, score < 50.
+ */
+export type GradeKey = "perfect" | "good" | "tryAgain";
+
 export type PronunciationGrade = {
-  letter: "A" | "B" | "C" | "D";
-  verdict: string;
-  /** Hex colour for the overall score; use as-is. */
+  key: GradeKey;
+  /** "Perfect!", "Good" or "Try again". */
+  label: string;
+  /** "かんぺき！", "いいね！" or "もう いちど！". */
+  labelJa: string;
+  /**
+   * Hex grey for a light page. Not used: the app is dark (see `gradeColors`
+   * in pronunciationGrades.ts).
+   */
   color: string;
 };
 
@@ -121,7 +135,12 @@ export type AnalyzeSuccess = {
   ok: true;
   /** 0–100. */
   score: number;
+  /**
+   * Older servers sent `{ letter, verdict, color }`; read it with
+   * `gradeKeyOf()` / `gradeLabel()`, which return null for that shape.
+   */
   grade: PronunciationGrade;
+  /** Don't use to decide "perfect": use `grade.key === "perfect"`. */
   allWordsCorrect: boolean;
   expected: PhonemeTranscription;
   heard: PhonemeTranscription;
@@ -131,13 +150,17 @@ export type AnalyzeSuccess = {
   /** Missing on older servers. */
   praise?: PronunciationPraise;
   /**
-   * 0–2 sounds to practise (max 1 for grade A/B); empty means nothing to
-   * fix. Missing on older servers, which fall back to `issues`.
+   * At most one sound to practise: empty when `grade.key` is "perfect",
+   * exactly one item otherwise. Missing on older servers, which fall back
+   * to `issues`.
    */
   focus?: PronunciationFocus[];
   /** Further practice items left out of `focus`. */
   moreCount?: number;
-  /** AI coach feedback; null when the coach is offline. */
+  /**
+   * AI coach feedback; null when the coach is offline. Praise only (no tip)
+   * when `grade.key` is "perfect".
+   */
   feedback: string | null;
   /** Japanese version of `feedback`. Missing on older servers. */
   feedbackJa?: string | null;

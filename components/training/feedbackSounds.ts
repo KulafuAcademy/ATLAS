@@ -37,7 +37,7 @@ export function playPerfectSound() {
   );
 }
 
-// B, with the cherry petals: three soft rising bell notes settling into a
+// "good", with the cherry petals: three soft rising bell notes settling into a
 // quiet chord.
 export function playPetalSound() {
   const audioContext = getCountdownAudioContext();
@@ -54,22 +54,7 @@ export function playPetalSound() {
   );
 }
 
-// C, with the sparkles: a warm note under light twinkles, one per sparkle.
-// Encouraging, not a "wrong" sound.
-export function playSparkleSound() {
-  const audioContext = getCountdownAudioContext();
-
-  if (!audioContext) {
-    return;
-  }
-
-  playTone(audioContext, 523.25, 0, 0.5, "triangle", 0.1);
-  [1567.98, 2093, 1760, 2349.32, 2093, 2637].forEach((frequency, index) =>
-    playTone(audioContext, frequency, 0.04 + index * 0.064, 0.2, "sine", 0.05),
-  );
-}
-
-// D, with the bouncing word: three playful upward hops and a soft landing,
+// "tryAgain", with the bouncing word: three playful upward hops and a soft landing,
 // a cheerful "let's try again", never a buzzer.
 export function playBounceSound() {
   const audioContext = getCountdownAudioContext();
@@ -90,20 +75,16 @@ export function playBounceSound() {
 
 /**
  * The sound for a graded pronunciation result, matching its animation
- * (celebrationFor): perfect, a plain A, then B, C and D each their own.
+ * (celebrationFor): one each for "perfect", "good" and "tryAgain". An
+ * unknown (old lettered) grade plays the plain correct sound.
  */
-export function playResultSound(
-  result: Pick<AnalyzeSuccess, "allWordsCorrect" | "grade">,
-) {
+export function playResultSound(result: Pick<AnalyzeSuccess, "grade">) {
   switch (celebrationFor(result)) {
     case "perfect":
       playPerfectSound();
       break;
     case "petals":
       playPetalSound();
-      break;
-    case "sparkles":
-      playSparkleSound();
       break;
     case "bounce":
       playBounceSound();
