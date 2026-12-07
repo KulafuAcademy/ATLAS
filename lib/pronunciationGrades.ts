@@ -90,15 +90,25 @@ export function wordStatusColor(status: string | undefined): string {
 }
 
 /**
- * The grade label colour on this app's black background. The server's
- * `grade.color` greys are meant for a light page and would vanish here, so
- * they aren't used: perfect is green, good white, tryAgain amber (never red).
+ * The grade label colour, keyed by `grade.key` only (never the score or the
+ * label text). The server sends no colour. These keep the look of the old
+ * lettered grades on the black background: perfect the A green, good the B
+ * green, tryAgain amber (never red).
  */
 export const gradeColors: Record<GradeKey, string> = {
   perfect: greatColor,
-  good: "#ffffff",
+  good: "#65a30d",
   tryAgain: practiceColor,
 };
+
+/** The neutral colour for a grade this app doesn't know: the theme white. */
+export const unknownGradeColor = "#ffffff";
+
+/** A grade's label colour, or the neutral fallback for an unknown grade. */
+export function gradeColor(grade: unknown): string {
+  const key = gradeKeyOf(grade);
+  return key ? gradeColors[key] : unknownGradeColor;
+}
 
 /**
  * Colours for one sound tile from its 0–100 `phonemeScores[].score`, on a

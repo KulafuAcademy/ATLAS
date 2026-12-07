@@ -32,11 +32,6 @@ export type PronunciationGrade = {
   label: string;
   /** "かんぺき！", "いいね！" or "もう いちど！". */
   labelJa: string;
-  /**
-   * Hex grey for a light page. Not used: the app is dark (see `gradeColors`
-   * in pronunciationGrades.ts).
-   */
-  color: string;
 };
 
 export type PhonemeTranscription = {
@@ -136,8 +131,9 @@ export type AnalyzeSuccess = {
   /** 0–100. */
   score: number;
   /**
-   * Older servers sent `{ letter, verdict, color }`; read it with
-   * `gradeKeyOf()` / `gradeLabel()`, which return null for that shape.
+   * The app picks the colour (`gradeColor()` in pronunciationGrades.ts).
+   * Read it with `gradeKeyOf()` / `gradeLabel()`, which return null for a
+   * grade without a known key.
    */
   grade: PronunciationGrade;
   /** Don't use to decide "perfect": use `grade.key === "perfect"`. */
