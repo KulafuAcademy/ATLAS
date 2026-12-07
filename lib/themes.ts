@@ -131,7 +131,6 @@ export function themeVariables(theme: Theme): Record<string, string> {
     "--score-text-lightness": light ? "28%" : "65%",
     "--practice-color": light ? "#b45309" : "#fbbf24",
     "--petal-color": light ? "#f28cb1" : "#ffb3cf",
-    "--sparkle-color": light ? "#f5b400" : "#fff3c4",
   };
 }
 

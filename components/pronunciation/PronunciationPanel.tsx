@@ -14,9 +14,10 @@ import type {
   WordStatus,
 } from "@/lib/pronunciationApi";
 import {
-  childVerdictColor,
-  gradeByLetter,
   celebrationFor,
+  gradeColor,
+  gradeKeyOf,
+  gradeLabel,
   practiceColor,
   scoreToColor,
   wordStatusColor,
@@ -41,6 +42,7 @@ export const panelCopy = {
     checking: "Checking… this can take a few seconds.",
     everyCorrect: "Every sound was correct",
     perfect: "You did it!",
+    score: (score: number) => `Score: ${Math.round(score)}`,
     target: (target: string) => `Target: “${target}”`,
     aiAssessment: "ATLAS Assessment",
     wordByWord: "Word by word",
@@ -106,6 +108,7 @@ export const panelCopy = {
     checking: "チェック中… 数秒かかることがあります。",
     everyCorrect: "すべての音が正しく言えました",
     perfect: "やったー！",
+    score: (score: number) => `スコア：${Math.round(score)}`,
     target: (target: string) => `目標：「${target}」`,
     aiAssessment: "ATLAS評価",
     wordByWord: "単語ごと",
@@ -461,8 +464,8 @@ function AssessmentResults({
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const selectedWord =
     selectedIndex === null ? undefined : result.words[selectedIndex];
-  // The ATLAS Assessment box is the only text feedback; praise, focus and
-  // moreCount are not shown here.
+  // The ATLAS Assessment box is the only text feedback (praise only for a
+  // perfect result); praise, focus and moreCount are not shown here.
   const feedback =
     language === "ja" ? result.feedbackJa || result.feedback : result.feedback;
   const celebration = celebrationFor(result);
@@ -513,8 +516,21 @@ function AssessmentResults({
 }
 
 /**
+ * The learner-facing grade text: the server's label in the page language,
+ * or the score when the grade is unknown (e.g. an old lettered grade).
+ */
+export function gradeText(
+  result: Pick<AnalyzeSuccess, "grade" | "score">,
+  copy: PanelCopy,
+  language: Language,
+) {
+  return gradeLabel(result.grade, language) ?? copy.score(result.score);
+}
+
+/**
  * The top of a result: the server's praise when it sends one, otherwise
- * the verdict (amber, never red, for C and D).
+ * the grade label (green perfect, white good, amber, never red, try again).
+ * An unknown grade shows the score instead, in white.
  */
 export function ResultHeadline({
   result,
@@ -539,18 +555,13 @@ export function ResultHeadline({
     );
   }
 
-  const verdict =
-    language === "ja"
-      ? (gradeByLetter(result.grade.letter)?.verdict.ja ?? result.grade.verdict)
-      : result.grade.verdict;
-
   return (
     <div className="space-y-1">
       <Verdict
-        text={verdict}
-        color={childVerdictColor(result.grade.letter, result.grade.color)}
+        text={gradeText(result, copy, language)}
+        color={gradeColor(result.grade)}
       />
-      {result.allWordsCorrect ? (
+      {gradeKeyOf(result.grade) === "perfect" ? (
         <p className="flex items-center gap-1.5 text-sm text-white/60">
           <span aria-hidden="true">🌟</span>
           {copy.everyCorrect}
@@ -561,32 +572,23 @@ export function ResultHeadline({
 }
 
 /**
- * Up to two sounds to practise, each with one tip. `moreCount` is
- * deliberately not shown: children only see what to work on now.
+ * The one sound to practise, with its tip. The server sends at most one
+ * `focus` item, and none for a perfect result. `moreCount` is deliberately
+ * not shown: children only see what to work on now.
  */
-export function FocusList({
-  focus,
+export function FocusTip({
+  result,
   copy,
   language,
 }: {
-  focus: PronunciationFocus[];
+  result: Pick<AnalyzeSuccess, "focus" | "grade">;
   copy: PanelCopy;
   language: Language;
 }) {
-  if (focus.length === 0) return null;
+  const item = result.focus?.[0];
+  if (!item || gradeKeyOf(result.grade) === "perfect") return null;
 
-  return (
-    <ul className="space-y-2">
-      {focus.map((item, index) => (
-        <FocusCard
-          key={`${item.sound}-${index}`}
-          item={item}
-          copy={copy}
-          language={language}
-        />
-      ))}
-    </ul>
-  );
+  return <FocusCard item={item} copy={copy} language={language} />;
 }
 
 function FocusCard({
@@ -603,7 +605,7 @@ function FocusCard({
   const tip = language === "ja" ? item.tipJa || item.tip : item.tip;
 
   return (
-    <li className="flex gap-3 border border-white/10 bg-black p-3">
+    <div className="flex gap-3 border border-white/10 bg-black p-3">
       {item.sound ? (
         <span
           aria-hidden="true"
@@ -622,7 +624,7 @@ function FocusCard({
           </p>
         ) : null}
       </div>
-    </li>
+    </div>
   );
 }
 
@@ -862,8 +864,8 @@ function ResultSection({
   );
 }
 
-// The result headline. Children only see the verdict in the grade colour,
-// never the score or grade letter.
+// The result headline. Children see the grade label in its colour, never a
+// grade letter; the score shows only when the grade is unknown.
 export function Verdict({ text, color }: { text: string; color: string }) {
   return (
     <p className="text-2xl font-bold" style={{ color }}>

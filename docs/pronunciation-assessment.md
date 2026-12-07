@@ -1,10 +1,10 @@
 # Pronunciation assessment (ZIPA API)
 
-On every pair page (e.g. `/lessons/r-vs-l/pairs/right-light`), **step 3 "Say right / Say light"** and **step 4 "Say the sentence"** are scored by the zipa pronunciation assessment server. On this page, each step is its own box. The full result appears in the **Results** panel **right under the step that ran the check**: under "Pronunciation test" for a word, and under "Tongue twister" for the sentence. The result includes the score, grade, a colour for each word, tips, and optional AI coach feedback. The step itself shows a one-line summary ("Score 87 · Good").
+On every pair page (e.g. `/lessons/r-vs-l/pairs/right-light`), **step 3 "Say right / Say light"** and **step 4 "Say the sentence"** are scored by the zipa pronunciation assessment server. On this page, each step is its own box. The full result appears in the **Results** panel **right under the step that ran the check**: under "Pronunciation test" for a word, and under "Tongue twister" for the sentence. The result includes the score, grade, a colour for each word, tips, and optional AI coach feedback. The step itself shows a one-line summary ("Good · See the details below.").
 
 This applies on the single-pair page (`SinglePairPractice`, which passes `useAiAssessment`). The lesson grid on the home page (`MinimalPairTrainer`) uses the same card without it, and keeps the browser speech-recognition checks.
 
-The **Practice page** (`/practice`, Speaking mode) also scores single words and tongue twisters, in a simplified form: each word's mic button, and "Say the sentence" in the tongue twister box, opens a modal (`WordAssessmentModal`) that runs the same 3-2-1 countdown and recording (3 s for a word, 10 s for the sentence), then shows only the score ring, grade and verdict ("N of M words need practice" for a sentence), "Say it like" with IPA (words only), the IPA comparison (correct, different, missing and extra sounds), one tip for a word or every word to fix (with its score) for a sentence, "Listen to me" and "Try again". One `useWordCheck()` in `SpeakingPairs` is shared by every card, so `/health` is polled once, and only while Speaking mode is open. Closing the modal (×, Esc or the backdrop) stops the countdown, the mic and any request in flight.
+The **Practice page** (`/practice`, Speaking mode) also scores single words and tongue twisters, in a simplified form: each word's mic button, and "Say the sentence" in the tongue twister box, opens a modal (`WordAssessmentModal`) that runs the same 3-2-1 countdown and recording (3 s for a word, 10 s for the sentence), then shows only the grade label, "Say it like" with IPA (words only), the IPA comparison (correct, different, missing and extra sounds), one tip (none for a perfect result), "Listen to me" and "Try again". One `useWordCheck()` in `SpeakingPairs` is shared by every card, so `/health` is polled once, and only while Speaking mode is open. Closing the modal (×, Esc or the backdrop) stops the countdown, the mic and any request in flight.
 
 The server is a separate project. This app only records audio, sends it, and shows the result.
 
@@ -20,7 +20,7 @@ The server is a separate project. This app only records audio, sends it, and sho
 | [`components/pronunciation/useServerStatus.ts`](../components/pronunciation/useServerStatus.ts)                       | Polls `GET /health` every 30 s.                                                                                                                                                                                                                                                                                     |
 | [`lib/pronunciationApi.ts`](../lib/pronunciationApi.ts)                                                               | Browser client. Calls this app's `/api/pronounce/*` routes. Typed responses and `PronunciationApiError`.                                                                                                                                                                                                            |
 | [`lib/pronunciationProxy.ts`](../lib/pronunciationProxy.ts) + [`app/api/pronounce/`](../app/api/pronounce/)           | Server-side proxy: `health`, `analyze` and `analyze-word` routes that add `X-API-Key` and forward to the real server. The only code that knows the server address and key.                                                                                                                                          |
-| [`lib/pronunciationGrades.ts`](../lib/pronunciationGrades.ts)                                                         | The grade bands (`pronunciationGrades`) and `gradeFor(score)`.                                                                                                                                                                                                                                                      |
+| [`lib/pronunciationGrades.ts`](../lib/pronunciationGrades.ts)                                                         | The grade keys (`gradeKeys`), `gradeKeyOf()` / `gradeLabel()` (null for an unknown grade), `celebrationFor()` and the child-facing colours.                                                                                                                                                                                                                                                      |
 
 ## Configuration
 
@@ -58,7 +58,7 @@ The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`
 - **No client-side conversion.** The blob from MediaRecorder is uploaded as-is, and the server decodes it with ffmpeg (16 kHz mono). The mime type is the first one `MediaRecorder.isTypeSupported()` accepts from `audio/webm;codecs=opus`, `audio/webm`, `audio/mp4`, `audio/ogg;codecs=opus`, `audio/ogg`. The file name matches it: `recording.webm` / `.mp4` / `.ogg`.
 - **One attempt at a time.** From the tap until the result arrives, every "Say ..." button and the panel's "Try again" are disabled (`isBusy`), and the panel shows "Checking...". The first request after the server starts can take several seconds.
 - **Try again** in the panel re-runs the same word or sentence through the same countdown. Starting a new attempt cancels any request still in flight (`AbortController`), and so does leaving the page.
-- **Sounds:** a perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A) plays `playPerfectSound()`. Otherwise grade A or B plays the card's correct sound, and C or D plays the incorrect sound, like the other steps.
+- **Sounds:** `playResultSound()` plays one sound per grade, matching its animation: `perfect` the perfect sound, `good` soft bell notes, `tryAgain` upward hops. An unknown grade plays the plain correct sound.
 - **"Listen to me"** in the panel plays back the last recording.
 
 ## Server API
@@ -90,7 +90,7 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 {
   "ok": true,
   "score": 87,
-  "grade": { "letter": "B", "verdict": "Good", "color": "#65a30d" },
+  "grade": { "key": "good", "label": "Good", "labelJa": "いいね！" },
   "allWordsCorrect": false,
   "expected": { "phonemes": ["ɹ", "ɑ", "k"], "soundsLike": "r-ah-k ..." },
   "heard": { "phonemes": ["r", "ɔ", "k"], "soundsLike": "r-aw-k ..." },
@@ -135,11 +135,13 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 **Child-facing fields.** The child view uses these, never `issues` or any number:
 
 - `praise`: shown first, as the headline (`messageJa` in Japanese mode).
-- `focus`: 0–2 sounds to practise (max 1 for grade A/B), each with `message` and `tip` (and `...Ja` versions, both ≤ 80 chars). An empty array means nothing to fix.
+- `grade`: decided by the server, never recomputed in the app. `key` is `"perfect"` (no wrong, added, missing or skipped sound, whatever the score), `"good"` (at least one mistake, score ≥ 50) or `"tryAgain"` (at least one mistake, score < 50). `label` / `labelJa` are shown as the grade text. Don't use `allWordsCorrect` to decide "perfect". `/analyze-word` `attempts[].grade` has the same shape.
+- `focus`: at most one sound to practise, with `message` and `tip` (and `...Ja` versions, both ≤ 80 chars). Empty when `grade.key` is `"perfect"`, exactly one item otherwise.
+- `feedback`: praise only (no tip) when `grade.key` is `"perfect"`.
 - `moreCount`: practice items left out of `focus`. **Not shown**, so children only see what to work on now.
-- `words[].status`: from the word's sound-by-sound alignment. `"great"` = every sound right, nothing extra. `"practice"` = at least one sound wrong, missing or extra. `"skipped"` = the word wasn't said at all. `"ok"` is only sent by older servers. Every word in `focus[].wordIndexes` is `"practice"` or `"skipped"`, but there can be more amber words than `focus` shows (it holds at most 2), so don't assume amber means "in focus".
+- `words[].status`: from the word's sound-by-sound alignment. `"great"` = every sound right, nothing extra. `"practice"` = at least one sound wrong, missing or extra. `"skipped"` = the word wasn't said at all. `"ok"` is only sent by older servers. Every word in `focus[].wordIndexes` is `"practice"` or `"skipped"`, but there can be more amber words than `focus` shows (it holds at most 1), so don't assume amber means "in focus".
 
-All four are optional: an older server that doesn't send them gets the verdict headline, the per-issue list and white word chips. With `phonemeScores`, word chips are coloured from `score` (see Results panel).
+All four are optional: an older server that doesn't send them gets the grade headline, the per-issue list and white word chips. With `phonemeScores`, word chips are coloured from `score` (see Results panel).
 
 Nullable fields:
 
@@ -179,37 +181,38 @@ Nullable fields:
 Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
 
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
-2. **Target:** `Target: "…"`. When the result has a celebration (`celebrationFor()`), `Celebration.tsx` replaces this line with the target in a black box. A perfect result (`isPerfectResult()`: `allWordsCorrect` and grade A) gets confetti, a star and "You did it!" / 「やったー！」. B gets falling cherry petals, C sparkles and D a bouncing word. An A that isn't perfect gets none. With reduced motion only the still star, word and verdict show. There is no other headline: `praise`, the verdict, the numeric `score` and the grade letter are **not shown**.
+2. **Target:** `Target: "…"`. When the result has a celebration (`celebrationFor()`), `Celebration.tsx` replaces this line with the target in a black box. `perfect` (`isPerfectResult()`: `grade.key === "perfect"`) gets confetti, a star and "You did it!" / 「やったー！」. `good` gets falling cherry petals and `tryAgain` a bouncing word. An unknown grade (e.g. an old `{ letter, verdict }` grade) gets none. With reduced motion only the still star, word and verdict show. There is no other headline: `praise`, the grade label and the numeric `score` are **not shown**.
 3. **ATLAS Assessment:** the only text feedback. Shows `feedback`, or `feedbackJa` when the app is in Japanese (falling back to `feedback` if `feedbackJa` is missing). Hidden when there is no feedback text.
 4. **Word by word:** a chip per word, coloured on the same scale as its sound tiles (`wordColors()`): white when `status` is `"skipped"`, otherwise `scoreToColor(words[].score)` when the word has `phonemeScores`. Older servers without `phonemeScores` keep the `status` colour (`wordStatusColor()`). The status is read out to screen readers ("said perfectly", "needs practice", "skipped"). Tapping a chip shows "Say it like" (`soundsLike`, plus IPA from `phonemes`).
 5. **Details (IPA)** (`IpaDetails`): folded by default. One box per word with a tile per expected sound (`words[].phonemes`), showing only the phoneme (no number). Each tile is coloured from `phonemeScores[i].score` by `scoreToColor()` in `lib/pronunciationGrades.ts`: hue = 50 + score, from yellow (0) to green (100); text `hsl(hue, 75%, 65%)`, border `hsl(hue, 60%, 45%)`, background the border colour at 18%. Skipped words (`status: "skipped"`, whose scores are all near 0) get white tiles like their white word chip. Words without `phonemeScores` keep neutral tiles. A yellow-to-green gradient bar labelled "Needs work" / "Clear" is the legend (shown only when some word has scores). Hidden if no word has phonemes.
 
-The practice-page modal (`WordAssessmentModal.tsx`) shows the same `Celebration`, then the headline (`ResultHeadline`), the first `focus` item for a single word (all of them for a sentence), and the same folded IPA.
+The practice-page modal (`WordAssessmentModal.tsx`) shows the same `Celebration`, then the headline (`ResultHeadline`: `praise`, otherwise the grade label, or the score when the grade is unknown), the single `focus` tip (`FocusTip`, none for a perfect result), and the same folded IPA.
 
-## Grade bands and colours
+## Grades and colours
 
-The bands in `lib/pronunciationGrades.ts` match the server:
+The server sends one of three grades and no colour. The app picks every colour in `lib/pronunciationGrades.ts`, keyed by `grade.key` only (`gradeColor()`), keeping the look of the old A/B and C/D verdicts:
 
-| Grade | Score | Verdict         | Colour    |
-| ----- | ----- | --------------- | --------- |
-| A     | ≥ 90  | Excellent!      | `#16a34a` |
-| B     | ≥ 75  | Good            | `#65a30d` |
-| C     | ≥ 55  | Needs some work | `#d97706` |
-| D     | < 55  | Try again       | `#dc2626` |
+| `grade.key` | `label` / `labelJa`       | Colour in the app       | Celebration    |
+| ----------- | ------------------------- | ----------------------- | -------------- |
+| `perfect`   | Perfect! / かんぺき！     | green `#16a34a`         | confetti, star |
+| `good`      | Good / いいね！           | green `#65a30d`         | cherry petals  |
+| `tryAgain`  | Try again / もう いちど！ | amber `#fbbf24`         | bouncing word  |
+
+A grade without a known `key` (an older server's `{ letter, verdict }`) is handled safely: no celebration, the plain correct sound, and the score ("Score: 72") in white instead of a label.
 
 Rules:
 
 - **No red in the child view.** The bands' colours above are kept for reference, but children only see:
-  - `wordStatusColors` for words: great = A green, practice = soft amber `#fbbf24`, skipped and ok = theme white. A missing or unknown status is also white.
-  - The same amber for the `focus` sound boxes, "different sound" in the IPA details, and the C/D verdict (`childVerdictColor`).
+  - `wordStatusColors` for words: great = green, practice = soft amber `#fbbf24`, skipped and ok = theme white. A missing or unknown status is also white.
+  - The same amber for the `focus` sound boxes, "different sound" in the IPA details, and the `tryAgain` label (`gradeColors`).
 - A step that didn't pass shows a neutral summary, not ❌.
-- The celebrations in `Celebration.tsx` are the one exception (confetti in pink, white, red and gold; a gold star; pink petals; pale gold sparkles).
+- The celebrations in `Celebration.tsx` are the one exception (confetti in pink, white, red and gold; a gold star; pink petals).
 - Everything else uses the app's black and white theme (`white`, `white/NN`, `black`).
-- If the server's bands or status cutoffs ever change, update `pronunciationGrades.ts` to match.
+- Grade letters are never shown.
 
 ## Copy and language
 
-The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. The one-line step summaries (`aiResult`, `aiChecking`, `aiFailed`, `micUnavailable`) are in `trainerCopy` in `MinimalPairTrainer.tsx`. Both follow the language toggle like the rest of the app. The verdict is translated by grade letter. `praise` and `focus` come in both languages from the server (`...Ja` fields); Japanese mode falls back to the English text if a `...Ja` field is empty. Other server text (`issues[].message`, `tip`, `feedback`, and the too-quiet `message`) is English only. In Japanese mode, the too-quiet notice uses the local translation.
+The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. The one-line step summaries (`aiResult`, `aiChecking`, `aiFailed`, `micUnavailable`) are in `trainerCopy` in `MinimalPairTrainer.tsx`. Both follow the language toggle like the rest of the app. The grade text is the server's `label`, or `labelJa` in Japanese mode. `praise` and `focus` come in both languages from the server (`...Ja` fields); Japanese mode falls back to the English text if a `...Ja` field is empty. Other server text (`issues[].message`, `tip`, `feedback`, and the too-quiet `message`) is English only. In Japanese mode, the too-quiet notice uses the local translation.
 
 ## Changing things
 
@@ -236,10 +239,10 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 - [ ] Denying mic permission shows the friendly "allow the microphone" notice, and the page still works after allowing it.
 - [ ] "Say right" → countdown → panel shows "Listening..." with a moving level meter → "Checking..." → score.
 - [ ] "Say the sentence" records for the full 10 s window and scores every word.
-- [ ] Step 3/4 shows "verdict · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays its grade sound (`playResultSound()`).
-- [ ] No score number, grade letter or red (other than the confetti) appears anywhere in the results panel or the practice-page modal.
-- [ ] A perfect word or sentence plays the confetti celebration and its sound once, and no other result does, including one with every word correct below an A.
-- [ ] B plays cherry petals with soft bell notes, C sparkles with twinkles, D a bouncing word with upward hops. None of them sounds like a "wrong" buzzer; a plain A plays the correct sound with no animation.
+- [ ] Step 3/4 shows "<grade label> · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays its grade sound (`playResultSound()`).
+- [ ] No grade letter or red (other than the confetti) appears anywhere in the results panel or the practice-page modal, and no score number except the fallback for an unknown grade.
+- [ ] A `perfect` grade plays the confetti celebration and its sound once, and no other grade does, whatever `allWordsCorrect` says.
+- [ ] `good` plays cherry petals with soft bell notes, `tryAgain` a bouncing word with upward hops. Neither sounds like a "wrong" buzzer.
 - [ ] The praise is the headline, in Japanese when the app is in Japanese.
 - [ ] "Listen to me" plays the last recording (also on iOS Safari).
 - [ ] A silent clip shows the too-short/too-quiet notice.
@@ -248,7 +251,7 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 - [ ] "Details (IPA)" is folded by default. Opened, it shows one box per word: the expected IPA on top and the heard IPA below. Heard sounds are styled (green correct, amber different, dotted-underlined grey extra, struck-through grey missing), and each legend sample matches its style. E.g. saying "id" for "it" shows an amber `d`.
 - [ ] The "ATLAS Assessment" box is hidden when `feedback` is `null`.
 - [ ] IPA shows single slashes (`/laɪt/`, not `//laɪt//`).
-- [ ] "What to fix" shows at most 2 cards (sound box, message, tip) and never mentions `moreCount`. It's hidden when `focus` is empty.
+- [ ] The practice-page modal shows at most one tip (sound box, message, tip) and never mentions `moreCount`. It's hidden for a `perfect` grade.
 - [ ] Word chips: green = great, amber = practice, white = skipped (or ok from an older server). `npm test` checks the "Green grass grows near a clear glass" example: white, white, amber, green, green, green, green.
 - [ ] "N attempts" goes up with each scored try of the same word, and is tracked separately per word or sentence.
 - [ ] "Try again" re-runs the same word or sentence, and scrolls the word card or sentence to the middle of the screen.
