@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import {
   greatColor,
   type CelebrationEffect,
-} from "@/lib/pronunciationGrades";
+} from "@/lib/pronunciation/grades";
 
 // Reward colours, used nowhere else (the rest of the app is black and white).
 const starColor = "#ffc93c";

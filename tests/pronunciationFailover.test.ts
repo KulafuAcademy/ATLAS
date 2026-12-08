@@ -8,7 +8,7 @@ import {
   primaryCooldownMs,
   resetFailoverState,
   upstreams,
-} from "../lib/pronunciationUpstream";
+} from "../lib/pronunciation/upstream";
 
 const MAIN = "https://main.test";
 const BACKUP = "https://backup.test";

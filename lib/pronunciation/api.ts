@@ -3,7 +3,7 @@
  * See docs/pronunciation-assessment.md for the full API contract.
  *
  * Requests go to this app's own /api/pronounce/* routes, which add the API
- * key and forward them to the real server (lib/pronunciationProxy.ts). The
+ * key and forward them to the real server (lib/pronunciation/proxy.ts). The
  * server address and key stay on the server and never reach the browser.
  * A wrong or missing key on the server side still comes back as HTTP 401.
  */
@@ -131,7 +131,7 @@ export type AnalyzeSuccess = {
   /** 0–100. */
   score: number;
   /**
-   * The app picks the colour (`gradeColor()` in pronunciationGrades.ts).
+   * The app picks the colour (`gradeColor()` in grades.ts).
    * Read it with `gradeKeyOf()` / `gradeLabel()`, which return null for a
    * grade without a known key.
    */

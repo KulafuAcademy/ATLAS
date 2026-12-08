@@ -12,7 +12,7 @@ import type {
   PronunciationIssue,
   PronunciationWord,
   WordStatus,
-} from "@/lib/pronunciationApi";
+} from "@/lib/pronunciation/api";
 import {
   celebrationFor,
   gradeColor,
@@ -21,7 +21,7 @@ import {
   practiceColor,
   scoreToColor,
   wordStatusColor,
-} from "@/lib/pronunciationGrades";
+} from "@/lib/pronunciation/grades";
 
 import { Celebration } from "./Celebration";
 import { HoppingWord } from "./HoppingWord";

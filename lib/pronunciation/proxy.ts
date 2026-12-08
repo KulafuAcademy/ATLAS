@@ -15,11 +15,11 @@ import {
   fetchWithFailover,
   healthWithFailover,
   upstreams,
-} from "@/lib/pronunciationUpstream";
+} from "@/lib/pronunciation/upstream";
 
 const upstreamTimeoutMs = 60_000;
 
-/** Must stay under the browser's health timeout (8s in pronunciationApi.ts). */
+/** Must stay under the browser's health timeout (8s in api.ts). */
 const healthTimeoutMs = 7000;
 
 function jsonError(status: number, detail: string) {

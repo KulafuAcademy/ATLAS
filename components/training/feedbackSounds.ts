@@ -1,8 +1,8 @@
 // Short synthesized tones for answer feedback, built with the Web Audio API
 // so no audio files are needed.
 
-import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
-import { celebrationFor } from "@/lib/pronunciationGrades";
+import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
+import { celebrationFor } from "@/lib/pronunciation/grades";
 
 export function playCorrectSound() {
   const audioContext = createAudioContext();

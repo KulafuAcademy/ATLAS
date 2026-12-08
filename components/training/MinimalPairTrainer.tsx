@@ -15,7 +15,7 @@ import {
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
 import type { LocalizedText } from "@/lib/i18n";
-import { gradeKeyOf } from "@/lib/pronunciationGrades";
+import { gradeKeyOf } from "@/lib/pronunciation/grades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 

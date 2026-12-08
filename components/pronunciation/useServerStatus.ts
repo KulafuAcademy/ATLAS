@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import { checkHealth } from "@/lib/pronunciationApi";
+import { checkHealth } from "@/lib/pronunciation/api";
 
 export type ServerStatus = "checking" | "online" | "offline";
 

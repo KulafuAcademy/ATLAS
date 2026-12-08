@@ -1,7 +1,7 @@
 /**
  * Main/backup failover for the pronunciation server. Kept free of Next.js
  * and auth imports so it can be unit-tested with a mocked fetch; the staff
- * check and request handling live in pronunciationProxy.ts.
+ * check and request handling live in proxy.ts.
  *
  * Servers come from ZIPA_API_URL/ZIPA_API_KEY (main) and
  * BACKUP_ZIPA_API_URL/BACKUP_ZIPA_API_KEY (backup). Either may be unset.
