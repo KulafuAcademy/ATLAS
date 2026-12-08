@@ -13,10 +13,10 @@ import {
 const MAIN = "https://main.test";
 const BACKUP = "https://backup.test";
 const envKeys = [
-  "ZIPA_API_URL",
-  "ZIPA_API_KEY",
-  "BACKUP_ZIPA_API_URL",
-  "BACKUP_ZIPA_API_KEY",
+  "PRONUNCIATION_API_URL",
+  "PRONUNCIATION_API_KEY",
+  "BACKUP_PRONUNCIATION_API_URL",
+  "BACKUP_PRONUNCIATION_API_KEY",
 ] as const;
 const savedEnv = Object.fromEntries(envKeys.map((k) => [k, process.env[k]]));
 const realFetch = globalThis.fetch;
@@ -57,10 +57,10 @@ const post = (server: { key: string }): RequestInit => ({
 });
 
 beforeEach(() => {
-  process.env.ZIPA_API_URL = `${MAIN}/`;
-  process.env.ZIPA_API_KEY = "main-key";
-  process.env.BACKUP_ZIPA_API_URL = BACKUP;
-  process.env.BACKUP_ZIPA_API_KEY = "backup-key";
+  process.env.PRONUNCIATION_API_URL = `${MAIN}/`;
+  process.env.PRONUNCIATION_API_KEY = "main-key";
+  process.env.BACKUP_PRONUNCIATION_API_URL = BACKUP;
+  process.env.BACKUP_PRONUNCIATION_API_KEY = "backup-key";
   resetFailoverState();
   calls = [];
   console.warn = () => {};
@@ -232,13 +232,13 @@ test("stops without trying the backup when the browser cancels", async () => {
 });
 
 test("works with only one server configured", async () => {
-  delete process.env.ZIPA_API_URL;
+  delete process.env.PRONUNCIATION_API_URL;
   mockFetch(async () => Response.json({ from: "backup" }));
   assert.deepEqual(upstreams().map((s) => s.name), ["backup"]);
   const res = await fetchWithFailover(upstreams(), "/analyze", post);
   assert.deepEqual(await res?.json(), { from: "backup" });
 
-  delete process.env.BACKUP_ZIPA_API_URL;
+  delete process.env.BACKUP_PRONUNCIATION_API_URL;
   assert.deepEqual(upstreams(), []);
 });
 
@@ -303,8 +303,8 @@ test("real HTTP: the same multipart upload reaches the backup intact after main 
   });
 
   try {
-    process.env.ZIPA_API_URL = main.url;
-    process.env.BACKUP_ZIPA_API_URL = backup.url;
+    process.env.PRONUNCIATION_API_URL = main.url;
+    process.env.BACKUP_PRONUNCIATION_API_URL = backup.url;
     globalThis.fetch = realFetch;
 
     const audio = new Uint8Array([0, 1, 2, 250, 251, 252]);

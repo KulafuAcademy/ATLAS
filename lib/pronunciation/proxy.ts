@@ -77,7 +77,7 @@ export async function proxyAnalyze(
   const servers = upstreams();
   if (servers.length === 0) {
     console.error(
-      "Neither ZIPA_API_URL/ZIPA_API_KEY nor BACKUP_ZIPA_API_URL/BACKUP_ZIPA_API_KEY is set.",
+      "Neither PRONUNCIATION_API_URL/PRONUNCIATION_API_KEY nor BACKUP_PRONUNCIATION_API_URL/BACKUP_PRONUNCIATION_API_KEY is set.",
     );
     return jsonError(500, "The pronunciation server is not configured.");
   }
@@ -123,7 +123,7 @@ export async function proxyAnalyze(
   if (upstream.status === 401) {
     // The browser can't fix this, so make it visible in the server logs.
     console.error(
-      "Pronunciation server rejected the API key (401). Check ZIPA_API_KEY / BACKUP_ZIPA_API_KEY.",
+      "Pronunciation server rejected the API key (401). Check PRONUNCIATION_API_KEY / BACKUP_PRONUNCIATION_API_KEY.",
     );
   }
 

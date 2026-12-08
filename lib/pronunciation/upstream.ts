@@ -3,8 +3,8 @@
  * and auth imports so it can be unit-tested with a mocked fetch; the staff
  * check and request handling live in proxy.ts.
  *
- * Servers come from ZIPA_API_URL/ZIPA_API_KEY (main) and
- * BACKUP_ZIPA_API_URL/BACKUP_ZIPA_API_KEY (backup). Either may be unset.
+ * Servers come from PRONUNCIATION_API_URL/PRONUNCIATION_API_KEY (main) and
+ * BACKUP_PRONUNCIATION_API_URL/BACKUP_PRONUNCIATION_API_KEY (backup). Either may be unset.
  */
 
 export type Upstream = { name: "main" | "backup"; url: string; key: string };
@@ -41,11 +41,11 @@ function readUpstream(
  * main is still tried as a last resort.
  */
 export function upstreams(): Upstream[] {
-  const main = readUpstream("main", "ZIPA_API_URL", "ZIPA_API_KEY");
+  const main = readUpstream("main", "PRONUNCIATION_API_URL", "PRONUNCIATION_API_KEY");
   const backup = readUpstream(
     "backup",
-    "BACKUP_ZIPA_API_URL",
-    "BACKUP_ZIPA_API_KEY",
+    "BACKUP_PRONUNCIATION_API_URL",
+    "BACKUP_PRONUNCIATION_API_KEY",
   );
   const list = [main, backup].filter((u): u is Upstream => u !== null);
   if (main && backup && Date.now() < primaryDownUntil) list.reverse();
