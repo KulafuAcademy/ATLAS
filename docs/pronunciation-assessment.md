@@ -1,6 +1,6 @@
-# Pronunciation assessment (ZIPA API)
+# Pronunciation assessment
 
-On every pair page (e.g. `/lessons/r-vs-l/pairs/right-light`), **step 3 "Say right / Say light"** and **step 4 "Say the sentence"** are scored by the zipa pronunciation assessment server. On this page, each step is its own box. The full result appears in the **Results** panel **right under the step that ran the check**: under "Pronunciation test" for a word, and under "Tongue twister" for the sentence. The result includes the score, grade, a colour for each word, tips, and optional AI coach feedback. The step itself shows a one-line summary ("Good · See the details below.").
+On every pair page (e.g. `/lessons/r-vs-l/pairs/right-light`), **step 3 "Say right / Say light"** and **step 4 "Say the sentence"** are scored by the pronunciation assessment server. On this page, each step is its own box. The full result appears in the **Results** panel **right under the step that ran the check**: under "Pronunciation test" for a word, and under "Tongue twister" for the sentence. The result includes the score, grade, a colour for each word, tips, and optional AI coach feedback. The step itself shows a one-line summary ("Good · See the details below.").
 
 This applies on the single-pair page (`SinglePairPractice`, which passes `useAiAssessment`). The lesson grid on the home page (`MinimalPairTrainer`) uses the same card without it, and keeps the browser speech-recognition checks.
 
@@ -28,8 +28,8 @@ Copy `.env.example` to `.env.local` and set:
 
 | Variable                            | Required | Notes                                                                                                                                                                                                                                                                           |
 | ----------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ZIPA_API_URL` | **Yes** | Server base URL (Tailscale Funnel address), no trailing slash. Without it, the checker shows as offline. |
-| `ZIPA_API_KEY` | **Yes** | Added as `X-API-Key` by the proxy. Without it, the checker shows as offline. A wrong key shows the "Server authentication failed" message. |
+| `PRONUNCIATION_API_URL` | **Yes** | Server base URL (Tailscale Funnel address), no trailing slash. Without it, the checker shows as offline. |
+| `PRONUNCIATION_API_KEY` | **Yes** | Added as `X-API-Key` by the proxy. Without it, the checker shows as offline. A wrong key shows the "Server authentication failed" message. |
 
 Both are server-side only: no `NEXT_PUBLIC_` prefix, never bundled into the browser, never committed. On Vercel, set them under Settings → Environment Variables. Restart `npm run dev` after changing `.env.local`.
 
@@ -230,7 +230,7 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 - **Waiting for the result:** while the server checks, `CheckingIndicator` shows the target with a gold ball hopping along it (`HoppingWord.tsx`): letter by letter for a word, word by word for a sentence. It falls back to pulsing dots when there is no target, and the ball rests still with reduced motion.
 - **Mic level meter:** while recording, `LevelMeter` (`components/pronunciation/LevelMeter.tsx`) shows under the step's "Speak now" bar. It uses the recording's own mic stream, so it also works on touch devices. The Results panel only says "Listening…", with no timer.
 - **Safety cap on recording length:** `maxRecordingSeconds` in `useVoiceRecorder.ts` (default 15 s). The answer windows are shorter, so this only matters if something goes wrong.
-- **Server URL and key:** set `ZIPA_API_URL` / `ZIPA_API_KEY` in `.env.local` and in Vercel. Neither has a fallback in code.
+- **Server URL and key:** set `PRONUNCIATION_API_URL` / `PRONUNCIATION_API_KEY` in `.env.local` and in Vercel. Neither has a fallback in code.
 - **New response fields:** add them to the types in `lib/pronunciation/api.ts` first.
 
 ## Manual test checklist
