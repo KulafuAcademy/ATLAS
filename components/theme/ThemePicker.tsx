@@ -8,7 +8,6 @@ import {
   applyTheme,
   defaultThemeId,
   findTheme,
-  themeGroups,
   themes,
   themeStorageKey,
   type Theme,
@@ -146,28 +145,18 @@ export function ThemePicker() {
 
             {/* minmax(0, ...) columns: long names wrap instead of widening the list. */}
             <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] overflow-y-auto overflow-x-hidden md:grid-cols-[17rem_minmax(0,1fr)] md:overflow-hidden">
-              <div className="min-w-0 space-y-5 border-white/10 p-4 md:overflow-y-auto md:overflow-x-hidden md:border-r">
-                {themeGroups.map((group) => (
-                  <section key={group.id} className="space-y-2">
-                    <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                      {text(group.label)}
-                    </h2>
-                    <div className="grid grid-cols-[minmax(0,1fr)] gap-1.5">
-                      {themes
-                        .filter((theme) => theme.group === group.id)
-                        .map((theme) => (
-                          <ThemeOption
-                            key={theme.id}
-                            theme={theme}
-                            label={text(theme.name)}
-                            currentLabel={copy.current}
-                            isPreviewed={theme.id === previewId}
-                            isCurrent={theme.id === currentId}
-                            onClick={() => setPreviewId(theme.id)}
-                          />
-                        ))}
-                    </div>
-                  </section>
+              {/* One list, in the order lib/themes.ts gives: best choices first. */}
+              <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] content-start gap-1.5 border-white/10 p-4 md:overflow-y-auto md:overflow-x-hidden md:border-r">
+                {themes.map((theme) => (
+                  <ThemeOption
+                    key={theme.id}
+                    theme={theme}
+                    label={text(theme.name)}
+                    currentLabel={copy.current}
+                    isPreviewed={theme.id === previewId}
+                    isCurrent={theme.id === currentId}
+                    onClick={() => setPreviewId(theme.id)}
+                  />
                 ))}
               </div>
 
