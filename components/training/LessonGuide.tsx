@@ -59,13 +59,13 @@ export function LessonGuide({
   return (
     <section className="space-y-6 border-t border-white/10 pt-10">
       <div className="max-w-3xl space-y-3">
-        <p className="text-sm uppercase tracking-[0.28em] text-white/40">
+        <p className="text-sm uppercase tracking-[0.28em] text-white/70">
           {copy.eyebrow}
         </p>
         <h2 className="text-3xl font-semibold text-white md:text-4xl">
           {text(guide.title)}
         </h2>
-        <p className="leading-7 text-white/60">{copy.description}</p>
+        <p className="leading-7 text-white/75">{copy.description}</p>
       </div>
 
       <ol aria-label={copy.steps} className="grid gap-4 md:grid-cols-3">
@@ -79,7 +79,7 @@ export function LessonGuide({
             </span>
             <div>
               <p className="font-semibold text-white">{text(step.title)}</p>
-              <p className="mt-1 text-sm leading-6 text-white/55">
+              <p className="mt-1 text-sm leading-6 text-white/75">
                 {text(step.detail)}
               </p>
             </div>
@@ -148,7 +148,7 @@ function SoundCard({
       </div>
 
       <div className="space-y-5 p-5">
-        <ol className="space-y-3 text-sm leading-6 text-white/60">
+        <ol className="space-y-3 text-sm leading-6 text-white/75">
           {sound.steps.map((step, index) => (
             <li key={step.en}>
               <span className="font-semibold text-white">{index + 1}.</span>{" "}
@@ -164,7 +164,7 @@ function SoundCard({
               onClick={() => playWord(word)}
               className="flex h-10 items-center gap-2 border border-white/10 px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none"
             >
-              <SpeakerIcon className="h-4 w-4 text-white/50" />
+              <SpeakerIcon className="h-4 w-4 text-white/75" />
               {word}
             </button>
           ))}

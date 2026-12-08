@@ -216,17 +216,17 @@ export function ListeningTestSession({
       <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-2">
           <p className="text-sm font-semibold text-white">{copy.title}</p>
-          <p className="text-sm leading-6 text-white/55">
+          <p className="text-sm leading-6 text-white/75">
             {text(title)}: {copy.description}
           </p>
           {isRunning ? (
-            <p className="text-sm text-white/45">
+            <p className="text-sm text-white/70">
               {copy.question(currentIndex + 1, questions.length)} /{" "}
               {copy.score(score, questions.length)}
             </p>
           ) : null}
           {isComplete ? (
-            <p className="text-sm text-white/70">
+            <p className="text-sm text-white/80">
               {copy.score(score, questions.length)}
             </p>
           ) : null}
@@ -257,7 +257,7 @@ export function ListeningTestSession({
         <div className="mt-5 space-y-4">
           <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 border border-white/10 bg-white/[0.02] p-4">
             <WordChoice label="A" word={currentQuestion.pair.wordA} />
-            <span className="text-sm text-white/30">vs</span>
+            <span className="text-sm text-white/70">vs</span>
             <WordChoice label="B" word={currentQuestion.pair.wordB} />
           </div>
 
@@ -298,7 +298,7 @@ export function ListeningTestSession({
 function WordChoice({ label, word }: { label: QuizTarget; word: string }) {
   return (
     <div className="space-y-1">
-      <p className="text-xs uppercase tracking-[0.22em] text-white/35">
+      <p className="text-xs uppercase tracking-[0.22em] text-white/70">
         {label}
       </p>
       <p className="text-2xl font-semibold text-white">{word}</p>
@@ -319,7 +319,7 @@ function ListeningFeedback({
       ? "border-accent bg-accent text-on-accent"
       : tone === "error"
         ? "border-white/20 bg-white/[0.04] text-white"
-        : "border-white/10 bg-white/[0.02] text-white/70";
+        : "border-white/10 bg-white/[0.02] text-white/80";
 
   return (
     <p className={`mt-4 flex items-center gap-2 border px-3 py-2 text-sm font-medium ${className}`}>

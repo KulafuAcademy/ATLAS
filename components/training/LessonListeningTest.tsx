@@ -42,7 +42,7 @@ export function LessonListeningTest({ section }: { section: TrainingSection }) {
       <section className="flex flex-col gap-5 border border-white/10 bg-black px-5 py-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-2">
           <p className="text-sm font-semibold text-white">{copy.title}</p>
-          <p className="text-sm leading-6 text-white/55">
+          <p className="text-sm leading-6 text-white/75">
             {text(section.title)}: {copy.description(section.pairs.length)}
           </p>
         </div>

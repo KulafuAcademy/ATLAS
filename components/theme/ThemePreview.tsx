@@ -63,7 +63,7 @@ export function ThemePreview({ theme }: { theme: Theme }) {
       className="space-y-4 bg-black p-4 text-white sm:p-6"
     >
       <div className="space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
           {copy.eyebrow}
         </p>
         <p className="text-3xl font-semibold leading-tight text-white">
@@ -78,7 +78,7 @@ export function ThemePreview({ theme }: { theme: Theme }) {
         <div className="space-y-3">
           <div className="space-y-1">
             <p className="text-sm font-semibold text-white">{copy.stepTitle}</p>
-            <p className="text-sm leading-6 text-white/50">
+            <p className="text-sm leading-6 text-white/75">
               {copy.stepDescription}
             </p>
           </div>
@@ -95,7 +95,7 @@ export function ThemePreview({ theme }: { theme: Theme }) {
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white">
             {resultCopy.title}
           </p>
-          <p className="text-xs text-white/50">{resultCopy.attempts(1)}</p>
+          <p className="text-xs text-white/75">{resultCopy.attempts(1)}</p>
         </div>
         <div className="space-y-5 p-4">
           <Celebration
@@ -104,13 +104,13 @@ export function ThemePreview({ theme }: { theme: Theme }) {
             verdict={resultCopy.perfect}
           />
           <div className="rounded-lg border border-white/10 bg-white/[0.04] p-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
               {resultCopy.aiAssessment}
             </p>
             <p className="mt-2 text-sm leading-6 text-white">{copy.feedback}</p>
           </div>
           <div className="space-y-3 border-t border-white/10 pt-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
               {resultCopy.wordByWord}
             </p>
             <span

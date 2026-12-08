@@ -53,19 +53,19 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
     <div className="space-y-10">
       <section className="grid gap-4 border border-white/10 p-4 md:grid-cols-[1fr_auto] md:items-end">
         <label className="space-y-2">
-          <span className="text-xs uppercase tracking-[0.22em] text-white/35">
+          <span className="text-xs uppercase tracking-[0.22em] text-white/70">
             {text(uiText.search)}
           </span>
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder={text(uiText.searchPlaceholder)}
-            className="h-12 w-full border border-white/10 bg-black px-4 text-white outline-none transition placeholder:text-white/25 focus:border-white/50"
+            className="h-12 w-full border border-white/10 bg-black px-4 text-white outline-none transition placeholder:text-white/70 focus:border-white/50"
           />
         </label>
 
         <div className="space-y-2">
-          <span className="block text-xs uppercase tracking-[0.22em] text-white/35">
+          <span className="block text-xs uppercase tracking-[0.22em] text-white/70">
             {text(uiText.class)}
           </span>
           <div className="flex gap-2">
@@ -77,7 +77,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
                 className={`h-12 border px-4 text-sm font-medium capitalize transition ${
                   category === value
                     ? "border-accent bg-accent text-on-accent"
-                    : "border-white/10 text-white/60 hover:border-white/35 hover:text-white"
+                    : "border-white/10 text-white/75 hover:border-white/35 hover:text-white"
                 }`}
               >
                 {value === "all" ? text(uiText.all) : formatCategory(value, language)}
@@ -88,7 +88,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
       </section>
 
       <div className="border-b border-white/10 pb-4">
-        <p className="text-sm text-white/50">
+        <p className="text-sm text-white/75">
           {text(uiText.showing)}{" "}
           <span className="font-medium text-white">{visibleSymbols.length}</span>{" "}
           {text(uiText.of)}{" "}
@@ -114,14 +114,14 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
                     >
                       {symbol.symbol}
                     </Link>
-                    <p className="text-xs uppercase tracking-[0.24em] text-white/35">
+                    <p className="text-xs uppercase tracking-[0.24em] text-white/70">
                       {formatCategory(symbol.category, language)}
                     </p>
                   </div>
-                  <h2 className="mt-4 text-lg font-medium text-white/85">
+                  <h2 className="mt-4 text-lg font-medium text-white/90">
                     {copy.label}
                   </h2>
-                  <p className="mt-2 line-clamp-2 leading-7 text-white/55">
+                  <p className="mt-2 line-clamp-2 leading-7 text-white/75">
                     {copy.description}
                   </p>
                 </div>
@@ -147,7 +147,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
                           className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
                             playing
                               ? "border-accent bg-accent text-on-accent"
-                              : `border-white/10 text-white/65 ${
+                              : `border-white/10 text-white/80 ${
                                   locked ? "" : "hover:border-white/35 hover:text-white"
                                 }`
                           }`}
@@ -172,7 +172,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
           })}
         </div>
       ) : (
-        <div className="border border-white/10 p-8 text-white/55">
+        <div className="border border-white/10 p-8 text-white/75">
           {text(uiText.noEntries)}
         </div>
       )}

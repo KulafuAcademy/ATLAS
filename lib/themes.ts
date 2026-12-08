@@ -29,8 +29,12 @@ export const themeStorageKey = "atlas-theme";
  *
  * Mizu, Anzu, Kawa and Momo are colours sampled from A Dictionary of Color
  * Combinations (Sanzo Wada). Each keeps the book's hue; only its lightness was
- * changed so the faded text-white/70 and /50 classes still read (4.5:1 and
- * 3:1). Their ids are the old ones so saved choices still load.
+ * changed so faded text still reads. Their ids are the old ones so saved
+ * choices still load.
+ *
+ * The faintest text on the site is text-white/70, which reads at 4.5:1 or
+ * better on every theme here; keep new text at /70 or above. Only disabled
+ * controls go fainter.
  *
  * Every accent is dark or light enough for its button text to read at 4.5:1;
  * Sora's is darker than the original #4A97DB for that reason.

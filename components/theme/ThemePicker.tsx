@@ -129,13 +129,13 @@ export function ThemePicker() {
                 <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white">
                   {copy.title}
                 </p>
-                <p className="mt-1 text-sm text-white/55">{copy.hint}</p>
+                <p className="mt-1 text-sm text-white/75">{copy.hint}</p>
               </div>
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
                 aria-label={copy.close}
-                className="grid h-9 w-9 shrink-0 place-items-center border border-white/10 text-white/70 transition hover:border-white/35 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
+                className="grid h-9 w-9 shrink-0 place-items-center border border-white/10 text-white/80 transition hover:border-white/35 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
               >
                 <span aria-hidden="true" className="text-lg leading-none">
                   ×
@@ -161,7 +161,7 @@ export function ThemePicker() {
               </div>
 
               <div className="min-w-0 space-y-3 p-4 md:overflow-y-auto">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/75">
                   {copy.preview}: {text(previewTheme.name)}
                 </p>
                 <div aria-hidden="true" className="border border-white/10">
@@ -213,7 +213,7 @@ function ThemeOption({
       className={`flex min-h-11 w-full items-center gap-3 border px-3 py-2 text-left text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
         isPreviewed
           ? "border-white bg-white/[0.08] text-white"
-          : "border-white/10 text-white/80 hover:border-white/35"
+          : "border-white/10 text-white/90 hover:border-white/35"
       }`}
     >
       <span aria-hidden="true" className="flex shrink-0 -space-x-1.5">
@@ -227,7 +227,7 @@ function ThemeOption({
       </span>
       <span className="min-w-0 flex-1 break-words">{label}</span>
       {isCurrent ? (
-        <span className="shrink-0 text-xs text-white/50">{currentLabel}</span>
+        <span className="shrink-0 text-xs text-white/75">{currentLabel}</span>
       ) : null}
     </button>
   );

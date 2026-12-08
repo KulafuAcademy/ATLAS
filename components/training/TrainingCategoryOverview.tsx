@@ -55,13 +55,13 @@ export function TrainingCategoryOverview({
   return (
     <section className="space-y-6 border-t border-white/10 pt-10">
       <div className="max-w-3xl space-y-3">
-        <p className="text-sm uppercase tracking-[0.28em] text-white/40">
+        <p className="text-sm uppercase tracking-[0.28em] text-white/70">
           {copy.eyebrow}
         </p>
         <h2 className="text-3xl font-semibold text-white md:text-4xl">
           {copy.title}
         </h2>
-        <p className="leading-7 text-white/60">{copy.description}</p>
+        <p className="leading-7 text-white/75">{copy.description}</p>
       </div>
 
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
@@ -82,19 +82,19 @@ export function TrainingCategoryOverview({
                   {text(category.title)}
                 </h3>
 
-                <p className="text-sm leading-6 text-white/60">
+                <p className="text-sm leading-6 text-white/75">
                   {text(category.description)}
                 </p>
 
                 <div className="space-y-2">
-                  <p className="text-xs uppercase tracking-[0.22em] text-white/35">
+                  <p className="text-xs uppercase tracking-[0.22em] text-white/70">
                     {copy.examples}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {category.examples.map((example) => (
                       <span
                         key={example}
-                        className="border border-white/10 px-2 py-1 text-xs text-white/65"
+                        className="border border-white/10 px-2 py-1 text-xs text-white/80"
                       >
                         {example}
                       </span>
@@ -104,10 +104,10 @@ export function TrainingCategoryOverview({
 
                 <div className="space-y-2 border-t border-white/10 pt-4">
                   <div className="flex items-center justify-between gap-3">
-                    <p className="text-xs uppercase tracking-[0.22em] text-white/35">
+                    <p className="text-xs uppercase tracking-[0.22em] text-white/70">
                       {copy.progress}
                     </p>
-                    <p className="text-xs text-white/45">
+                    <p className="text-xs text-white/70">
                       {progress
                         ? `${copy.attempts}: ${progress.attempts}`
                         : copy.noProgress}
@@ -120,7 +120,7 @@ export function TrainingCategoryOverview({
                     />
                   </div>
                   {progress ? (
-                    <p className="text-xs text-white/55">
+                    <p className="text-xs text-white/75">
                       {copy.best}: {progress.bestScore} / {progress.total} ·{" "}
                       {copy.last}: {progress.lastScore} / {progress.total}
                     </p>

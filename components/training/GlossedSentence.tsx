@@ -207,14 +207,14 @@ function GlossedWord({
             />
           ) : null}
           <span className="min-w-0">
-            <span className="block text-[13px] font-semibold text-white/50">
+            <span className="block text-[13px] font-semibold text-white/75">
               {text(twisterWordTypeLabels[entry.type])}
             </span>
             <span className="mt-0.5 block text-[15px] leading-5 text-white">
               {text(entry.meaning)}
             </span>
             {href ? (
-              <span className="mt-1 block text-xs text-white/40">
+              <span className="mt-1 block text-xs text-white/70">
                 {text(openedByTap ? moreHint.tap : moreHint.click)}
               </span>
             ) : null}

@@ -158,7 +158,7 @@ export function TrainingCurriculum({
         className="scroll-mt-28 space-y-4 border-t border-white/10 pt-10"
       >
         <div className="space-y-2">
-          <p className="text-sm uppercase tracking-[0.28em] text-white/40">
+          <p className="text-sm uppercase tracking-[0.28em] text-white/70">
             {copy.lessons}
           </p>
         </div>
@@ -213,13 +213,13 @@ export function TrainingCurriculum({
                     <span className="block text-2xl font-semibold text-white">
                       {text(section.title)}
                     </span>
-                    <span className="block text-sm leading-6 text-white/55">
+                    <span className="block text-sm leading-6 text-white/75">
                       {text(section.description)}
                     </span>
                   </button>
 
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="hidden text-sm text-white/45 sm:inline">
+                    <span className="hidden text-sm text-white/70 sm:inline">
                       {visiblePairs.length} / {section.pairs.length} {copy.pairs}
                     </span>
 

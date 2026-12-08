@@ -103,14 +103,14 @@ export function FilterableIpaList(props: FilterableIpaListProps) {
     <div className="space-y-10">
       <section className="grid gap-4 border border-white/10 p-4 md:grid-cols-[1fr_220px_220px]">
         <label className="space-y-2">
-          <span className="text-xs uppercase tracking-[0.22em] text-white/35">
+          <span className="text-xs uppercase tracking-[0.22em] text-white/70">
             {text(uiText.search)}
           </span>
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder={text(uiText.searchPlaceholder)}
-            className="h-12 w-full border border-white/10 bg-black px-4 text-white outline-none transition placeholder:text-white/25 focus:border-white/50"
+            className="h-12 w-full border border-white/10 bg-black px-4 text-white outline-none transition placeholder:text-white/70 focus:border-white/50"
           />
         </label>
 
@@ -132,7 +132,7 @@ export function FilterableIpaList(props: FilterableIpaListProps) {
       </section>
 
       <div className="flex items-center justify-between border-b border-white/10 pb-4">
-        <p className="text-sm text-white/50">
+        <p className="text-sm text-white/75">
           {text(uiText.showing)}{" "}
           <span className="font-medium text-white">{filteredSymbols.length}</span>{" "}
           {text(uiText.of)}{" "}
@@ -164,7 +164,7 @@ export function FilterableIpaList(props: FilterableIpaListProps) {
           />
         )
       ) : (
-        <div className="border border-white/10 p-8 text-white/55">
+        <div className="border border-white/10 p-8 text-white/75">
           {text(uiText.noEntries)}
         </div>
       )}
@@ -210,7 +210,7 @@ function FilterSelect({
 }: FilterSelectProps) {
   return (
     <label className="space-y-2">
-      <span className="text-xs uppercase tracking-[0.22em] text-white/35">
+      <span className="text-xs uppercase tracking-[0.22em] text-white/70">
         {label}
       </span>
       <select
@@ -311,10 +311,10 @@ function ClassifiedGroups({ groups }: ClassifiedGroupsProps) {
       {groups.map((group) => (
         <section key={group.title} className="space-y-6">
           <div className="border-t border-white/10 pt-8">
-            <p className="text-sm uppercase tracking-[0.28em] text-white/35">
+            <p className="text-sm uppercase tracking-[0.28em] text-white/70">
               {group.title}
             </p>
-            <p className="mt-3 max-w-2xl leading-7 text-white/55">
+            <p className="mt-3 max-w-2xl leading-7 text-white/75">
               {group.description}
             </p>
           </div>
@@ -326,7 +326,7 @@ function ClassifiedGroups({ groups }: ClassifiedGroupsProps) {
                 className="grid gap-4 lg:grid-cols-[160px_1fr]"
               >
                 <div className="border border-white/10 p-4">
-                  <p className="text-xs uppercase tracking-[0.22em] text-white/35">
+                  <p className="text-xs uppercase tracking-[0.22em] text-white/70">
                     {text(uiText.class)}
                   </p>
                   <p className="mt-2 text-lg capitalize text-white">

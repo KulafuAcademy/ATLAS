@@ -33,7 +33,7 @@ export function LearningPath({ stages }: LearningPathProps) {
                 <h2 className="text-xl font-medium text-white">
                   {resolveText(stage.title, language)}
                 </h2>
-                <p className="mt-1 text-sm leading-6 text-white/55">
+                <p className="mt-1 text-sm leading-6 text-white/75">
                   {resolveText(stage.description, language)}
                 </p>
               </div>
@@ -50,10 +50,10 @@ export function LearningPath({ stages }: LearningPathProps) {
                     {symbol.symbol}
                   </span>
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-medium text-white/85">
+                    <p className="truncate text-sm font-medium text-white/90">
                       {getSymbolCopy(symbol, language).label}
                     </p>
-                    <p className="text-xs text-white/40">
+                    <p className="text-xs text-white/70">
                       {language === "ja" ? "ステップ" : "Step"}{" "}
                       {offset + symbolIndex + 1}
                     </p>

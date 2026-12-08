@@ -174,7 +174,7 @@ export const secondaryButtonClassName =
   "inline-flex h-11 items-center justify-center gap-2 border border-white/10 bg-black px-4 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none disabled:cursor-not-allowed disabled:text-white/30 disabled:hover:border-white/10";
 
 export const labelClassName =
-  "text-xs font-semibold uppercase tracking-[0.2em] text-white/40";
+  "text-xs font-semibold uppercase tracking-[0.2em] text-white/70";
 
 /** The learner-facing text for a mic or server problem, or null if none. */
 export function assessmentNoticeText(
@@ -223,7 +223,7 @@ export function PronunciationPanel({
           {copy.title}
         </p>
         {result && assessment.attempts > 0 ? (
-          <p className="text-xs text-white/50">{copy.attempts(assessment.attempts)}</p>
+          <p className="text-xs text-white/75">{copy.attempts(assessment.attempts)}</p>
         ) : (
           <ServerStatusBadge status={assessment.serverStatus} copy={copy} />
         )}
@@ -238,7 +238,7 @@ export function PronunciationPanel({
           </p>
         </div>
       ) : (
-        <p className="border border-white/10 bg-black px-4 py-6 text-center text-sm leading-6 text-white/50">
+        <p className="border border-white/10 bg-black px-4 py-6 text-center text-sm leading-6 text-white/75">
           {copy.empty}
         </p>
       )}
@@ -317,8 +317,8 @@ function ServerStatusBadge({
       aria-live="polite"
       className={`inline-flex items-center gap-2 border px-3 py-1.5 text-xs ${
         status === "online"
-          ? "border-white/20 text-white/80"
-          : "border-white/10 text-white/50"
+          ? "border-white/20 text-white/90"
+          : "border-white/10 text-white/75"
       }`}
     >
       <span aria-hidden="true" className={`h-2 w-2 rounded-full ${dotClassName}`} />
@@ -334,7 +334,7 @@ function ListeningIndicator({ label }: { label: string }) {
     <p
       role="status"
       aria-live="polite"
-      className="flex items-center gap-2 border border-white/10 bg-black px-4 py-3 text-sm text-white/70"
+      className="flex items-center gap-2 border border-white/10 bg-black px-4 py-3 text-sm text-white/80"
     >
       <span
         aria-hidden="true"
@@ -378,7 +378,7 @@ export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) 
         className="hidden"
       />
       <button type="button" onClick={toggle} className={secondaryButtonClassName}>
-        <SpeakerIcon className="h-4 w-4 shrink-0 text-white/50" />
+        <SpeakerIcon className="h-4 w-4 shrink-0 text-white/75" />
         {playing ? copy.stopListening : copy.listen}
       </button>
     </>
@@ -406,7 +406,7 @@ export function CheckingIndicator({
         className="space-y-2 border border-white/10 bg-black px-4 pb-4 pt-2 text-center"
       >
         <HoppingWord text={text} />
-        <p className="text-sm font-medium text-white/70">{label}</p>
+        <p className="text-sm font-medium text-white/80">{label}</p>
       </div>
     );
   }
@@ -426,7 +426,7 @@ export function CheckingIndicator({
           />
         ))}
       </span>
-      <span className="text-sm font-medium text-white/70">{label}</span>
+      <span className="text-sm font-medium text-white/80">{label}</span>
     </div>
   );
 }
@@ -479,7 +479,7 @@ function AssessmentResults({
           verdict={celebration === "perfect" ? copy.perfect : undefined}
         />
       ) : target ? (
-        <p className="min-w-0 break-words text-xs text-white/40">
+        <p className="min-w-0 break-words text-xs text-white/70">
           {copy.target(target)}
         </p>
       ) : null}
@@ -489,7 +489,7 @@ function AssessmentResults({
       ) : null}
 
       <ResultSection title={copy.wordByWord}>
-        <p className="text-sm text-white/50">{copy.tapWord}</p>
+        <p className="text-sm text-white/75">{copy.tapWord}</p>
         <div className="flex flex-wrap gap-2">
           {result.words.map((word, index) => (
             <WordChip
@@ -562,7 +562,7 @@ export function ResultHeadline({
         color={gradeColor(result.grade)}
       />
       {gradeKeyOf(result.grade) === "perfect" ? (
-        <p className="flex items-center gap-1.5 text-sm text-white/60">
+        <p className="flex items-center gap-1.5 text-sm text-white/75">
           <span aria-hidden="true">🌟</span>
           {copy.everyCorrect}
         </p>
@@ -618,7 +618,7 @@ function FocusCard({
       <div className="min-w-0 space-y-2">
         <p className="font-semibold leading-6 text-white">{message}</p>
         {tip ? (
-          <p className="border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/70">
+          <p className="border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/80">
             <span className="font-semibold text-white">{copy.tip}: </span>
             {tip}
           </p>
@@ -696,7 +696,7 @@ export function IpaComparison({
 
   return (
     <div className="space-y-3">
-      {hasScores ? <p className="text-sm text-white/50">{copy.ipaHint}</p> : null}
+      {hasScores ? <p className="text-sm text-white/75">{copy.ipaHint}</p> : null}
       <div className="flex flex-wrap gap-2">
         {words.map((word, index) => {
           const scores = phonemeScoresFor(word);
@@ -708,7 +708,7 @@ export function IpaComparison({
               key={`${word.word}-${index}`}
               className="min-w-16 border border-white/10 bg-black px-3 py-2"
             >
-              <p className="text-xs text-white/50">{word.word}</p>
+              <p className="text-xs text-white/75">{word.word}</p>
               <p className="sr-only">
                 {copy.shouldBe}: {formatIpa(word.ipa, word.phonemes)}
                 {extras.length
@@ -739,7 +739,7 @@ export function IpaComparison({
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           {hasScores ? <SoundScaleLegend copy={copy} /> : null}
           {legendExtra ? (
-            <div className="flex items-center gap-2 text-xs text-white/60">
+            <div className="flex items-center gap-2 text-xs text-white/75">
               <span aria-hidden="true">
                 <AddedSoundTile sound={legendExtra} small />
               </span>
@@ -772,7 +772,7 @@ function extrasFor(word: PronunciationWord) {
 function AddedSoundTile({ sound, small = false }: { sound: string; small?: boolean }) {
   return (
     <span
-      className={`grid place-items-center border border-dashed border-white/50 bg-black font-mono font-semibold text-white/60 ${
+      className={`grid place-items-center border border-dashed border-white/50 bg-black font-mono font-semibold text-white/75 ${
         small ? "h-5 min-w-5 px-1 text-xs" : "h-9 min-w-9 px-1.5 text-lg"
       }`}
     >
@@ -818,7 +818,7 @@ function SoundTile({
 /** The tiles' continuous colour scale: yellow ("Needs work") to green ("Clear"). */
 function SoundScaleLegend({ copy }: { copy: PanelCopy }) {
   return (
-    <div className="flex items-center gap-2 text-xs text-white/60">
+    <div className="flex items-center gap-2 text-xs text-white/75">
       <span>{copy.soundScale.low}</span>
       <span
         aria-hidden="true"
@@ -922,7 +922,7 @@ function WordDetail({
         <p className={labelClassName}>{copy.sayItLike}</p>
         <p className="mt-1 text-lg font-semibold text-white">{word.soundsLike}</p>
         {expectedIpa ? (
-          <p className="font-mono text-sm text-white/50">{expectedIpa}</p>
+          <p className="font-mono text-sm text-white/75">{expectedIpa}</p>
         ) : null}
       </div>
     </div>
@@ -948,9 +948,9 @@ export function IssueItem({
       >
         {issue.word}
       </p>
-      <p className="text-sm leading-6 text-white/70">{issue.message}</p>
+      <p className="text-sm leading-6 text-white/80">{issue.message}</p>
       {issue.tip ? (
-        <p className="border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/70">
+        <p className="border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/80">
           <span className="font-semibold text-white">{copy.tip}: </span>
           {issue.tip}
         </p>

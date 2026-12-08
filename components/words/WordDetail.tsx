@@ -117,7 +117,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
       <section className="grid gap-6 border-t border-white/10 pt-10 lg:grid-cols-[0.85fr_1.15fr]">
         <div className="border border-white/10 p-8">
           <p className="text-6xl font-semibold text-white md:text-7xl">{detail.word}</p>
-          {ipa ? <p className="mt-4 text-2xl text-white/60">{ipa}</p> : null}
+          {ipa ? <p className="mt-4 text-2xl text-white/75">{ipa}</p> : null}
           <button
             type="button"
             onClick={() => play("word", wordAudio(detail.word), detail.word)}
@@ -132,17 +132,17 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
         <div className="space-y-6">
           {rlSide ? (
             <section className="border border-white/10 p-6">
-              <p className="text-sm uppercase tracking-[0.24em] text-white/35">
+              <p className="text-sm uppercase tracking-[0.24em] text-white/70">
                 {text(copy.soundTip)} · {rlSide.label}
               </p>
-              <p className="mt-4 leading-7 text-white/70">{text(rlSide.tip)}</p>
+              <p className="mt-4 leading-7 text-white/80">{text(rlSide.tip)}</p>
             </section>
           ) : null}
         </div>
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-sm uppercase tracking-[0.24em] text-white/35">{text(copy.meanings)}</h2>
+        <h2 className="text-sm uppercase tracking-[0.24em] text-white/70">{text(copy.meanings)}</h2>
         <ol className="space-y-4">
           {detail.senses.map((sense, senseIndex) => (
             <li key={senseIndex} className="border border-white/10 p-6">
@@ -151,7 +151,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                   {senseIndex + 1}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <p className="text-[13px] font-semibold text-white/50">{text(twisterWordTypeLabels[sense.type])}</p>
+                  <p className="text-[13px] font-semibold text-white/75">{text(twisterWordTypeLabels[sense.type])}</p>
                   <p className="mt-1 text-lg text-white">{text(sense.meaning)}</p>
                 </div>
                 {sense.image ? (
@@ -168,8 +168,8 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                     <li key={id} className="flex items-start gap-3">
                       {listenButton({ id, path: null, say: example.en, label: example.en })}
                       <div className="min-w-0">
-                        <p className="leading-7 text-white/75">{highlightWord(example.en, wordForms)}</p>
-                        <p className="text-sm leading-6 text-white/50">{example.ja}</p>
+                        <p className="leading-7 text-white/85">{highlightWord(example.en, wordForms)}</p>
+                        <p className="text-sm leading-6 text-white/75">{example.ja}</p>
                       </div>
                     </li>
                   );

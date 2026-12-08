@@ -61,11 +61,11 @@ export function LessonPractice({
         <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
           <div>
             <h3 className="text-xl font-semibold text-white">{copy.compareTitle}</h3>
-            <p className="mt-1 text-sm leading-6 text-white/55">
+            <p className="mt-1 text-sm leading-6 text-white/75">
               {text(practice.compare.description)}
             </p>
           </div>
-          <span className="self-start border border-white/10 px-3 py-1 text-xs font-semibold text-white/60">
+          <span className="self-start border border-white/10 px-3 py-1 text-xs font-semibold text-white/75">
             {copy.pairs(practice.compare.pairs.length)}
           </span>
         </div>
@@ -77,7 +77,7 @@ export function LessonPractice({
               className="flex min-w-0 items-center gap-2 border border-white/10 bg-white/[0.03] p-2 sm:p-3"
             >
               <PlayWordButton word={pair.left} hint={text(pair.leftHint)} onPlay={playWord} />
-              <span aria-hidden className="shrink-0 text-white/30">
+              <span aria-hidden className="shrink-0 text-white/70">
                 →
               </span>
               <PlayWordButton word={pair.right} hint={text(pair.rightHint)} onPlay={playWord} />
@@ -89,8 +89,8 @@ export function LessonPractice({
       <article className="space-y-5 border border-white/10 bg-white/[0.02] p-5">
         <div>
           <h3 className="text-xl font-semibold text-white">{copy.sentencesTitle}</h3>
-          <p className="mt-1 text-sm leading-6 text-white/55">{copy.sentencesDescription}</p>
-          <p className="text-sm leading-6 text-white/55">{copy.wordHint}</p>
+          <p className="mt-1 text-sm leading-6 text-white/75">{copy.sentencesDescription}</p>
+          <p className="text-sm leading-6 text-white/75">{copy.wordHint}</p>
         </div>
 
         <ol className="space-y-3">
@@ -99,7 +99,7 @@ export function LessonPractice({
               key={sentence}
               className="flex items-center gap-3 border border-white/10 bg-white/[0.03] p-3"
             >
-              <span className="text-sm font-semibold text-white/50">{index + 1}</span>
+              <span className="text-sm font-semibold text-white/75">{index + 1}</span>
               <p className="flex-1 text-white">
                 <GlossedSentence sentence={sentence} />
               </p>
@@ -109,7 +109,7 @@ export function LessonPractice({
                 onClick={() => playSentence(sentence)}
                 className="grid h-10 w-10 shrink-0 place-items-center border border-white/10 transition hover:border-white/35 focus:outline-none"
               >
-                <SpeakerIcon className="h-4 w-4 text-white/50" />
+                <SpeakerIcon className="h-4 w-4 text-white/75" />
               </button>
             </li>
           ))}
@@ -134,9 +134,9 @@ function PlayWordButton({
       onClick={() => onPlay(word)}
       className="flex h-11 min-w-0 flex-1 items-center justify-center gap-2 border border-white/10 bg-black px-2 text-white transition hover:border-white/35 focus:outline-none sm:px-3"
     >
-      <SpeakerIcon className="h-4 w-4 shrink-0 text-white/50" />
+      <SpeakerIcon className="h-4 w-4 shrink-0 text-white/75" />
       <span className="shrink-0 font-semibold">{word}</span>
-      <span className="min-w-0 truncate text-xs text-white/50">{hint}</span>
+      <span className="min-w-0 truncate text-xs text-white/75">{hint}</span>
     </button>
   );
 }
