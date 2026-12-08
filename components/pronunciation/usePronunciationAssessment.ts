@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import {
   analyzePronunciation,
   PronunciationApiError,
-} from "@/lib/pronunciationApi";
-import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
+} from "@/lib/pronunciation/api";
+import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
 
 import { useServerStatus } from "./useServerStatus";
 import { useVoiceRecorder } from "./useVoiceRecorder";
