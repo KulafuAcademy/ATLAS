@@ -41,7 +41,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
     load: { type: "noun", image: "/images/words/box.svg", meaning: { en: "things being carried", ja: "積み荷" } },
   },
   "glass-grass": {
-    green: { type: "adjective", meaning: { en: "the color of leaves", ja: "緑の" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     grass: { type: "noun", image: "/images/words/grass.svg", meaning: { en: "short green plants that cover the ground", ja: "草、芝生" } },
     grows: { type: "verb", image: "/images/words/plant.svg", meaning: { en: "gets bigger", ja: "育つ" } },
     clear: { type: "adjective", meaning: { en: "easy to see through", ja: "透明な" } },
@@ -114,10 +114,10 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
     fryer: { type: "noun", meaning: { en: "a machine that cooks food in hot oil", ja: "フライヤー、揚げ物器" } },
   },
   "grow-glow": {
-    green: { type: "adjective", meaning: { en: "the color of leaves", ja: "緑の" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     plants: { type: "noun", image: "/images/words/plant.svg", meaning: { en: "living things that grow in the ground", ja: "植物" } },
     grow: { type: "verb", image: "/images/words/plant.svg", meaning: { en: "get bigger", ja: "育つ" } },
-    golden: { type: "adjective", meaning: { en: "the color of gold", ja: "金色の" } },
+    golden: { type: "adjective", image: "/images/words/golden.svg", meaning: { en: "the color of gold", ja: "金色の" } },
     glow: { type: "noun", image: "/images/words/sun.svg", meaning: { en: "a soft, warm light", ja: "柔らかな光" } },
   },
   "frame-flame": {
@@ -126,7 +126,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
     flickers: { type: "verb", meaning: { en: "burns or shines unsteadily", ja: "揺らめく" } },
   },
   "brown-blown": {
-    brown: { type: "adjective", meaning: { en: "the color of wood", ja: "茶色の" } },
+    brown: { type: "adjective", image: "/images/words/brown.svg", meaning: { en: "the color of wood", ja: "茶色の" } },
     leaves: { type: "noun", image: "/images/words/leaf.svg", meaning: { en: "the flat green parts of a plant", ja: "葉" } },
     blown: { type: "verb", image: "/images/words/breeze.svg", meaning: { en: "moved by the wind", ja: "吹き飛ばされた" } },
     brisk: { type: "adjective", meaning: { en: "quick and fresh", ja: "さわやかな、きびきびした" } },
@@ -456,7 +456,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
     chip: { type: "noun", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
   },
   "grin-green": {
-    green: { type: "adjective", meaning: { en: "the color of leaves", ja: "緑の" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     shin: { type: "noun", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
     grin: { type: "noun", image: "/images/words/grin.svg", meaning: { en: "a wide smile", ja: "にっこりした笑顔" } },
@@ -551,7 +551,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
   },
   "three-free": {
     three: { type: "noun", meaning: { en: "the number 3", ja: "3" } },
-    green: { type: "adjective", meaning: { en: "the color of leaves", ja: "緑の" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     frogs: { type: "noun", image: "/images/words/frog.svg", meaning: { en: "small green animals that jump", ja: "カエル" } },
     free: { type: "adjective", meaning: { en: "able to do what you want", ja: "自由な" } },
     flee: { type: "verb", meaning: { en: "run away from danger", ja: "逃げる" } },
@@ -628,7 +628,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
     leave: { type: "verb", meaning: { en: "let something stay in a place", ja: "置いていく" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
     cap: { type: "noun", image: "/images/words/cap.svg", meaning: { en: "a soft hat", ja: "帽子" } },
-    yellow: { type: "adjective", meaning: { en: "the color of a lemon", ja: "黄色い" } },
+    yellow: { type: "adjective", image: "/images/words/yellow.svg", meaning: { en: "the color of a lemon", ja: "黄色い" } },
     cab: { type: "noun", image: "/images/words/cab.svg", meaning: { en: "a car you pay to ride in", ja: "タクシー" } },
   },
   "back-bag": {
@@ -661,7 +661,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
   },
   "leaf-leave": {
     look: { type: "verb", meaning: { en: "turn your eyes toward something", ja: "見る" } },
-    green: { type: "adjective", meaning: { en: "the color of leaves", ja: "緑の" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     leaf: { type: "noun", image: "/images/words/leaf.svg", meaning: { en: "a flat green part of a plant", ja: "葉" } },
     leave: { type: "verb", meaning: { en: "go away from a place", ja: "出発する" } },
   },
@@ -711,7 +711,7 @@ export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry
   },
   "bat-bad": {
     little: { type: "adjective", meaning: { en: "small", ja: "小さい" } },
-    brown: { type: "adjective", meaning: { en: "the color of wood", ja: "茶色の" } },
+    brown: { type: "adjective", image: "/images/words/brown.svg", meaning: { en: "the color of wood", ja: "茶色の" } },
     bat: { type: "noun", image: "/images/words/bat.svg", meaning: { en: "a small flying animal", ja: "コウモリ" } },
     bad: { type: "adjective", meaning: { en: "not good", ja: "悪い" } },
   },
