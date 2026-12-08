@@ -103,7 +103,7 @@ export function themeVariables(theme: Theme): Record<string, string> {
     "--theme-text": theme.text,
     "--theme-accent": theme.accent,
     "--theme-on-accent": onAccentColor(theme),
-    // Score colours (lib/pronunciationGrades.ts) were made for black.
+    // Score colours (lib/pronunciation/grades.ts) were made for black.
     "--score-text-lightness": light ? "28%" : "65%",
     "--practice-color": light ? "#b45309" : "#fbbf24",
     "--petal-color": light ? "#f28cb1" : "#ffb3cf",

@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import {
   greatColor,
   type CelebrationEffect,
-} from "@/lib/pronunciationGrades";
+} from "@/lib/pronunciation/grades";
 
 // Reward colours, used nowhere else. Petals are deeper on light UI themes,
 // and the confetti that was white takes the theme accent (lib/themes.ts sets

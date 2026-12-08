@@ -1,4 +1,4 @@
-import { proxyHealth } from "@/lib/pronunciationProxy";
+import { proxyHealth } from "@/lib/pronunciation/proxy";
 
 export const dynamic = "force-dynamic";
 

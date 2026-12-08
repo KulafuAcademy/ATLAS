@@ -8,8 +8,8 @@ import {
   primaryButtonClassName,
   secondaryButtonClassName,
 } from "@/components/pronunciation/PronunciationPanel";
-import type { PronunciationWord } from "@/lib/pronunciationApi";
-import { scoreToColor } from "@/lib/pronunciationGrades";
+import type { PronunciationWord } from "@/lib/pronunciation/api";
+import { scoreToColor } from "@/lib/pronunciation/grades";
 import { themeVariables, type Theme } from "@/lib/themes";
 
 // A made-up result for the preview: "right" said perfectly.

@@ -13,8 +13,8 @@ import {
 } from "@/components/training/feedbackSounds";
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
-import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
-import { celebrationFor, isPerfectResult } from "@/lib/pronunciationGrades";
+import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
+import { celebrationFor, isPerfectResult } from "@/lib/pronunciation/grades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";

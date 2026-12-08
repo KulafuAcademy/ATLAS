@@ -11,15 +11,11 @@
  */
 
 import { requireStaff } from "@/lib/staff-auth";
-import {
-  fetchWithFailover,
-  healthWithFailover,
-  upstreams,
-} from "@/lib/pronunciationUpstream";
+import { callServer, pronunciationServer } from "@/lib/pronunciation/upstream";
 
 const upstreamTimeoutMs = 60_000;
 
-/** Must stay under the browser's health timeout (8s in pronunciationApi.ts). */
+/** Must stay under the browser's health timeout (8s in api.ts). */
 const healthTimeoutMs = 7000;
 
 function jsonError(status: number, detail: string) {
@@ -52,10 +48,13 @@ export async function proxyHealth() {
   const { denied } = await staffGuard();
   if (denied) return denied;
 
-  const servers = upstreams();
-  if (servers.length === 0) return Response.json({ ok: false }, { status: 503 });
+  const server = pronunciationServer();
+  if (!server) return Response.json({ ok: false }, { status: 503 });
 
-  const upstream = await healthWithFailover(servers, healthTimeoutMs);
+  const upstream = await callServer(server, "/health", {
+    cache: "no-store",
+    signal: AbortSignal.timeout(healthTimeoutMs),
+  });
   return upstream ?? Response.json({ ok: false }, { status: 503 });
 }
 
@@ -74,11 +73,9 @@ export async function proxyAnalyze(
   const { user, denied } = await staffGuard();
   if (denied) return denied;
 
-  const servers = upstreams();
-  if (servers.length === 0) {
-    console.error(
-      "Neither ZIPA_API_URL/ZIPA_API_KEY nor BACKUP_ZIPA_API_URL/BACKUP_ZIPA_API_KEY is set.",
-    );
+  const server = pronunciationServer();
+  if (!server) {
+    console.error("PRONUNCIATION_API_URL or PRONUNCIATION_API_KEY is not set.");
     return jsonError(500, "The pronunciation server is not configured.");
   }
 
@@ -95,11 +92,10 @@ export async function proxyAnalyze(
   let upstream: Response | null;
   try {
     // No Content-Type: fetch adds it with the multipart boundary.
-    // FormData is re-encoded on each fetch, so it can be sent to the backup too.
-    upstream = await fetchWithFailover(
-      servers,
+    upstream = await callServer(
+      server,
       path,
-      (server) => ({
+      {
         method: "POST",
         headers: { "X-API-Key": server.key },
         body: form,
@@ -108,7 +104,7 @@ export async function proxyAnalyze(
           request.signal,
           AbortSignal.timeout(upstreamTimeoutMs),
         ]),
-      }),
+      },
       request.signal,
     );
   } catch {
@@ -123,7 +119,7 @@ export async function proxyAnalyze(
   if (upstream.status === 401) {
     // The browser can't fix this, so make it visible in the server logs.
     console.error(
-      "Pronunciation server rejected the API key (401). Check ZIPA_API_KEY / BACKUP_ZIPA_API_KEY.",
+      "Pronunciation server rejected the API key (401). Check PRONUNCIATION_API_KEY.",
     );
   }
 

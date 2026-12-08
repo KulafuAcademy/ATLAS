@@ -2,7 +2,7 @@ import type {
   GradeKey,
   PronunciationGrade,
   WordStatus,
-} from "@/lib/pronunciationApi";
+} from "@/lib/pronunciation/api";
 
 /**
  * The three grades the server sends in `grade.key`. The server decides the

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { trainingSections } from "../data/trainingSections";
-import { analyzePronunciation } from "../lib/pronunciationApi";
+import { analyzePronunciation } from "../lib/pronunciation/api";
 import { getPronunciations, normalizeWord } from "../lib/pronunciations";
 
 const pairs = trainingSections.flatMap((section) => section.pairs);
