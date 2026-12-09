@@ -134,7 +134,7 @@ test("real HTTP: the multipart upload arrives intact with the key", async () => 
     const audio = new Uint8Array([0, 1, 2, 250, 251, 252]);
     const form = new FormData();
     form.set("audio", new Blob([audio], { type: "audio/wav" }), "clip.wav");
-    form.set("userId", "user-123");
+    form.set("soundFocus", "R vs L");
 
     const res = await callServer(server(), "/analyze", {
       method: "POST",
@@ -145,7 +145,7 @@ test("real HTTP: the multipart upload arrives intact with the key", async () => 
 
     assert.deepEqual(await res?.json(), { ok: true });
     assert.equal(receivedKey, "main-key");
-    assert.ok(received.includes('name="userId"\r\n\r\nuser-123'));
+    assert.ok(received.includes('name="soundFocus"\r\n\r\nR vs L'));
     assert.ok(received.includes(String.fromCharCode(...audio)));
   } finally {
     await new Promise<void>((r) => http.close(() => r()));
