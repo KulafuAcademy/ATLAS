@@ -29,7 +29,9 @@
   --color-on-accent: var(--theme-on-accent);
   --color-background: var(--theme-background);
   --color-foreground: var(--theme-text);
-  --font-sans: var(--font-geist-sans);
+  /* Andika first, so English letters use it and Japanese falls through. */
+  --font-sans:
+    var(--font-andika), var(--font-zen-kaku-antique), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -47,7 +49,13 @@ html {
 
 body {
   overflow-x: hidden;
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family:
+    var(--font-andika), var(--font-zen-kaku-antique), system-ui, sans-serif;
+  /*
+   * A little extra space between letters, so words are easier to pick
+   * apart. Text with its own tracking (the uppercase labels) keeps it.
+   */
+  letter-spacing: 0.02em;
 }
 
 a {
@@ -130,7 +138,8 @@ a {
   0% {
     top: -20px;
     opacity: 1;
-    transform: translateX(calc(var(--petal-sway) / -2)) rotate(var(--petal-turn));
+    transform: translateX(calc(var(--petal-sway) / -2))
+      rotate(var(--petal-turn));
     animation-timing-function: ease-in-out;
   }
   25% {
