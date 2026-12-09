@@ -549,6 +549,7 @@ export const bVsVPairs: MinimalPair[] = [
     soundFocus: "B vs V",
     tongueTwister: {
       text: "The rebels revel by the river.",
+      pronunciations: { rebels: "/ˈɹɛbəlz/" },
       note: {
         en: "Practice B and V in the middle of two-syllable words.",
         ja: "2音節の単語の中ほどで、BとVを切り替えます。",
@@ -1323,6 +1324,7 @@ export const thPairs: MinimalPair[] = [
     soundFocus: "TH sounds",
     tongueTwister: {
       text: "Use your thumb to add the sum.",
+      pronunciations: { use: "/juz/" },
       note: {
         en: "Tongue tip out for TH; teeth close for S.",
         ja: "thumbは舌先を少し出し、sumは歯を近づけて言います。",

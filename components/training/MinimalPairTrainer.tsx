@@ -5,13 +5,18 @@ import type { ReactNode } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { LevelMeter } from "@/components/pronunciation/LevelMeter";
-import { PronunciationPanel } from "@/components/pronunciation/PronunciationPanel";
+import {
+  gradeText,
+  panelCopy,
+  PronunciationPanel,
+} from "@/components/pronunciation/PronunciationPanel";
 import {
   usePronunciationAssessment,
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
 import type { LocalizedText } from "@/lib/i18n";
-import { gradeByLetter } from "@/lib/pronunciationGrades";
+import { gradeKeyOf } from "@/lib/pronunciation/grades";
+import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
 import { getPublicAudioPath } from "./audio";
@@ -21,6 +26,7 @@ import {
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
+  playResultSound,
 } from "./feedbackSounds";
 import type {
   BrowserSpeechRecognition,
@@ -283,7 +289,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
  *      useSentenceCheck and must match 100%.
  *
  * With `useAiAssessment`, steps 3 and 4 record the learner during the
- * answer window instead and score the clip with the ZIPA server; the
+ * answer window instead and score the clip with the pronunciation server; the
  * steps are split into separate boxes and the full result shows in a
  * PronunciationPanel right under the step that ran the check.
  * See docs/pronunciation-assessment.md.
@@ -656,13 +662,21 @@ function PairPracticeCard({
         : copy.saySentenceAfterCountdown,
     );
 
-    void assessment.prepare(target, pair.soundFocus).then((ready) => {
-      if (ready) return;
+    const pronunciations = getPronunciations(
+      target,
+      pair,
+      kind === "pronunciation" ? "word" : "tongueTwister",
+    );
 
-      clearCountdown();
-      playIncorrectSound();
-      showFeedback(kind, "error", copy.micUnavailable);
-    });
+    void assessment
+      .prepare(target, pair.soundFocus, pronunciations)
+      .then((ready) => {
+        if (ready) return;
+
+        clearCountdown();
+        playIncorrectSound();
+        showFeedback(kind, "error", copy.micUnavailable);
+      });
 
     startCountdown(
       kind,
@@ -687,16 +701,12 @@ function PairPracticeCard({
       return;
     }
 
-    const { grade } = outcome.result;
-    const passed = grade.letter === "A" || grade.letter === "B";
-    const verdict =
-      gradeByLetter(grade.letter)?.verdict[language] ?? grade.verdict;
+    const key = gradeKeyOf(outcome.result.grade);
+    const passed = key === "perfect" || key === "good";
+    // An unknown (old lettered) grade shows the score instead of a label.
+    const verdict = gradeText(outcome.result, panelCopy[language], language);
 
-    if (passed) {
-      playCorrectSound();
-    } else {
-      playIncorrectSound();
-    }
+    playResultSound(outcome.result);
     // Not passing is "neutral", not "error": no ❌ for a child who tried.
     showFeedback(kind, passed ? "success" : "neutral", copy.aiResult(verdict));
   }

@@ -37,3 +37,162 @@ a {
   background: #ffffff;
   color: #000000;
 }
+
+/* Result celebrations (components/pronunciation/Celebration.tsx). */
+.celebration-confetti {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  opacity: 0;
+}
+
+.celebration-petal {
+  position: absolute;
+  top: -20px;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .celebration-confetti {
+    animation: celebration-confetti 1.5s both;
+  }
+
+  /* Duration and delay are set per petal. */
+  .celebration-petal {
+    animation-name: celebration-petal;
+    animation-fill-mode: both;
+  }
+
+  .celebration-bounce {
+    animation: celebration-bounce 420ms ease-in-out both;
+  }
+
+  /* Waiting for the server (components/pronunciation/HoppingWord.tsx). */
+  .checking-ball {
+    animation: checking-ball 320ms infinite;
+  }
+
+  .celebration-star {
+    animation: celebration-star 0.6s ease-out both;
+  }
+
+  .celebration-verdict {
+    animation: celebration-verdict 0.4s ease-out both;
+  }
+}
+
+@keyframes celebration-confetti {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+    animation-timing-function: cubic-bezier(0.1, 0.8, 0.3, 1);
+  }
+  5% {
+    opacity: 1;
+  }
+  35% {
+    left: var(--confetti-x);
+    top: var(--confetti-top);
+    opacity: 1;
+    transform: rotate(var(--confetti-turn));
+    animation-timing-function: ease-in;
+  }
+  100% {
+    left: var(--confetti-drift);
+    top: 110%;
+    opacity: 1;
+    transform: rotate(calc(var(--confetti-turn) * 2));
+  }
+}
+
+@keyframes celebration-petal {
+  0% {
+    top: -20px;
+    opacity: 1;
+    transform: translateX(calc(var(--petal-sway) / -2)) rotate(var(--petal-turn));
+    animation-timing-function: ease-in-out;
+  }
+  25% {
+    top: calc(25% - 5px);
+    transform: translateX(calc(var(--petal-sway) + 5px))
+      rotate(calc(var(--petal-turn) + 50deg));
+    animation-timing-function: ease-in-out;
+  }
+  50% {
+    top: calc(50% - 5px);
+    transform: translateX(calc(var(--petal-sway) / -2 + 10px))
+      rotate(calc(var(--petal-turn) + 100deg));
+    animation-timing-function: ease-in-out;
+  }
+  75% {
+    top: calc(75% - 5px);
+    transform: translateX(calc(var(--petal-sway) + 15px))
+      rotate(calc(var(--petal-turn) + 150deg));
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    top: calc(100% + 20px);
+    opacity: 1;
+    transform: translateX(calc(var(--petal-sway) / -2 + 20px))
+      rotate(calc(var(--petal-turn) + 200deg));
+  }
+}
+
+@keyframes celebration-bounce {
+  0% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-24px) scale(1.06, 1.1);
+  }
+  75% {
+    transform: scale(1.1, 0.88);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes checking-ball {
+  0% {
+    transform: none;
+    animation-timing-function: ease-out;
+  }
+  50% {
+    transform: translateY(-18px);
+    animation-timing-function: ease-in;
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes celebration-star {
+  0% {
+    transform: rotate(-140deg) scale(0);
+  }
+  50% {
+    transform: rotate(12deg) scale(1.4);
+  }
+  75% {
+    transform: rotate(-6deg) scale(0.88);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes celebration-verdict {
+  0% {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.35);
+  }
+  82% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: none;
+  }
+}

@@ -1,9 +1,9 @@
 /**
- * Client for the ZIPA pronunciation assessment server.
+ * Client for the pronunciation assessment server.
  * See docs/pronunciation-assessment.md for the full API contract.
  *
  * Requests go to this app's own /api/pronounce/* routes, which add the API
- * key and forward them to the real server (lib/pronunciationProxy.ts). The
+ * key and forward them to the real server (lib/pronunciation/proxy.ts). The
  * server address and key stay on the server and never reach the browser.
  * A wrong or missing key on the server side still comes back as HTTP 401.
  */
@@ -18,11 +18,20 @@ export const maxAudioBytes = 4 * 1024 * 1024;
 
 const healthTimeoutMs = 8000;
 
+/**
+ * Decided by the server, never recomputed here:
+ * - "perfect": no wrong, added, missing or skipped sound, whatever the score.
+ * - "good": at least one mistake, score >= 50.
+ * - "tryAgain": at least one mistake, score < 50.
+ */
+export type GradeKey = "perfect" | "good" | "tryAgain";
+
 export type PronunciationGrade = {
-  letter: "A" | "B" | "C" | "D";
-  verdict: string;
-  /** Hex colour for the overall score; use as-is. */
-  color: string;
+  key: GradeKey;
+  /** "Perfect!", "Good" or "Try again". */
+  label: string;
+  /** "かんぺき！", "いいね！" or "もう いちど！". */
+  labelJa: string;
 };
 
 export type PhonemeTranscription = {
@@ -44,15 +53,40 @@ export type PronunciationWord = {
   /** Not sent by the current server; derive IPA from `phonemes`. */
   ipa?: string;
   /**
-   * What was heard for this word. Not sent by the current server (undefined);
-   * null would mean the word wasn't heard at all.
+   * One score per entry of `phonemes`, same order and length. Missing on
+   * older servers or when the word couldn't be scored.
    */
-  heardIpa?: string | null;
+  phonemeScores?: PhonemeScore[];
+  /**
+   * Vowels the child added after the word's last sound, e.g. the "u" in
+   * "right" said as "right-u". Empty or missing when nothing was added.
+   */
+  extras?: PhonemeExtra[];
   /**
    * Child-facing judgement from the word's sound-by-sound alignment. The
    * only thing that colours the word (see `wordStatusColor()`).
    */
   status?: WordStatus;
+};
+
+export type PhonemeScore = {
+  phoneme: string;
+  /** 0–100: how close the sound was to the target sound. */
+  score: number;
+  // The server may also send `heard`; it is deliberately not typed or shown.
+};
+
+export type PhonemeExtra = {
+  /**
+   * The added vowel in IPA, one of ɑ æ ɔ aʊ aɪ ɛ ɚ ɝ eɪ ɪ i oʊ ɔɪ ʊ u ʌ ə.
+   * Never a consonant. Shown as received.
+   */
+  sound: string;
+  /**
+   * Position counted in sounds across the whole text, not within the word.
+   * Not used: an extra always comes after its word's last sound.
+   */
+  before: number;
 };
 
 /**
@@ -96,7 +130,13 @@ export type AnalyzeSuccess = {
   ok: true;
   /** 0–100. */
   score: number;
+  /**
+   * The app picks the colour (`gradeColor()` in grades.ts).
+   * Read it with `gradeKeyOf()` / `gradeLabel()`, which return null for a
+   * grade without a known key.
+   */
   grade: PronunciationGrade;
+  /** Don't use to decide "perfect": use `grade.key === "perfect"`. */
   allWordsCorrect: boolean;
   expected: PhonemeTranscription;
   heard: PhonemeTranscription;
@@ -106,14 +146,20 @@ export type AnalyzeSuccess = {
   /** Missing on older servers. */
   praise?: PronunciationPraise;
   /**
-   * 0–2 sounds to practise (max 1 for grade A/B); empty means nothing to
-   * fix. Missing on older servers, which fall back to `issues`.
+   * At most one sound to practise: empty when `grade.key` is "perfect",
+   * exactly one item otherwise. Missing on older servers, which fall back
+   * to `issues`.
    */
   focus?: PronunciationFocus[];
   /** Further practice items left out of `focus`. */
   moreCount?: number;
-  /** AI coach feedback; null when the coach is offline. */
+  /**
+   * AI coach feedback; null when the coach is offline. Praise only (no tip)
+   * when `grade.key` is "perfect".
+   */
   feedback: string | null;
+  /** Japanese version of `feedback`. Missing on older servers. */
+  feedbackJa?: string | null;
 };
 
 /** Returned with HTTP 200 when the audio couldn't be scored. */
@@ -184,6 +230,7 @@ export async function analyzePronunciation({
   fileName,
   text,
   soundFocus,
+  pronunciations,
   signal,
 }: {
   audio: Blob;
@@ -193,6 +240,8 @@ export async function analyzePronunciation({
   text: string;
   /** The sound being practiced, e.g. "R vs L". */
   soundFocus: string;
+  /** Word -> IPA for words in `text` (see getPronunciations). */
+  pronunciations: Record<string, string>;
   signal?: AbortSignal;
 }): Promise<AnalyzeResponse> {
   if (audio.size > maxAudioBytes) {
@@ -203,6 +252,9 @@ export async function analyzePronunciation({
   form.append("audio", audio, fileName);
   form.append("text", text);
   form.append("soundFocus", soundFocus);
+  if (Object.keys(pronunciations).length > 0) {
+    form.append("pronunciations", JSON.stringify(pronunciations));
+  }
 
   let response: Response;
   try {

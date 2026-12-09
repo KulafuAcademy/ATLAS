@@ -6,21 +6,23 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { useRecordedAudio } from "@/components/training/audio";
 import {
-  playCorrectSound,
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
+  playResultSound,
 } from "@/components/training/feedbackSounds";
 import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
 import type { Language } from "@/lib/i18n";
-import type { AnalyzeSuccess } from "@/lib/pronunciationApi";
+import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
+import { celebrationFor, isPerfectResult } from "@/lib/pronunciation/grades";
 
+import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
 import {
   assessmentNoticeText,
   CheckingIndicator,
   findWord,
-  FocusList,
+  FocusTip,
   formatIpa,
   IpaDetails,
   IssueItem,
@@ -67,6 +69,8 @@ type WordTarget = {
   ipa?: string;
   /** The sound being practiced, sent to the server with the clip. */
   soundFocus: string;
+  /** Word -> IPA, sent to the server with the clip. */
+  pronunciations: Record<string, string>;
   /** Recorded model pronunciation, played by the "Listen" button. */
   audioPath: string;
 };
@@ -101,10 +105,8 @@ export function useWordCheck() {
   function endAnswer() {
     clearCountdown();
     assessment.finish((outcome) => {
-      const letter = outcome.kind === "result" ? outcome.result.grade.letter : "";
-
-      if (letter === "A" || letter === "B") {
-        playCorrectSound();
+      if (outcome.kind === "result") {
+        playResultSound(outcome.result);
       } else {
         playIncorrectSound();
       }
@@ -129,12 +131,14 @@ export function useWordCheck() {
     clearCountdown();
     setTarget(next);
 
-    void assessment.prepare(next.word, next.soundFocus).then((ready) => {
-      if (ready) return;
+    void assessment
+      .prepare(next.word, next.soundFocus, next.pronunciations)
+      .then((ready) => {
+        if (ready) return;
 
-      clearCountdown();
-      playIncorrectSound();
-    });
+        clearCountdown();
+        playIncorrectSound();
+      });
 
     let phase: "prepare" | "answer" = "prepare";
     let remaining = prepareSeconds;
@@ -179,7 +183,7 @@ export type WordCheckState = ReturnType<typeof useWordCheck>;
 
 /**
  * A simplified version of PronunciationPanel in a modal: countdown, live
- * mic meter, then score, verdict, how the word should sound and one tip.
+ * mic meter, then the grade label, how the word should sound and one tip.
  */
 export function WordAssessmentModal({ check }: { check: WordCheckState }) {
   const { language } = useLanguage();
@@ -318,7 +322,12 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
             </div>
           ) : null}
 
-          {isChecking ? <CheckingIndicator label={resultCopy.checking} /> : null}
+          {isChecking ? (
+            <CheckingIndicator
+              label={resultCopy.checking}
+              word={target?.word}
+            />
+          ) : null}
 
           {noticeText ? (
             <p
@@ -384,16 +393,25 @@ function WordResult({
       ? (findWord(result.words, target.word) ?? result.words[0])
       : undefined;
   const expectedIpa = scored ? formatIpa(scored.ipa, scored.phonemes) : null;
-  // Older servers send no `focus`; same fallback rule as the full panel.
-  const fixableIssues = result.focus
-    ? []
-    : result.issues.filter(
-        (item) => !isPerfect(findWord(result.words, item.word)),
-      );
-  const issue = fixableIssues[0];
+  // Older servers send no `focus`: fall back to the first fixable issue.
+  // A perfect result has nothing to fix, so it never shows a tip.
+  const issue =
+    result.focus || isPerfectResult(result)
+      ? undefined
+      : result.issues.find(
+          (item) => !isPerfect(findWord(result.words, item.word)),
+        );
+  const celebration = celebrationFor(result);
 
   return (
     <div className="space-y-4">
+      {celebration ? (
+        <Celebration
+          effect={celebration}
+          target={target.word}
+          verdict={celebration === "perfect" ? copy.perfect : undefined}
+        />
+      ) : null}
       <ResultHeadline result={result} copy={copy} language={language} />
 
       {scored?.soundsLike || expectedIpa ? (
@@ -410,23 +428,12 @@ function WordResult({
         </div>
       ) : null}
 
-      {/* One sound for a word; a sentence gets the full list like the panel. */}
+      {/* One tip, for a word or a sentence. */}
       {result.focus ? (
-        <FocusList
-          focus={target.kind === "word" ? result.focus.slice(0, 1) : result.focus}
-          copy={copy}
-          language={language}
-        />
-      ) : target.kind === "sentence" && fixableIssues.length > 0 ? (
-        <ul className="space-y-2">
-          {fixableIssues.map((item, index) => (
-            <IssueItem
-              key={`${item.word}-${index}`}
-              issue={item}
-              words={result.words}
-              copy={copy}
-            />
-          ))}
+        <FocusTip result={result} copy={copy} language={language} />
+      ) : issue && target.kind === "sentence" ? (
+        <ul>
+          <IssueItem issue={issue} words={result.words} copy={copy} />
         </ul>
       ) : issue ? (
         <div className="space-y-2 border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/70">
@@ -441,11 +448,7 @@ function WordResult({
       ) : null}
 
       {result.words.some((item) => item.phonemes?.length) ? (
-        <IpaDetails
-          words={result.words}
-          heardPhonemes={result.heard?.phonemes}
-          copy={copy}
-        />
+        <IpaDetails words={result.words} copy={copy} />
       ) : null}
     </div>
   );

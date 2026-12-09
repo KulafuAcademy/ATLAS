@@ -1,6 +1,9 @@
 // Short synthesized tones for answer feedback, built with the Web Audio API
 // so no audio files are needed.
 
+import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
+import { celebrationFor } from "@/lib/pronunciation/grades";
+
 export function playCorrectSound() {
   const audioContext = createAudioContext();
 
@@ -10,6 +13,85 @@ export function playCorrectSound() {
 
   playTone(audioContext, 660, 0, 0.12, "sine");
   playTone(audioContext, 880, 0.13, 0.16, "sine");
+}
+
+// Perfect result: a soft pop as the confetti leaves, four rising notes, then a
+// bright chord with a short twinkle as the star lands (see Celebration.tsx).
+// Uses the shared context, which the countdown already started from the tap.
+export function playPerfectSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  playTone(audioContext, 320, 0, 0.12, "sine", 0.2, 90);
+  [523.25, 659.25, 783.99, 1046.5].forEach((frequency, index) =>
+    playTone(audioContext, frequency, 0.06 + index * 0.09, 0.22, "triangle"),
+  );
+  [1046.5, 1318.5, 1568].forEach((frequency) =>
+    playTone(audioContext, frequency, 0.44, 0.85, "sine", 0.09),
+  );
+  [2093, 2637, 3136].forEach((frequency, index) =>
+    playTone(audioContext, frequency, 0.56 + index * 0.08, 0.3, "sine", 0.04),
+  );
+}
+
+// "good", with the cherry petals: three soft rising bell notes settling into a
+// quiet chord.
+export function playPetalSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  [783.99, 987.77, 1174.66].forEach((frequency, index) =>
+    playTone(audioContext, frequency, index * 0.12, 0.4, "sine", 0.12),
+  );
+  [783.99, 1174.66, 1567.98].forEach((frequency) =>
+    playTone(audioContext, frequency, 0.36, 0.9, "sine", 0.05),
+  );
+}
+
+// "tryAgain", with the bouncing word: three playful upward hops and a soft landing,
+// a cheerful "let's try again", never a buzzer.
+export function playBounceSound() {
+  const audioContext = getCountdownAudioContext();
+
+  if (!audioContext) {
+    return;
+  }
+
+  [
+    [392, 523.25],
+    [440, 587.33],
+    [523.25, 783.99],
+  ].forEach(([from, to], index) =>
+    playTone(audioContext, from, index * 0.14, 0.13, "sine", 0.12, to),
+  );
+  playTone(audioContext, 659.25, 0.44, 0.3, "triangle", 0.1);
+}
+
+/**
+ * The sound for a graded pronunciation result, matching its animation
+ * (celebrationFor): one each for "perfect", "good" and "tryAgain". An
+ * unknown (old lettered) grade plays the plain correct sound.
+ */
+export function playResultSound(result: Pick<AnalyzeSuccess, "grade">) {
+  switch (celebrationFor(result)) {
+    case "perfect":
+      playPerfectSound();
+      break;
+    case "petals":
+      playPetalSound();
+      break;
+    case "bounce":
+      playBounceSound();
+      break;
+    default:
+      playCorrectSound();
+  }
 }
 
 export function playIncorrectSound() {
@@ -39,6 +121,8 @@ export function playTone(
   startDelay: number,
   duration: number,
   type: OscillatorType,
+  volume = 0.16,
+  endFrequency = frequency,
 ) {
   const oscillator = audioContext.createOscillator();
   const gain = audioContext.createGain();
@@ -47,8 +131,11 @@ export function playTone(
 
   oscillator.type = type;
   oscillator.frequency.setValueAtTime(frequency, startsAt);
+  if (endFrequency !== frequency) {
+    oscillator.frequency.exponentialRampToValueAtTime(endFrequency, endsAt);
+  }
   gain.gain.setValueAtTime(0.0001, startsAt);
-  gain.gain.exponentialRampToValueAtTime(0.16, startsAt + 0.02);
+  gain.gain.exponentialRampToValueAtTime(volume, startsAt + 0.02);
   gain.gain.exponentialRampToValueAtTime(0.0001, endsAt);
 
   oscillator.connect(gain);

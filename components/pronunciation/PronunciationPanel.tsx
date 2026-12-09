@@ -12,17 +12,19 @@ import type {
   PronunciationIssue,
   PronunciationWord,
   WordStatus,
-} from "@/lib/pronunciationApi";
-import { alignPhonemes, groupStepsByWord } from "@/lib/phonemeAlignment";
-import type { PhonemeStep } from "@/lib/phonemeAlignment";
+} from "@/lib/pronunciation/api";
 import {
-  childVerdictColor,
-  gradeByLetter,
+  celebrationFor,
+  gradeColor,
+  gradeKeyOf,
+  gradeLabel,
   practiceColor,
+  scoreToColor,
   wordStatusColor,
-  wordStatusColors,
-} from "@/lib/pronunciationGrades";
+} from "@/lib/pronunciation/grades";
 
+import { Celebration } from "./Celebration";
+import { HoppingWord } from "./HoppingWord";
 import type { PronunciationAssessmentState } from "./usePronunciationAssessment";
 import type { ServerStatus } from "./useServerStatus";
 import type { RecorderError } from "./useVoiceRecorder";
@@ -39,6 +41,8 @@ export const panelCopy = {
     stopListening: "Stop",
     checking: "Checking… this can take a few seconds.",
     everyCorrect: "Every sound was correct",
+    perfect: "You did it!",
+    score: (score: number) => `Score: ${Math.round(score)}`,
     target: (target: string) => `Target: “${target}”`,
     aiAssessment: "ATLAS Assessment",
     wordByWord: "Word by word",
@@ -50,19 +54,12 @@ export const panelCopy = {
       skipped: "skipped",
     } satisfies Record<WordStatus, string>,
     sayItLike: "Say it like",
-    weHeard: "We heard",
-    notHeard: "We didn't hear this word. Try saying it a little louder!",
     ipa: "IPA",
     ipaDetails: "Details (IPA)",
     shouldBe: "Should be",
-    youSaid: "You said",
-    ipaHint: "Top: how it should sound. Bottom: what we heard.",
-    phonemeLegend: {
-      match: "Correct",
-      substitute: "Different sound",
-      missing: "Missing",
-      extra: "Extra sound",
-    } satisfies Record<PhonemeStep["kind"], string>,
+    ipaHint: "Each box is one sound. The greener it is, the clearer you said it.",
+    soundScale: { low: "Needs work", high: "Clear" },
+    addedSound: "Added sound",
     whatToFix: "What to fix",
     nothingToFix: "Nothing to fix. Try it again at normal speed to lock it in.",
     tip: "Tip",
@@ -110,6 +107,8 @@ export const panelCopy = {
     stopListening: "とめる",
     checking: "チェック中… 数秒かかることがあります。",
     everyCorrect: "すべての音が正しく言えました",
+    perfect: "やったー！",
+    score: (score: number) => `スコア：${Math.round(score)}`,
     target: (target: string) => `目標：「${target}」`,
     aiAssessment: "ATLAS評価",
     wordByWord: "単語ごと",
@@ -121,19 +120,12 @@ export const panelCopy = {
       skipped: "言えていない",
     } satisfies Record<WordStatus, string>,
     sayItLike: "こう言おう",
-    weHeard: "聞こえた音",
-    notHeard: "この単語は聞こえませんでした。もう少し大きな声で言ってみよう！",
     ipa: "IPA",
     ipaDetails: "くわしく（IPA）",
     shouldBe: "正しい発音",
-    youSaid: "あなたの発音",
-    ipaHint: "上：正しい発音　下：聞こえた発音",
-    phonemeLegend: {
-      match: "正しい",
-      substitute: "ちがう音",
-      missing: "ぬけた音",
-      extra: "よけいな音",
-    } satisfies Record<PhonemeStep["kind"], string>,
+    ipaHint: "1つの箱が1つの音です。緑に近いほど、はっきり言えています。",
+    soundScale: { low: "れんしゅうしよう", high: "はっきり" },
+    addedSound: "よけいな音",
     whatToFix: "直すところ",
     nothingToFix: "直すところはありません。普通の速さでもう一度言って、身につけよう。",
     tip: "コツ",
@@ -253,7 +245,9 @@ export function PronunciationPanel({
 
       {recorder.isRecording ? <ListeningIndicator label={copy.listening} /> : null}
 
-      {isChecking ? <CheckingIndicator label={copy.checking} /> : null}
+      {isChecking ? (
+        <CheckingIndicator label={copy.checking} word={target} />
+      ) : null}
 
       {noticeText ? (
         <p
@@ -391,7 +385,32 @@ export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) 
   );
 }
 
-export function CheckingIndicator({ label }: { label: string }) {
+/**
+ * Shown while the server checks a recording: the target with a hopping ball
+ * (HoppingWord), or pulsing dots when there is no target.
+ */
+export function CheckingIndicator({
+  label,
+  word,
+}: {
+  label: string;
+  word?: string | null;
+}) {
+  const text = word?.trim();
+
+  if (text) {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        className="space-y-2 border border-white/10 bg-black px-4 pb-4 pt-2 text-center"
+      >
+        <HoppingWord text={text} />
+        <p className="text-sm font-medium text-white/70">{label}</p>
+      </div>
+    );
+  }
+
   return (
     <div
       role="status"
@@ -445,27 +464,28 @@ function AssessmentResults({
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const selectedWord =
     selectedIndex === null ? undefined : result.words[selectedIndex];
-  // Older servers send no `focus`; fall back to their per-sound `issues`,
-  // leaving out words that already scored 100.
-  const fixableIssues = result.focus
-    ? []
-    : result.issues.filter(
-        (issue) => !isPerfect(findWord(result.words, issue.word)),
-      );
+  // The ATLAS Assessment box is the only text feedback (praise only for a
+  // perfect result); praise, focus and moreCount are not shown here.
+  const feedback =
+    language === "ja" ? result.feedbackJa || result.feedback : result.feedback;
+  const celebration = celebrationFor(result);
 
   return (
     <div className="space-y-5">
-      <div className="min-w-0 space-y-1">
-        <ResultHeadline result={result} copy={copy} language={language} />
-        {target ? (
-          <p className="break-words text-xs text-white/40">
-            {copy.target(target)}
-          </p>
-        ) : null}
-      </div>
+      {celebration && (celebration === "perfect" || target) ? (
+        <Celebration
+          effect={celebration}
+          target={target}
+          verdict={celebration === "perfect" ? copy.perfect : undefined}
+        />
+      ) : target ? (
+        <p className="min-w-0 break-words text-xs text-white/40">
+          {copy.target(target)}
+        </p>
+      ) : null}
 
-      {result.feedback ? (
-        <AiAssessmentBox label={copy.aiAssessment} text={result.feedback} />
+      {feedback ? (
+        <AiAssessmentBox label={copy.aiAssessment} text={feedback} />
       ) : null}
 
       <ResultSection title={copy.wordByWord}>
@@ -486,43 +506,9 @@ function AssessmentResults({
         {selectedWord ? <WordDetail word={selectedWord} copy={copy} /> : null}
       </ResultSection>
 
-      {result.focus ? (
-        // An empty `focus` means nothing to fix: the praise says it all.
-        result.focus.length > 0 ? (
-          <ResultSection title={copy.whatToFix}>
-            <FocusList
-              focus={result.focus}
-              copy={copy}
-              language={language}
-            />
-          </ResultSection>
-        ) : null
-      ) : (
-        <ResultSection title={copy.whatToFix}>
-          {fixableIssues.length > 0 ? (
-            <ul className="space-y-2">
-              {fixableIssues.map((issue, index) => (
-                <IssueItem
-                  key={`${issue.word}-${index}`}
-                  issue={issue}
-                  words={result.words}
-                  copy={copy}
-                />
-              ))}
-            </ul>
-          ) : (
-            <p className="text-sm leading-6 text-white/70">{copy.nothingToFix}</p>
-          )}
-        </ResultSection>
-      )}
-
       {result.words.some((word) => word.phonemes?.length) ? (
         <div className="border-t border-white/10 pt-5">
-          <IpaDetails
-            words={result.words}
-            heardPhonemes={result.heard?.phonemes}
-            copy={copy}
-          />
+          <IpaDetails words={result.words} copy={copy} />
         </div>
       ) : null}
     </div>
@@ -530,8 +516,21 @@ function AssessmentResults({
 }
 
 /**
+ * The learner-facing grade text: the server's label in the page language,
+ * or the score when the grade is unknown (e.g. an old lettered grade).
+ */
+export function gradeText(
+  result: Pick<AnalyzeSuccess, "grade" | "score">,
+  copy: PanelCopy,
+  language: Language,
+) {
+  return gradeLabel(result.grade, language) ?? copy.score(result.score);
+}
+
+/**
  * The top of a result: the server's praise when it sends one, otherwise
- * the verdict (amber, never red, for C and D).
+ * the grade label (green perfect, white good, amber, never red, try again).
+ * An unknown grade shows the score instead, in white.
  */
 export function ResultHeadline({
   result,
@@ -556,18 +555,13 @@ export function ResultHeadline({
     );
   }
 
-  const verdict =
-    language === "ja"
-      ? (gradeByLetter(result.grade.letter)?.verdict.ja ?? result.grade.verdict)
-      : result.grade.verdict;
-
   return (
     <div className="space-y-1">
       <Verdict
-        text={verdict}
-        color={childVerdictColor(result.grade.letter, result.grade.color)}
+        text={gradeText(result, copy, language)}
+        color={gradeColor(result.grade)}
       />
-      {result.allWordsCorrect ? (
+      {gradeKeyOf(result.grade) === "perfect" ? (
         <p className="flex items-center gap-1.5 text-sm text-white/60">
           <span aria-hidden="true">🌟</span>
           {copy.everyCorrect}
@@ -578,32 +572,23 @@ export function ResultHeadline({
 }
 
 /**
- * Up to two sounds to practise, each with one tip. `moreCount` is
- * deliberately not shown: children only see what to work on now.
+ * The one sound to practise, with its tip. The server sends at most one
+ * `focus` item, and none for a perfect result. `moreCount` is deliberately
+ * not shown: children only see what to work on now.
  */
-export function FocusList({
-  focus,
+export function FocusTip({
+  result,
   copy,
   language,
 }: {
-  focus: PronunciationFocus[];
+  result: Pick<AnalyzeSuccess, "focus" | "grade">;
   copy: PanelCopy;
   language: Language;
 }) {
-  if (focus.length === 0) return null;
+  const item = result.focus?.[0];
+  if (!item || gradeKeyOf(result.grade) === "perfect") return null;
 
-  return (
-    <ul className="space-y-2">
-      {focus.map((item, index) => (
-        <FocusCard
-          key={`${item.sound}-${index}`}
-          item={item}
-          copy={copy}
-          language={language}
-        />
-      ))}
-    </ul>
-  );
+  return <FocusCard item={item} copy={copy} language={language} />;
 }
 
 function FocusCard({
@@ -620,7 +605,7 @@ function FocusCard({
   const tip = language === "ja" ? item.tipJa || item.tip : item.tip;
 
   return (
-    <li className="flex gap-3 border border-white/10 bg-black p-3">
+    <div className="flex gap-3 border border-white/10 bg-black p-3">
       {item.sound ? (
         <span
           aria-hidden="true"
@@ -639,18 +624,16 @@ function FocusCard({
           </p>
         ) : null}
       </div>
-    </li>
+    </div>
   );
 }
 
 /** The IPA comparison, folded away by default so children aren't faced with it. */
 export function IpaDetails({
   words,
-  heardPhonemes,
   copy,
 }: {
   words: PronunciationWord[];
-  heardPhonemes: string[] | undefined;
   copy: PanelCopy;
 }) {
   return (
@@ -664,121 +647,205 @@ export function IpaDetails({
         {copy.ipaDetails}
       </summary>
       <div className="mt-3">
-        <IpaComparison words={words} heardPhonemes={heardPhonemes} copy={copy} />
+        <IpaComparison words={words} copy={copy} />
       </div>
     </details>
   );
 }
 
-// How each heard sound is drawn. No red: a different sound is the practice
-// amber, an extra sound is dotted-underlined grey, and a missing sound is a
-// struck-through grey.
-const phonemeStyles: Record<
-  PhonemeStep["kind"],
-  { color?: string; className: string }
-> = {
-  match: { color: wordStatusColors.great, className: "" },
-  substitute: { color: practiceColor, className: "" },
-  missing: { className: "text-white/40 line-through" },
-  extra: { className: "text-white/60 underline decoration-dotted" },
+/**
+ * The server's per-sound scores for a word, or null when it sent none or
+ * they don't line up one-to-one with `phonemes`.
+ */
+function phonemeScoresFor(word: PronunciationWord) {
+  const scores = word.phonemeScores;
+  return scores?.length && scores.length === word.phonemes?.length
+    ? scores
+    : null;
+}
+
+type TileColors = { text: string; border: string; background: string };
+
+/**
+ * A skipped word's tiles are drawn white like its word chip: its scores are
+ * all near 0 only because it wasn't said, so a yellow scale would mislead.
+ */
+const skippedTileColors: TileColors = {
+  text: wordStatusColor("skipped"),
+  border: wordStatusColor("skipped"),
+  background: "#000000",
 };
 
 /**
- * One box per word: the expected IPA on top and what was heard below, each
- * heard sound coloured by whether it matched (see lib/phonemeAlignment.ts).
+ * One box per word with a tile per expected sound. Each tile is coloured
+ * from the server's `phonemeScores[i].score` (`scoreToColor()`); skipped
+ * words are white, and words without scores keep the neutral tiles. No
+ * number is shown on a tile.
  */
 export function IpaComparison({
   words,
-  heardPhonemes,
   copy,
 }: {
   words: PronunciationWord[];
-  heardPhonemes: string[] | undefined;
   copy: PanelCopy;
 }) {
-  const expected = words.flatMap((word) => word.phonemes ?? []);
-  const heardByWord = heardPhonemes?.length
-    ? groupStepsByWord(
-        alignPhonemes(expected, heardPhonemes),
-        words.map((word) => word.phonemes?.length ?? 0),
-      )
-    : null;
+  const hasScores = words.some(
+    (word) => word.status !== "skipped" && phonemeScoresFor(word),
+  );
+  const legendExtra = words.flatMap(extrasFor)[0]?.sound;
 
   return (
     <div className="space-y-3">
-      <p className="text-sm text-white/50">{copy.ipaHint}</p>
+      {hasScores ? <p className="text-sm text-white/50">{copy.ipaHint}</p> : null}
       <div className="flex flex-wrap gap-2">
-        {words.map((word, index) => (
-          <div
-            key={`${word.word}-${index}`}
-            className="min-w-16 border border-white/10 bg-black px-3 py-2"
-          >
-            <p className="text-xs text-white/50">{word.word}</p>
-            <p className="mt-1 font-mono text-lg font-semibold text-white">
-              <span className="sr-only">{copy.shouldBe}: </span>
-              <span className="text-white/30">/</span>
-              {word.phonemes?.join("")}
-              <span className="text-white/30">/</span>
-            </p>
-            {heardByWord ? (
-              <p className="font-mono text-lg font-semibold">
-                <span className="sr-only">{copy.youSaid}: </span>
-                <span className="text-white/30">/</span>
-                {heardByWord[index]?.map((step, stepIndex) => (
-                  <PhonemeMark key={stepIndex} step={step} copy={copy} />
-                ))}
-                <span className="text-white/30">/</span>
+        {words.map((word, index) => {
+          const scores = phonemeScoresFor(word);
+          const skipped = word.status === "skipped";
+          const extras = extrasFor(word);
+
+          return (
+            <div
+              key={`${word.word}-${index}`}
+              className="min-w-16 border border-white/10 bg-black px-3 py-2"
+            >
+              <p className="text-xs text-white/50">{word.word}</p>
+              <p className="sr-only">
+                {copy.shouldBe}: {formatIpa(word.ipa, word.phonemes)}
+                {extras.length
+                  ? `. ${copy.addedSound}: ${extras.map((extra) => extra.sound).join(", ")}`
+                  : null}
               </p>
-            ) : null}
-          </div>
-        ))}
+              <div aria-hidden="true" className="mt-1 flex flex-wrap gap-1">
+                {word.phonemes?.map((phoneme, phonemeIndex) => {
+                  const score = scores?.[phonemeIndex]?.score;
+
+                  return (
+                    <span
+                      key={phonemeIndex}
+                      className="flex flex-col items-center gap-0.5"
+                    >
+                      <SoundTile
+                        phoneme={phoneme}
+                        colors={tileColors(skipped, score)}
+                      />
+                      {/* TEMPORARY: per-sound score for checking the server. */}
+                      {showSoundScores && typeof score === "number" ? (
+                        <span className="font-mono text-[10px] leading-none text-white/50">
+                          {Math.round(score)}
+                        </span>
+                      ) : null}
+                    </span>
+                  );
+                })}
+                {extras.map((extra, extraIndex) => (
+                  <AddedSoundTile key={`extra-${extraIndex}`} sound={extra.sound} />
+                ))}
+              </div>
+            </div>
+          );
+        })}
       </div>
-      {heardByWord ? (
-        <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-white/60">
-          {(Object.keys(phonemeStyles) as PhonemeStep["kind"][]).map((kind) => (
-            <li key={kind} className="flex items-center gap-1.5">
-              {/* A sample sound drawn exactly like the marks above. */}
-              <span
-                aria-hidden="true"
-                className={`font-mono text-sm font-semibold ${phonemeStyles[kind].className}`}
-                style={{ color: phonemeStyles[kind].color }}
-              >
-                a
+      {hasScores || legendExtra ? (
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          {hasScores ? <SoundScaleLegend copy={copy} /> : null}
+          {legendExtra ? (
+            <div className="flex items-center gap-2 text-xs text-white/60">
+              <span aria-hidden="true">
+                <AddedSoundTile sound={legendExtra} small />
               </span>
-              {copy.phonemeLegend[kind]}
-            </li>
-          ))}
-        </ul>
+              <span>{copy.addedSound}</span>
+            </div>
+          ) : null}
+        </div>
       ) : null}
     </div>
   );
 }
 
-function PhonemeMark({ step, copy }: { step: PhonemeStep; copy: PanelCopy }) {
-  const { color, className } = phonemeStyles[step.kind];
-  const label = copy.phonemeLegend[step.kind];
+/**
+ * The sounds the server says the child added to a word. The server only
+ * adds them at the end of a word, so they are always drawn after its last
+ * sound; `before` is ignored because it counts sounds across the whole
+ * text, not within the word. Skipped words never show any.
+ */
+function extrasFor(word: PronunciationWord) {
+  if (word.status === "skipped" || !word.extras?.length) return [];
+  return word.extras.filter(
+    (extra) => typeof extra?.sound === "string" && extra.sound.length > 0,
+  );
+}
 
-  if (step.kind === "missing") {
-    // Shows the sound that should have been there, struck through.
-    return (
-      <span title={`${label}: ${step.expected}`} className={className}>
-        {step.expected}
-      </span>
-    );
-  }
+/**
+ * A sound the child added: a gray dashed "+ʊ" chip. No colour, so it can't
+ * be read as a score on the yellow-to-green scale.
+ */
+function AddedSoundTile({ sound, small = false }: { sound: string; small?: boolean }) {
+  return (
+    <span
+      className={`grid place-items-center border border-dashed border-white/50 bg-black font-mono font-semibold text-white/60 ${
+        small ? "h-5 min-w-5 px-1 text-xs" : "h-9 min-w-9 px-1.5 text-lg"
+      }`}
+    >
+      +{sound}
+    </span>
+  );
+}
+
+/**
+ * TEMPORARY: shows each sound's 0–100 score under its tile while the
+ * server's phoneme scoring is being checked. Set to false (or delete it and
+ * its use above) to go back to colour only.
+ */
+const showSoundScores = false;
+
+/** White for a skipped word, the score colour otherwise, null for neutral. */
+function tileColors(skipped: boolean, score: number | undefined) {
+  if (skipped) return skippedTileColors;
+  return typeof score === "number" ? scoreToColor(score) : null;
+}
+
+function SoundTile({
+  phoneme,
+  colors,
+}: {
+  phoneme: string;
+  colors: TileColors | null;
+}) {
 
   return (
     <span
-      title={
-        step.kind === "substitute"
-          ? `${label}: ${step.heard} (${copy.shouldBe}: ${step.expected})`
-          : `${label}: ${step.heard}`
+      className={`grid h-9 min-w-9 place-items-center border px-1.5 font-mono text-lg font-semibold ${
+        colors ? "" : "border-white/10 bg-black text-white"
+      }`}
+      style={
+        colors
+          ? {
+              color: colors.text,
+              borderColor: colors.border,
+              backgroundColor: colors.background,
+            }
+          : undefined
       }
-      className={className}
-      style={{ color }}
     >
-      {step.heard}
+      {phoneme}
     </span>
+  );
+}
+
+/** The tiles' continuous colour scale: yellow ("Needs work") to green ("Clear"). */
+function SoundScaleLegend({ copy }: { copy: PanelCopy }) {
+  return (
+    <div className="flex items-center gap-2 text-xs text-white/60">
+      <span>{copy.soundScale.low}</span>
+      <span
+        aria-hidden="true"
+        className="h-2 w-24 rounded-full"
+        style={{
+          background: `linear-gradient(to right, ${scoreToColor(0).border}, ${scoreToColor(50).border}, ${scoreToColor(100).border})`,
+        }}
+      />
+      <span>{copy.soundScale.high}</span>
+    </div>
   );
 }
 
@@ -797,14 +864,26 @@ function ResultSection({
   );
 }
 
-// The result headline. Children only see the verdict in the grade colour,
-// never the score or grade letter.
+// The result headline. Children see the grade label in its colour, never a
+// grade letter; the score shows only when the grade is unknown.
 export function Verdict({ text, color }: { text: string; color: string }) {
   return (
     <p className="text-2xl font-bold" style={{ color }}>
       {text}
     </p>
   );
+}
+
+/**
+ * A word's chip colours, on the same scale as its sound tiles: white when
+ * skipped, `scoreToColor(word.score)` when the server sent per-sound scores,
+ * otherwise the older status colour (`wordStatusColor()`).
+ */
+function wordColors(word: PronunciationWord): TileColors {
+  if (word.status === "skipped") return skippedTileColors;
+  if (phonemeScoresFor(word)) return scoreToColor(word.score);
+  const color = wordStatusColor(word.status);
+  return { text: color, border: color, background: "#000000" };
 }
 
 function WordChip({
@@ -818,7 +897,7 @@ function WordChip({
   selected: boolean;
   onClick: () => void;
 }) {
-  const color = wordStatusColor(word.status);
+  const colors = wordColors(word);
   // Colour alone doesn't tell a screen reader anything, so name the status.
   const statusLabel =
     word.status && Object.hasOwn(copy.wordStatusLabels, word.status)
@@ -834,7 +913,7 @@ function WordChip({
       className={`min-h-11 border border-b-4 px-3 text-xl font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
         selected ? "bg-white/[0.09]" : "bg-black hover:bg-white/[0.04]"
       }`}
-      style={{ color, borderColor: color }}
+      style={{ color: colors.text, borderColor: colors.border }}
     >
       {word.word}
     </button>
@@ -848,22 +927,12 @@ function WordDetail({
   word: PronunciationWord;
   copy: PanelCopy;
 }) {
-  const color = wordStatusColor(word.status);
+  const color = wordColors(word).text;
   const expectedIpa = formatIpa(word.ipa, word.phonemes);
-  // The current server sends no per-word "heard" data (undefined), so the
-  // column only shows when it does; null means the word wasn't heard.
-  const hasHeard = word.heardIpa !== undefined;
 
   return (
-    <div
-      className={`grid gap-3 border border-white/10 bg-white/[0.02] p-3 ${
-        hasHeard ? "sm:grid-cols-2" : ""
-      }`}
-    >
-      <p
-        className={`text-xl font-semibold ${hasHeard ? "sm:col-span-2" : ""}`}
-        style={{ color }}
-      >
+    <div className="grid gap-3 border border-white/10 bg-white/[0.02] p-3">
+      <p className="text-xl font-semibold" style={{ color }}>
         {word.word}
       </p>
       <div>
@@ -873,18 +942,6 @@ function WordDetail({
           <p className="font-mono text-sm text-white/50">{expectedIpa}</p>
         ) : null}
       </div>
-      {hasHeard ? (
-        <div>
-          <p className={labelClassName}>{copy.weHeard}</p>
-          {word.heardIpa ? (
-            <p className="mt-1 font-mono text-lg text-white">
-              {formatIpa(word.heardIpa)}
-            </p>
-          ) : (
-            <p className="mt-1 text-sm leading-6 text-white/70">{copy.notHeard}</p>
-          )}
-        </div>
-      ) : null}
     </div>
   );
 }
