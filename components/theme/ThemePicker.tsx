@@ -54,6 +54,8 @@ export function ThemePicker() {
   const { language, text } = useLanguage();
   const copy = pickerCopy[language];
   const dialogRef = useRef<HTMLDialogElement | null>(null);
+  const scrollerRef = useRef<HTMLDivElement | null>(null);
+  const previewRef = useRef<HTMLDivElement | null>(null);
   const [isOpen, setIsOpen] = useState(false);
   const [currentId, setCurrentId] = useState(defaultThemeId);
   const [previewId, setPreviewId] = useState(defaultThemeId);
@@ -72,6 +74,31 @@ export function ThemePicker() {
     setCurrentId(current.id);
     setPreviewId(current.id);
     setIsOpen(true);
+  }
+
+  /**
+   * Shows a theme in the preview. On narrow screens the preview sits below
+   * the list in the same scroller, so scroll down to it; from md up it is
+   * already beside the list.
+   */
+  function preview(id: string) {
+    setPreviewId(id);
+
+    const scroller = scrollerRef.current;
+    const target = previewRef.current;
+    if (!scroller || !target || window.matchMedia("(min-width: 768px)").matches) {
+      return;
+    }
+
+    // Scroll only the dialog's scroller, never the page behind it.
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    scroller.scrollTo({
+      top:
+        scroller.scrollTop +
+        target.getBoundingClientRect().top -
+        scroller.getBoundingClientRect().top,
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
   }
 
   function apply() {
@@ -144,7 +171,10 @@ export function ThemePicker() {
             </div>
 
             {/* minmax(0, ...) columns: long names wrap instead of widening the list. */}
-            <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] overflow-y-auto overflow-x-hidden md:grid-cols-[17rem_minmax(0,1fr)] md:overflow-hidden">
+            <div
+              ref={scrollerRef}
+              className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] overflow-y-auto overflow-x-hidden md:grid-cols-[17rem_minmax(0,1fr)] md:overflow-hidden"
+            >
               {/* One list, in the order lib/themes.ts gives: best choices first. */}
               <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] content-start gap-1.5 border-white/10 p-4 md:overflow-y-auto md:overflow-x-hidden md:border-r">
                 {themes.map((theme) => (
@@ -155,12 +185,12 @@ export function ThemePicker() {
                     currentLabel={copy.current}
                     isPreviewed={theme.id === previewId}
                     isCurrent={theme.id === currentId}
-                    onClick={() => setPreviewId(theme.id)}
+                    onClick={() => preview(theme.id)}
                   />
                 ))}
               </div>
 
-              <div className="min-w-0 space-y-3 p-4 md:overflow-y-auto">
+              <div ref={previewRef} className="min-w-0 space-y-3 p-4 md:overflow-y-auto">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/75">
                   {copy.preview}: {text(previewTheme.name)}
                 </p>
