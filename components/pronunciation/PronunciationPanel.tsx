@@ -796,7 +796,7 @@ function AddedSoundTile({ sound, small = false }: { sound: string; small?: boole
  * server's phoneme scoring is being checked. Set to false (or delete it and
  * its use above) to go back to colour only.
  */
-const showSoundScores = true;
+const showSoundScores = false;
 
 /** White for a skipped word, the score colour otherwise, null for neutral. */
 function tileColors(skipped: boolean, score: number | undefined) {
