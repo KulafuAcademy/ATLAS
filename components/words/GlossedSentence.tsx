@@ -203,7 +203,7 @@ function GlossedWord({
           {entry.image ? (
             <WordPicture
               src={entry.image}
-              className="h-14 w-14 shrink-0 border border-white/10 bg-white/[0.03] p-1.5"
+              className="-my-1.5 -ml-3.5 h-16 w-16 shrink-0 border border-white/10 bg-white/[0.03] p-0.5"
             />
           ) : null}
           <span className="min-w-0">

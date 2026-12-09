@@ -26,8 +26,8 @@ type WordDetailProps = {
 const copy = {
   eyebrow: { en: "Word", ja: "単語" },
   description: {
-    en: "What it means, how to use it in a sentence, and the word it's easy to confuse it with.",
-    ja: "意味、文の中での使い方、そして間違えやすい単語を確認します。",
+    en: "What it means, and how to use it in a sentence.",
+    ja: "意味と、文の中での使い方を確認します。",
   },
   listen: { en: "Listen", ja: "聞く" },
   listenTo: { en: "Listen to", ja: "聞く:" },
@@ -157,7 +157,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                 {sense.image ? (
                   <WordPicture
                     src={sense.image}
-                    className="h-16 w-16 shrink-0 border border-white/10 bg-white/[0.03] p-1.5"
+                    className="-mt-5 -mr-5 -mb-4 h-24 w-24 shrink-0 border border-white/10 bg-white/[0.03] p-0.5"
                   />
                 ) : null}
               </div>
