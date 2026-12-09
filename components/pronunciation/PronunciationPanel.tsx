@@ -720,11 +720,21 @@ export function IpaComparison({
                   const score = scores?.[phonemeIndex]?.score;
 
                   return (
-                    <SoundTile
+                    <span
                       key={phonemeIndex}
-                      phoneme={phoneme}
-                      colors={tileColors(skipped, score)}
-                    />
+                      className="flex flex-col items-center gap-0.5"
+                    >
+                      <SoundTile
+                        phoneme={phoneme}
+                        colors={tileColors(skipped, score)}
+                      />
+                      {/* TEMPORARY: per-sound score for checking the server. */}
+                      {showSoundScores && typeof score === "number" ? (
+                        <span className="font-mono text-[10px] leading-none text-white/75">
+                          {Math.round(score)}
+                        </span>
+                      ) : null}
+                    </span>
                   );
                 })}
                 {extras.map((extra, extraIndex) => (
@@ -780,6 +790,13 @@ function AddedSoundTile({ sound, small = false }: { sound: string; small?: boole
     </span>
   );
 }
+
+/**
+ * TEMPORARY: shows each sound's 0–100 score under its tile while the
+ * server's phoneme scoring is being checked. Set to false (or delete it and
+ * its use above) to go back to colour only.
+ */
+const showSoundScores = false;
 
 /** White for a skipped word, the score colour otherwise, null for neutral. */
 function tileColors(skipped: boolean, score: number | undefined) {

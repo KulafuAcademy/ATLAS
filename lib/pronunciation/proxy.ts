@@ -23,29 +23,23 @@ function jsonError(status: number, detail: string) {
 }
 
 /**
- * Checks for a staff session. Returns the verified user, or an error
- * response. Re-wraps requireStaff's { error } body as { detail }, the field
- * the client reads.
+ * Returns an error response unless the caller has a staff session.
+ * Re-wraps requireStaff's { error } body as { detail }, the field the
+ * client reads.
  */
 async function staffGuard() {
-  const { user, response } = await requireStaff();
-  if (!response) return { user: user!, denied: null };
+  const { response } = await requireStaff();
+  if (!response) return null;
 
   const body = (await response.json().catch(() => null)) as {
     error?: string;
   } | null;
-  return {
-    user: null,
-    denied: jsonError(
-      response.status,
-      body?.error ?? "Staff access is required.",
-    ),
-  };
+  return jsonError(response.status, body?.error ?? "Staff access is required.");
 }
 
 /** GET /health on the real server. */
 export async function proxyHealth() {
-  const { denied } = await staffGuard();
+  const denied = await staffGuard();
   if (denied) return denied;
 
   const server = pronunciationServer();
@@ -62,15 +56,12 @@ export async function proxyHealth() {
  * POST /analyze or /analyze-word on the real server, with the API key added.
  * Returns 503 when the server can't be reached, which the client treats
  * like "offline".
- *
- * Adds userId (the staff user's auth.users.id) from the verified session
- * cookie. Any userId the browser sent is overwritten, so it can't be faked.
  */
 export async function proxyAnalyze(
   request: Request,
   path: "/analyze" | "/analyze-word",
 ) {
-  const { user, denied } = await staffGuard();
+  const denied = await staffGuard();
   if (denied) return denied;
 
   const server = pronunciationServer();
@@ -85,9 +76,6 @@ export async function proxyAnalyze(
   } catch {
     return jsonError(400, "Expected multipart/form-data.");
   }
-
-  // set() replaces every existing userId entry, including one from the browser.
-  form.set("userId", user.id);
 
   let upstream: Response | null;
   try {
