@@ -22,9 +22,9 @@ export function SectionLink({ title, description, href }: SectionLinkProps) {
       <div className="flex items-start justify-between gap-6">
         <div className="space-y-3">
           <h2 className="text-2xl font-medium text-white">{text(title)}</h2>
-          <p className="leading-7 text-white/55">{text(description)}</p>
+          <p className="leading-7 text-white/75">{text(description)}</p>
         </div>
-        <span className="text-2xl text-white/35 transition group-hover:text-white">
+        <span className="text-2xl text-white/70 transition group-hover:text-white">
           /
         </span>
       </div>

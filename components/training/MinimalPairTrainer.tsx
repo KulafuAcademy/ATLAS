@@ -226,20 +226,20 @@ export function MinimalPairTrainer({
     <section id={id} className="scroll-mt-28 space-y-8">
       <div className="flex flex-col gap-4 border-t border-white/10 pt-10 sm:flex-row sm:items-end sm:justify-between">
         <div className="space-y-3">
-          <p className="text-sm uppercase tracking-[0.28em] text-white/40">
+          <p className="text-sm uppercase tracking-[0.28em] text-white/70">
             {copy.firstTraining}
           </p>
           <h2 className="text-3xl font-semibold text-white md:text-4xl">
             {text(title)}
           </h2>
-          <p className="max-w-2xl leading-7 text-white/60">
+          <p className="max-w-2xl leading-7 text-white/75">
             {text(description)}
           </p>
         </div>
         <p
           role="status"
           aria-live="polite"
-          className="border border-white/10 px-4 py-3 text-sm text-white/70"
+          className="border border-white/10 px-4 py-3 text-sm text-white/80"
         >
           {copy.guide}
         </p>
@@ -927,12 +927,12 @@ function PairPracticeCard({
 
   const pairHeader = (
     <div className="space-y-5">
-      <p className="text-xs uppercase tracking-[0.24em] text-white/35">
+      <p className="text-xs uppercase tracking-[0.24em] text-white/70">
         {pair.soundFocus}
       </p>
       <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
         <WordLabel word={pair.wordA} ipa={pair.ipaA} />
-        <span className="text-sm text-white/30">vs</span>
+        <span className="text-sm text-white/70">vs</span>
         <WordLabel word={pair.wordB} ipa={pair.ipaB} />
       </div>
     </div>
@@ -1046,7 +1046,7 @@ function PairPracticeCard({
           ref={focusTargetRef}
           className="col-span-full border border-white bg-white/[0.06] px-4 py-5 text-center"
         >
-          <p className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/60">
+          <p className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/75">
             <span
               aria-hidden="true"
               className="h-2 w-2 rounded-full bg-white motion-safe:animate-pulse"
@@ -1057,7 +1057,7 @@ function PairPracticeCard({
             {assessment.target}
           </p>
           {assessmentIpa ? (
-            <p className="mt-2 text-xl text-white/60 md:text-2xl">
+            <p className="mt-2 text-xl text-white/75 md:text-2xl">
               {assessmentIpa}
             </p>
           ) : null}
@@ -1095,7 +1095,7 @@ function PairPracticeCard({
         }`}
       >
         {focusKind === "tongueTwister" ? (
-          <p className="mb-2 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/60">
+          <p className="mb-2 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/75">
             <span
               aria-hidden="true"
               className="h-2 w-2 rounded-full bg-white motion-safe:animate-pulse"
@@ -1114,7 +1114,7 @@ function PairPracticeCard({
         </p>
         {/* Hidden while the learner reads it out, so the sentence has room. */}
         {focusKind === "tongueTwister" ? null : (
-          <p className="mt-2 text-sm leading-6 text-white/50">
+          <p className="mt-2 text-sm leading-6 text-white/75">
             {text(tongueTwister.note)}
           </p>
         )}
@@ -1349,7 +1349,7 @@ function CountdownDisplay({
         aria-live="polite"
         className="col-span-full flex flex-col items-center justify-center gap-2 border border-white/10 bg-black px-4 py-5"
       >
-        <p className="text-xs uppercase tracking-[0.3em] text-white/50">
+        <p className="text-xs uppercase tracking-[0.3em] text-white/75">
           {copy.getReady}
         </p>
         <p className="text-5xl font-bold leading-none tabular-nums text-white">
@@ -1366,7 +1366,7 @@ function CountdownDisplay({
         aria-live="polite"
         className="flex items-center justify-between text-sm"
       >
-        <span className="text-white/70">{copy.speakNow}</span>
+        <span className="text-white/80">{copy.speakNow}</span>
         <span className="font-semibold tabular-nums text-white">
           {copy.secondsLeft(countdown.remaining)}
         </span>
@@ -1521,7 +1521,7 @@ function SpeedToggle({
   onToggle: () => void;
 }) {
   return (
-    <div className="flex items-center justify-between gap-3 text-sm text-white/50">
+    <div className="flex items-center justify-between gap-3 text-sm text-white/75">
       <span>{copy.speedLabel}</span>
       <div className="flex items-center gap-3">
         <span className="font-semibold text-white">
@@ -1554,7 +1554,7 @@ function WordLabel({ word, ipa }: { word: string; ipa?: string }) {
     <p className="flex flex-wrap items-baseline gap-x-3 text-3xl font-semibold text-white md:text-4xl">
       {word}
       {ipa ? (
-        <span className="text-base font-normal text-white/60 md:text-lg">{ipa}</span>
+        <span className="text-base font-normal text-white/75 md:text-lg">{ipa}</span>
       ) : null}
     </p>
   );
@@ -1592,7 +1592,7 @@ function TestGroup({
       <div className="space-y-3">
         <div className="space-y-1">
           <p className="text-sm font-semibold text-white">{title}</p>
-          <p className="text-sm leading-6 text-white/50">{description}</p>
+          <p className="text-sm leading-6 text-white/75">{description}</p>
         </div>
         <div className={actionsClassName}>{children}</div>
         {feedback ? <FeedbackMessage feedback={feedback} /> : null}
@@ -1629,10 +1629,10 @@ function FeedbackMessage({
         : null;
   const feedbackClassName =
     feedback.tone === "success"
-      ? "border-white bg-white text-black"
+      ? "border-accent bg-accent text-on-accent"
       : feedback.tone === "error"
         ? "border-white/20 bg-white/[0.04] text-white"
-        : "border-white/10 bg-white/[0.02] text-white/70";
+        : "border-white/10 bg-white/[0.02] text-white/80";
 
   return (
     <p
@@ -1673,7 +1673,7 @@ function ActionButton({
   onClick: () => void;
 }) {
   const buttonClassName =
-    "h-11 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
+    "h-11 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25";
 
   return (
     <button

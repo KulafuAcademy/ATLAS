@@ -61,7 +61,7 @@ export function IpaStudyContent({
       {learningStep ? (
         <section className="grid gap-4 border border-white/10 p-5 md:grid-cols-[1fr_auto] md:items-center">
           <div>
-            <p className="text-sm uppercase tracking-[0.24em] text-white/35">
+            <p className="text-sm uppercase tracking-[0.24em] text-white/70">
               {text(uiText.learningPath)}
             </p>
             <p className="mt-2 text-white">
@@ -81,19 +81,19 @@ export function IpaStudyContent({
       <section className="grid gap-8 border-t border-white/10 pt-10 lg:grid-cols-[0.85fr_1.15fr]">
         <div className="space-y-6">
           <div className="border border-white/10 p-8">
-            <p className="text-sm uppercase tracking-[0.28em] text-white/35">
+            <p className="text-sm uppercase tracking-[0.28em] text-white/70">
               {text(uiText.symbol)}
             </p>
             <p className="mt-6 text-8xl font-semibold text-white md:text-9xl">
               {symbol.symbol}
             </p>
-            <p className="mt-6 text-xl text-white/75">{copy.label}</p>
+            <p className="mt-6 text-xl text-white/85">{copy.label}</p>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
             {learningFocus.map((item) => (
               <div key={item} className="border border-white/10 p-4">
-                <p className="text-sm text-white/70">{item}</p>
+                <p className="text-sm text-white/80">{item}</p>
               </div>
             ))}
           </div>
@@ -158,7 +158,7 @@ export function IpaStudyContent({
 
       <section className="space-y-6 border-t border-white/10 pt-10">
         <div>
-          <p className="text-sm uppercase tracking-[0.28em] text-white/35">
+          <p className="text-sm uppercase tracking-[0.28em] text-white/70">
             {text(uiText.compare)}
           </p>
           <h2 className="mt-3 text-2xl font-medium text-white">
@@ -179,10 +179,10 @@ export function IpaStudyContent({
                 <p className="text-4xl font-semibold text-white">
                   {related.symbol}
                 </p>
-                <p className="mt-3 text-sm font-medium text-white/75">
+                <p className="mt-3 text-sm font-medium text-white/85">
                   {relatedCopy.label}
                 </p>
-                <p className="mt-2 text-xs uppercase tracking-[0.2em] text-white/35">
+                <p className="mt-2 text-xs uppercase tracking-[0.2em] text-white/70">
                   {formatCategory(related.category, language)}
                 </p>
               </Link>
@@ -217,10 +217,10 @@ export function IpaStudyContent({
 function StudyPanel({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="border border-white/10 p-6">
-      <p className="text-sm uppercase tracking-[0.24em] text-white/35">
+      <p className="text-sm uppercase tracking-[0.24em] text-white/70">
         {title}
       </p>
-      <div className="mt-4 leading-7 text-white/65">{children}</div>
+      <div className="mt-4 leading-7 text-white/80">{children}</div>
     </section>
   );
 }
@@ -228,7 +228,7 @@ function StudyPanel({ title, children }: { title: string; children: ReactNode })
 function Attribute({ label, value }: { label: string; value: string }) {
   return (
     <div className="border border-white/10 p-4">
-      <p className="text-xs uppercase tracking-[0.22em] text-white/35">
+      <p className="text-xs uppercase tracking-[0.22em] text-white/70">
         {label}
       </p>
       <p className="mt-2 capitalize text-white">{value}</p>

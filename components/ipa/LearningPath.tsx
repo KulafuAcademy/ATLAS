@@ -19,16 +19,16 @@ export function LearningPath() {
         >
           <div className="grid gap-6 lg:grid-cols-[220px_1fr]">
             <div>
-              <p className="text-sm uppercase tracking-[0.24em] text-white/35">
+              <p className="text-sm uppercase tracking-[0.24em] text-white/70">
                 {text(uiText.level)} {stageIndex + 1}
               </p>
               <h2 className="mt-3 text-2xl font-medium text-white">
                 {resolveText(stage.title, language)}
               </h2>
-              <p className="mt-3 text-sm uppercase tracking-[0.2em] text-white/35">
+              <p className="mt-3 text-sm uppercase tracking-[0.2em] text-white/70">
                 {formatTerm(stage.level, language)}
               </p>
-              <p className="mt-4 leading-7 text-white/55">
+              <p className="mt-4 leading-7 text-white/75">
                 {resolveText(stage.description, language)}
               </p>
             </div>
@@ -47,14 +47,14 @@ export function LearningPath() {
                       <p className="text-4xl font-semibold text-white">
                         {symbol.symbol}
                       </p>
-                      <p className="text-xs text-white/35">
+                      <p className="text-xs text-white/70">
                         {stageIndex + 1}.{index + 1}
                       </p>
                     </div>
-                    <p className="mt-3 text-sm font-medium text-white/80">
+                    <p className="mt-3 text-sm font-medium text-white/90">
                       {copy.label}
                     </p>
-                    <p className="mt-2 text-sm capitalize text-white/40">
+                    <p className="mt-2 text-sm capitalize text-white/70">
                       {formatCategory(symbol.category, language)}
                     </p>
                   </Link>

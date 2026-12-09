@@ -56,7 +56,7 @@ const libraryCopy = {
 };
 
 const primaryButtonClassName =
-  "inline-flex h-11 shrink-0 items-center justify-center border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "inline-flex h-11 shrink-0 items-center justify-center border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 export function PracticeLibrary({
   categories,
@@ -116,8 +116,8 @@ export function PracticeLibrary({
             }}
             className={`h-10 shrink-0 border px-4 text-sm font-semibold transition focus:outline-none ${
               activeId === section.id
-                ? "border-white bg-white text-black"
-                : "border-white/10 text-white/60 hover:border-white/35 hover:text-white"
+                ? "border-accent bg-accent text-on-accent"
+                : "border-white/10 text-white/75 hover:border-white/35 hover:text-white"
             }`}
           >
             {text(section.title)}
@@ -127,17 +127,17 @@ export function PracticeLibrary({
 
       <section className="space-y-6 border border-white/10 bg-white/[0.02] p-5 sm:p-7">
         <div className="space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
             {copy.overview}
           </p>
           <h2 className="text-2xl font-semibold text-white">
             {text(category?.title ?? active.title)}
           </h2>
-          <p className="max-w-2xl text-sm leading-6 text-white/55">
+          <p className="max-w-2xl text-sm leading-6 text-white/75">
             {text(category?.description ?? active.description)}
           </p>
           {category ? (
-            <p className="text-sm font-medium text-white/75">
+            <p className="text-sm font-medium text-white/85">
               {category.examples.join(" · ")}
             </p>
           ) : null}
@@ -191,14 +191,14 @@ export function PracticeLibrary({
       <section className="space-y-4">
         <div className="flex items-end justify-between gap-4">
           <div className="space-y-1">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
               {copy.included}
             </p>
             <h2 className="text-xl font-semibold text-white">
               {copy.wordPairs}
             </h2>
           </div>
-          <span className="text-sm font-semibold text-white/55">
+          <span className="text-sm font-semibold text-white/75">
             {copy.pairCount(active.pairs.length)}
           </span>
         </div>
@@ -219,17 +219,17 @@ export function PracticeLibrary({
                 }`}
               >
                 <span
-                  className={`text-xs font-semibold ${isCurrent ? "text-white/70" : "text-white/40"}`}
+                  className={`text-xs font-semibold ${isCurrent ? "text-white/80" : "text-white/70"}`}
                 >
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <p className="mt-2 text-lg font-semibold text-white">
                   {pair.wordA}{" "}
-                  <span className="font-normal text-white/40">/</span>{" "}
+                  <span className="font-normal text-white/70">/</span>{" "}
                   {pair.wordB}
                 </p>
                 {pair.tongueTwister ? (
-                  <p className="mt-2 line-clamp-2 text-xs leading-5 text-white/55">
+                  <p className="mt-2 line-clamp-2 text-xs leading-5 text-white/75">
                     {pair.tongueTwister.text}
                   </p>
                 ) : null}
@@ -368,7 +368,7 @@ function ArticulationGuide({ categoryId }: { categoryId: string }) {
 
   return (
     <section className="space-y-4 border border-white/10 bg-white/[0.02] p-5 sm:p-7">
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
         {articulationCopy[language].eyebrow}
       </p>
       <div className="grid gap-4 md:grid-cols-2">
@@ -414,7 +414,7 @@ function ArticulationPanel({
       </div>
       <div className="space-y-1 border-t border-white/10 p-4">
         <h3 className="font-semibold text-white">{title}</h3>
-        <p className="text-sm leading-6 text-white/55">{detail}</p>
+        <p className="text-sm leading-6 text-white/75">{detail}</p>
       </div>
     </article>
   );
@@ -440,7 +440,7 @@ function ModeCard({
       onClick={onClick}
       className={`group border p-5 text-left transition focus:outline-none ${
         active
-          ? "border-white bg-white text-black"
+          ? "border-accent bg-accent text-on-accent"
           : "border-white/10 bg-black text-white hover:border-white/35"
       }`}
     >
@@ -449,19 +449,19 @@ function ModeCard({
         <span
           aria-hidden
           className={`transition-transform group-hover:translate-x-1 ${
-            active ? "text-black/50" : "text-white/40"
+            active ? "text-black/50" : "text-white/70"
           }`}
         >
           →
         </span>
       </div>
       <p
-        className={`mt-2 text-sm leading-6 ${active ? "text-black/65" : "text-white/55"}`}
+        className={`mt-2 text-sm leading-6 ${active ? "text-black/65" : "text-white/75"}`}
       >
         {description}
       </p>
       <p
-        className={`mt-3 text-xs font-semibold ${active ? "text-black" : "text-white/75"}`}
+        className={`mt-3 text-xs font-semibold ${active ? "text-black" : "text-white/85"}`}
       >
         {meta}
       </p>
@@ -543,7 +543,7 @@ function QuickTest({
         <p className="text-4xl font-semibold text-white">
           {score} / {quiz.length}
         </p>
-        <p className="text-white/55">
+        <p className="text-white/75">
           {score === quiz.length ? copy.perfect : copy.missed}
         </p>
         <div className="flex flex-wrap justify-center gap-3">
@@ -601,7 +601,7 @@ function QuickTest({
     <section className="space-y-6 border border-white/10 bg-white/[0.02] p-5 sm:p-7">
       <div className="flex items-center justify-between gap-4">
         <p className="font-semibold text-white">{copy.question}</p>
-        <span className="text-sm text-white/55">
+        <span className="text-sm text-white/75">
           {index + 1} / {quiz.length}
         </span>
       </div>
@@ -609,7 +609,7 @@ function QuickTest({
         type="button"
         aria-label={copy.play}
         onClick={playTarget}
-        className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-white bg-white text-black transition hover:bg-black hover:text-white focus:outline-none"
+        className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-accent bg-accent text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
       >
         <SpeakerIcon className="h-8 w-8" />
       </button>
@@ -626,12 +626,12 @@ function QuickTest({
               onClick={() => choose(value)}
               className={`flex min-h-16 flex-col items-center justify-center gap-0.5 border py-2 text-xl font-semibold transition focus:outline-none disabled:cursor-not-allowed ${
                 isTarget
-                  ? "border-white bg-white text-black"
+                  ? "border-accent bg-accent text-on-accent"
                   : isWrongPick
-                    ? "border-white/35 text-white/40 line-through"
+                    ? "border-white/35 text-white/70 line-through"
                     : played && answer === null
                       ? "border-white/10 bg-black text-white hover:border-white/35"
-                      : "border-white/10 bg-black text-white/30"
+                      : "border-white/10 bg-black text-white/70"
               }`}
             >
               <span>{value === "A" ? pair.wordA : pair.wordB}</span>
@@ -705,7 +705,7 @@ function SpeakingPairs({
               ›
             </button>
           </div>
-          <span className="text-sm text-white/55">
+          <span className="text-sm text-white/75">
             {index + 1} / {pairs.length}
           </span>
         </div>
@@ -773,7 +773,7 @@ function PairCard({
             >
               <div className="space-y-1">
                 <p className="text-3xl font-semibold text-white">{word}</p>
-                {ipa ? <p className="text-base text-white/60">{ipa}</p> : null}
+                {ipa ? <p className="text-base text-white/75">{ipa}</p> : null}
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <button
@@ -782,7 +782,7 @@ function PairCard({
                   onClick={() => play(audioPath, word)}
                   className="flex h-9 items-center justify-center gap-1.5 border border-white/10 bg-black px-2 text-xs font-semibold text-white transition hover:border-white/35 focus:outline-none"
                 >
-                  <SpeakerIcon className="h-3.5 w-3.5 shrink-0 text-white/50" />
+                  <SpeakerIcon className="h-3.5 w-3.5 shrink-0 text-white/75" />
                   <span className="hidden sm:inline">{copy.listen}</span>
                 </button>
                 <button
@@ -798,7 +798,7 @@ function PairCard({
                       audioPath,
                     })
                   }
-                  className="flex h-9 items-center justify-center gap-1.5 border border-white bg-white px-2 text-xs font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                  className="flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
                 >
                   <MicIcon />
                   <span className="hidden sm:inline">{copy.say}</span>
@@ -811,7 +811,7 @@ function PairCard({
       {pair.tongueTwister ? (
         <div className="space-y-3 border border-white/10 bg-white/[0.03] p-4">
           <p className="font-semibold text-white">{pair.tongueTwister.text}</p>
-          <p className="text-sm leading-6 text-white/55">
+          <p className="text-sm leading-6 text-white/75">
             {pair.tongueTwister.note[language]}
           </p>
           <div className="flex flex-wrap gap-2">
@@ -822,7 +822,7 @@ function PairCard({
               }
               className="flex h-10 items-center gap-2 border border-white/10 bg-black px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none"
             >
-              <SpeakerIcon className="h-4 w-4 text-white/50" />
+              <SpeakerIcon className="h-4 w-4 text-white/75" />
               {copy.listen}
             </button>
             <button
@@ -840,7 +840,7 @@ function PairCard({
                   audioPath: twisterAudioPath,
                 })
               }
-              className="flex h-10 items-center gap-2 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+              className="flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
             >
               <MicIcon />
               {copy.saySentence}

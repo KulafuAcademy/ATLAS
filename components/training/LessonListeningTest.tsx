@@ -42,13 +42,13 @@ export function LessonListeningTest({ section }: { section: TrainingSection }) {
       <section className="flex flex-col gap-5 border border-white/10 bg-black px-5 py-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-2">
           <p className="text-sm font-semibold text-white">{copy.title}</p>
-          <p className="text-sm leading-6 text-white/55">
+          <p className="text-sm leading-6 text-white/75">
             {text(section.title)}: {copy.description(section.pairs.length)}
           </p>
         </div>
         <Link
           href={getTestHref(section.id)}
-          className="inline-flex h-11 shrink-0 items-center justify-center self-start border border-white bg-white px-4 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none lg:self-auto"
+          className="inline-flex h-11 shrink-0 items-center justify-center self-start border border-accent bg-accent px-4 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none lg:self-auto"
         >
           {copy.start}
         </Link>

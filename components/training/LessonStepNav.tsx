@@ -22,7 +22,7 @@ const stepNavCopy = {
 };
 
 const linkClassName =
-  "inline-flex h-11 items-center border border-white bg-white px-4 text-sm font-semibold whitespace-nowrap text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "inline-flex h-11 items-center border border-accent bg-accent px-4 text-sm font-semibold whitespace-nowrap text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 export function LessonStepNav({ back, previous, next }: LessonStepNavProps) {
   const { language, text } = useLanguage();

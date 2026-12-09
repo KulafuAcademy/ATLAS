@@ -19,7 +19,7 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-white/10">
-      <div className="mx-auto max-w-6xl px-6 py-8 text-xs leading-relaxed text-white/50 md:px-10">
+      <div className="mx-auto max-w-6xl px-6 py-8 text-xs leading-relaxed text-white/75 md:px-10">
         <p>
           {text({
             en: "Pronunciation scoring uses ",

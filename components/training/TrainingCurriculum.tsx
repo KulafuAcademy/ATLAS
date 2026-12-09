@@ -23,7 +23,7 @@ type TrainingCurriculumProps = {
 type PracticeMode = "all" | "daily";
 
 const smallButtonClassName =
-  "h-10 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none";
+  "h-10 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
 
 const curriculumCopy = {
   en: {
@@ -158,7 +158,7 @@ export function TrainingCurriculum({
         className="scroll-mt-28 space-y-4 border-t border-white/10 pt-10"
       >
         <div className="space-y-2">
-          <p className="text-sm uppercase tracking-[0.28em] text-white/40">
+          <p className="text-sm uppercase tracking-[0.28em] text-white/70">
             {copy.lessons}
           </p>
         </div>
@@ -180,7 +180,7 @@ export function TrainingCurriculum({
                   );
                   setPendingScrollTargetId(section.id);
                 }}
-                className="h-10 shrink-0 border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                className="h-10 shrink-0 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
               >
                 {text(section.title)}
               </button>
@@ -213,13 +213,13 @@ export function TrainingCurriculum({
                     <span className="block text-2xl font-semibold text-white">
                       {text(section.title)}
                     </span>
-                    <span className="block text-sm leading-6 text-white/55">
+                    <span className="block text-sm leading-6 text-white/75">
                       {text(section.description)}
                     </span>
                   </button>
 
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="hidden text-sm text-white/45 sm:inline">
+                    <span className="hidden text-sm text-white/70 sm:inline">
                       {visiblePairs.length} / {section.pairs.length} {copy.pairs}
                     </span>
 

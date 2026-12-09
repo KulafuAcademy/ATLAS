@@ -248,7 +248,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               type="button"
               onClick={check.close}
               aria-label={copy.close}
-              className="grid h-9 w-9 place-items-center border border-white/10 text-white/70 transition hover:border-white/35 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
+              className="grid h-9 w-9 place-items-center border border-white/10 text-white/80 transition hover:border-white/35 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
             >
               <span aria-hidden="true" className="text-lg leading-none">
                 ×
@@ -268,7 +268,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
                 {target.word}
               </p>
               {target.ipa ? (
-                <p className="text-base text-white/60">{target.ipa}</p>
+                <p className="text-base text-white/75">{target.ipa}</p>
               ) : null}
             </div>
             <button
@@ -277,7 +277,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               disabled={isBusy}
               className="inline-flex h-10 shrink-0 items-center gap-2 border border-white/10 bg-black px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none disabled:cursor-not-allowed disabled:text-white/30 disabled:hover:border-white/10"
             >
-              <SpeakerIcon className="h-4 w-4 text-white/50" />
+              <SpeakerIcon className="h-4 w-4 text-white/75" />
               {copy.listenModel}
             </button>
           </div>
@@ -288,7 +288,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               aria-live="polite"
               className="flex flex-col items-center justify-center gap-2 border border-white/10 bg-black px-4 py-5"
             >
-              <p className="text-xs uppercase tracking-[0.3em] text-white/50">
+              <p className="text-xs uppercase tracking-[0.3em] text-white/75">
                 {copy.getReady}
               </p>
               <p className="text-5xl font-bold leading-none tabular-nums text-white">
@@ -304,7 +304,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
                 aria-live="polite"
                 className="flex items-center justify-between text-sm"
               >
-                <span className="text-white/70">{copy.speakNow}</span>
+                <span className="text-white/80">{copy.speakNow}</span>
                 <span className="font-semibold tabular-nums text-white">
                   {copy.secondsLeft(countdown.remaining)}
                 </span>
@@ -314,7 +314,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
                 <button
                   type="button"
                   onClick={check.stopEarly}
-                  className="h-11 w-full border border-white bg-white px-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white focus:outline-none"
+                  className="h-11 w-full border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
                 >
                   {copy.stopSpeaking}
                 </button>
@@ -423,7 +423,7 @@ function WordResult({
             </p>
           ) : null}
           {expectedIpa ? (
-            <p className="font-mono text-sm text-white/50">{expectedIpa}</p>
+            <p className="font-mono text-sm text-white/75">{expectedIpa}</p>
           ) : null}
         </div>
       ) : null}
@@ -436,7 +436,7 @@ function WordResult({
           <IssueItem issue={issue} words={result.words} copy={copy} />
         </ul>
       ) : issue ? (
-        <div className="space-y-2 border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/70">
+        <div className="space-y-2 border-l-2 border-white/30 pl-3 text-sm leading-6 text-white/80">
           <p>{issue.message}</p>
           {issue.tip ? (
             <p>

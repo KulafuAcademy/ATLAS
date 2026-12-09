@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { LanguageToggle } from "@/components/language/LanguageToggle";
+import { ThemePicker } from "@/components/theme/ThemePicker";
 import { navItems } from "@/lib/navigation";
 
 export function SiteHeader() {
@@ -43,14 +44,15 @@ export function SiteHeader() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-white/60 transition hover:text-white"
+                className="text-white/75 transition hover:text-white"
               >
                 {item.label}
               </Link>
             ))}
           </nav>
+          <ThemePicker />
           <LanguageToggle />
-          <a href="/staff/logout" className="hidden text-xs text-white/55 transition hover:text-white min-[500px]:inline">Sign out</a>
+          <a href="/staff/logout" className="hidden text-xs text-white/75 transition hover:text-white min-[500px]:inline">Sign out</a>
           {/* Phones: links move into a menu. */}
           <button
             type="button"
@@ -89,13 +91,13 @@ export function SiteHeader() {
           aria-label="Primary navigation"
           className="border-t border-white/10 px-6 pb-2 min-[500px]:hidden"
         >
-          <a href="/staff/logout" onClick={closeMenu} className="block border-b border-white/10 py-4 text-base text-white/70">Sign out</a>
+          <a href="/staff/logout" onClick={closeMenu} className="block border-b border-white/10 py-4 text-base text-white/80">Sign out</a>
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               onClick={closeMenu}
-              className="block border-b border-white/10 py-4 text-base text-white/70 transition last:border-b-0 hover:text-white"
+              className="block border-b border-white/10 py-4 text-base text-white/80 transition last:border-b-0 hover:text-white"
             >
               {item.label}
             </Link>
