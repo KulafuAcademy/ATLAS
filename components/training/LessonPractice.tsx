@@ -9,7 +9,7 @@ import {
   getSentenceFilename,
   useRecordedAudio,
 } from "./audio";
-import { GlossedSentence } from "./GlossedSentence";
+import { GlossedSentence } from "@/components/words/GlossedSentence";
 
 const practiceCopy = {
   en: {

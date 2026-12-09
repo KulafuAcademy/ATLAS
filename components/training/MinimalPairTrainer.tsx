@@ -14,14 +14,14 @@ import {
   usePronunciationAssessment,
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
-import { twisterGlossary } from "@/data/twisterGlossary";
+import { twisterGlossary } from "@/data/words/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
 import { gradeKeyOf } from "@/lib/pronunciation/grades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
 import { getPublicAudioPath } from "./audio";
-import { GlossedSentence } from "./GlossedSentence";
+import { GlossedSentence } from "@/components/words/GlossedSentence";
 import {
   createAudioContext,
   playCorrectSound,

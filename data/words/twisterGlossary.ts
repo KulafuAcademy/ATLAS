@@ -1,26 +1,10 @@
-import { wordTypeLabels } from "@/data/wordGlossary";
-import type { GlossaryEntry, WordType } from "@/data/wordGlossary";
-
-// Twisters need a few more word types than the lesson sentences, because some target words
-// in the pairs (very, she, then, though...) are not nouns, verbs or adjectives.
-export type TwisterWordType = WordType | "adverb" | "pronoun" | "conjunction";
-
-export type TwisterGlossaryEntry = Omit<GlossaryEntry, "type"> & {
-  type: TwisterWordType;
-};
-
-export const twisterWordTypeLabels: Record<TwisterWordType, GlossaryEntry["meaning"]> = {
-  ...wordTypeLabels,
-  adverb: { en: "Adverb", ja: "副詞" },
-  pronoun: { en: "Pronoun", ja: "代名詞" },
-  conjunction: { en: "Conjunction", ja: "接続詞" },
-};
+import type { GlossaryEntry } from "./types";
 
 // Meanings for the words in each tongue twister, as they are used in that twister.
 // The outer key is the pair id from minimalPairs.ts, so the same word can mean different things in different twisters.
 // Inner keys are lowercase. Basic words (the, on, a, is...) are left out on purpose, unless they are a target word of the pair.
 // "word#2" overrides the entry for the second time a word appears, for twisters that use it in two senses.
-export const twisterGlossary: Record<string, Record<string, TwisterGlossaryEntry>> = {
+export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   // R vs L
   "right-light": {
     right: { type: "adverb", meaning: { en: "exactly; just", ja: "ちょうど、すぐ" } },

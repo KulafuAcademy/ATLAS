@@ -1,4 +1,4 @@
-import type { WordDetail } from "./types";
+import type { WordDetail } from "../types";
 
 // TH pair words.
 // sin is in s-sh.ts, free is in r-vs-l.ts, and "Dan" (than-dan) is a name with no page.

@@ -1,4 +1,4 @@
-import type { WordDetail } from "./types";
+import type { WordDetail } from "../types";
 
 // S vs SH pair words.
 // "Sue" (sue-shoe) is a name and has no page.

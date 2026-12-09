@@ -6,11 +6,11 @@ import type { FocusEvent, KeyboardEvent, MouseEvent, PointerEvent } from "react"
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { WordPicture } from "@/components/words/WordPicture";
-import { twisterWordTypeLabels } from "@/data/twisterGlossary";
-import type { TwisterGlossaryEntry } from "@/data/twisterGlossary";
-import { wordGlossary } from "@/data/wordGlossary";
-import { rememberWordOrigin, restoreWordOriginScroll } from "@/lib/wordReturn";
-import { getWordHrefForForm } from "@/lib/words";
+import { lessonGlossary } from "@/data/words/lessonGlossary";
+import { wordTypeLabels } from "@/data/words/types";
+import type { GlossaryEntry } from "@/data/words/types";
+import { rememberWordOrigin, restoreWordOriginScroll } from "@/lib/words/origin";
+import { getWordHrefForForm } from "@/lib/words/pages";
 
 const TAP_POPOVER_MS = 4000;
 const VIEWPORT_GUTTER_PX = 16;
@@ -27,10 +27,10 @@ let closeOpenPopover: (() => void) | null = null;
 // "word#2" is the entry for the second time that word appears.
 export function GlossedSentence({
   sentence,
-  glossary = wordGlossary,
+  glossary = lessonGlossary,
 }: {
   sentence: string;
-  glossary?: Record<string, TwisterGlossaryEntry>;
+  glossary?: Record<string, GlossaryEntry>;
 }) {
   const seen = new Map<string, number>();
 
@@ -61,7 +61,7 @@ function GlossedWord({
   href,
 }: {
   word: string;
-  entry: TwisterGlossaryEntry;
+  entry: GlossaryEntry;
   href: string | null;
 }) {
   const { text } = useLanguage();
@@ -208,7 +208,7 @@ function GlossedWord({
           ) : null}
           <span className="min-w-0">
             <span className="block text-[13px] font-semibold text-white/75">
-              {text(twisterWordTypeLabels[entry.type])}
+              {text(wordTypeLabels[entry.type])}
             </span>
             <span className="mt-0.5 block text-[15px] leading-5 text-white">
               {text(entry.meaning)}

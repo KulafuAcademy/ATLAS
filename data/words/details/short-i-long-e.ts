@@ -1,4 +1,4 @@
-import type { WordDetail } from "./types";
+import type { WordDetail } from "../types";
 
 // Short I vs long E pair words.
 // seat, ship, sheep and sin are in s-sh.ts.

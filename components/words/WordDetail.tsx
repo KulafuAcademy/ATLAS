@@ -9,10 +9,10 @@ import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { WordPicture } from "@/components/words/WordPicture";
 import { getPublicAudioPath, useExclusiveAudio } from "@/components/training/audio";
 import type { TrainingSection } from "@/data/trainingSections";
-import { twisterWordTypeLabels } from "@/data/twisterGlossary";
-import type { WordDetail as WordDetailData } from "@/data/wordDetails";
+import { wordTypeLabels } from "@/data/words/types";
+import type { WordDetail as WordDetailData } from "@/data/words/types";
 import { getLessonHref } from "@/lib/training";
-import { getWordOrigin, markReturningToOrigin } from "@/lib/wordReturn";
+import { getWordOrigin, markReturningToOrigin } from "@/lib/words/origin";
 import type { MinimalPair } from "@/types/training";
 
 type WordDetailProps = {
@@ -151,7 +151,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                   {senseIndex + 1}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <p className="text-[13px] font-semibold text-white/75">{text(twisterWordTypeLabels[sense.type])}</p>
+                  <p className="text-[13px] font-semibold text-white/75">{text(wordTypeLabels[sense.type])}</p>
                   <p className="mt-1 text-lg text-white">{text(sense.meaning)}</p>
                 </div>
                 {sense.image ? (

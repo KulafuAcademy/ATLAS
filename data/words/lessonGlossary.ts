@@ -1,23 +1,8 @@
-type Localized = { en: string; ja: string };
-
-export type WordType = "noun" | "verb" | "adjective";
-
-export type GlossaryEntry = {
-  type: WordType;
-  // Only set where a picture helps; abstract words have none.
-  image?: string;
-  meaning: Localized;
-};
-
-export const wordTypeLabels: Record<WordType, Localized> = {
-  noun: { en: "Noun", ja: "名詞" },
-  verb: { en: "Verb", ja: "動詞" },
-  adjective: { en: "Adjective", ja: "形容詞" },
-};
+import type { GlossaryEntry } from "./types";
 
 // Meanings for the words in the lesson practice sentences, as they are used there.
 // Keys are lowercase. Basic words (the, on, a, is...) are left out on purpose, so they get no popover.
-export const wordGlossary: Record<string, GlossaryEntry> = {
+export const lessonGlossary: Record<string, GlossaryEntry> = {
   // r-vs-l
   red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
   light: { type: "noun", image: "/images/words/light.svg", meaning: { en: "something that makes a place bright", ja: "明かり" } },

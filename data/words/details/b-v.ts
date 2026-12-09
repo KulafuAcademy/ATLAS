@@ -1,4 +1,4 @@
-import type { WordDetail } from "./types";
+import type { WordDetail } from "../types";
 
 // B vs V pair words.
 export const bVsVWords: WordDetail[] = [

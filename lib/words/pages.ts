@@ -1,5 +1,5 @@
 import { trainingSections } from "@/data/trainingSections";
-import { wordDetails } from "@/data/wordDetails";
+import { wordDetails } from "@/data/words/details";
 
 export function getWordHref(word: string) {
   return `/words/${encodeURIComponent(word)}`;

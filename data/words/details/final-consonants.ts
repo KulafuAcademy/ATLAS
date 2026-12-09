@@ -1,4 +1,4 @@
-import type { WordDetail } from "./types";
+import type { WordDetail } from "../types";
 
 // Final consonant pair words.
 // rice, lock (r-vs-l.ts), bat, bet, robe (b-v.ts), save, seat (s-sh.ts),

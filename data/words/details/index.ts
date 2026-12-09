@@ -4,9 +4,7 @@ import { rVsLWords } from "./r-vs-l";
 import { sVsShWords } from "./s-sh";
 import { shortIVsLongEWords } from "./short-i-long-e";
 import { thWords } from "./th";
-import type { WordDetail } from "./types";
-
-export type { WordDetail, WordSense } from "./types";
+import type { WordDetail } from "../types";
 
 // Detail pages for the pair words, one file per sound focus. Words without an
 // entry keep their popover and don't link anywhere.

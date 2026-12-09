@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 
 import { WordDetail } from "@/components/words/WordDetail";
-import { wordDetails } from "@/data/wordDetails";
-import { getWordPage } from "@/lib/words";
+import { wordDetails } from "@/data/words/details";
+import { getWordPage } from "@/lib/words/pages";
 
 type WordPageProps = {
   params: Promise<{
