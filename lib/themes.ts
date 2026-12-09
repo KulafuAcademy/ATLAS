@@ -40,15 +40,15 @@ export const themeStorageKey = "atlas-theme";
  * Sora's is darker than the original #4A97DB for that reason.
  */
 export const themes: Theme[] = [
-  { id: "atlas", name: { en: "ATLAS (black & white)", ja: "ATLAS（白黒）" }, background: "#000000", text: "#FFFFFF", accent: "#FFFFFF" },
+  { id: "atlas", name: { en: "ATLAS (default)", ja: "ATLAS（標準）" }, background: "#000000", text: "#FFFFFF", accent: "#FFFFFF" },
   { id: "mikan", name: { en: "Mikan", ja: "みかん" }, background: "#FFF7EC", text: "#3A2918", accent: "#F28C28" },
   { id: "ai", name: { en: "Ai & Kiiro", ja: "あいときいろ" }, background: "#FFFFFF", text: "#22305C", accent: "#F6C445" },
   { id: "hiyoko", name: { en: "Hiyoko", ja: "ひよこ" }, background: "#FFFBEA", text: "#3A3220", accent: "#F2B705" },
-  { id: "book-178", name: { en: "Mizu", ja: "みず" }, background: "#E6DFD0", text: "#04252F", accent: "#97B5CE" },
-  { id: "book-172", name: { en: "Anzu", ja: "あんず" }, background: "#F7E6D9", text: "#2A1A12", accent: "#074C7D" },
-  { id: "book-208", name: { en: "Kawa", ja: "かわ" }, background: "#E6E5DB", text: "#04253C", accent: "#216D7A" },
+  { id: "book-178", name: { en: "Mizu", ja: "みず" }, background: "#F4F1EA", text: "#04252F", accent: "#97B5CE" },
+  { id: "book-172", name: { en: "Anzu", ja: "あんず" }, background: "#FBF3ED", text: "#2A1A12", accent: "#074C7D" },
+  { id: "book-208", name: { en: "Kawa", ja: "かわ" }, background: "#F4F3EF", text: "#04253C", accent: "#216D7A" },
   { id: "sora", name: { en: "Sora", ja: "そら" }, background: "#F1F7FC", text: "#1D3452", accent: "#3974A9" },
-  { id: "book-nikuiro", name: { en: "Momo", ja: "もも" }, background: "#EBE6CF", text: "#20201F", accent: "#C9A0B3" },
+  { id: "book-nikuiro", name: { en: "Momo", ja: "もも" }, background: "#F6F3E6", text: "#20201F", accent: "#C9A0B3" },
   { id: "sakura", name: { en: "Sakura", ja: "さくら" }, background: "#FFF6F7", text: "#3B2B33", accent: "#E9798F" },
   { id: "kokuban", name: { en: "Kokuban", ja: "こくばん" }, background: "#1F3A30", text: "#F1F5EC", accent: "#F7E27A" },
 ];
