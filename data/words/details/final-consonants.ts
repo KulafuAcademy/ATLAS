@@ -42,7 +42,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "the part of your body behind you, from your neck to your waist", ja: "背中" },
         examples: [
           { en: "My back hurts.", ja: "背中が痛いです。" },
-          { en: "Carry the bag on your back.", ja: "かばんを背負ってね。" },
+          { en: "I sleep on my back.", ja: "私はあおむけでねます。" },
         ],
       },
       {
@@ -64,7 +64,7 @@ export const finalConsonantWords: WordDetail[] = [
         image: "/images/words/bag.svg",
         meaning: { en: "a thing for carrying your things", ja: "かばん、ふくろ" },
         examples: [
-          { en: "Put the cap in the bag.", ja: "ぼうしをかばんに入れてね。" },
+          { en: "My bag is red.", ja: "私のかばんは赤いです。" },
           { en: "My school bag is heavy.", ja: "学校のかばんは重いです。" },
         ],
       },
@@ -78,7 +78,7 @@ export const finalConsonantWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "go up", ja: "のぼる、上がる" },
         examples: [
-          { en: "The sun rises in the east.", ja: "太陽は東からのぼります。" },
+          { en: "The sun will rise soon.", ja: "もうすぐ太陽がのぼります。" },
           { en: "Watch the balloon rise.", ja: "風船が上がっていくのを見て。" },
         ],
       },
@@ -94,7 +94,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a pink farm animal with a round nose", ja: "ブタ" },
         examples: [
           { en: "The pig is pink.", ja: "ブタはピンク色です。" },
-          { en: "Pigs like to play in mud.", ja: "ブタはどろの中で遊ぶのが好きです。" },
+          { en: "The pig plays in the mud.", ja: "ブタはどろの中で遊びます。" },
         ],
       },
     ],
@@ -124,7 +124,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a flat, green part of a plant or tree", ja: "葉っぱ" },
         examples: [
           { en: "A leaf falls from the tree.", ja: "木から葉っぱが落ちます。" },
-          { en: "The leaves turn red in fall.", ja: "秋には葉っぱが赤くなります。" },
+          { en: "The leaf turns red in fall.", ja: "秋に葉っぱは赤くなります。" },
         ],
       },
     ],
@@ -167,7 +167,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "the small part of a plant that a new plant grows from", ja: "種" },
         examples: [
           { en: "Plant the seed in the ground.", ja: "種を土にうえてね。" },
-          { en: "Watermelons have black seeds.", ja: "スイカには黒い種があります。" },
+          { en: "A seed is very small.", ja: "種はとても小さいです。" },
         ],
       },
     ],
@@ -197,7 +197,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a small, flat piece of thick paper or plastic", ja: "カード" },
         examples: [
           { en: "I write a birthday card.", ja: "お誕生日カードを書きます。" },
-          { en: "Let's play cards.", ja: "トランプをしよう。" },
+          { en: "This card is from Grandma.", ja: "このカードはおばあちゃんからです。" },
         ],
       },
     ],
@@ -270,7 +270,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a small insect", ja: "虫" },
         examples: [
           { en: "There is a bug on my arm!", ja: "うでに虫がいる！" },
-          { en: "I like to look at bugs.", ja: "虫を見るのが好きです。" },
+          { en: "Look at the bug!", ja: "虫を見て！" },
         ],
       },
     ],
@@ -382,7 +382,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a baby bear, lion, or fox", ja: "(クマやライオンなどの)赤ちゃん" },
         examples: [
           { en: "The bear cub is cute.", ja: "クマの赤ちゃんはかわいいです。" },
-          { en: "The lion cubs play together.", ja: "ライオンの赤ちゃんたちがいっしょに遊びます。" },
+          { en: "The lion cub plays with its mom.", ja: "ライオンの子どもはお母さんと遊びます。" },
         ],
       },
     ],

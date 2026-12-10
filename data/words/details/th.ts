@@ -11,7 +11,7 @@ export const thWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "have an idea or opinion; use your mind", ja: "思う、考える" },
         examples: [
-          { en: "I think the ship sank.", ja: "船はしずんだと思います。" },
+          { en: "I think it will rain.", ja: "雨がふると思います。" },
           { en: "Let me think.", ja: "ちょっと考えさせて。" },
         ],
       },
@@ -46,7 +46,7 @@ export const thWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "not thick", ja: "うすい" },
         examples: [
-          { en: "Thank you for the thin book.", ja: "うすい本をありがとう。" },
+          { en: "My book is thin.", ja: "私の本はうすいです。" },
           { en: "This paper is very thin.", ja: "この紙はとてもうすいです。" },
         ],
       },
@@ -68,7 +68,7 @@ export const thWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "say you are happy about what someone did for you", ja: "感謝する、お礼を言う" },
         examples: [
-          { en: "Thank you for the thin book.", ja: "うすい本をありがとう。" },
+          { en: "Thank you for the gift.", ja: "プレゼントをありがとう。" },
           { en: "I thank my teacher.", ja: "先生にお礼を言います。" },
         ],
       },
@@ -81,7 +81,7 @@ export const thWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "past of \"sink\": went down under water", ja: "しずんだ(sinkの過去形)" },
         examples: [
-          { en: "I think the ship sank.", ja: "船はしずんだと思います。" },
+          { en: "My toy sank in the bath.", ja: "おもちゃがおふろでしずみました。" },
           { en: "The stone sank to the bottom.", ja: "石は底までしずみました。" },
         ],
       },
@@ -94,7 +94,7 @@ export const thWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "big from one side to the other side; not thin", ja: "厚い、太い" },
         examples: [
-          { en: "Three thick sandwiches, please.", ja: "厚いサンドイッチを3つください。" },
+          { en: "This bread is thick.", ja: "このパンはあついです。" },
           { en: "This book is thick.", ja: "この本は厚いです。" },
         ],
       },
@@ -122,7 +122,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "the top part of your leg, above the knee", ja: "太もも" },
         examples: [
           { en: "I hurt my thigh.", ja: "太ももをいためました。" },
-          { en: "Put your hands on your thighs.", ja: "手を太ももの上においてね。" },
+          { en: "Put your hand on your thigh.", ja: "手をももにおいてね。" },
         ],
       },
     ],
@@ -165,7 +165,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "an idea in your mind", ja: "考え" },
         examples: [
           { en: "That is a nice thought.", ja: "それはすてきな考えです。" },
-          { en: "Tell me your thoughts.", ja: "きみの考えを教えて。" },
+          { en: "What a kind thought!", ja: "なんてやさしい考えでしょう！" },
         ],
       },
     ],
@@ -228,7 +228,7 @@ export const thWords: WordDetail[] = [
         image: "/images/words/thumb.svg",
         meaning: { en: "the short, thick finger on the side of your hand", ja: "親指" },
         examples: [
-          { en: "Give me a thumbs-up!", ja: "親指を立てて、いいねして！" },
+          { en: "Show me your thumb.", ja: "親指を見せて。" },
           { en: "I hurt my thumb.", ja: "親指をけがしました。" },
         ],
       },
@@ -254,7 +254,7 @@ export const thWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "the number 3", ja: "3、三つ" },
         examples: [
-          { en: "Three thick sandwiches, please.", ja: "厚いサンドイッチを3つください。" },
+          { en: "I am three years old.", ja: "私は3さいです。" },
           { en: "I have three cats.", ja: "ねこを3びきかっています。" },
         ],
       },
@@ -284,7 +284,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "tear or cut into very small, thin pieces", ja: "細かくちぎる、細かく切る" },
         examples: [
           { en: "Shred the cabbage for the salad.", ja: "サラダ用にキャベツを細かく切ってね。" },
-          { en: "The dog shreds the paper.", ja: "犬が紙をびりびりにします。" },
+          { en: "Do not shred the paper.", ja: "紙を細かくちぎらないで。" },
         ],
       },
     ],
@@ -311,7 +311,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "24 hours; also the time when it is light outside", ja: "日、昼間" },
         examples: [
           { en: "Have a nice day!", ja: "よい1日を！" },
-          { en: "There are seven days in a week.", ja: "1週間は7日です。" },
+          { en: "Today is a fun day.", ja: "今日は楽しい日です。" },
         ],
       },
     ],
@@ -398,7 +398,7 @@ export const thWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "sleep lightly for a short time", ja: "うとうとする、いねむりする" },
         examples: [
-          { en: "Grandpa dozes on the sofa.", ja: "おじいちゃんはソファでうとうとします。" },
+          { en: "Grandpa likes to doze on the sofa.", ja: "おじいちゃんはソファでうとうとするのが好きです。" },
           { en: "Don't doze in class!", ja: "授業中にいねむりしないで！" },
         ],
       },
@@ -437,7 +437,7 @@ export const thWords: WordDetail[] = [
         type: "conjunction",
         meaning: { en: "used to compare two things (bigger than...)", ja: "〜より" },
         examples: [
-          { en: "Dan ran faster than the red van!", ja: "ダンは赤いバンより速く走った！" },
+          { en: "I am taller than my sister.", ja: "私は妹より背が高いです。" },
           { en: "A dog is bigger than a cat.", ja: "犬はねこより大きいです。" },
         ],
       },
@@ -492,7 +492,7 @@ export const thWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "past of \"bid\": told someone to do something (old word)", ja: "命じた、言いつけた(古い言い方)" },
         examples: [
-          { en: "She bade him bathe before he went to bed.", ja: "彼女は彼にねる前にお風呂に入るよう言いつけました。" },
+          { en: "Mom bade us good night.", ja: "お母さんは私たちにおやすみと言いました。" },
           { en: "The king bade them come in.", ja: "王様は彼らに入るよう命じました。" },
         ],
       },

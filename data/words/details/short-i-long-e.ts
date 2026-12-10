@@ -12,8 +12,8 @@ export const shortIVsLongEWords: WordDetail[] = [
         image: "/images/words/sit.svg",
         meaning: { en: "rest your body on a chair or the floor", ja: "すわる" },
         examples: [
-          { en: "Please sit in this seat.", ja: "この席にすわってください。" },
-          { en: "The cat sat on the bed.", ja: "ねこがベッドの上にすわりました。" },
+          { en: "Please sit down.", ja: "すわってください。" },
+          { en: "Sit on the chair.", ja: "いすにすわって。" },
         ],
       },
     ],
@@ -83,7 +83,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "go away from a place", ja: "出発する、はなれる" },
         examples: [
           { en: "We leave home at eight.", ja: "私たちは8時に家を出ます。" },
-          { en: "Do not leave the place you live.", ja: "住んでいる場所をはなれないで。" },
+          { en: "It's time to leave.", ja: "出発の時間です。" },
         ],
       },
     ],
@@ -96,7 +96,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "be the right size", ja: "(サイズが)ぴったり合う" },
         examples: [
-          { en: "I feel it will fit.", ja: "ぴったり合うと思います。" },
+          { en: "Will this hat fit?", ja: "このぼうしは合うかな？" },
           { en: "These shoes fit me.", ja: "このくつは私にぴったりです。" },
         ],
       },
@@ -153,7 +153,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "make something go away (get rid of)", ja: "(get rid of で)なくす、すてる" },
         examples: [
           { en: "Get rid of the old toys.", ja: "古いおもちゃをすててね。" },
-          { en: "Do not get rid of it till you read it.", ja: "読むまではすてないで。" },
+          { en: "Let's get rid of the trash.", ja: "ごみを捨てよう。" },
         ],
       },
     ],
@@ -195,14 +195,14 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "have a feeling in your body or heart", ja: "感じる、〜な気分だ" },
         examples: [
           { en: "I feel happy today.", ja: "今日はうれしい気分です。" },
-          { en: "The cat feels soft.", ja: "ねこはふわふわしています。" },
+          { en: "I feel cold.", ja: "寒いです。" },
         ],
       },
       {
         type: "verb",
         meaning: { en: "think or believe", ja: "〜と思う" },
         examples: [
-          { en: "I feel it will fit.", ja: "ぴったり合うと思います。" },
+          { en: "I feel you are right.", ja: "あなたが正しいと思います。" },
           { en: "I feel this is right.", ja: "これが正しいと思います。" },
         ],
       },
@@ -294,7 +294,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "rest with your eyes closed, like at night", ja: "ねむる、ねる" },
         examples: [
           { en: "I sleep at nine o'clock.", ja: "私は9時にねます。" },
-          { en: "The baby is sleeping.", ja: "赤ちゃんがねむっています。" },
+          { en: "Babies sleep a lot.", ja: "赤ちゃんはたくさんねむります。" },
         ],
       },
     ],
@@ -308,7 +308,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "a thin, crispy snack made from potatoes", ja: "ポテトチップス" },
         examples: [
           { en: "Can I have a chip?", ja: "ポテトチップスを1まいもらえる？" },
-          { en: "These chips are salty.", ja: "このポテトチップスはしょっぱいです。" },
+          { en: "This chip is salty.", ja: "このポテトチップスはしょっぱいです。" },
         ],
       },
       {
@@ -344,7 +344,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "a big smile that shows your teeth", ja: "(歯を見せた)にっこり笑顔" },
         examples: [
           { en: "He has a big grin.", ja: "彼はにっこり笑っています。" },
-          { en: "She grins at me.", ja: "彼女は私ににっこりします。" },
+          { en: "Give me a big grin!", ja: "にっこり笑って！" },
         ],
       },
     ],
@@ -356,7 +356,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "the color of grass and leaves", ja: "緑色の" },
         examples: [
-          { en: "The grass is green.", ja: "草は緑色です。" },
+          { en: "My shirt is green.", ja: "私のシャツは緑です。" },
           { en: "I have a green pen.", ja: "緑色のペンを持っています。" },
         ],
       },
@@ -371,7 +371,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "move your tongue on something", ja: "なめる" },
         examples: [
           { en: "I lick my ice cream.", ja: "アイスクリームをなめます。" },
-          { en: "The dog licks my hand.", ja: "犬が私の手をなめます。" },
+          { en: "My dog likes to lick me.", ja: "私の犬は私をなめるのが好きです。" },
         ],
       },
     ],
@@ -384,8 +384,8 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "let water come out through a hole by accident", ja: "もれる" },
         examples: [
-          { en: "My bottle leaks.", ja: "私の水とうはもれます。" },
-          { en: "Water leaks from the roof.", ja: "屋根から水がもれています。" },
+          { en: "Does your bottle leak?", ja: "あなたの水とうはもれますか？" },
+          { en: "The roof can leak in the rain.", ja: "雨のとき、屋根から水がもれることがあります。" },
         ],
       },
     ],
@@ -436,7 +436,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "put something into a liquid for a short time", ja: "(さっと)ひたす、つける" },
         examples: [
           { en: "Dip the bread in the soup.", ja: "パンをスープにつけてね。" },
-          { en: "I dip my toes in the water.", ja: "足の指を水につけます。" },
+          { en: "I dip my cookie in milk.", ja: "クッキーをミルクにひたします。" },
         ],
       },
     ],
@@ -479,7 +479,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "food you eat at one time, like lunch or dinner", ja: "食事、ごはん" },
         examples: [
           { en: "Breakfast is my favorite meal.", ja: "朝ごはんがいちばん好きな食事です。" },
-          { en: "We eat three meals a day.", ja: "1日に3回ごはんを食べます。" },
+          { en: "Lunch is a big meal.", ja: "お昼ごはんはたっぷりの食事です。" },
         ],
       },
     ],
@@ -504,7 +504,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "pronoun",
         meaning: { en: "a word for a thing or animal (already talked about)", ja: "それ" },
         examples: [
-          { en: "I feel it will fit.", ja: "ぴったり合うと思います。" },
+          { en: "It is my pen.", ja: "それは私のペンです。" },
           { en: "Where is my ball? I can't find it.", ja: "ボールはどこ？見つからないよ。" },
         ],
       },
@@ -555,7 +555,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "make something hot", ja: "あたためる" },
         examples: [
           { en: "Heat the soup, please.", ja: "スープをあたためてください。" },
-          { en: "Mom heats the milk.", ja: "お母さんが牛乳をあたためます。" },
+          { en: "Mom will heat the milk.", ja: "お母さんがミルクを温めます。" },
         ],
       },
     ],

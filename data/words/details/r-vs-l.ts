@@ -125,7 +125,7 @@ export const rVsLWords: WordDetail[] = [
         image: "/images/words/grass.svg",
         meaning: { en: "short green plants on the ground", ja: "草、しばふ" },
         examples: [
-          { en: "The grass is green.", ja: "草は緑色です。" },
+          { en: "The grass is soft.", ja: "草はやわらかいです。" },
           { en: "We sit on the grass.", ja: "私たちはしばふにすわります。" },
         ],
       },
@@ -240,7 +240,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "pay money to use something for a short time", ja: "お金をはらって借りる" },
         examples: [
           { en: "We rent a boat.", ja: "私たちはボートを借ります。" },
-          { en: "Dad rented a car.", ja: "お父さんは車を借りました。" },
+          { en: "Can we rent bikes here?", ja: "ここで自転車を借りられますか？" },
         ],
       },
     ],
@@ -266,7 +266,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "of a king or queen", ja: "王様の、王室の" },
         examples: [
           { en: "This is a royal castle.", ja: "これは王様のお城です。" },
-          { en: "The king has a royal cat.", ja: "王様は王室のネコを飼っています。" },
+          { en: "We see the royal family.", ja: "王室の人たちを見ます。" },
         ],
       },
     ],
@@ -367,7 +367,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "make music", ja: "(楽器を)ひく" },
         examples: [
           { en: "I play the piano.", ja: "私はピアノをひきます。" },
-          { en: "She plays the drums.", ja: "彼女はドラムをたたきます。" },
+          { en: "I play the drums.", ja: "私はドラムをたたきます。" },
         ],
       },
     ],
@@ -494,8 +494,8 @@ export const rVsLWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "shine with a soft light", ja: "やさしく光る" },
         examples: [
-          { en: "The moon glows at night.", ja: "月は夜に光ります。" },
-          { en: "My sticker glows in the dark.", ja: "私のシールは暗い所で光ります。" },
+          { en: "See the moon glow.", ja: "月が光るのを見て。" },
+          { en: "My stickers glow in the dark.", ja: "私のシールは暗いところで光ります。" },
         ],
       },
     ],
