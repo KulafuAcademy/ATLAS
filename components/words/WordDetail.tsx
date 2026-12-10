@@ -151,7 +151,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                   {senseIndex + 1}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <p className="text-[13px] font-semibold text-white/75">{text(wordTypeLabels[sense.type])}</p>
+                  <p className="text-[0.8125rem] font-semibold text-white/75">{text(wordTypeLabels[sense.type])}</p>
                   <p className="mt-1 text-lg text-white">{text(sense.meaning)}</p>
                 </div>
                 {sense.image ? (

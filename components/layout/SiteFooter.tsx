@@ -19,7 +19,8 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-white/10">
-      <div className="mx-auto max-w-6xl px-6 py-8 text-xs leading-relaxed text-white/75 md:px-10">
+      {/* Pixel sizes, so the footer keeps its size when the root font size grows on wide screens. */}
+      <div className="mx-auto max-w-[1152px] px-[24px] py-[32px] text-[12px] leading-relaxed text-white/75 md:px-[40px]">
         <p>
           {text({
             en: "Pronunciation scoring uses ",

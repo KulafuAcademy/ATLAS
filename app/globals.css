@@ -47,6 +47,21 @@ html {
   scroll-behavior: smooth;
 }
 
+/*
+ * On tablets and up, size everything like a 110% browser zoom: every
+ * rem-based size (text, spacing, the max-w content width) grows by 10%,
+ * so pages fill more of a wide screen. Past about 1870px wide the size
+ * keeps growing with the screen (0.94vw), so the page fills the same
+ * share of the width on bigger monitors, up to 150% at about 2560px.
+ * Breakpoints are unaffected, since media queries measure rem against
+ * the browser default, not this.
+ */
+@media (min-width: 48rem) {
+  html {
+    font-size: clamp(110%, 0.94vw, 150%);
+  }
+}
+
 body {
   overflow-x: hidden;
   font-family:

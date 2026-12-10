@@ -409,7 +409,7 @@ function ArticulationPanel({
           className={`absolute top-0 h-full w-[200%] max-w-none ${
             side === "left" ? "left-0" : "right-0"
           }`}
-          sizes="(min-width: 768px) 416px, 100vw"
+          sizes="(min-width: 768px) 624px, 100vw"
         />
       </div>
       <div className="space-y-1 border-t border-white/10 p-4">

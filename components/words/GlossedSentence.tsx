@@ -207,10 +207,10 @@ function GlossedWord({
             />
           ) : null}
           <span className="min-w-0">
-            <span className="block text-[13px] font-semibold text-white/75">
+            <span className="block text-[0.8125rem] font-semibold text-white/75">
               {text(wordTypeLabels[entry.type])}
             </span>
-            <span className="mt-0.5 block text-[15px] leading-5 text-white">
+            <span className="mt-0.5 block text-[0.9375rem] leading-5 text-white">
               {text(entry.meaning)}
             </span>
             {href ? (

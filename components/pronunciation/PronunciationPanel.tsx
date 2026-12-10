@@ -730,7 +730,7 @@ export function IpaComparison({
                       />
                       {/* TEMPORARY: per-sound score for checking the server. */}
                       {showSoundScores && typeof score === "number" ? (
-                        <span className="font-mono text-[10px] leading-none text-white/75">
+                        <span className="font-mono text-[0.625rem] leading-none text-white/75">
                           {Math.round(score)}
                         </span>
                       ) : null}

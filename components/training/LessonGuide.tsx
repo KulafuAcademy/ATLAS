@@ -142,7 +142,7 @@ function SoundCard({
             className={`absolute top-0 h-full w-[200%] max-w-none ${
               side === "left" ? "left-0" : "right-0"
             }`}
-            sizes="(min-width: 1024px) 464px, 100vw"
+            sizes="(min-width: 1024px) 696px, 100vw"
           />
         </div>
       </div>
