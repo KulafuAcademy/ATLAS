@@ -14,6 +14,26 @@
   --practice-color: #fbbf24;
   --petal-color: #ffb3cf;
   color-scheme: dark;
+
+  /*
+   * Teacher dashboard charts (components/dashboard). The categorical slots
+   * are one per sound focus, in a fixed order; the result colours are for
+   * perfect / good / try again. Both sets pass the colour-vision and
+   * contrast checks on the black default and on the light themes, so they
+   * don't change with the theme. A single series uses the theme text colour.
+   */
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+  --chart-6: #008300;
+  --result-perfect: #199e70;
+  --result-good: #3987e5;
+  --result-try-again: #c98500;
+  /* Better / worse than before: only on the arrow, next to a signed number. */
+  --good: #0ca30c;
+  --bad: #e05252;
 }
 
 /*
@@ -29,6 +49,14 @@
   --color-on-accent: var(--theme-on-accent);
   --color-background: var(--theme-background);
   --color-foreground: var(--theme-text);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
   /* Andika first, so English letters use it and Japanese falls through. */
   --font-sans:
     var(--font-andika), var(--font-zen-kaku-antique), system-ui, sans-serif;
@@ -80,6 +108,37 @@ a {
 ::selection {
   background: var(--theme-text);
   color: var(--theme-background);
+}
+
+/* Dashboard loading placeholder: a soft band sweeps across the block. */
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background-color: color-mix(in srgb, var(--theme-text) 5%, transparent);
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--theme-text) 10%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 50% 100%;
+  background-repeat: no-repeat;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer {
+    animation: none;
+    background-image: none;
+    background-color: color-mix(in srgb, var(--theme-text) 8%, transparent);
+  }
 }
 
 /* Result celebrations (components/pronunciation/Celebration.tsx). */
