@@ -178,7 +178,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     falls: { type: "verb", meaning: { en: "comes down", ja: "落ちる" } },
   },
   "beer-veer": {
-    veer: { type: "verb", image: "/images/words/turn.svg", meaning: { en: "change direction suddenly", ja: "急に向きを変える" } },
+    veer: { type: "verb", meaning: { en: "change direction suddenly", ja: "急に向きを変える" } },
     left: { type: "adverb", meaning: { en: "toward the left side", ja: "左へ" } },
     beer: { type: "noun", image: "/images/words/beer.svg", meaning: { en: "an alcoholic drink", ja: "ビール" } },
     van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },

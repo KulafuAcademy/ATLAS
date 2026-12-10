@@ -10,7 +10,7 @@ export const bVsVWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "say that people must not do something", ja: "禁止する(してはいけないと決める)" },
         examples: [
-          { en: "The school bans phones in class.", ja: "学校は授業中のスマホを禁止しています。" },
+          { en: "We ban phones in class.", ja: "授業中はスマホを禁止しています。" },
           { en: "They ban dogs in this park.", ja: "この公園では犬は禁止です。" },
         ],
       },
@@ -106,7 +106,7 @@ export const bVsVWords: WordDetail[] = [
         meaning: { en: "a small, round, sweet fruit", ja: "ベリー(小さくてあまい実)" },
         examples: [
           { en: "This berry is red and sweet.", ja: "このベリーは赤くてあまいです。" },
-          { en: "I put berries on my cake.", ja: "ケーキにベリーをのせます。" },
+          { en: "I put a berry on my cake.", ja: "ケーキにベリーをのせます。" },
         ],
       },
     ],
@@ -118,7 +118,7 @@ export const bVsVWords: WordDetail[] = [
         type: "adverb",
         meaning: { en: "a lot; more than usual", ja: "とても" },
         examples: [
-          { en: "The van is very big.", ja: "そのバンはとても大きいです。" },
+          { en: "This cake is very good.", ja: "このケーキはとてもおいしいです。" },
           { en: "I am very happy today.", ja: "今日はとてもうれしいです。" },
         ],
       },
@@ -131,7 +131,7 @@ export const bVsVWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "better than all the others", ja: "いちばん良い" },
         examples: [
-          { en: "Vote for the best boat.", ja: "いちばん良いボートに投票してね。" },
+          { en: "This is the best day!", ja: "今日は最高の日です！" },
           { en: "Ken is my best friend.", ja: "ケンは私のいちばんの友だちです。" },
         ],
       },
@@ -175,7 +175,7 @@ export const bVsVWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "choose someone or something with your hand or a paper", ja: "投票する(えらんで手をあげたり紙に書いたりする)" },
         examples: [
-          { en: "Vote for the best boat.", ja: "いちばん良いボートに投票してね。" },
+          { en: "Let's vote for a name.", ja: "名前を投票で決めよう。" },
           { en: "We vote for the class leader.", ja: "学級委員をえらぶために投票します。" },
         ],
       },
@@ -204,7 +204,7 @@ export const bVsVWords: WordDetail[] = [
         meaning: { en: "make a very strong promise", ja: "ちかう(強く約束する)" },
         examples: [
           { en: "I vow to try my best.", ja: "ベストをつくすとちかいます。" },
-          { en: "He vows to come back.", ja: "彼はもどってくるとちかいます。" },
+          { en: "I vow to be kind.", ja: "やさしくすると誓います。" },
         ],
       },
     ],
@@ -258,8 +258,8 @@ export const bVsVWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "suddenly change direction", ja: "急に向きを変える" },
         examples: [
-          { en: "The car veers to the left.", ja: "車が急に左へ曲がります。" },
-          { en: "The bird veers away from the tree.", ja: "鳥は木をよけて急に向きを変えます。" },
+          { en: "The car will veer left.", ja: "車は左にそれます。" },
+          { en: "Don't veer off the path.", ja: "道からそれないでね。" },
         ],
       },
     ],
@@ -322,8 +322,8 @@ export const bVsVWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "a unit that measures electricity", ja: "ボルト(電気の強さの単位)" },
         examples: [
-          { en: "This battery has 9 volts.", ja: "この電池は9ボルトです。" },
-          { en: "How many volts does it need?", ja: "何ボルト必要ですか？" },
+          { en: "A volt measures electricity.", ja: "ボルトは電気をはかる単位です。" },
+          { en: "This light needs one volt.", ja: "このライトには1ボルト必要です。" },
         ],
       },
     ],
@@ -456,7 +456,7 @@ export const bVsVWords: WordDetail[] = [
         meaning: { en: "an unkind joke about someone", ja: "からかいの言葉、いじわるな冗談" },
         examples: [
           { en: "That jibe made her sad.", ja: "そのからかいの言葉で彼女は悲しくなりました。" },
-          { en: "Please don't make jibes at your friends.", ja: "友だちをからかわないでね。" },
+          { en: "Don't make a jibe at your friend.", ja: "友だちに意地悪なことを言わないでね。" },
         ],
       },
     ],
@@ -483,7 +483,7 @@ export const bVsVWords: WordDetail[] = [
         meaning: { en: "a person who fights against the rules or the leader", ja: "反抗する人、反乱を起こす人" },
         examples: [
           { en: "The rebel did not follow the king.", ja: "その反乱者は王様にしたがいませんでした。" },
-          { en: "In the movie, the rebels win.", ja: "映画では反乱者たちが勝ちます。" },
+          { en: "In the movie, the rebel wins.", ja: "映画では、反逆者が勝ちます。" },
         ],
       },
     ],
@@ -569,7 +569,7 @@ export const bVsVWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "let liquid fall slowly from your mouth", ja: "よだれ(水)をたらす" },
         examples: [
-          { en: "The baby dribbles milk.", ja: "赤ちゃんがミルクをたらします。" },
+          { en: "Babies dribble milk.", ja: "赤ちゃんはミルクをたらします。" },
           { en: "Don't dribble on your shirt.", ja: "シャツにたらさないでね。" },
         ],
       },

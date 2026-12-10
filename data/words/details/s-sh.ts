@@ -24,7 +24,7 @@ export const sVsShWords: WordDetail[] = [
         type: "pronoun",
         meaning: { en: "a word for a girl or woman (already talked about)", ja: "彼女は、その女の子は" },
         examples: [
-          { en: "She sells sea shells.", ja: "彼女は貝がらを売っています。" },
+          { en: "She is my friend.", ja: "彼女は私の友だちです。" },
           { en: "She is my sister.", ja: "彼女は私のお姉さんです。" },
         ],
       },
@@ -53,8 +53,8 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/ship.svg",
         meaning: { en: "a large boat that goes on the sea", ja: "船" },
         examples: [
-          { en: "The sheep is on the ship.", ja: "羊が船に乗っています。" },
-          { en: "Sit on the ship's seat.", ja: "船の座席にすわってね。" },
+          { en: "We go on a ship.", ja: "私たちは船に乗ります。" },
+          { en: "The ship is big.", ja: "その船は大きいです。" },
         ],
       },
     ],
@@ -67,8 +67,8 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "give something to someone for money", ja: "売る" },
         examples: [
-          { en: "She sells sea shells.", ja: "彼女は貝がらを売っています。" },
-          { en: "This shop sells bread.", ja: "このお店はパンを売っています。" },
+          { en: "I sell my old toys.", ja: "私は古いおもちゃを売ります。" },
+          { en: "Let's sell lemonade.", ja: "レモネードを売ろう。" },
         ],
       },
     ],
@@ -97,7 +97,7 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/seat.svg",
         meaning: { en: "a place to sit", ja: "座席、すわる場所" },
         examples: [
-          { en: "Please sit in this seat.", ja: "この席にすわってください。" },
+          { en: "Please take a seat.", ja: "どうぞ座ってください。" },
           { en: "Is this seat free?", ja: "この席はあいていますか？" },
         ],
       },
@@ -134,7 +134,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "for someone's good; to help someone (for my sake)", ja: "〜のため" },
         examples: [
           { en: "Please be careful, for my sake.", ja: "私のためにも気をつけてね。" },
-          { en: "Shake the milkshake for my sake.", ja: "私のためにミルクシェイクをふって。" },
+          { en: "Stay home, for your sake.", ja: "自分のために、家にいてね。" },
         ],
       },
     ],
@@ -170,7 +170,7 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "keep something to use later", ja: "取っておく、ためる" },
         examples: [
-          { en: "Save the shoes for Sunday.", ja: "そのくつは日曜日のために取っておいてね。" },
+          { en: "Save some cake for me.", ja: "私にケーキを少しとっておいて。" },
           { en: "I save money for a new bike.", ja: "新しい自転車のためにお金をためています。" },
         ],
       },
@@ -178,8 +178,8 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "help someone get out of danger", ja: "助ける、救う" },
         examples: [
-          { en: "She'll save the seal.", ja: "彼女はアザラシを助けるでしょう。" },
-          { en: "The doctor saves lives.", ja: "お医者さんは命を救います。" },
+          { en: "The firefighter will save the cat.", ja: "消防士がねこを助けます。" },
+          { en: "Doctors save lives.", ja: "お医者さんは命を救います。" },
         ],
       },
     ],
@@ -192,8 +192,8 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "cut hair off your face or body with a razor", ja: "(ひげなどを)そる" },
         examples: [
-          { en: "Dad shaves every morning.", ja: "お父さんは毎朝ひげをそります。" },
-          { en: "He shaves with a razor.", ja: "彼はかみそりでひげをそります。" },
+          { en: "Dad has to shave every morning.", ja: "お父さんは毎朝ひげをそらないといけません。" },
+          { en: "Dad uses a razor to shave.", ja: "お父さんはカミソリでひげをそります。" },
         ],
       },
     ],
@@ -264,7 +264,7 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/sun.svg",
         meaning: { en: "give out bright light", ja: "光る、かがやく" },
         examples: [
-          { en: "The sun shines in the sky.", ja: "空に太陽がかがやいています。" },
+          { en: "The sun will shine today.", ja: "今日は太陽が輝きます。" },
           { en: "The stars shine at night.", ja: "夜は星が光ります。" },
         ],
       },
@@ -307,7 +307,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "not tall", ja: "背が低い" },
         examples: [
           { en: "My brother is short.", ja: "弟は背が低いです。" },
-          { en: "I am shorter than my mom.", ja: "私はお母さんより背が低いです。" },
+          { en: "Grandma is short.", ja: "おばあちゃんは背が低いです。" },
         ],
       },
     ],
@@ -322,7 +322,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "soft clothing you wear on your foot", ja: "くつした" },
         examples: [
           { en: "I can't find my other sock.", ja: "もう片方のくつしたが見つかりません。" },
-          { en: "My socks are white.", ja: "私のくつしたは白いです。" },
+          { en: "My sock has a hole.", ja: "くつしたに穴があいています。" },
         ],
       },
     ],
@@ -348,7 +348,7 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "join cloth with a needle and thread", ja: "ぬう" },
         examples: [
-          { en: "Grandma sews a dress.", ja: "おばあちゃんはドレスをぬいます。" },
+          { en: "Grandma can sew.", ja: "おばあちゃんはぬいものができます。" },
           { en: "Can you sew this button?", ja: "このボタンをぬいつけてくれる？" },
         ],
       },
@@ -440,8 +440,8 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "come through slowly, little by little (for water)", ja: "しみ出る、しみこむ" },
         examples: [
-          { en: "Water seeps into the tent.", ja: "水がテントにしみこみます。" },
-          { en: "Rain seeps through the roof.", ja: "雨が屋根からしみ出てきます。" },
+          { en: "Water can seep into the tent.", ja: "水がテントにしみこむことがあります。" },
+          { en: "Rain can seep through the roof.", ja: "雨が屋根からしみこむことがあります。" },
         ],
       },
     ],
@@ -454,7 +454,7 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/sheep.svg",
         meaning: { en: "a farm animal with soft, white wool", ja: "羊" },
         examples: [
-          { en: "The sheep is on the ship.", ja: "羊が船に乗っています。" },
+          { en: "The sheep has soft wool.", ja: "羊にはやわらかい毛があります。" },
           { en: "Sheep eat grass.", ja: "羊は草を食べます。" },
         ],
       },
@@ -497,8 +497,8 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/shoes.svg",
         meaning: { en: "a thing you wear on your foot to walk outside", ja: "くつ" },
         examples: [
-          { en: "Save the shoes for Sunday.", ja: "そのくつは日曜日のために取っておいてね。" },
-          { en: "I lost one shoe.", ja: "くつを片方なくしました。" },
+          { en: "Put on your shoe.", ja: "くつをはいてね。" },
+          { en: "My shoe is wet.", ja: "私のくつはぬれています。" },
         ],
       },
     ],
@@ -533,7 +533,7 @@ export const sVsShWords: WordDetail[] = [
         image: "/images/words/seal.svg",
         meaning: { en: "a sea animal with smooth fur that swims well", ja: "アザラシ" },
         examples: [
-          { en: "She'll see a seal.", ja: "彼女はアザラシを見るでしょう。" },
+          { en: "A seal can swim fast.", ja: "アザラシは速く泳げます。" },
           { en: "The seal swims in the sea.", ja: "アザラシは海で泳ぎます。" },
         ],
       },
@@ -547,7 +547,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "short for \"she will\"", ja: "she will(彼女は〜するでしょう)の短い形" },
         examples: [
           { en: "She'll come tomorrow.", ja: "彼女は明日来るでしょう。" },
-          { en: "She'll save the seal.", ja: "彼女はアザラシを助けるでしょう。" },
+          { en: "She'll be here soon.", ja: "彼女はもうすぐ来ます。" },
         ],
       },
     ],
@@ -560,7 +560,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "a very wrong thing to do", ja: "罪、とても悪いこと" },
         examples: [
           { en: "In the story, lying is a sin.", ja: "そのお話では、うそは罪です。" },
-          { en: "It's a sin to waste food!", ja: "食べ物をむだにするのはいけないことだよ！" },
+          { en: "Stealing is a sin.", ja: "ぬすむことは罪です。" },
         ],
       },
     ],
@@ -574,7 +574,7 @@ export const sVsShWords: WordDetail[] = [
         meaning: { en: "the front of your leg below the knee", ja: "すね" },
         examples: [
           { en: "I hit my shin on the table.", ja: "テーブルにすねをぶつけました。" },
-          { en: "Soccer players protect their shins.", ja: "サッカー選手はすねを守ります。" },
+          { en: "My shin hurts.", ja: "すねがいたいです。" },
         ],
       },
     ],
@@ -587,7 +587,7 @@ export const sVsShWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "breathe out loudly because you are tired or sad", ja: "ため息をつく" },
         examples: [
-          { en: "She sighs when she is tired.", ja: "彼女はつかれるとため息をつきます。" },
+          { en: "I sigh when I am tired.", ja: "つかれると、ため息をつきます。" },
           { en: "Don't sigh. You can do it!", ja: "ため息つかないで。きみならできる！" },
         ],
       },

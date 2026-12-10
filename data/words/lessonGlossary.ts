@@ -9,7 +9,7 @@ export const lessonGlossary: Record<string, GlossaryEntry> = {
   laura: { type: "noun", meaning: { en: "a person's name", ja: "人の名前(ローラ)" } },
   likes: { type: "verb", meaning: { en: "enjoys something", ja: "好きである" } },
   rice: { type: "noun", image: "/images/words/rice.svg", meaning: { en: "small white grains you cook and eat", ja: "米、ごはん" } },
-  turn: { type: "verb", image: "/images/words/turn.svg", meaning: { en: "change direction", ja: "曲がる" } },
+  turn: { type: "verb", meaning: { en: "change direction", ja: "曲がる" } },
   long: { type: "adjective", meaning: { en: "not short", ja: "長い" } },
   road: { type: "noun", image: "/images/words/road.svg", meaning: { en: "a way for cars to travel on", ja: "道路" } },
 
