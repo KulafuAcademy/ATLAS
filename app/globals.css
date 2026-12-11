@@ -29,7 +29,9 @@
   --color-on-accent: var(--theme-on-accent);
   --color-background: var(--theme-background);
   --color-foreground: var(--theme-text);
-  --font-sans: var(--font-geist-sans);
+  /* Andika first, so English letters use it and Japanese falls through. */
+  --font-sans:
+    var(--font-andika), var(--font-zen-kaku-antique), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -45,9 +47,30 @@ html {
   scroll-behavior: smooth;
 }
 
+/*
+ * On tablets and up, size everything like a 110% browser zoom: every
+ * rem-based size (text, spacing, the max-w content width) grows by 10%,
+ * so pages fill more of a wide screen. Past about 1870px wide the size
+ * keeps growing with the screen (0.94vw), so the page fills the same
+ * share of the width on bigger monitors, up to 150% at about 2560px.
+ * Breakpoints are unaffected, since media queries measure rem against
+ * the browser default, not this.
+ */
+@media (min-width: 48rem) {
+  html {
+    font-size: clamp(110%, 0.94vw, 150%);
+  }
+}
+
 body {
   overflow-x: hidden;
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family:
+    var(--font-andika), var(--font-zen-kaku-antique), system-ui, sans-serif;
+  /*
+   * A little extra space between letters, so words are easier to pick
+   * apart. Text with its own tracking (the uppercase labels) keeps it.
+   */
+  letter-spacing: 0.02em;
 }
 
 a {
@@ -130,7 +153,8 @@ a {
   0% {
     top: -20px;
     opacity: 1;
-    transform: translateX(calc(var(--petal-sway) / -2)) rotate(var(--petal-turn));
+    transform: translateX(calc(var(--petal-sway) / -2))
+      rotate(var(--petal-turn));
     animation-timing-function: ease-in-out;
   }
   25% {

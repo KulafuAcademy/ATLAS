@@ -28,7 +28,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-20 border-b border-white/10 bg-black/85 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-6 py-5 min-[500px]:gap-6 md:px-10">
+      <div className="mx-auto flex h-[76px] max-w-6xl items-center justify-between gap-3 px-6 min-[640px]:gap-6 md:px-10">
         <Link
           href="/#top"
           onClick={closeMenu}
@@ -37,9 +37,9 @@ export function SiteHeader() {
           ATLAS
         </Link>
 
-        <div className="flex items-center gap-3 min-[500px]:gap-5">
-          {/* 500px and up: links sit inline. */}
-          <nav aria-label="Primary navigation" className="hidden gap-5 text-sm min-[500px]:flex">
+        <div className="flex items-center gap-3 min-[640px]:gap-5">
+          {/* 640px and up: links sit inline. */}
+          <nav aria-label="Primary navigation" className="hidden gap-5 text-sm min-[640px]:flex">
             {navItems.map((item) => (
               <Link
                 key={item.href}
@@ -52,7 +52,7 @@ export function SiteHeader() {
           </nav>
           <ThemePicker />
           <LanguageToggle />
-          <a href="/staff/logout" className="hidden text-xs text-white/75 transition hover:text-white min-[500px]:inline">Sign out</a>
+          <a href="/staff/logout" className="hidden whitespace-nowrap text-xs text-white/75 transition hover:text-white min-[640px]:inline">Sign out</a>
           {/* Phones: links move into a menu. */}
           <button
             type="button"
@@ -64,7 +64,7 @@ export function SiteHeader() {
                 ? text({ en: "Close menu", ja: "メニューを閉じる" })
                 : text({ en: "Open menu", ja: "メニューを開く" })
             }
-            className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/20 text-white transition hover:border-white focus:outline-none focus-visible:border-white min-[500px]:hidden"
+            className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/20 text-white transition hover:border-white focus:outline-none focus-visible:border-white min-[640px]:hidden"
           >
             <svg
               aria-hidden="true"
@@ -89,7 +89,7 @@ export function SiteHeader() {
         <nav
           id="mobile-navigation"
           aria-label="Primary navigation"
-          className="border-t border-white/10 px-6 pb-2 min-[500px]:hidden"
+          className="border-t border-white/10 px-6 pb-2 min-[640px]:hidden"
         >
           <a href="/staff/logout" onClick={closeMenu} className="block border-b border-white/10 py-4 text-base text-white/80">Sign out</a>
           {navItems.map((item) => (

@@ -1,14 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Andika, Geist_Mono, Zen_Kaku_Gothic_Antique } from "next/font/google";
 
 import { AppShell } from "@/components/layout/AppShell";
 import { themeBootScript } from "@/lib/themes";
 
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// English text. Andika is made for early readers: a single-storey "a"
+// and "g", and clearly different I, l and 1.
+const andika = Andika({
+  variable: "--font-andika",
+  weight: ["400", "700"],
   subsets: ["latin"],
+});
+
+// Japanese text, after Andika in the font stack (globals.css). Not
+// preloaded: its Japanese glyphs load on demand, a chunk at a time.
+const zenKakuGothicAntique = Zen_Kaku_Gothic_Antique({
+  variable: "--font-zen-kaku-antique",
+  weight: ["400", "500", "700"],
+  subsets: ["latin"],
+  preload: false,
 });
 
 const geistMono = Geist_Mono({
@@ -47,7 +59,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript() }} />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className={`${andika.variable} ${zenKakuGothicAntique.variable} ${geistMono.variable}`}>
         <AppShell>{children}</AppShell>
       </body>
     </html>

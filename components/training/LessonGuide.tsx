@@ -68,18 +68,21 @@ export function LessonGuide({
         <p className="leading-7 text-white/75">{copy.description}</p>
       </div>
 
-      <ol aria-label={copy.steps} className="grid gap-4 md:grid-cols-3">
+      {/* Pixel sizes, so the step cards keep their text size when the root font size grows on wide screens. */}
+      <ol aria-label={copy.steps} className="grid gap-[16px] md:grid-cols-3">
         {lessonSteps.map((step, index) => (
           <li
             key={step.title.en}
-            className="flex gap-3 border border-white/10 bg-white/[0.02] p-4"
+            className="flex gap-[12px] border border-white/10 bg-white/[0.02] p-[16px]"
           >
-            <span className="grid h-8 w-8 shrink-0 place-items-center bg-white text-sm font-semibold text-black">
+            <span className="grid h-[32px] w-[32px] shrink-0 place-items-center bg-white text-[14px] font-semibold text-black">
               {index + 1}
             </span>
             <div>
-              <p className="font-semibold text-white">{text(step.title)}</p>
-              <p className="mt-1 text-sm leading-6 text-white/75">
+              <p className="text-[16px] leading-[24px] font-semibold text-white">
+                {text(step.title)}
+              </p>
+              <p className="mt-[4px] text-[14px] leading-[24px] text-white/75">
                 {text(step.detail)}
               </p>
             </div>
@@ -142,7 +145,7 @@ function SoundCard({
             className={`absolute top-0 h-full w-[200%] max-w-none ${
               side === "left" ? "left-0" : "right-0"
             }`}
-            sizes="(min-width: 1024px) 464px, 100vw"
+            sizes="(min-width: 1024px) 696px, 100vw"
           />
         </div>
       </div>
