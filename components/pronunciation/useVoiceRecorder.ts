@@ -151,7 +151,12 @@ export function useVoiceRecorder({
     }
 
     preparingRef.current = navigator.mediaDevices
-      .getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+      // Echo cancellation off: it switches phones into call audio, which made
+      // the countdown, beep and result sounds crackle (iPad) or go silent
+      // (Android) while the mic was open.
+      .getUserMedia({
+        audio: { echoCancellation: false, noiseSuppression: true },
+      })
       .then((micStream) => {
         if (!mountedRef.current) {
           stopTracks(micStream);
