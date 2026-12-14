@@ -1,15 +1,22 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { LanguageToggle } from "@/components/language/LanguageToggle";
 import { ThemePicker } from "@/components/theme/ThemePicker";
-import { navItems } from "@/lib/navigation";
+import {
+  isNavItemCurrent,
+  navItems,
+  primaryNavLabel,
+  signOutLabel,
+} from "@/lib/navigation";
 
 export function SiteHeader() {
   const { text } = useLanguage();
+  const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
   // Close the mobile menu with Escape.
@@ -39,20 +46,24 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3 min-[640px]:gap-5">
           {/* 640px and up: links sit inline. */}
-          <nav aria-label="Primary navigation" className="hidden gap-5 text-sm min-[640px]:flex">
-            {navItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="text-white/75 transition hover:text-white"
-              >
-                {item.label}
-              </Link>
-            ))}
+          <nav aria-label={text(primaryNavLabel)} className="hidden gap-5 text-sm min-[640px]:flex">
+            {navItems.map((item) => {
+              const current = isNavItemCurrent(item.href, pathname);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={current ? "page" : undefined}
+                  className={`whitespace-nowrap transition hover:text-white ${current ? "text-white" : "text-white/75"}`}
+                >
+                  {text(item.label)}
+                </Link>
+              );
+            })}
           </nav>
           <ThemePicker />
           <LanguageToggle />
-          <a href="/staff/logout" className="hidden whitespace-nowrap text-xs text-white/75 transition hover:text-white min-[640px]:inline">Sign out</a>
+          <a href="/staff/logout" className="hidden whitespace-nowrap text-xs text-white/75 transition hover:text-white min-[640px]:inline">{text(signOutLabel)}</a>
           {/* Phones: links move into a menu. */}
           <button
             type="button"
@@ -88,20 +99,25 @@ export function SiteHeader() {
       {menuOpen ? (
         <nav
           id="mobile-navigation"
-          aria-label="Primary navigation"
+          aria-label={text(primaryNavLabel)}
           className="border-t border-white/10 px-6 pb-2 min-[640px]:hidden"
         >
-          <a href="/staff/logout" onClick={closeMenu} className="block border-b border-white/10 py-4 text-base text-white/80">Sign out</a>
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              onClick={closeMenu}
-              className="block border-b border-white/10 py-4 text-base text-white/80 transition last:border-b-0 hover:text-white"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) => {
+            const current = isNavItemCurrent(item.href, pathname);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={closeMenu}
+                aria-current={current ? "page" : undefined}
+                className={`block border-b border-white/10 py-4 text-base transition hover:text-white ${current ? "text-white" : "text-white/80"}`}
+              >
+                {text(item.label)}
+              </Link>
+            );
+          })}
+          {/* Sign out goes last, after the page links. */}
+          <a href="/staff/logout" onClick={closeMenu} className="block py-4 text-base text-white/80 transition hover:text-white">{text(signOutLabel)}</a>
         </nav>
       ) : null}
     </header>
