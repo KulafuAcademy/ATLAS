@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { primaryButtonClassName, secondaryButtonClassName } from "@/components/pronunciation/PronunciationPanel";
+import { readStorage, writeStorage } from "@/lib/safeStorage";
 import {
   applyTheme,
   defaultThemeId,
@@ -40,7 +41,7 @@ const pickerCopy = {
 
 function savedTheme(): Theme {
   return (
-    findTheme(window.localStorage.getItem(themeStorageKey)) ??
+    findTheme(readStorage(themeStorageKey)) ??
     findTheme(defaultThemeId)!
   );
 }
@@ -103,7 +104,7 @@ export function ThemePicker() {
 
   function apply() {
     applyTheme(previewTheme);
-    window.localStorage.setItem(themeStorageKey, previewTheme.id);
+    writeStorage(themeStorageKey, previewTheme.id);
     setCurrentId(previewTheme.id);
     setIsOpen(false);
   }

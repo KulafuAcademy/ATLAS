@@ -10,6 +10,7 @@ import {
 import type { ReactNode } from "react";
 
 import type { Language, LocalizedText } from "@/lib/i18n";
+import { readStorage, writeStorage } from "@/lib/safeStorage";
 import { resolveText } from "@/lib/i18n";
 
 type LanguageContextValue = {
@@ -25,7 +26,7 @@ function getInitialLanguage(): Language {
     return "en";
   }
 
-  const storedLanguage = window.localStorage.getItem("atlas-language");
+  const storedLanguage = readStorage("atlas-language");
 
   if (storedLanguage === "en" || storedLanguage === "ja") {
     return storedLanguage;
@@ -42,7 +43,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       language,
       setLanguage(nextLanguage) {
         setLanguageState(nextLanguage);
-        window.localStorage.setItem("atlas-language", nextLanguage);
+        writeStorage("atlas-language", nextLanguage);
         document.documentElement.lang = nextLanguage === "ja" ? "ja" : "en";
       },
       text(valueToResolve) {
