@@ -35,6 +35,7 @@ import {
 } from "./PronunciationPanel";
 import type { PanelCopy } from "./PronunciationPanel";
 import { usePronunciationAssessment } from "./usePronunciationAssessment";
+import { recordingPreRollMs } from "./useVoiceRecorder";
 
 const prepareSeconds = 3;
 // Same answer windows as the pair page (MinimalPairTrainer).
@@ -90,6 +91,7 @@ export function useWordCheck() {
   const [target, setTarget] = useState<WordTarget | null>(null);
   const [countdown, setCountdown] = useState<CountdownState>(null);
   const timerRef = useRef<number | null>(null);
+  const preRollTimerRef = useRef<number | null>(null);
   // Set only during the answer window, so "Stop" can end it early.
   const endAnswerRef = useRef<(() => void) | null>(null);
 
@@ -97,6 +99,10 @@ export function useWordCheck() {
     if (timerRef.current !== null) {
       window.clearInterval(timerRef.current);
       timerRef.current = null;
+    }
+    if (preRollTimerRef.current !== null) {
+      window.clearTimeout(preRollTimerRef.current);
+      preRollTimerRef.current = null;
     }
     endAnswerRef.current = null;
     setCountdown(null);
@@ -121,6 +127,9 @@ export function useWordCheck() {
   useEffect(
     () => () => {
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
+      if (preRollTimerRef.current !== null) {
+        window.clearTimeout(preRollTimerRef.current);
+      }
     },
     [],
   );
@@ -146,6 +155,12 @@ export function useWordCheck() {
     setCountdown({ phase, remaining });
     playCountdownTick();
 
+    // Start recording just before "speak now" so the first sound isn't cut.
+    preRollTimerRef.current = window.setTimeout(() => {
+      preRollTimerRef.current = null;
+      assessment.startRecording();
+    }, prepareSeconds * 1000 - recordingPreRollMs);
+
     timerRef.current = window.setInterval(() => {
       remaining -= 1;
 
@@ -160,6 +175,7 @@ export function useWordCheck() {
         remaining = answerSeconds[next.kind];
         setCountdown({ phase, remaining });
         playCountdownGo();
+        // Normally already recording since the pre-roll; a no-op then.
         assessment.startRecording();
         endAnswerRef.current = endAnswer;
         return;

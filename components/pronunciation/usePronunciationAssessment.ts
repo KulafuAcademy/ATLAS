@@ -31,7 +31,7 @@ type PendingCheck = {
  * Record → POST /analyze → result, driven step by step by the caller:
  *   prepare(target, soundFocus, pronunciations)
  *                               on the tap (asks for the mic, clears the last result)
- *   startRecording()            when it's time to speak
+ *   startRecording()            recordingPreRollMs before it's time to speak
  *   finish(onDone)              to stop and send the clip to the server
  *
  * `enabled: false` skips the /health polling (e.g. in card grids).
