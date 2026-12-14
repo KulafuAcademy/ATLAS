@@ -5,6 +5,14 @@ import { useEffect, useRef, useState } from "react";
 /** Recording stops on its own after this many seconds. */
 export const maxRecordingSeconds = 15;
 
+/**
+ * Countdowns start recording this long before "speak now", so a child who
+ * speaks right on the cue doesn't lose the first sound (a p/b/t/k burst is
+ * over in a few milliseconds) and the server gets a little silence before
+ * the word to measure against.
+ */
+export const recordingPreRollMs = 400;
+
 // First supported type wins: Opus in WebM on Chrome/Firefox, MP4 on Safari.
 const mimeTypeCandidates = [
   "audio/webm;codecs=opus",
@@ -143,7 +151,12 @@ export function useVoiceRecorder({
     }
 
     preparingRef.current = navigator.mediaDevices
-      .getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+      // Echo cancellation off: it switches phones into call audio, which made
+      // the countdown, beep and result sounds crackle (iPad) or go silent
+      // (Android) while the mic was open.
+      .getUserMedia({
+        audio: { echoCancellation: false, noiseSuppression: true },
+      })
       .then((micStream) => {
         if (!mountedRef.current) {
           stopTracks(micStream);

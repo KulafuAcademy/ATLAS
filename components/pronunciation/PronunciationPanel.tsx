@@ -201,11 +201,17 @@ export function PronunciationPanel({
   assessment,
   onTryAgain,
   tryAgainDisabled = false,
+  preRolling = false,
 }: {
   assessment: PronunciationAssessmentState;
   /** Re-runs the same check (same word or sentence). */
   onTryAgain: () => void;
   tryAgainDisabled?: boolean;
+  /**
+   * True while recording has started but the countdown hasn't said "speak
+   * now" yet (the pre-roll), so "Listening" waits for the cue.
+   */
+  preRolling?: boolean;
 }) {
   const { language } = useLanguage();
   const copy = panelCopy[language];
@@ -243,7 +249,9 @@ export function PronunciationPanel({
         </p>
       )}
 
-      {recorder.isRecording ? <ListeningIndicator label={copy.listening} /> : null}
+      {recorder.isRecording && !preRolling ? (
+        <ListeningIndicator label={copy.listening} />
+      ) : null}
 
       {isChecking ? (
         <CheckingIndicator label={copy.checking} word={target} />

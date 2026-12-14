@@ -14,6 +14,7 @@ import {
   usePronunciationAssessment,
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
+import { recordingPreRollMs } from "@/components/pronunciation/useVoiceRecorder";
 import { twisterGlossary } from "@/data/words/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
 import { gradeKeyOf } from "@/lib/pronunciation/grades";
@@ -322,6 +323,7 @@ function PairPracticeCard({
   const [countdown, setCountdown] = useState<CountdownState>(null);
   const countdownRef = useRef<CountdownState>(null);
   const countdownTimerRef = useRef<number | null>(null);
+  const preRollTimerRef = useRef<number | null>(null);
   // The running countdown's endAnswer, so "Stop" can end the answer early.
   const endAnswerRef = useRef<(() => void) | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -353,6 +355,11 @@ function PairPracticeCard({
       countdownTimerRef.current = null;
     }
 
+    if (preRollTimerRef.current !== null) {
+      window.clearTimeout(preRollTimerRef.current);
+      preRollTimerRef.current = null;
+    }
+
     endAnswerRef.current = null;
     updateCountdown(null);
   }
@@ -371,12 +378,14 @@ function PairPracticeCard({
   // Runs the two-phase countdown shared by steps 3 and 4:
   //   "prepare" (get ready ticks) -> begin() starts the mic -> "answer"
   //   (speak window) -> endAnswer() asks the recognizer to stop and judge.
-  // Any countdown already running is cancelled first.
+  // preRoll(), if given, runs recordingPreRollMs before "speak now" (begin()
+  // still runs on the cue). Any countdown already running is cancelled first.
   function startCountdown(
     kind: NonNullable<CountdownState>["kind"],
     answerSeconds: number,
     begin: () => void,
     endAnswer: () => void,
+    preRoll?: () => void,
   ) {
     clearCountdown();
 
@@ -386,6 +395,13 @@ function PairPracticeCard({
     endAnswerRef.current = endAnswer;
     updateCountdown({ kind, phase, remaining });
     playCountdownTick();
+
+    if (preRoll) {
+      preRollTimerRef.current = window.setTimeout(() => {
+        preRollTimerRef.current = null;
+        preRoll();
+      }, prepareSeconds * 1000 - recordingPreRollMs);
+    }
 
     countdownTimerRef.current = window.setInterval(() => {
       remaining -= 1;
@@ -418,8 +434,10 @@ function PairPracticeCard({
     function stopRecognition() {
       // Another check starting cancels a pending "get ready" countdown. The
       // card's own countdown is already in its answer phase when it dispatches.
+      // The AI recording may already be running (pre-roll), so stop the mic too.
       if (countdownRef.current?.phase === "prepare") {
         clearCountdown();
+        assessment.cancel();
       }
 
       speechRecognitionRunIdRef.current += 1;
@@ -648,8 +666,9 @@ function PairPracticeCard({
     Boolean(aiCheckTarget) ||
     (useAiAssessment && assessment.isBusy);
 
-  // AI mode for steps 3 and 4: ask for the mic on the tap, record during the
-  // answer window, then send the clip when the countdown ends.
+  // AI mode for steps 3 and 4: ask for the mic on the tap, start recording
+  // recordingPreRollMs before the answer window, then send the clip when the
+  // countdown ends.
   function startAiAssessment(
     kind: "pronunciation" | "tongueTwister",
     target: string,
@@ -685,11 +704,13 @@ function PairPracticeCard({
       kind === "pronunciation"
         ? pronunciationAnswerSeconds
         : tongueTwisterAnswerSeconds,
+      // Normally already recording since the pre-roll; a no-op then.
       () => assessment.startRecording(),
       () => {
         showFeedback(kind, "pending", copy.aiChecking);
         assessment.finish((outcome) => handleAiOutcome(kind, outcome));
       },
+      () => assessment.startRecording(),
     );
   }
 
@@ -1070,7 +1091,9 @@ function PairPracticeCard({
         countdown={countdown}
         kind="pronunciation"
       />
-      {aiRecordingStream && countdown?.kind === "pronunciation" ? (
+      {aiRecordingStream &&
+      countdown?.kind === "pronunciation" &&
+      countdown.phase === "answer" ? (
         <LevelMeter stream={aiRecordingStream} className="col-span-full" />
       ) : null}
       {aiCheckTarget && !isTouchDevice() ? <MicLevelMeter /> : null}
@@ -1176,7 +1199,9 @@ function PairPracticeCard({
         countdown={countdown}
         kind="tongueTwister"
       />
-      {aiRecordingStream && countdown?.kind === "tongueTwister" ? (
+      {aiRecordingStream &&
+      countdown?.kind === "tongueTwister" &&
+      countdown.phase === "answer" ? (
         <LevelMeter stream={aiRecordingStream} />
       ) : null}
       {sentenceCheck.isListening && !isTouchDevice() ? (
@@ -1218,6 +1243,7 @@ function PairPracticeCard({
       <PronunciationPanel
         assessment={assessment}
         tryAgainDisabled={isBusy}
+        preRolling={countdown?.phase === "prepare"}
         onTryAgain={() => {
           const target = assessment.target;
           if (!target) return;
