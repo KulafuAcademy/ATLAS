@@ -7,6 +7,7 @@ import { ListeningTestSession } from "@/components/training/ListeningTestSession
 import { MinimalPairTrainer } from "@/components/training/MinimalPairTrainer";
 import { TrainingCategoryOverview } from "@/components/training/TrainingCategoryOverview";
 import type { TrainingSection } from "@/data/trainingSections";
+import { readStorage, removeStorage, writeStorage } from "@/lib/safeStorage";
 import {
   getDailyPairs,
   getProgressStorageKey,
@@ -67,7 +68,7 @@ export function TrainingCurriculum({
   useEffect(() => {
     const frameId = window.requestAnimationFrame(() => {
       const storageKey = getProgressStorageKey();
-      const storedProgress = window.localStorage.getItem(storageKey);
+      const storedProgress = readStorage(storageKey);
 
       if (!storedProgress) {
         return;
@@ -76,7 +77,7 @@ export function TrainingCurriculum({
       try {
         setProgressByCategory(JSON.parse(storedProgress) as ProgressByCategory);
       } catch {
-        window.localStorage.removeItem(storageKey);
+        removeStorage(storageKey);
       }
     });
 
@@ -136,10 +137,7 @@ export function TrainingCurriculum({
         total,
       );
 
-      window.localStorage.setItem(
-        getProgressStorageKey(),
-        JSON.stringify(nextProgress),
-      );
+      writeStorage(getProgressStorageKey(), JSON.stringify(nextProgress));
 
       return nextProgress;
     });
