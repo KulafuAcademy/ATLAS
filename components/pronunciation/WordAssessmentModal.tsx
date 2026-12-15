@@ -35,7 +35,7 @@ import {
 } from "./PronunciationPanel";
 import type { PanelCopy } from "./PronunciationPanel";
 import { usePronunciationAssessment } from "./usePronunciationAssessment";
-import { recordingPreRollMs } from "./useVoiceRecorder";
+import { micHintDelayMs, recordingPreRollMs } from "./useVoiceRecorder";
 
 const prepareSeconds = 3;
 // Same answer windows as the pair page (MinimalPairTrainer).
@@ -46,6 +46,7 @@ const modalCopy = {
     title: "Pronunciation check",
     listenModel: "Listen",
     close: "Close",
+    allowMic: "Allow the microphone to start.",
     getReady: "Get ready...",
     speakNow: "Speak now",
     stopSpeaking: "■ Stop, I'm done",
@@ -55,6 +56,7 @@ const modalCopy = {
     title: "発音チェック",
     listenModel: "お手本を聞く",
     close: "閉じる",
+    allowMic: "マイクを許可すると始まります。",
     getReady: "準備してください...",
     speakNow: "今話してください",
     stopSpeaking: "■ ストップ（言えたよ）",
@@ -82,6 +84,14 @@ type CountdownState = {
 } | null;
 
 /**
+ * Before the countdown: "waiting" while the mic is being requested, "slow"
+ * once that takes longer than micHintDelayMs (the permission prompt is
+ * probably open), so the "allow the microphone" hint doesn't flash when
+ * access was already granted.
+ */
+type MicWait = "none" | "waiting" | "slow";
+
+/**
  * AI check for a word or sentence on the practice page: "Get ready" 3-2-1,
  * record for `answerSeconds`, then send the clip. `start()` must run from the tap
  * so the mic is requested inside the gesture (see usePronunciationAssessment).
@@ -90,12 +100,27 @@ export function useWordCheck() {
   const assessment = usePronunciationAssessment();
   const [target, setTarget] = useState<WordTarget | null>(null);
   const [countdown, setCountdown] = useState<CountdownState>(null);
+  const [micWait, setMicWait] = useState<MicWait>("none");
   const timerRef = useRef<number | null>(null);
   const preRollTimerRef = useRef<number | null>(null);
+  const micHintTimerRef = useRef<number | null>(null);
+  // Bumped on every start and cancel, so a mic request answered late (after
+  // a close or a restart) doesn't start a countdown.
+  const attemptRef = useRef(0);
   // Set only during the answer window, so "Stop" can end it early.
   const endAnswerRef = useRef<(() => void) | null>(null);
 
+  function clearMicWait() {
+    if (micHintTimerRef.current !== null) {
+      window.clearTimeout(micHintTimerRef.current);
+      micHintTimerRef.current = null;
+    }
+    setMicWait("none");
+  }
+
   function clearCountdown() {
+    attemptRef.current += 1;
+    clearMicWait();
     if (timerRef.current !== null) {
       window.clearInterval(timerRef.current);
       timerRef.current = null;
@@ -130,25 +155,46 @@ export function useWordCheck() {
       if (preRollTimerRef.current !== null) {
         window.clearTimeout(preRollTimerRef.current);
       }
+      if (micHintTimerRef.current !== null) {
+        window.clearTimeout(micHintTimerRef.current);
+      }
     },
     [],
   );
 
+  // Asks for the mic from the tap (iOS Safari needs that) and starts the
+  // countdown only once it's ready, so a slow answer to the permission prompt
+  // can't eat into the answer window.
   function start(next: WordTarget) {
     window.speechSynthesis?.cancel();
     window.dispatchEvent(new Event(stopPronunciationCheckEvent));
     clearCountdown();
     setTarget(next);
 
+    const attempt = attemptRef.current;
+    setMicWait("waiting");
+    micHintTimerRef.current = window.setTimeout(() => {
+      micHintTimerRef.current = null;
+      setMicWait("slow");
+    }, micHintDelayMs);
+
     void assessment
       .prepare(next.word, next.soundFocus, next.pronunciations)
       .then((ready) => {
-        if (ready) return;
+        if (attempt !== attemptRef.current) return;
 
-        clearCountdown();
-        playIncorrectSound();
+        clearMicWait();
+
+        if (!ready) {
+          playIncorrectSound();
+          return;
+        }
+
+        runCountdown(next);
       });
+  }
 
+  function runCountdown(next: WordTarget) {
     let phase: "prepare" | "answer" = "prepare";
     let remaining = prepareSeconds;
 
@@ -192,7 +238,7 @@ export function useWordCheck() {
     setTarget(null);
   }
 
-  return { assessment, target, countdown, start, stopEarly, close };
+  return { assessment, target, countdown, micWait, start, stopEarly, close };
 }
 
 export type WordCheckState = ReturnType<typeof useWordCheck>;
@@ -207,10 +253,10 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
   const resultCopy = panelCopy[language];
   const playModel = useRecordedAudio();
   const dialogRef = useRef<HTMLDialogElement | null>(null);
-  const { assessment, target, countdown } = check;
+  const { assessment, target, countdown, micWait } = check;
   const { recorder, result, isChecking } = assessment;
   const isOpen = target !== null;
-  const isBusy = countdown !== null || assessment.isBusy;
+  const isBusy = countdown !== null || micWait !== "none" || assessment.isBusy;
   const noticeText = assessmentNoticeText(assessment, resultCopy, language);
 
   useEffect(() => {
@@ -297,6 +343,16 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               {copy.listenModel}
             </button>
           </div>
+
+          {micWait === "slow" ? (
+            <p
+              role="status"
+              aria-live="polite"
+              className="border border-white/10 bg-black px-4 py-5 text-center text-sm font-medium text-white"
+            >
+              {copy.allowMic}
+            </p>
+          ) : null}
 
           {countdown?.phase === "prepare" ? (
             <div

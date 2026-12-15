@@ -14,7 +14,10 @@ import {
   usePronunciationAssessment,
   type AssessmentOutcome,
 } from "@/components/pronunciation/usePronunciationAssessment";
-import { recordingPreRollMs } from "@/components/pronunciation/useVoiceRecorder";
+import {
+  micHintDelayMs,
+  recordingPreRollMs,
+} from "@/components/pronunciation/useVoiceRecorder";
 import { twisterGlossary } from "@/data/words/twisterGlossary";
 import type { LocalizedText } from "@/lib/i18n";
 import { gradeKeyOf } from "@/lib/pronunciation/grades";
@@ -140,6 +143,7 @@ const trainerCopy = {
     aiResult: (verdict: string) => `${verdict} · See the details below.`,
     aiFailed: "Couldn't check that one. See below and try again.",
     micUnavailable: "The microphone isn't available. See below.",
+    allowMic: "Allow the microphone to start.",
     sayThis: "Say this",
     readThis: "Read this",
   },
@@ -202,6 +206,7 @@ const trainerCopy = {
     aiResult: (verdict: string) => `${verdict}・くわしくは下を見てね。`,
     aiFailed: "チェックできませんでした。下を見て、もう一度ためしてね。",
     micUnavailable: "マイクが使えません。下を見てください。",
+    allowMic: "マイクを許可すると始まります。",
     sayThis: "これを言おう",
     readThis: "これを読もう",
   },
@@ -324,6 +329,13 @@ function PairPracticeCard({
   const countdownRef = useRef<CountdownState>(null);
   const countdownTimerRef = useRef<number | null>(null);
   const preRollTimerRef = useRef<number | null>(null);
+  // AI mode: true from the tap until the mic is ready and the countdown starts.
+  const [awaitingMic, setAwaitingMic] = useState(false);
+  const awaitingMicRef = useRef(false);
+  const micHintTimerRef = useRef<number | null>(null);
+  // Bumped on every start and cancel, so a mic request answered late doesn't
+  // start a countdown for an attempt that was already cancelled.
+  const attemptRef = useRef(0);
   // The running countdown's endAnswer, so "Stop" can end the answer early.
   const endAnswerRef = useRef<(() => void) | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -349,7 +361,23 @@ function PairPracticeCard({
     setCountdown(next);
   }
 
+  function updateAwaitingMic(next: boolean) {
+    awaitingMicRef.current = next;
+    setAwaitingMic(next);
+  }
+
+  function clearMicWait() {
+    if (micHintTimerRef.current !== null) {
+      window.clearTimeout(micHintTimerRef.current);
+      micHintTimerRef.current = null;
+    }
+    updateAwaitingMic(false);
+  }
+
   function clearCountdown() {
+    attemptRef.current += 1;
+    clearMicWait();
+
     if (countdownTimerRef.current !== null) {
       window.clearInterval(countdownTimerRef.current);
       countdownTimerRef.current = null;
@@ -432,10 +460,11 @@ function PairPracticeCard({
 
   useEffect(() => {
     function stopRecognition() {
-      // Another check starting cancels a pending "get ready" countdown. The
-      // card's own countdown is already in its answer phase when it dispatches.
-      // The AI recording may already be running (pre-roll), so stop the mic too.
-      if (countdownRef.current?.phase === "prepare") {
+      // Another check starting cancels a pending "get ready" countdown, or a
+      // wait for the mic. The card's own countdown is already in its answer
+      // phase when it dispatches. The AI recording may already be running
+      // (pre-roll), so stop the mic too.
+      if (countdownRef.current?.phase === "prepare" || awaitingMicRef.current) {
         clearCountdown();
         assessment.cancel();
       }
@@ -662,26 +691,28 @@ function PairPracticeCard({
 
   const isBusy =
     countdown !== null ||
+    awaitingMic ||
     sentenceCheck.isListening ||
     Boolean(aiCheckTarget) ||
     (useAiAssessment && assessment.isBusy);
 
-  // AI mode for steps 3 and 4: ask for the mic on the tap, start recording
+  // AI mode for steps 3 and 4: ask for the mic on the tap (iOS Safari needs
+  // that), start the countdown only once the mic is ready, start recording
   // recordingPreRollMs before the answer window, then send the clip when the
-  // countdown ends.
+  // countdown ends. Waiting for the mic first means a slow answer to the
+  // permission prompt can't eat into the answer window.
   function startAiAssessment(
     kind: "pronunciation" | "tongueTwister",
     target: string,
   ) {
     window.speechSynthesis?.cancel();
     window.dispatchEvent(new Event(stopPronunciationCheckEvent));
-    showFeedback(
-      kind,
-      "neutral",
+
+    const instruction =
       kind === "pronunciation"
         ? copy.sayAfterCountdown(target)
-        : copy.saySentenceAfterCountdown,
-    );
+        : copy.saySentenceAfterCountdown;
+    showFeedback(kind, "neutral", instruction);
 
     const pronunciations = getPronunciations(
       target,
@@ -689,16 +720,35 @@ function PairPracticeCard({
       kind === "pronunciation" ? "word" : "tongueTwister",
     );
 
+    clearCountdown();
+    const attempt = attemptRef.current;
+    updateAwaitingMic(true);
+    // Only if the mic takes a while (the permission prompt is probably open),
+    // so the hint doesn't flash when access was already granted.
+    micHintTimerRef.current = window.setTimeout(() => {
+      micHintTimerRef.current = null;
+      showFeedback(kind, "neutral", copy.allowMic);
+    }, micHintDelayMs);
+
     void assessment
       .prepare(target, pair.soundFocus, pronunciations)
       .then((ready) => {
-        if (ready) return;
+        if (attempt !== attemptRef.current) return;
 
-        clearCountdown();
-        playIncorrectSound();
-        showFeedback(kind, "error", copy.micUnavailable);
+        clearMicWait();
+
+        if (!ready) {
+          playIncorrectSound();
+          showFeedback(kind, "error", copy.micUnavailable);
+          return;
+        }
+
+        showFeedback(kind, "neutral", instruction);
+        runAiCountdown(kind);
       });
+  }
 
+  function runAiCountdown(kind: "pronunciation" | "tongueTwister") {
     startCountdown(
       kind,
       kind === "pronunciation"
