@@ -24,7 +24,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     light: { type: "adjective", meaning: { en: "not heavy", ja: "軽い" } },
     load: { type: "noun", image: "/images/words/box.svg", meaning: { en: "things being carried", ja: "積み荷" } },
   },
-  "glass-grass": {
+  "grass-glass": {
     green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     grass: { type: "noun", image: "/images/words/grass.svg", meaning: { en: "short green plants that cover the ground", ja: "草、芝生" } },
     grows: { type: "verb", image: "/images/words/plant.svg", meaning: { en: "gets bigger", ja: "育つ" } },

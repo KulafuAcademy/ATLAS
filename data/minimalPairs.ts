@@ -47,7 +47,7 @@ export const rVsLPairs: MinimalPair[] = [
     ipaB: "/loʊd/",
   },
   {
-    id: "glass-grass",
+    id: "grass-glass",
     soundFocus: "R vs L",
     tongueTwister: {
       text: "Green grass grows near a clear glass.",
@@ -56,10 +56,10 @@ export const rVsLPairs: MinimalPair[] = [
         ja: "grass と glass の子音連結の違いを意識します。",
       },
     },
-    wordA: "glass",
-    wordB: "grass",
-    ipaA: "/ɡlæs/",
-    ipaB: "/ɡɹæs/",
+    wordA: "grass",
+    wordB: "glass",
+    ipaA: "/ɡɹæs/",
+    ipaB: "/ɡlæs/",
   },
   {
     id: "free-flee",
