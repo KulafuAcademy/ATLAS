@@ -34,10 +34,7 @@ import {
   playIncorrectSound,
   playResultSound,
 } from "./feedbackSounds";
-import type {
-  BrowserSpeechRecognition,
-  BrowserSpeechRecognitionResultEvent,
-} from "./speechRecognitionTypes";
+import type { BrowserSpeechRecognition } from "./speechRecognitionTypes";
 import {
   stopPronunciationCheckEvent,
   useSentenceCheck,
@@ -1771,34 +1768,6 @@ function ActionButton({
       {children}
     </button>
   );
-}
-
-function getSpeechRecognitionTranscripts(
-  event: BrowserSpeechRecognitionResultEvent,
-) {
-  const transcripts: string[] = [];
-
-  for (
-    let resultIndex = 0;
-    resultIndex < event.results.length;
-    resultIndex += 1
-  ) {
-    const result = event.results[resultIndex];
-
-    for (
-      let alternativeIndex = 0;
-      alternativeIndex < result.length;
-      alternativeIndex += 1
-    ) {
-      const transcript = result[alternativeIndex]?.transcript.trim();
-
-      if (transcript) {
-        transcripts.push(transcript);
-      }
-    }
-  }
-
-  return transcripts;
 }
 
 function transcriptMatchesWord(transcript: string, targetWord: string) {
