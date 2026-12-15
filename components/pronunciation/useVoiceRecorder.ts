@@ -13,6 +13,13 @@ export const maxRecordingSeconds = 15;
  */
 export const recordingPreRollMs = 400;
 
+/**
+ * How long prepare() may take before a page shows "allow the microphone".
+ * With access already granted the mic is ready well within this, so the hint
+ * only appears while the permission prompt is open.
+ */
+export const micHintDelayMs = 400;
+
 // First supported type wins: Opus in WebM on Chrome/Firefox, MP4 on Safari.
 const mimeTypeCandidates = [
   "audio/webm;codecs=opus",
@@ -89,6 +96,9 @@ export function useVoiceRecorder({
   const statusRef = useRef<RecorderStatus>("idle");
   const preparedStreamRef = useRef<MediaStream | null>(null);
   const preparingRef = useRef<Promise<MediaStream | null> | null>(null);
+  // Bumped by cancel(), so a mic request still waiting on the permission
+  // prompt drops its stream when it arrives instead of leaving the mic on.
+  const acquireIdRef = useRef(0);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const stopRequestedRef = useRef(false);
   const timersRef = useRef<{ tick?: number; autoStop?: number }>({});
@@ -150,7 +160,11 @@ export function useVoiceRecorder({
       return null;
     }
 
-    preparingRef.current = navigator.mediaDevices
+    const acquireId = acquireIdRef.current;
+    const isCurrent = () =>
+      mountedRef.current && acquireId === acquireIdRef.current;
+
+    const preparing = navigator.mediaDevices
       // Echo cancellation off: it switches phones into call audio, which made
       // the countdown, beep and result sounds crackle (iPad) or go silent
       // (Android) while the mic was open.
@@ -158,7 +172,7 @@ export function useVoiceRecorder({
         audio: { echoCancellation: false, noiseSuppression: true },
       })
       .then((micStream) => {
-        if (!mountedRef.current) {
+        if (!isCurrent()) {
           stopTracks(micStream);
           return null;
         }
@@ -166,14 +180,15 @@ export function useVoiceRecorder({
         return micStream;
       })
       .catch((micError: unknown) => {
-        if (mountedRef.current) setError(toRecorderError(micError));
+        if (isCurrent()) setError(toRecorderError(micError));
         return null;
       })
       .finally(() => {
-        preparingRef.current = null;
+        if (preparingRef.current === preparing) preparingRef.current = null;
       });
 
-    return preparingRef.current;
+    preparingRef.current = preparing;
+    return preparing;
   }
 
   /** Asks for mic access now. Resolves to false if it's unavailable. */
@@ -290,8 +305,14 @@ export function useVoiceRecorder({
     }
   }
 
-  /** Stops recording and drops a prepared mic stream without recording. */
+  /**
+   * Stops recording and drops a prepared mic stream without recording. A mic
+   * request still waiting for permission is abandoned; the next prepare() or
+   * start() makes a new one.
+   */
   function cancel() {
+    acquireIdRef.current += 1;
+    preparingRef.current = null;
     stop();
     stopTracks(preparedStreamRef.current);
     preparedStreamRef.current = null;

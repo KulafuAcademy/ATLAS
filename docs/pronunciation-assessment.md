@@ -41,7 +41,7 @@ Both are server-side only: no `NEXT_PUBLIC_` prefix, never bundled into the brow
 ## How it works
 
 ```
-tap "Say right"  ─► prepare(): ask for mic ─► "Get ready" 3-2-1
+tap "Say right"  ─► prepare(): ask for mic ─► mic ready ─► "Get ready" 3-2-1
                                                    │
                          "Speak now" ─► startRecording() (MediaRecorder)
                                                    │  3 s for a word, 10 s for the sentence
@@ -53,7 +53,7 @@ tap "Say right"  ─► prepare(): ask for mic ─► "Get ready" 3-2-1
         └─ HTTP error / offline ─► panel: kid-friendly notice
 ```
 
-The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`, `tongueTwisterAnswerSeconds`) are the card's existing ones. The mic is requested on the tap, not when the countdown ends: iOS Safari is happier with that, and recording starts immediately at "Speak now". If the permission prompt is still open when "Speak now" arrives, recording starts as soon as the learner allows it, and stops at the end of the window.
+The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`, `tongueTwisterAnswerSeconds`) are the card's existing ones. The mic is requested on the tap, not when the countdown ends: iOS Safari is happier with that, and recording starts immediately at "Speak now". The countdown starts only once the mic is ready, so a slow answer to the permission prompt can't shorten the answer window. If that takes longer than `micHintDelayMs` (the prompt is probably open), the page shows "Allow the microphone to start."; if access is refused, it shows the mic notice and no countdown runs. Cancelling while the prompt is open (closing the modal, starting another check) drops the mic stream when it arrives.
 
 - **No client-side conversion.** The blob from MediaRecorder is uploaded as-is, and the server decodes it with ffmpeg (16 kHz mono). The mime type is the first one `MediaRecorder.isTypeSupported()` accepts from `audio/webm;codecs=opus`, `audio/webm`, `audio/mp4`, `audio/ogg;codecs=opus`, `audio/ogg`. The file name matches it: `recording.webm` / `.mp4` / `.ogg`.
 - **One attempt at a time.** From the tap until the result arrives, every "Say ..." button and the panel's "Try again" are disabled (`isBusy`), and the panel shows "Checking...". The first request after the server starts can take several seconds.
@@ -237,6 +237,8 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 
 - [ ] Status badge shows _ready_ when the server is up and _offline_ when the URL is wrong.
 - [ ] Denying mic permission shows the friendly "allow the microphone" notice, and the page still works after allowing it.
+- [ ] With the site's mic permission reset, tap "Say right" and wait a few seconds before allowing: no countdown runs while the prompt is open, "Allow the microphone to start." appears, and after allowing, the full 3-2-1 and answer window run. Same in the Practice page modal.
+- [ ] With the prompt open, close the modal (or start another check), then allow: no countdown starts and the browser's mic indicator turns off.
 - [ ] "Say right" → countdown → panel shows "Listening..." with a moving level meter → "Checking..." → score.
 - [ ] "Say the sentence" records for the full 10 s window and scores every word.
 - [ ] Step 3/4 shows "<grade label> · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays its grade sound (`playResultSound()`).
