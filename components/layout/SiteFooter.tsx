@@ -5,6 +5,8 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 const MODEL_URL = "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft";
 const LICENSE_URL = "https://www.apache.org/licenses/LICENSE-2.0";
 const PAPER_URL = "https://arxiv.org/abs/2109.11680";
+// Notices for the code and fonts sent to the browser, made by npm run licenses.
+const NOTICES_URL = "/third-party-licenses.txt";
 
 const linkClass = "underline decoration-white/30 underline-offset-2 transition hover:text-white";
 
@@ -47,6 +49,11 @@ export function SiteFooter() {
             en: ". The model weights are used without modification; ATLAS is not endorsed by its authors.",
             ja: "。モデルの重みは改変せずに使用しています。ATLAS は作成者による推奨を受けたものではありません。",
           })}
+        </p>
+        <p className="mt-[8px]">
+          <a href={NOTICES_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
+            {text({ en: "Open-source licenses", ja: "オープンソースライセンス" })}
+          </a>
         </p>
       </div>
     </footer>
