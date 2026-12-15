@@ -1,7 +1,6 @@
 import { LocalizedText } from "@/components/common/LocalizedText";
 import { TrainingCurriculum } from "@/components/training/TrainingCurriculum";
 import { trainingCategories } from "@/data/trainingCategories";
-import { trainingSections } from "@/data/trainingSections";
 
 export default function HomePage() {
   return (
@@ -33,10 +32,7 @@ export default function HomePage() {
         </p>
       </section>
 
-      <TrainingCurriculum
-        categories={trainingCategories}
-        sections={trainingSections}
-      />
+      <TrainingCurriculum categories={trainingCategories} />
     </div>
   );
 }

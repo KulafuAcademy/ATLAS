@@ -70,7 +70,6 @@ export function useSentenceCheck(
       window.removeEventListener(stopPronunciationCheckEvent, stop);
       stop();
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   function start(targetSentence: string) {
