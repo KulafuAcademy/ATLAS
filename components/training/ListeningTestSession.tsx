@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import type { LocalizedText } from "@/lib/i18n";
 import type { MinimalPair } from "@/types/training";
 
-import { getPublicAudioPath } from "./audio";
+import { getPublicAudioPath, getSpeechUrl } from "./audio";
 
 type QuizTarget = "A" | "B";
 
@@ -124,13 +124,15 @@ export function ListeningTestSession({
 
     setFeedback({ tone: "neutral", text: copy.ready });
 
-    if (!useRecordedAudio) {
-      speakWithTts(word);
-      return;
-    }
-
+    // The ElevenLabs voice first. Recorded MP3s are its fallback only in
+    // tests that use them; speech synthesis is the last resort either way.
     const audio = new Audio(
-      getPublicAudioPath("words", currentQuestion.pair.soundFocus, word),
+      getSpeechUrl(
+        word,
+        useRecordedAudio
+          ? getPublicAudioPath("words", currentQuestion.pair.soundFocus, word)
+          : null,
+      ),
     );
     let fellBack = false;
 

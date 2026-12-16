@@ -24,7 +24,7 @@ import { gradeKeyOf } from "@/lib/pronunciation/grades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
-import { getPublicAudioPath } from "./audio";
+import { getPublicAudioPath, getSpeechUrl } from "./audio";
 import { GlossedSentence } from "@/components/words/GlossedSentence";
 import {
   createAudioContext,
@@ -532,7 +532,8 @@ function PairPracticeCard({
     }
 
     if (audioPath) {
-      const audio = new Audio(audioPath);
+      // The ElevenLabs voice, with the recorded MP3 as its fallback.
+      const audio = new Audio(getSpeechUrl(textToSpeak, audioPath));
       let fellBack = false;
 
       const fallbackToTts = () => {

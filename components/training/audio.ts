@@ -30,9 +30,22 @@ export function getSentenceFilename(sentence: string) {
     .replace(/^-|-$/g, "");
 }
 
-// Plays a recorded MP3, falling back to speech synthesis when the file is
-// missing or fails to play. Only one clip plays at a time per component.
-// onEnd runs once, when the clip or its spoken fallback finishes.
+// Builds the URL that speaks text with the ElevenLabs voice (app/api/tts).
+// When ElevenLabs can't answer, the route redirects to recordedPath, the
+// existing MP3; with no recordedPath it fails, so callers' onerror handlers
+// fall back to the browser's own voice.
+export function getSpeechUrl(text: string, recordedPath?: string | null) {
+  // "v" moves past clips browsers cached for a week under the first version
+  // of this route; the route now revalidates every play itself.
+  const params = new URLSearchParams({ text, v: "2" });
+  if (recordedPath) params.set("fallback", recordedPath);
+  return `/api/tts?${params}`;
+}
+
+// Plays text with the ElevenLabs voice. The recorded MP3 at path is the
+// fallback, then speech synthesis when neither can play. Only one clip plays
+// at a time per component. onEnd runs once, when the clip or its spoken
+// fallback finishes.
 export function useRecordedAudio() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -54,16 +67,11 @@ export function useRecordedAudio() {
       onEnd?.();
     };
 
-    if (!path) {
-      speakWord(fallbackText, rate, finish);
-      return;
-    }
-
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
 
-    const audio = new Audio(path);
+    const audio = new Audio(getSpeechUrl(fallbackText, path));
     let fellBack = false;
 
     // Skip the fallback when this clip was already replaced by a newer one.
