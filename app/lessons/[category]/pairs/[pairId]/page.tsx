@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 
 import { PageHeader } from "@/components/common/PageHeader";
 import { LessonStepNav } from "@/components/training/LessonStepNav";
-import { SinglePairPractice } from "@/components/training/MinimalPairTrainer";
+import { SinglePairPractice } from "@/components/training/SinglePairPractice";
 import { trainingSections } from "@/data/trainingSections";
 import { getLessonHref, getPairHref, getPairWithNeighbors } from "@/lib/training";
 

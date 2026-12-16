@@ -11,34 +11,36 @@ import {
   playIncorrectSound,
   playResultSound,
 } from "@/components/training/feedbackSounds";
-import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
+import { stopPronunciationCheckEvent } from "@/components/training/pronunciationCheckEvent";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
 import { celebrationFor, isPerfectResult } from "@/lib/pronunciation/grades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
+import { IpaDetails } from "./IpaComparison";
 import {
   assessmentNoticeText,
-  CheckingIndicator,
   findWord,
-  FocusTip,
   formatIpa,
-  IpaDetails,
-  IssueItem,
   isPerfect,
   labelClassName,
   panelCopy,
-  PlaybackButton,
   primaryButtonClassName,
+  type PanelCopy,
+} from "./panelCopy";
+import {
+  CheckingIndicator,
+  FocusTip,
+  IssueItem,
+  PlaybackButton,
   ResultHeadline,
-} from "./PronunciationPanel";
-import type { PanelCopy } from "./PronunciationPanel";
+} from "./results";
 import { usePronunciationAssessment } from "./usePronunciationAssessment";
 import { micHintDelayMs, recordingPreRollMs } from "./useVoiceRecorder";
 
 const prepareSeconds = 3;
-// Same answer windows as the pair page (MinimalPairTrainer).
+// Same answer windows as the pair page (SinglePairPractice).
 const answerSeconds = { word: 3, sentence: 10 };
 
 const modalCopy = {
