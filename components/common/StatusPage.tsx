@@ -7,7 +7,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import {
   primaryButtonClassName,
   secondaryButtonClassName,
-} from "@/components/pronunciation/PronunciationPanel";
+} from "@/components/pronunciation/panelCopy";
 import type { LocalizedText } from "@/lib/i18n";
 
 type StatusPageProps = {

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
-import { primaryButtonClassName, secondaryButtonClassName } from "@/components/pronunciation/PronunciationPanel";
+import { primaryButtonClassName, secondaryButtonClassName } from "@/components/pronunciation/panelCopy";
 import { readStorage, writeStorage } from "@/lib/safeStorage";
 import {
   applyTheme,
