@@ -4,6 +4,7 @@ import {
   maxSpeechTextLength,
   speechConfig,
   speechEtag,
+  speechKind,
   synthesizeSpeech,
 } from "@/lib/speech/elevenlabs";
 
@@ -45,7 +46,7 @@ export async function GET(request: Request) {
         new Response(null, { status: 302, headers: { Location: fallback } })
       : Response.json({ error: "Speech is unavailable." }, { status: 503 });
 
-  const config = speechConfig();
+  const config = speechConfig(speechKind(rawText, fallback));
   if (!config || !rawText || rawText.length > maxSpeechTextLength) {
     return fallbackResponse();
   }

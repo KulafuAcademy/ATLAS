@@ -45,14 +45,38 @@ export type SpeechConfig = {
   wordTag: string;
 };
 
-/** The ElevenLabs settings, or null when no API key is set. */
-export function speechConfig(): SpeechConfig | null {
+/** What is being spoken; each kind can have its own voice. */
+export type SpeechKind = "word" | "twister" | "sentence";
+
+/**
+ * A single word is a "word"; text whose recorded fallback lives under
+ * /twisters/ is a "twister"; anything else is a "sentence".
+ */
+export function speechKind(text: string, fallbackPath: string | null): SpeechKind {
+  if (!/\s/.test(text.trim())) return "word";
+  if (fallbackPath?.startsWith("/twisters/")) return "twister";
+  return "sentence";
+}
+
+// The voice for each kind. Unset ones use ELEVENLABS_VOICE_ID, then the default.
+function voiceFor(kind: SpeechKind) {
+  const specific =
+    kind === "word"
+      ? process.env.ELEVENLABS_WORD_VOICE_ID
+      : kind === "twister"
+        ? process.env.ELEVENLABS_TWISTER_VOICE_ID
+        : undefined;
+  return specific?.trim() || process.env.ELEVENLABS_VOICE_ID || defaultVoiceId;
+}
+
+/** The ElevenLabs settings for that kind of text, or null when no API key is set. */
+export function speechConfig(kind: SpeechKind = "sentence"): SpeechConfig | null {
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) return null;
   const modelId = process.env.ELEVENLABS_MODEL_ID || defaultModelId;
   return {
     key,
-    voiceId: process.env.ELEVENLABS_VOICE_ID || defaultVoiceId,
+    voiceId: voiceFor(kind),
     modelId,
     wordTag: tagModels.test(modelId)
       ? (process.env.ELEVENLABS_WORD_TAG ?? "").trim()
