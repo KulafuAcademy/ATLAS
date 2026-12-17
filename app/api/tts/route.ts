@@ -50,7 +50,7 @@ export async function GET(request: Request) {
     return fallbackResponse();
   }
 
-  const spokenText = buildSpeechText(rawText);
+  const spokenText = buildSpeechText(rawText, config);
   const etag = speechEtag(spokenText, config);
   // The browser checks back on every play ("no-cache"), so a new voice or
   // model takes effect at once. When nothing changed it answers from its own

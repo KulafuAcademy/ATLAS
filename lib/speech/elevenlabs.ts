@@ -9,22 +9,23 @@ import { createHash } from "node:crypto";
 
 // "Jessica": a clear American English voice from the ElevenLabs defaults.
 const defaultVoiceId = "cgSgspJ2msm6clMCkdW9";
-// English-only, so short words aren't read as another language ("lice" came
-// out as "laisa" on the multilingual model). Words are sent as plain
-// spelling: IPA phoneme tags garbled them (1 of 20 test words heard right,
-// against 18 of 20 for plain spelling).
-const defaultModelId = "eleven_turbo_v2";
+// ElevenLabs' newest model. Words are sent as plain spelling, and the
+// language is pinned to English so short words aren't read as another
+// language ("lice" came out as "laisa" on the multilingual model).
+const defaultModelId = "eleven_v4";
+const languageCode = "en";
 
-const voiceSettings = { stability: 0.75, similarity_boost: 0.75 };
+// Stability at its maximum ("Robust") keeps every word's delivery the same;
+// in testing, plain "light." came out identical in 4 of 4 takes.
+const voiceSettings = { stability: 1, similarity_boost: 0.75 };
 
-// Speech the voice treats as coming just before a single word. It isn't
-// spoken, but every word then ends the same sentence, so both words of a
-// pair get the same falling tone instead of each guessing its own.
-const singleWordContext = "The word is";
+// Only v3 and v4 understand audio tags like "[precise articulation]"; older
+// models read them aloud.
+const tagModels = /^eleven_v[34]/;
 
 // Bump when the request changes in a way the voice, model and text don't
-// show (voice settings, context), so browsers fetch new clips.
-const speechVersion = "4";
+// show (voice settings, language), so browsers fetch new clips.
+const speechVersion = "6";
 
 const requestTimeoutMs = 8000;
 
@@ -36,26 +37,40 @@ export const maxSpeechTextLength = 300;
 const maxCachedClips = 400;
 const clipCache = new Map<string, ArrayBuffer>();
 
-export type SpeechConfig = { key: string; voiceId: string; modelId: string };
+export type SpeechConfig = {
+  key: string;
+  voiceId: string;
+  modelId: string;
+  /** Audio tag put before single words, e.g. "[precise articulation]". */
+  wordTag: string;
+};
 
 /** The ElevenLabs settings, or null when no API key is set. */
 export function speechConfig(): SpeechConfig | null {
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) return null;
+  const modelId = process.env.ELEVENLABS_MODEL_ID || defaultModelId;
   return {
     key,
     voiceId: process.env.ELEVENLABS_VOICE_ID || defaultVoiceId,
-    modelId: process.env.ELEVENLABS_MODEL_ID || defaultModelId,
+    modelId,
+    wordTag: tagModels.test(modelId)
+      ? (process.env.ELEVENLABS_WORD_TAG ?? "").trim()
+      : "",
   };
 }
 
 /**
  * The text sent to ElevenLabs: the plain spelling, ending with a full stop.
  * Without one, a bare word often comes out with a rising, question-like tone.
+ * A single word gets the optional ELEVENLABS_WORD_TAG in front; tongue
+ * twisters and sentences never do.
  */
-export function buildSpeechText(text: string) {
+export function buildSpeechText(text: string, config: SpeechConfig) {
   const tidy = text.replace(/\s+/g, " ").trim();
-  return /[.!?]$/.test(tidy) ? tidy : `${tidy}.`;
+  const spoken = /[.!?]$/.test(tidy) ? tidy : `${tidy}.`;
+  const isSingleWord = !/\s/.test(tidy);
+  return isSingleWord && config.wordTag ? `${config.wordTag} ${spoken}` : spoken;
 }
 
 /** Changes whenever the clip would sound different, for browser caching. */
@@ -78,8 +93,6 @@ export async function synthesizeSpeech(
   signal?: AbortSignal,
 ) {
   const cacheKey = `${speechVersion}|${config.voiceId}|${config.modelId}|${spokenText}`;
-  // Tongue twisters and sentences have spaces; a single word has none.
-  const isSingleWord = !/\s/.test(spokenText);
   const cached = clipCache.get(cacheKey);
   if (cached) {
     // Re-insert so the most recently used clips are evicted last.
@@ -102,8 +115,8 @@ export async function synthesizeSpeech(
         },
         body: JSON.stringify({
           text: spokenText,
-          ...(isSingleWord ? { previous_text: singleWordContext } : {}),
           model_id: config.modelId,
+          language_code: languageCode,
           // Higher stability keeps single words steady from one play to the next.
           voice_settings: voiceSettings,
         }),
