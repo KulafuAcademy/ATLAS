@@ -33,12 +33,6 @@ export type ConsonantManner =
 
 export type Voicing = "voiceless" | "voiced";
 
-export type IpaSection = {
-  title: LocalizedText;
-  href: string;
-  description: LocalizedText;
-};
-
 type IpaSymbolBase = {
   symbol: string;
   slug: string;
