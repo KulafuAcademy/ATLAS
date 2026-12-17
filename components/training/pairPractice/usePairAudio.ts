@@ -81,13 +81,12 @@ export function usePairAudio({
     const audio = new Audio(getSpeechUrl(text, audioPath));
     let fellBack = false;
 
+    // Skip the fallback when this clip was stopped or replaced by a newer one:
+    // pausing it rejects play() and that isn't a failure to play.
     const fallbackToTts = () => {
-      if (fellBack) return;
+      if (fellBack || audioRef.current !== audio) return;
       fellBack = true;
-
-      if (audioRef.current === audio) {
-        audioRef.current = null;
-      }
+      audioRef.current = null;
 
       speakWithTts(text, type, notify, slow);
     };
