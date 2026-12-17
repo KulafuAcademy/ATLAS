@@ -9,6 +9,8 @@ import { getSoundAudioPath, useExclusiveAudio } from "@/components/training/audi
 import { formatCategory, getSymbolCopy, uiText } from "@/lib/i18n";
 import type { IpaCategory, IpaSymbol } from "@/types/ipa";
 
+import { groupSounds } from "./soundGroups";
+
 const categoryOptions = ["all", "vowel", "consonant"] as const;
 
 type SoundLibraryProps = {
@@ -21,7 +23,7 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
   const [query, setQuery] = useState("");
   // Plays the recorded word when one exists, otherwise speech synthesis.
   // Only one word plays at a time; the others are locked until it ends.
-  const { activeId, play } = useExclusiveAudio();
+  const audio = useExclusiveAudio();
 
   const visibleSymbols = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -96,86 +98,145 @@ export function SoundLibrary({ symbols }: SoundLibraryProps) {
         </p>
       </div>
 
-      {visibleSymbols.length > 0 ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {visibleSymbols.map((symbol) => {
-            const copy = getSymbolCopy(symbol, language);
-
-            return (
-              <article
-                key={symbol.slug}
-                className="flex flex-col justify-between border border-white/10 p-6 transition hover:border-white/35"
-              >
-                <div>
-                  <div className="flex items-start justify-between gap-4">
-                    <Link
-                      href={`/sounds/${symbol.slug}`}
-                      className="text-6xl font-semibold text-white transition hover:text-white/70"
-                    >
-                      {symbol.symbol}
-                    </Link>
-                    <p className="text-xs uppercase tracking-[0.24em] text-white/70">
-                      {formatCategory(symbol.category, language)}
-                    </p>
-                  </div>
-                  <h2 className="mt-4 text-lg font-medium text-white/90">
-                    {copy.label}
-                  </h2>
-                  <p className="mt-2 line-clamp-2 leading-7 text-white/75">
-                    {copy.description}
-                  </p>
-                </div>
-
-                <div>
-                  <div className="mt-5 flex flex-wrap gap-2">
-                    {symbol.exampleWords.map((word) => {
-                      // A word can be on more than one card (e.g. "see"),
-                      // so the sound is part of the id.
-                      const id = `${symbol.slug}:${word}`;
-                      const playing = activeId === id;
-                      const locked = activeId !== null && !playing;
-
-                      return (
-                        <button
-                          key={word}
-                          type="button"
-                          disabled={locked}
-                          aria-pressed={playing}
-                          onClick={() =>
-                            play(id, getSoundAudioPath(symbol.category, word), word, 0.8)
-                          }
-                          className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
-                            playing
-                              ? "border-accent bg-accent text-on-accent"
-                              : `border-white/10 text-white/80 ${
-                                  locked ? "" : "hover:border-white/35 hover:text-white"
-                                }`
-                          }`}
-                        >
-                          <SpeakerIcon
-                            className={`h-3 w-3 ${playing ? "animate-pulse" : ""}`}
-                          />
-                          {word}
-                        </button>
-                      );
-                    })}
-                  </div>
-                  <Link
-                    href={`/sounds/${symbol.slug}`}
-                    className="mt-5 inline-flex text-sm font-medium text-white underline underline-offset-4 transition hover:text-white/70"
-                  >
-                    {text(uiText.studySound)}
-                  </Link>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      ) : (
+      {visibleSymbols.length === 0 ? (
         <div className="border border-white/10 p-8 text-white/75">
           {text(uiText.noEntries)}
         </div>
+      ) : category === "all" ? (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {visibleSymbols.map((symbol) => (
+            <SoundCard key={symbol.slug} symbol={symbol} audio={audio} />
+          ))}
+        </div>
+      ) : (
+        <div className="space-y-12">
+          {groupSounds(visibleSymbols, category, language).map((group) => (
+            <section key={group.id} className="space-y-6">
+              <div className="border-t border-white/10 pt-8">
+                <h2 className="text-sm uppercase tracking-[0.28em] text-white/70">
+                  {group.title}
+                </h2>
+                <p className="mt-3 max-w-2xl leading-7 text-white/75">
+                  {group.description}
+                </p>
+              </div>
+
+              <div className="space-y-6">
+                {group.rows.map((row) => (
+                  <div
+                    key={row.id}
+                    className="grid gap-3 lg:grid-cols-[160px_1fr] lg:gap-4"
+                  >
+                    <div className="flex items-baseline gap-3 lg:block lg:border lg:border-white/10 lg:p-4">
+                      <p className="text-xs uppercase tracking-[0.22em] text-white/70">
+                        {text(uiText.class)}
+                      </p>
+                      <p className="text-base capitalize text-white lg:mt-2 lg:text-lg">
+                        {row.label}
+                      </p>
+                    </div>
+                    <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                      {row.symbols.map((symbol) => (
+                        <SoundCard
+                          key={symbol.slug}
+                          symbol={symbol}
+                          audio={audio}
+                          headingLevel="h3"
+                        />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
       )}
     </div>
+  );
+}
+
+type SoundCardProps = {
+  symbol: IpaSymbol;
+  audio: ReturnType<typeof useExclusiveAudio>;
+  // h3 when the card sits under a group heading.
+  headingLevel?: "h2" | "h3";
+};
+
+function SoundCard({
+  symbol,
+  audio: { activeId, play },
+  headingLevel: Heading = "h2",
+}: SoundCardProps) {
+  const { language, text } = useLanguage();
+  const copy = getSymbolCopy(symbol, language);
+
+  return (
+      <article
+        key={symbol.slug}
+        className="flex flex-col justify-between border border-white/10 p-6 transition hover:border-white/35"
+      >
+        <div>
+          <div className="flex items-start justify-between gap-4">
+            <Link
+              href={`/sounds/${symbol.slug}`}
+              className="text-6xl font-semibold text-white transition hover:text-white/70"
+            >
+              {symbol.symbol}
+            </Link>
+            <p className="text-xs uppercase tracking-[0.24em] text-white/70">
+              {formatCategory(symbol.category, language)}
+            </p>
+          </div>
+          <Heading className="mt-4 text-lg font-medium text-white/90">
+            {copy.label}
+          </Heading>
+          <p className="mt-2 line-clamp-2 leading-7 text-white/75">
+            {copy.description}
+          </p>
+        </div>
+
+        <div>
+          <div className="mt-5 flex flex-wrap gap-2">
+            {symbol.exampleWords.map((word) => {
+              // A word can be on more than one card (e.g. "see"),
+              // so the sound is part of the id.
+              const id = `${symbol.slug}:${word}`;
+              const playing = activeId === id;
+              const locked = activeId !== null && !playing;
+
+              return (
+                <button
+                  key={word}
+                  type="button"
+                  disabled={locked}
+                  aria-pressed={playing}
+                  onClick={() =>
+                    play(id, getSoundAudioPath(symbol.category, word), word, 0.8)
+                  }
+                  className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
+                    playing
+                      ? "border-accent bg-accent text-on-accent"
+                      : `border-white/10 text-white/80 ${
+                          locked ? "" : "hover:border-white/35 hover:text-white"
+                        }`
+                  }`}
+                >
+                  <SpeakerIcon
+                    className={`h-3 w-3 ${playing ? "animate-pulse" : ""}`}
+                  />
+                  {word}
+                </button>
+              );
+            })}
+          </div>
+          <Link
+            href={`/sounds/${symbol.slug}`}
+            className="mt-5 inline-flex text-sm font-medium text-white underline underline-offset-4 transition hover:text-white/70"
+          >
+            {text(uiText.studySound)}
+          </Link>
+        </div>
+      </article>
   );
 }
