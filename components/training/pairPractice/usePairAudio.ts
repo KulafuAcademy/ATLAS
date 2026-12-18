@@ -1,64 +1,32 @@
 "use client";
 
-import { useCallback, useRef } from "react";
+import { useExclusiveAudio } from "../audio";
 
 import { slowPlaybackRate, type FeedbackType } from "./copy";
 
 /**
  * Plays a recorded MP3 when there is one, otherwise falls back to browser
- * speech synthesis. Starting a new sound stops the previous one.
+ * speech synthesis. Like every audio button, one clip plays at a time on the
+ * page and other clicks are ignored until it finishes.
  *
- * `onPlaying` runs when playback starts; `onUnsupported` runs when the
- * browser has no speech synthesis to fall back to. Both get the `type` the
- * sound was played for, so the message shows under the right step.
+ * `onPlaying` runs when playback starts and `onEnded` when it finishes, for
+ * clips played with `notify`; `onUnsupported` runs when the browser has no
+ * speech synthesis to fall back to. `onPlaying` and `onUnsupported` get the
+ * `type` the sound was played for, so the message shows under the right step.
  */
 export function usePairAudio({
   onPlaying,
+  onEnded,
   onUnsupported,
 }: {
   onPlaying: (type: FeedbackType, text: string) => void;
+  onEnded: () => void;
   onUnsupported: (type: FeedbackType) => void;
 }) {
-  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const { activeId, busy, play } = useExclusiveAudio();
 
-  const stop = useCallback(() => {
-    if (audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-      audioRef.current = null;
-    }
-
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      window.speechSynthesis.cancel();
-    }
-  }, []);
-
-  function speakWithTts(
-    text: string,
-    type: FeedbackType,
-    notify: boolean,
-    slow: boolean,
-  ) {
-    if (!("speechSynthesis" in window)) {
-      onUnsupported(type);
-      return;
-    }
-
-    window.speechSynthesis.cancel();
-
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "en-US";
-    utterance.rate = slow ? 0.85 * slowPlaybackRate : 0.85;
-    utterance.pitch = 1;
-
-    window.speechSynthesis.speak(utterance);
-
-    if (notify) {
-      onPlaying(type, text);
-    }
-  }
-
-  async function speak(
+  // Returns false when another clip is already playing.
+  function speak(
     text: string,
     type: FeedbackType,
     { audioPath, notify = true, slow = false }: {
@@ -67,48 +35,25 @@ export function usePairAudio({
       slow?: boolean;
     } = {},
   ) {
-    stop();
+    const started = play(`${type}:${text}`, audioPath ?? null, text, {
+      rate: slow ? 0.85 * slowPlaybackRate : 0.85,
+      // MP3 files in the public folder are recorded at normal speed.
+      playbackRate: slow ? slowPlaybackRate : 1,
+      onEnd: notify ? onEnded : undefined,
+      onUnsupported: () => onUnsupported(type),
+    });
 
-    if (!audioPath) {
-      speakWithTts(text, type, notify, slow);
-      return;
-    }
-
-    const audio = new Audio(audioPath);
-    let fellBack = false;
-
-    const fallbackToTts = () => {
-      if (fellBack) return;
-      fellBack = true;
-
-      if (audioRef.current === audio) {
-        audioRef.current = null;
-      }
-
-      speakWithTts(text, type, notify, slow);
-    };
-
-    // MP3 files in the public folder are recorded at normal speed.
-    audio.playbackRate = slow ? slowPlaybackRate : 1;
-    audioRef.current = audio;
-
-    audio.onended = () => {
-      if (audioRef.current === audio) {
-        audioRef.current = null;
-      }
-    };
-    audio.onerror = fallbackToTts;
-
-    if (notify) {
+    if (started && notify) {
       onPlaying(type, text);
     }
 
-    try {
-      await audio.play();
-    } catch {
-      fallbackToTts();
-    }
+    return started;
   }
 
-  return { speak, stop };
+  // True while the clip played for this type and text is playing.
+  function isPlaying(type: FeedbackType, text: string) {
+    return activeId === `${type}:${text}`;
+  }
+
+  return { speak, busy, isPlaying };
 }

@@ -9,7 +9,7 @@ import type { WordCheckState } from "@/components/pronunciation/WordAssessmentMo
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import {
   getPublicAudioPath,
-  useRecordedAudio,
+  useExclusiveAudio,
 } from "@/components/training/audio";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
@@ -101,7 +101,8 @@ function PairCard({
 }) {
   const { language } = useLanguage();
   const copy = pairCardCopy[language];
-  const play = useRecordedAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
+  const twisterPlaying = activeId === "twister";
   const twisterAudioPath = getPublicAudioPath(
     "twisters",
     pair.soundFocus,
@@ -117,6 +118,8 @@ function PairCard({
           { word: pair.wordB, ipa: pair.ipaB },
         ].map(({ word, ipa }) => {
           const audioPath = getPublicAudioPath("words", pair.soundFocus, word);
+          const playing = activeId === `word:${word}`;
+          const locked = busy && !playing;
 
           return (
             <div
@@ -131,15 +134,25 @@ function PairCard({
                 <button
                   type="button"
                   aria-label={copy.listenTo(word)}
-                  onClick={() => play(audioPath, word)}
-                  className="flex h-9 items-center justify-center gap-1.5 border border-white/10 bg-black px-2 text-xs font-semibold text-white transition hover:border-white/35 focus:outline-none"
+                  disabled={locked}
+                  aria-pressed={playing}
+                  onClick={() => play(`word:${word}`, audioPath, word)}
+                  className={`flex h-9 items-center justify-center gap-1.5 border px-2 text-xs font-semibold transition focus:outline-none ${
+                    playing
+                      ? "border-accent bg-accent text-on-accent"
+                      : `border-white/10 bg-black text-white ${locked ? "" : "hover:border-white/35"}`
+                  }`}
                 >
-                  <SpeakerIcon className="h-3.5 w-3.5 shrink-0 text-white/75" />
+                  <SpeakerIcon
+                    className={`h-3.5 w-3.5 shrink-0 ${playing ? "animate-pulse" : "text-white/75"}`}
+                  />
                   <span className="hidden sm:inline">{copy.listen}</span>
                 </button>
                 <button
                   type="button"
                   aria-label={copy.sayWord(word)}
+                  // Recording while a clip plays would pick up the clip.
+                  disabled={busy}
                   onClick={() =>
                     onCheck({
                       kind: "word",
@@ -150,7 +163,9 @@ function PairCard({
                       audioPath,
                     })
                   }
-                  className="flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
+                  className={`flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition focus:outline-none ${
+                    busy ? "" : "hover:bg-black hover:text-white"
+                  }`}
                 >
                   <MicIcon />
                   <span className="hidden sm:inline">{copy.say}</span>
@@ -169,16 +184,25 @@ function PairCard({
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
+              disabled={busy && !twisterPlaying}
+              aria-pressed={twisterPlaying}
               onClick={() =>
-                play(twisterAudioPath, pair.tongueTwister!.text)
+                play("twister", twisterAudioPath, pair.tongueTwister!.text)
               }
-              className="flex h-10 items-center gap-2 border border-white/10 bg-black px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none"
+              className={`flex h-10 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${
+                twisterPlaying
+                  ? "border-accent bg-accent text-on-accent"
+                  : `border-white/10 bg-black text-white ${busy ? "" : "hover:border-white/35"}`
+              }`}
             >
-              <SpeakerIcon className="h-4 w-4 text-white/75" />
+              <SpeakerIcon
+                className={`h-4 w-4 ${twisterPlaying ? "animate-pulse" : "text-white/75"}`}
+              />
               {copy.listen}
             </button>
             <button
               type="button"
+              disabled={busy}
               onClick={() =>
                 onCheck({
                   kind: "sentence",
@@ -192,7 +216,9 @@ function PairCard({
                   audioPath: twisterAudioPath,
                 })
               }
-              className="flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
+              className={`flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition focus:outline-none ${
+                busy ? "" : "hover:bg-black hover:text-white"
+              }`}
             >
               <MicIcon />
               {copy.saySentence}

@@ -84,19 +84,23 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   const { countdown } = answerCountdown;
   const aiResultsRef = useRef<HTMLDivElement | null>(null);
   const focusTargetRef = useRef<HTMLDivElement | null>(null);
+  // The "Playing: …" message, so it can go once its clip ends.
+  const playingFeedbackRef = useRef<CardFeedback>(null);
 
   function showFeedback(
     type: FeedbackType,
     tone: FeedbackTone,
     textValue: string,
   ) {
-    setCardFeedback({
+    const feedback = {
       pairId: pair.id,
       type,
       tone,
       text: textValue,
       language,
-    });
+    };
+    setCardFeedback(feedback);
+    return feedback;
   }
 
   function getFeedback(type: FeedbackType) {
@@ -112,8 +116,19 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   }
 
   const audio = usePairAudio({
-    onPlaying: (type, played) =>
-      showFeedback(type, "neutral", copy.playing(played)),
+    onPlaying: (type, played) => {
+      playingFeedbackRef.current = showFeedback(
+        type,
+        "neutral",
+        copy.playing(played),
+      );
+    },
+    // Leaves any message that replaced it, such as an error, in place.
+    onEnded: () => {
+      const playing = playingFeedbackRef.current;
+      playingFeedbackRef.current = null;
+      setCardFeedback((current) => (current === playing ? null : current));
+    },
     onUnsupported: (type) => {
       playIncorrectSound();
       showFeedback(type, "error", copy.speechPlaybackUnsupported);
@@ -141,7 +156,6 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   });
 
   const { clear: clearCountdown } = answerCountdown;
-  const { stop: stopAudio } = audio;
 
   useEffect(() => {
     const handleStop = () => onOtherCheckStarted();
@@ -151,9 +165,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     return () => {
       window.removeEventListener(stopPronunciationCheckEvent, handleStop);
       clearCountdown();
-      stopAudio();
     };
-  }, [clearCountdown, stopAudio]);
+  }, [clearCountdown]);
 
   const isRecording = assessment.recorder.status !== "idle";
 
@@ -166,6 +179,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   }, [countdown, isRecording, clearCountdown]);
 
   function startQuiz() {
+    if (audio.busy) return;
+
     const target = pickQuizTarget();
     const word = target === "A" ? pair.wordA : pair.wordB;
 
@@ -206,6 +221,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   // countdown ends. Waiting for the mic first means a slow answer to the
   // permission prompt can't eat into the answer window.
   function startAssessment(kind: AssessmentKind, target: string) {
+    // Recording while a clip plays would pick up the clip.
+    if (audio.busy) return;
+
     window.speechSynthesis?.cancel();
     window.dispatchEvent(new Event(stopPronunciationCheckEvent));
 
@@ -321,7 +339,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     >
       <PronunciationPanel
         assessment={assessment}
-        tryAgainDisabled={isBusy}
+        tryAgainDisabled={isBusy || audio.busy}
         preRolling={countdown?.phase === "prepare"}
         onTryAgain={() => {
           const target = assessment.target;
@@ -371,6 +389,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         {[pair.wordA, pair.wordB].map((word) => (
           <ActionButton
             key={word}
+            playing={audio.isPlaying("listen", word)}
+            locked={audio.busy && !audio.isPlaying("listen", word)}
             onClick={() =>
               void audio.speak(word, "listen", {
                 audioPath: getPublicAudioPath("words", pair.soundFocus, word),
@@ -391,7 +411,12 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         feedback={getFeedback("listening")}
         dimmed={dimmedUnless("none")}
       >
-        <ActionButton intent="primary" onClick={startQuiz}>
+        <ActionButton
+          intent="primary"
+          playing={quizTarget !== null && audio.isPlaying("listening", quizTarget === "A" ? pair.wordA : pair.wordB)}
+          locked={audio.busy}
+          onClick={startQuiz}
+        >
           {copy.playQuiz}
         </ActionButton>
         <div className="grid gap-3 sm:grid-cols-2">
@@ -417,6 +442,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
             key={word}
             intent="primary"
             disabled={isBusy}
+            locked={audio.busy}
             onClick={() => startAssessment("pronunciation", word)}
           >
             {copy.speak(word)}
@@ -513,6 +539,11 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         </div>
         <ActionButton
           disabled={isBusy}
+          playing={audio.isPlaying("tongueTwisterPlayback", tongueTwister.text)}
+          locked={
+            audio.busy &&
+            !audio.isPlaying("tongueTwisterPlayback", tongueTwister.text)
+          }
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
               audioPath: getPublicAudioPath(
@@ -532,6 +563,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         <ActionButton
           intent="primary"
           disabled={isBusy}
+          locked={audio.busy}
           onClick={() => startAssessment("tongueTwister", tongueTwister.text)}
         >
           {copy.saySentence}

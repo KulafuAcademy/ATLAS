@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import type { LessonGuide as LessonGuideData, SoundGuide } from "@/data/lessonGuides";
 
-import { getPublicAudioPath, useRecordedAudio } from "./audio";
+import { getPublicAudioPath, useExclusiveAudio } from "./audio";
 
 const lessonSteps = [
   {
@@ -117,11 +117,11 @@ function SoundCard({
   soundFocus?: string;
 }) {
   const { text } = useLanguage();
-  const play = useRecordedAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
 
   // Plays the recorded word when one exists, otherwise speech synthesis.
   function playWord(word: string) {
-    play(soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
+    play(word, soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
   }
 
   return (
@@ -160,17 +160,30 @@ function SoundCard({
           ))}
         </ol>
         <div className="flex flex-wrap gap-2">
-          {sound.words.map((word) => (
-            <button
-              key={word}
-              type="button"
-              onClick={() => playWord(word)}
-              className="flex h-10 items-center gap-2 border border-white/10 px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none"
-            >
-              <SpeakerIcon className="h-4 w-4 text-white/75" />
-              {word}
-            </button>
-          ))}
+          {sound.words.map((word) => {
+            const playing = activeId === word;
+            const locked = busy && !playing;
+
+            return (
+              <button
+                key={word}
+                type="button"
+                disabled={locked}
+                aria-pressed={playing}
+                onClick={() => playWord(word)}
+                className={`flex h-10 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${
+                  playing
+                    ? "border-accent bg-accent text-on-accent"
+                    : `border-white/10 text-white ${locked ? "" : "hover:border-white/35"}`
+                }`}
+              >
+                <SpeakerIcon
+                  className={`h-4 w-4 ${playing ? "animate-pulse" : "text-white/75"}`}
+                />
+                {word}
+              </button>
+            );
+          })}
         </div>
       </div>
     </article>

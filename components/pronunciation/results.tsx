@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import type { ReactNode } from "react";
 
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
+import { useExclusiveAudio } from "@/components/training/audio";
 import type { Language } from "@/lib/i18n";
 import type {
   AnalyzeSuccess,
@@ -33,50 +34,36 @@ import {
   formatIpa,
   gradeText,
   labelClassName,
-  secondaryButtonClassName,
   type PanelCopy,
 } from "./panelCopy";
 
 // The pieces of a pronunciation result, shared by PronunciationPanel and
 // WordAssessmentModal.
 
+// Plays the learner's own recording, locked like every other audio button.
+// There is no spoken fallback: if the recording won't play, nothing does.
 export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) {
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const [playing, setPlaying] = useState(false);
-
-  useEffect(() => {
-    const audio = audioRef.current;
-    return () => audio?.pause();
-  }, []);
-
-  function toggle() {
-    const audio = audioRef.current;
-    if (!audio) return;
-
-    if (audio.paused) {
-      audio.currentTime = 0;
-      void audio.play().catch(() => setPlaying(false));
-    } else {
-      audio.pause();
-    }
-  }
+  const { activeId, busy, play } = useExclusiveAudio();
+  const playing = activeId !== null;
+  const locked = busy && !playing;
 
   return (
-    <>
-      <audio
-        ref={audioRef}
-        src={url}
-        preload="auto"
-        onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)}
-        onEnded={() => setPlaying(false)}
-        className="hidden"
+    <button
+      type="button"
+      disabled={locked}
+      aria-pressed={playing}
+      onClick={() => play("recording", url, "")}
+      className={`inline-flex h-11 items-center justify-center gap-2 border px-4 text-sm font-semibold transition focus:outline-none ${
+        playing
+          ? "border-accent bg-accent text-on-accent"
+          : `border-white/10 bg-black text-white ${locked ? "" : "hover:border-white/35"}`
+      }`}
+    >
+      <SpeakerIcon
+        className={`h-4 w-4 shrink-0 ${playing ? "animate-pulse" : "text-white/75"}`}
       />
-      <button type="button" onClick={toggle} className={secondaryButtonClassName}>
-        <SpeakerIcon className="h-4 w-4 shrink-0 text-white/75" />
-        {playing ? copy.stopListening : copy.listen}
-      </button>
-    </>
+      {copy.listen}
+    </button>
   );
 }
 

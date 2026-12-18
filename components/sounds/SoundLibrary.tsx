@@ -165,7 +165,7 @@ type SoundCardProps = {
 
 function SoundCard({
   symbol,
-  audio: { activeId, play },
+  audio: { activeId, busy, play },
   headingLevel: Heading = "h2",
 }: SoundCardProps) {
   const { language, text } = useLanguage();
@@ -203,7 +203,7 @@ function SoundCard({
               // so the sound is part of the id.
               const id = `${symbol.slug}:${word}`;
               const playing = activeId === id;
-              const locked = activeId !== null && !playing;
+              const locked = busy && !playing;
 
               return (
                 <button
@@ -212,7 +212,7 @@ function SoundCard({
                   disabled={locked}
                   aria-pressed={playing}
                   onClick={() =>
-                    play(id, getSoundAudioPath(symbol.category, word), word, 0.8)
+                    play(id, getSoundAudioPath(symbol.category, word), word, { rate: 0.8 })
                   }
                   className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
                     playing

@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import {
   getPublicAudioPath,
-  useRecordedAudio,
+  useExclusiveAudio,
 } from "@/components/training/audio";
 import {
   playCorrectSound,
@@ -70,7 +70,7 @@ export function QuickTest({
 }) {
   const { language } = useLanguage();
   const copy = quickTestCopy[language];
-  const play = useRecordedAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
   const [quiz, setQuiz] = useState(() => buildQuiz(pairs));
   const [played, setPlayed] = useState(false);
   const [answer, setAnswer] = useState<QuizTarget | null>(null);
@@ -123,10 +123,18 @@ export function QuickTest({
   const { pair, target } = current;
   const targetWord = target === "A" ? pair.wordA : pair.wordB;
   const isLast = index === quiz.length - 1;
+  const playing = activeId === `question:${index}`;
+  const locked = busy && !playing;
 
   function playTarget() {
-    play(getPublicAudioPath("words", pair.soundFocus, targetWord), targetWord);
-    setPlayed(true);
+    // Each question has its own clip id, so a clip still playing from the
+    // previous question doesn't show on this one's button.
+    const started = play(
+      `question:${index}`,
+      getPublicAudioPath("words", pair.soundFocus, targetWord),
+      targetWord,
+    );
+    if (started) setPlayed(true);
   }
 
   function choose(value: QuizTarget) {
@@ -156,10 +164,16 @@ export function QuickTest({
       <button
         type="button"
         aria-label={copy.play}
+        disabled={locked}
+        aria-pressed={playing}
         onClick={playTarget}
-        className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-accent bg-accent text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
+        className={`mx-auto grid h-20 w-20 place-items-center rounded-full border border-accent transition focus:outline-none ${
+          playing
+            ? "bg-black text-white"
+            : `bg-accent text-on-accent ${locked ? "" : "hover:bg-black hover:text-white"}`
+        }`}
       >
-        <SpeakerIcon className="h-8 w-8" />
+        <SpeakerIcon className={`h-8 w-8 ${playing ? "animate-pulse" : ""}`} />
       </button>
       <div className="grid grid-cols-2 gap-3">
         {(["A", "B"] as const).map((value) => {

@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 
+import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
+
 import {
   answerSecondsFor,
   type CardFeedback,
@@ -242,23 +244,42 @@ function PendingDots() {
   );
 }
 
+// Audio buttons (`playing` given) work like the /sounds page: the one playing
+// inverts with a pulsing speaker, and `locked` ones ignore clicks without
+// greying out while another clip plays.
 export function ActionButton({
   children,
   disabled = false,
+  locked = false,
+  playing,
   onClick,
 }: {
   children: string;
   disabled?: boolean;
+  locked?: boolean;
+  playing?: boolean;
   intent?: "primary" | "secondary";
   onClick: () => void;
 }) {
+  const stateClassName = disabled
+    ? "cursor-not-allowed border-white/10 bg-white/10 text-white/25"
+    : playing
+      ? "border-accent bg-black text-white"
+      : `border-accent bg-accent text-on-accent ${locked ? "" : "hover:bg-black hover:text-white"}`;
+
   return (
     <button
       type="button"
-      disabled={disabled}
+      disabled={disabled || locked}
+      aria-pressed={playing}
       onClick={onClick}
-      className="h-11 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:cursor-not-allowed disabled:border-white/10 disabled:bg-white/10 disabled:text-white/25 disabled:hover:bg-white/10 disabled:hover:text-white/25"
+      className={`inline-flex h-11 items-center justify-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${stateClassName}`}
     >
+      {playing === undefined ? null : (
+        <SpeakerIcon
+          className={`h-4 w-4 shrink-0 ${playing ? "animate-pulse" : ""}`}
+        />
+      )}
       {children}
     </button>
   );
