@@ -221,6 +221,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   // countdown ends. Waiting for the mic first means a slow answer to the
   // permission prompt can't eat into the answer window.
   function startAssessment(kind: AssessmentKind, target: string) {
+    // Recording while a clip plays would pick up the clip.
+    if (audio.busy) return;
+
     window.speechSynthesis?.cancel();
     window.dispatchEvent(new Event(stopPronunciationCheckEvent));
 
@@ -336,7 +339,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     >
       <PronunciationPanel
         assessment={assessment}
-        tryAgainDisabled={isBusy}
+        tryAgainDisabled={isBusy || audio.busy}
         preRolling={countdown?.phase === "prepare"}
         onTryAgain={() => {
           const target = assessment.target;
@@ -439,6 +442,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
             key={word}
             intent="primary"
             disabled={isBusy}
+            locked={audio.busy}
             onClick={() => startAssessment("pronunciation", word)}
           >
             {copy.speak(word)}
@@ -559,6 +563,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         <ActionButton
           intent="primary"
           disabled={isBusy}
+          locked={audio.busy}
           onClick={() => startAssessment("tongueTwister", tongueTwister.text)}
         >
           {copy.saySentence}

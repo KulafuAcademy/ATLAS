@@ -151,6 +151,8 @@ function PairCard({
                 <button
                   type="button"
                   aria-label={copy.sayWord(word)}
+                  // Recording while a clip plays would pick up the clip.
+                  disabled={busy}
                   onClick={() =>
                     onCheck({
                       kind: "word",
@@ -161,7 +163,9 @@ function PairCard({
                       audioPath,
                     })
                   }
-                  className="flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
+                  className={`flex h-9 items-center justify-center gap-1.5 border border-accent bg-accent px-2 text-xs font-semibold text-on-accent transition focus:outline-none ${
+                    busy ? "" : "hover:bg-black hover:text-white"
+                  }`}
                 >
                   <MicIcon />
                   <span className="hidden sm:inline">{copy.say}</span>
@@ -198,6 +202,7 @@ function PairCard({
             </button>
             <button
               type="button"
+              disabled={busy}
               onClick={() =>
                 onCheck({
                   kind: "sentence",
@@ -211,7 +216,9 @@ function PairCard({
                   audioPath: twisterAudioPath,
                 })
               }
-              className="flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
+              className={`flex h-10 items-center gap-2 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition focus:outline-none ${
+                busy ? "" : "hover:bg-black hover:text-white"
+              }`}
             >
               <MicIcon />
               {copy.saySentence}

@@ -448,6 +448,8 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               ) : null}
               <button
                 type="button"
+                // Recording while a clip plays would pick up the clip.
+                disabled={modelAudio.busy}
                 onClick={() => check.start(target)}
                 className={`${primaryButtonClassName} ${
                   recorder.recording ? "" : "sm:col-span-2"
