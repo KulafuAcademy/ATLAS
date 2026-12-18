@@ -141,7 +141,6 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   });
 
   const { clear: clearCountdown } = answerCountdown;
-  const { stop: stopAudio } = audio;
 
   useEffect(() => {
     const handleStop = () => onOtherCheckStarted();
@@ -151,9 +150,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     return () => {
       window.removeEventListener(stopPronunciationCheckEvent, handleStop);
       clearCountdown();
-      stopAudio();
     };
-  }, [clearCountdown, stopAudio]);
+  }, [clearCountdown]);
 
   const isRecording = assessment.recorder.status !== "idle";
 
@@ -166,6 +164,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   }, [countdown, isRecording, clearCountdown]);
 
   function startQuiz() {
+    if (audio.busy) return;
+
     const target = pickQuizTarget();
     const word = target === "A" ? pair.wordA : pair.wordB;
 
@@ -371,6 +371,8 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         {[pair.wordA, pair.wordB].map((word) => (
           <ActionButton
             key={word}
+            playing={audio.isPlaying("listen", word)}
+            locked={audio.busy && !audio.isPlaying("listen", word)}
             onClick={() =>
               void audio.speak(word, "listen", {
                 audioPath: getPublicAudioPath("words", pair.soundFocus, word),
@@ -391,7 +393,12 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         feedback={getFeedback("listening")}
         dimmed={dimmedUnless("none")}
       >
-        <ActionButton intent="primary" onClick={startQuiz}>
+        <ActionButton
+          intent="primary"
+          playing={quizTarget !== null && audio.isPlaying("listening", quizTarget === "A" ? pair.wordA : pair.wordB)}
+          locked={audio.busy}
+          onClick={startQuiz}
+        >
           {copy.playQuiz}
         </ActionButton>
         <div className="grid gap-3 sm:grid-cols-2">
@@ -513,6 +520,11 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         </div>
         <ActionButton
           disabled={isBusy}
+          playing={audio.isPlaying("tongueTwisterPlayback", tongueTwister.text)}
+          locked={
+            audio.busy &&
+            !audio.isPlaying("tongueTwisterPlayback", tongueTwister.text)
+          }
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
               audioPath: getPublicAudioPath(

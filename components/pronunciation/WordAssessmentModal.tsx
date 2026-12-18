@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
-import { useRecordedAudio } from "@/components/training/audio";
+import { useExclusiveAudio } from "@/components/training/audio";
 import {
   playCountdownGo,
   playCountdownTick,
@@ -253,7 +253,7 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
   const { language } = useLanguage();
   const copy = modalCopy[language];
   const resultCopy = panelCopy[language];
-  const playModel = useRecordedAudio();
+  const modelAudio = useExclusiveAudio();
   const dialogRef = useRef<HTMLDialogElement | null>(null);
   const { assessment, target, countdown, micWait } = check;
   const { recorder, result, isChecking } = assessment;
@@ -337,11 +337,24 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
             </div>
             <button
               type="button"
-              onClick={() => playModel(target.audioPath, target.word)}
-              disabled={isBusy}
-              className="inline-flex h-10 shrink-0 items-center gap-2 border border-white/10 bg-black px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none disabled:cursor-not-allowed disabled:text-white/30 disabled:hover:border-white/10"
+              onClick={() =>
+                modelAudio.play("model", target.audioPath, target.word)
+              }
+              disabled={
+                isBusy || (modelAudio.busy && modelAudio.activeId === null)
+              }
+              aria-pressed={modelAudio.activeId !== null}
+              className={`inline-flex h-10 shrink-0 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none disabled:cursor-not-allowed ${
+                modelAudio.activeId !== null
+                  ? "border-accent bg-accent text-on-accent"
+                  : isBusy
+                    ? "border-white/10 bg-black text-white/30"
+                    : `border-white/10 bg-black text-white ${modelAudio.busy ? "" : "hover:border-white/35"}`
+              }`}
             >
-              <SpeakerIcon className="h-4 w-4 text-white/75" />
+              <SpeakerIcon
+                className={`h-4 w-4 ${modelAudio.activeId !== null ? "animate-pulse" : "text-white/75"}`}
+              />
               {copy.listenModel}
             </button>
           </div>
