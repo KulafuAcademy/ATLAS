@@ -1,0 +1,2647 @@
+{
+  "version": "v1",
+  "generatedAt": "2026-12-18T09:16:35.253Z",
+  "voice": "legacy (copied from the old per-lesson folders)",
+  "files": [
+    {
+      "kind": "twisters",
+      "text": "A bat sat on the vat, and the vat shook the bat.",
+      "file": "twisters/a-bat-sat-on-the-vat-and-the-vat-shook-the-bat.mp3",
+      "source": "public/twisters/B vs V/bat-vat.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A bent vent blew a bent bolt.",
+      "file": "twisters/a-bent-vent-blew-a-bent-bolt.mp3",
+      "source": "public/twisters/B vs V/bent-vent.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A bug bit the boy, the boy beat the bug.",
+      "file": "twisters/a-bug-bit-the-boy-the-boy-beat-the-bug.mp3",
+      "source": "public/twisters/Short I vs Long E/bit-beat.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A crash and a clash crossed the clear room.",
+      "file": "twisters/a-crash-and-a-clash-crossed-the-clear-room.mp3",
+      "source": "public/twisters/R vs L/crash-clash.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A cute bear cub is on my cup.",
+      "file": "twisters/a-cute-bear-cub-is-on-my-cup.mp3",
+      "source": "public/twisters/Final consonants/cup-cub.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A fiver for fiber, and fiber for a fiver.",
+      "file": "twisters/a-fiver-for-fiber-and-fiber-for-a-fiver.mp3",
+      "source": "public/twisters/B vs V/fiber-fiver.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A little brown bat is not so bad.",
+      "file": "twisters/a-little-brown-bat-is-not-so-bad.mp3",
+      "source": "public/twisters/Final consonants/bat-bad.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A little bug sat on the brave buck.",
+      "file": "twisters/a-little-bug-sat-on-the-brave-buck.mp3",
+      "source": "public/twisters/Final consonants/buck-bug.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A royal leader stayed loyal.",
+      "file": "twisters/a-royal-leader-stayed-loyal.mp3",
+      "source": "public/twisters/R vs L/royal-loyal.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A thick coat kept the sick sheep warm.",
+      "file": "twisters/a-thick-coat-kept-the-sick-sheep-warm.mp3",
+      "source": "public/twisters/TH sounds/thick-sick.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "A worthy apology shouldn't be too wordy.",
+      "file": "twisters/a-worthy-apology-shouldn-t-be-too-wordy.mp3",
+      "source": "public/twisters/TH sounds/worthy-wordy.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Arrive alive and arrive alert.",
+      "file": "twisters/arrive-alive-and-arrive-alert.mp3",
+      "source": "public/twisters/R vs L/arrive-alive.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Bail out before the veil falls.",
+      "file": "twisters/bail-out-before-the-veil-falls.mp3",
+      "source": "public/twisters/B vs V/bail-veil.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Ban the van, then ban the next van.",
+      "file": "twisters/ban-the-van-then-ban-the-next-van.mp3",
+      "source": "public/twisters/B vs V/ban-van.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Bay breeze blew by a vivid view.",
+      "file": "twisters/bay-breeze-blew-by-a-vivid-view.mp3",
+      "source": "public/twisters/B vs V/blew-view.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Bolt the volt box, then check the volts.",
+      "file": "twisters/bolt-the-volt-box-then-check-the-volts.mp3",
+      "source": "public/twisters/B vs V/bolt-volt.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Bow now, then vow to bow no more.",
+      "file": "twisters/bow-now-then-vow-to-bow-no-more.mp3",
+      "source": "public/twisters/B vs V/bow-vow.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Brown leaves were blown by a brisk breeze.",
+      "file": "twisters/brown-leaves-were-blown-by-a-brisk-breeze.mp3",
+      "source": "public/twisters/R vs L/brown-blown.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Carry the red bag on your back.",
+      "file": "twisters/carry-the-red-bag-on-your-back.mp3",
+      "source": "public/twisters/Final consonants/back-bag.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Correct the list and collect the right result.",
+      "file": "twisters/correct-the-list-and-collect-the-right-result.mp3",
+      "source": "public/twisters/R vs L/correct-collect.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Curb the curve before the next curb.",
+      "file": "twisters/curb-the-curve-before-the-next-curb.mp3",
+      "source": "public/twisters/B vs V/curb-curve.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Dan ran faster than the red van!",
+      "file": "twisters/dan-ran-faster-than-the-red-van.mp3",
+      "source": "public/twisters/TH sounds/than-dan.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not dare to go over there!",
+      "file": "twisters/do-not-dare-to-go-over-there.mp3",
+      "source": "public/twisters/TH sounds/there-dare.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not dribble drivel on the table.",
+      "file": "twisters/do-not-dribble-drivel-on-the-table.mp3",
+      "source": "public/twisters/B vs V/dribble-drivel.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not get rid of it till you read it.",
+      "file": "twisters/do-not-get-rid-of-it-till-you-read-it.mp3",
+      "source": "public/twisters/Short I vs Long E/rid-read.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not hit the glass in the heat.",
+      "file": "twisters/do-not-hit-the-glass-in-the-heat.mp3",
+      "source": "public/twisters/Short I vs Long E/hit-heat.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not leave the place you live.",
+      "file": "twisters/do-not-leave-the-place-you-live.mp3",
+      "source": "public/twisters/Short I vs Long E/live-leave.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Do not lick the water from the leak.",
+      "file": "twisters/do-not-lick-the-water-from-the-leak.mp3",
+      "source": "public/twisters/Short I vs Long E/lick-leak.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Don't be mad, your hat is on the mat.",
+      "file": "twisters/don-t-be-mad-your-hat-is-on-the-mat.mp3",
+      "source": "public/twisters/Final consonants/mat-mad.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Don't breathe near the rare dragon breed.",
+      "file": "twisters/don-t-breathe-near-the-rare-dragon-breed.mp3",
+      "source": "public/twisters/TH sounds/breathe-breed.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Feel free to flee freely.",
+      "file": "twisters/feel-free-to-flee-freely.mp3",
+      "source": "public/twisters/R vs L/free-flee.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Fill the glass so you feel full.",
+      "file": "twisters/fill-the-glass-so-you-feel-full.mp3",
+      "source": "public/twisters/Short I vs Long E/fill-feel.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Frame the flame before the flame flickers.",
+      "file": "twisters/frame-the-flame-before-the-flame-flickers.mp3",
+      "source": "public/twisters/R vs L/frame-flame.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Fresh fries fly from the fryer.",
+      "file": "twisters/fresh-fries-fly-from-the-fryer.mp3",
+      "source": "public/twisters/R vs L/fry-fly.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Green grass grows near a clear glass.",
+      "file": "twisters/green-grass-grows-near-a-clear-glass.mp3",
+      "source": "public/twisters/R vs L/grass-glass.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Green plants grow under a golden glow.",
+      "file": "twisters/green-plants-grow-under-a-golden-glow.mp3",
+      "source": "public/twisters/R vs L/grow-glow.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "He had a green shin with a big grin.",
+      "file": "twisters/he-had-a-green-shin-with-a-big-grin.mp3",
+      "source": "public/twisters/Short I vs Long E/grin-green.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "He will heal the man on the hill.",
+      "file": "twisters/he-will-heal-the-man-on-the-hill.mp3",
+      "source": "public/twisters/Short I vs Long E/hill-heal.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I bet the vet will be back by seven.",
+      "file": "twisters/i-bet-the-vet-will-be-back-by-seven.mp3",
+      "source": "public/twisters/B vs V/bet-vet.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I bet you love your warm cozy bed.",
+      "file": "twisters/i-bet-you-love-your-warm-cozy-bed.mp3",
+      "source": "public/twisters/Final consonants/bet-bed.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I'll fish for cod, so get my coat.",
+      "file": "twisters/i-ll-fish-for-cod-so-get-my-coat.mp3",
+      "source": "public/twisters/Final consonants/coat-cod.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I saw the ice thaw, yes, I saw it thaw!",
+      "file": "twisters/i-saw-the-ice-thaw-yes-i-saw-it-thaw.mp3",
+      "source": "public/twisters/TH sounds/thaw-saw.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I think the ship will sink, I think.",
+      "file": "twisters/i-think-the-ship-will-sink-i-think.mp3",
+      "source": "public/twisters/TH sounds/think-sink.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I will meet the man with the mitt.",
+      "file": "twisters/i-will-meet-the-man-with-the-mitt.mp3",
+      "source": "public/twisters/Short I vs Long E/mitt-meet.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "I will sell one shell and sell another shell.",
+      "file": "twisters/i-will-sell-one-shell-and-sell-another-shell.mp3",
+      "source": "public/twisters/S vs SH/sell-shell.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Is it a sin to be so thin?",
+      "file": "twisters/is-it-a-sin-to-be-so-thin.mp3",
+      "source": "public/twisters/TH sounds/thin-sin.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "It is a shame we have the same name.",
+      "file": "twisters/it-is-a-shame-we-have-the-same-name.mp3",
+      "source": "public/twisters/S vs SH/same-shame.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "It is a sin to be seen there.",
+      "file": "twisters/it-is-a-sin-to-be-seen-there.mp3",
+      "source": "public/twisters/Short I vs Long E/sin-seen.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "It is a sin to kick his shin.",
+      "file": "twisters/it-is-a-sin-to-kick-his-shin.mp3",
+      "source": "public/twisters/S vs SH/sin-shin.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Jibe with the jive, and jive with the jibe.",
+      "file": "twisters/jibe-with-the-jive-and-jive-with-the-jibe.mp3",
+      "source": "public/twisters/B vs V/jibe-jive.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Keep the sheet on the seat, a clean sheet.",
+      "file": "twisters/keep-the-sheet-on-the-seat-a-clean-sheet.mp3",
+      "source": "public/twisters/S vs SH/seat-sheet.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Leave your red cap in the yellow cab.",
+      "file": "twisters/leave-your-red-cap-in-the-yellow-cab.mp3",
+      "source": "public/twisters/Final consonants/cap-cab.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Lock the big gate by the wooden log.",
+      "file": "twisters/lock-the-big-gate-by-the-wooden-log.mp3",
+      "source": "public/twisters/Final consonants/lock-log.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Look at that green leaf before we leave.",
+      "file": "twisters/look-at-that-green-leaf-before-we-leave.mp3",
+      "source": "public/twisters/Final consonants/leaf-leave.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "My feet are sore on the sandy shore.",
+      "file": "twisters/my-feet-are-sore-on-the-sandy-shore.mp3",
+      "source": "public/twisters/S vs SH/sore-shore.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Pick a berry at the peak of the hill.",
+      "file": "twisters/pick-a-berry-at-the-peak-of-the-hill.mp3",
+      "source": "public/twisters/Short I vs Long E/pick-peak.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Pick a sweet red apple for the little pig.",
+      "file": "twisters/pick-a-sweet-red-apple-for-the-little-pig.mp3",
+      "source": "public/twisters/Final consonants/pick-pig.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Place the price on the proper place.",
+      "file": "twisters/place-the-price-on-the-proper-place.mp3",
+      "source": "public/twisters/R vs L/price-place.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Please play, then pray before practice.",
+      "file": "twisters/please-play-then-pray-before-practice.mp3",
+      "source": "public/twisters/R vs L/pray-play.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Put the computer lab laptop on your lap.",
+      "file": "twisters/put-the-computer-lab-laptop-on-your-lap.mp3",
+      "source": "public/twisters/Final consonants/lap-lab.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Put the vase on the base of the table.",
+      "file": "twisters/put-the-vase-on-the-base-of-the-table.mp3",
+      "source": "public/twisters/B vs V/base-vase.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Red lights led Ray along the lane.",
+      "file": "twisters/red-lights-led-ray-along-the-lane.mp3",
+      "source": "public/twisters/R vs L/red-led.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Rice on the left, lice on the right.",
+      "file": "twisters/rice-on-the-left-lice-on-the-right.mp3",
+      "source": "public/twisters/R vs L/rice-lice.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Right by the light, read it right in the light.",
+      "file": "twisters/right-by-the-light-read-it-right-in-the-light.mp3",
+      "source": "public/twisters/R vs L/right-light.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Rock the lock, then lock the rock.",
+      "file": "twisters/rock-the-lock-then-lock-the-rock.mp3",
+      "source": "public/twisters/R vs L/rock-lock.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Roll down the road with a light load.",
+      "file": "twisters/roll-down-the-road-with-a-light-load.mp3",
+      "source": "public/twisters/R vs L/road-load.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Rory rented what Larry lent.",
+      "file": "twisters/rory-rented-what-larry-lent.mp3",
+      "source": "public/twisters/R vs L/rent-lent.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Rove in a robe, and rove in a robe again.",
+      "file": "twisters/rove-in-a-robe-and-rove-in-a-robe-again.mp3",
+      "source": "public/twisters/B vs V/robe-rove.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Run on strong thighs, what a wonderful sight!",
+      "file": "twisters/run-on-strong-thighs-what-a-wonderful-sight.mp3",
+      "source": "public/twisters/TH sounds/thigh-sight.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Save the little bird and keep it safe!",
+      "file": "twisters/save-the-little-bird-and-keep-it-safe.mp3",
+      "source": "public/twisters/Final consonants/safe-save.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "See it, eat it hot or eat it cold",
+      "file": "twisters/see-it-eat-it-hot-or-eat-it-cold.mp3",
+      "source": "public/twisters/Short I vs Long E/it-eat.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "See the water seep near the sleeping sheep.",
+      "file": "twisters/see-the-water-seep-near-the-sleeping-sheep.mp3",
+      "source": "public/twisters/S vs SH/seep-sheep.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Sew the dress and show it at the show.",
+      "file": "twisters/sew-the-dress-and-show-it-at-the-show.mp3",
+      "source": "public/twisters/S vs SH/sew-show.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Shake the milkshake for my sake.",
+      "file": "twisters/shake-the-milkshake-for-my-sake.mp3",
+      "source": "public/twisters/S vs SH/sake-shake.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Shave well to save the gel, save and shave.",
+      "file": "twisters/shave-well-to-save-the-gel-save-and-shave.mp3",
+      "source": "public/twisters/S vs SH/save-shave.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She bade him bathe before he went to bed.",
+      "file": "twisters/she-bade-him-bathe-before-he-went-to-bed.mp3",
+      "source": "public/twisters/TH sounds/bathe-bade.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She can see the sea she wants to see.",
+      "file": "twisters/she-can-see-the-sea-she-wants-to-see.mp3",
+      "source": "public/twisters/S vs SH/see-she.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She hit the ball then hid behind the tree.",
+      "file": "twisters/she-hit-the-ball-then-hid-behind-the-tree.mp3",
+      "source": "public/twisters/Final consonants/hit-hid.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She'll see a seal then she'll save the seal.",
+      "file": "twisters/she-ll-see-a-seal-then-she-ll-save-the-seal.mp3",
+      "source": "public/twisters/S vs SH/seal-she'll.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She said to save the red van in the shed.",
+      "file": "twisters/she-said-to-save-the-red-van-in-the-shed.mp3",
+      "source": "public/twisters/S vs SH/said-shed.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She shred the thin red thread!",
+      "file": "twisters/she-shred-the-thin-red-thread.mp3",
+      "source": "public/twisters/TH sounds/thread-shred.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She thought of the spot she sought.",
+      "file": "twisters/she-thought-of-the-spot-she-sought.mp3",
+      "source": "public/twisters/TH sounds/thought-sought.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "She will sip her soup on the ship.",
+      "file": "twisters/she-will-sip-her-soup-on-the-ship.mp3",
+      "source": "public/twisters/S vs SH/sip-ship.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Show the proof to prove that you have proof.",
+      "file": "twisters/show-the-proof-to-prove-that-you-have-proof.mp3",
+      "source": "public/twisters/Final consonants/proof-prove.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Sign the sign to make it shine.",
+      "file": "twisters/sign-the-sign-to-make-it-shine.mp3",
+      "source": "public/twisters/S vs SH/sign-shine.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Sit on the red seat, please sit.",
+      "file": "twisters/sit-on-the-red-seat-please-sit.mp3",
+      "source": "public/twisters/Short I vs Long E/sit-seat.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "So show the show, so I know what to show.",
+      "file": "twisters/so-show-the-show-so-i-know-what-to-show.mp3",
+      "source": "public/twisters/S vs SH/so-show.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Sort the short pants then sort the short socks.",
+      "file": "twisters/sort-the-short-pants-then-sort-the-short-socks.mp3",
+      "source": "public/twisters/S vs SH/sort-short.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Stand still near the strong steel gate.",
+      "file": "twisters/stand-still-near-the-strong-steel-gate.mp3",
+      "source": "public/twisters/Short I vs Long E/still-steel.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Sue lost one shoe, so Sue bought a new shoe.",
+      "file": "twisters/sue-lost-one-shoe-so-sue-bought-a-new-shoe.mp3",
+      "source": "public/twisters/S vs SH/sue-shoe.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Take a deep breath and dip your toe.",
+      "file": "twisters/take-a-deep-breath-and-dip-your-toe.mp3",
+      "source": "public/twisters/Short I vs Long E/dip-deep.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Take a seat to plant your lucky seed.",
+      "file": "twisters/take-a-seat-to-plant-your-lucky-seed.mp3",
+      "source": "public/twisters/Final consonants/seat-seed.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Thank the diver for the treasure that sank.",
+      "file": "twisters/thank-the-diver-for-the-treasure-that-sank.mp3",
+      "source": "public/twisters/TH sounds/thank-sank.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The best vest was bought by Victor.",
+      "file": "twisters/the-best-vest-was-bought-by-victor.mp3",
+      "source": "public/twisters/B vs V/best-vest.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The cart has a card, the card has a cart.",
+      "file": "twisters/the-cart-has-a-card-the-card-has-a-cart.mp3",
+      "source": "public/twisters/Final consonants/cart-card.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The cheap cup has a small chip.",
+      "file": "twisters/the-cheap-cup-has-a-small-chip.mp3",
+      "source": "public/twisters/Short I vs Long E/chip-cheap.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The clown wore a crown in the crowd.",
+      "file": "twisters/the-clown-wore-a-crown-in-the-crowd.mp3",
+      "source": "public/twisters/R vs L/crown-clown.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The cow had a huge udder, like no other.",
+      "file": "twisters/the-cow-had-a-huge-udder-like-no-other.mp3",
+      "source": "public/twisters/TH sounds/other-udder.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The dog dashed down the dock.",
+      "file": "twisters/the-dog-dashed-down-the-dock.mp3",
+      "source": "public/twisters/Final consonants/dock-dog.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The hen then ran out of the den.",
+      "file": "twisters/the-hen-then-ran-out-of-the-den.mp3",
+      "source": "public/twisters/TH sounds/then-den.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The rebels revel by the river.",
+      "file": "twisters/the-rebels-revel-by-the-river.mp3",
+      "source": "public/twisters/B vs V/rebel-revel.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The red sock gave the clown a big shock!",
+      "file": "twisters/the-red-sock-gave-the-clown-a-big-shock.mp3",
+      "source": "public/twisters/S vs SH/sock-shock.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The shack has a sack, a short soft sack.",
+      "file": "twisters/the-shack-has-a-sack-a-short-soft-sack.mp3",
+      "source": "public/twisters/S vs SH/sack-shack.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The sheep on the ship sailed the sea.",
+      "file": "twisters/the-sheep-on-the-ship-sailed-the-sea.mp3",
+      "source": "public/twisters/Short I vs Long E/ship-sheep.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The sheep will slip, then the sheep will sleep.",
+      "file": "twisters/the-sheep-will-slip-then-the-sheep-will-sleep.mp3",
+      "source": "public/twisters/Short I vs Long E/slip-sleep.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "The shy girl let out a big sad sigh.",
+      "file": "twisters/the-shy-girl-let-out-a-big-sad-sigh.mp3",
+      "source": "public/twisters/S vs SH/sigh-shy.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "There are those that doze when smelling a rose.",
+      "file": "twisters/there-are-those-that-doze-when-smelling-a-rose.mp3",
+      "source": "public/twisters/TH sounds/those-doze.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "These red shoes fit my feet, they fit both feet!",
+      "file": "twisters/these-red-shoes-fit-my-feet-they-fit-both-feet.mp3",
+      "source": "public/twisters/Short I vs Long E/fit-feet.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "They play all day, yes, they play all day.",
+      "file": "twisters/they-play-all-day-yes-they-play-all-day.mp3",
+      "source": "public/twisters/TH sounds/they-day.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Though the dough won't thaw, to the oven it goes.",
+      "file": "twisters/though-the-dough-won-t-thaw-to-the-oven-it-goes.mp3",
+      "source": "public/twisters/TH sounds/though-dough.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Three green frogs are free to flee, all three free.",
+      "file": "twisters/three-green-frogs-are-free-to-flee-all-three-free.mp3",
+      "source": "public/twisters/TH sounds/three-free.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Tie the long rope around your warm robe.",
+      "file": "twisters/tie-the-long-rope-around-your-warm-robe.mp3",
+      "source": "public/twisters/Final consonants/rope-robe.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Use your thumb to add the sum.",
+      "file": "twisters/use-your-thumb-to-add-the-sum.mp3",
+      "source": "public/twisters/TH sounds/thumb-sum.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Veer left at the beer van.",
+      "file": "twisters/veer-left-at-the-beer-van.mp3",
+      "source": "public/twisters/B vs V/beer-veer.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Very ripe berries are very, very sweet.",
+      "file": "twisters/very-ripe-berries-are-very-very-sweet.mp3",
+      "source": "public/twisters/B vs V/berry-very.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Vile bile is a very bad brew.",
+      "file": "twisters/vile-bile-is-a-very-bad-brew.mp3",
+      "source": "public/twisters/B vs V/bile-vile.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Vote for the boat, then boat to the vote.",
+      "file": "twisters/vote-for-the-boat-then-boat-to-the-vote.mp3",
+      "source": "public/twisters/B vs V/boat-vote.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Watch the sun rise as you eat rice.",
+      "file": "twisters/watch-the-sun-rise-as-you-eat-rice.mp3",
+      "source": "public/twisters/Final consonants/rice-rise.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "We had a big meal at the old mill.",
+      "file": "twisters/we-had-a-big-meal-at-the-old-mill.mp3",
+      "source": "public/twisters/Short I vs Long E/mill-meal.mp3"
+    },
+    {
+      "kind": "twisters",
+      "text": "Wrong roads make long rides longer.",
+      "file": "twisters/wrong-roads-make-long-rides-longer.mp3",
+      "source": "public/twisters/R vs L/wrong-long.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Bring a vest to the beach.",
+      "file": "sentences/bring-a-vest-to-the-beach.mp3",
+      "source": "public/sentences/B vs V/bring-a-vest-to-the-beach.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "I feel it will fit.",
+      "file": "sentences/i-feel-it-will-fit.mp3",
+      "source": "public/sentences/Short I vs Long E/i-feel-it-will-fit.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "I think the ship sank.",
+      "file": "sentences/i-think-the-ship-sank.mp3",
+      "source": "public/sentences/TH sounds/i-think-the-ship-sank.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Laura likes rice.",
+      "file": "sentences/laura-likes-rice.mp3",
+      "source": "public/sentences/R vs L/laura-likes-rice.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Lock the back door.",
+      "file": "sentences/lock-the-back-door.mp3",
+      "source": "public/sentences/Final consonants/lock-the-back-door.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Please sit in this seat.",
+      "file": "sentences/please-sit-in-this-seat.mp3",
+      "source": "public/sentences/Short I vs Long E/please-sit-in-this-seat.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Put the cap in the bag.",
+      "file": "sentences/put-the-cap-in-the-bag.mp3",
+      "source": "public/sentences/Final consonants/put-the-cap-in-the-bag.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Save the shoes for Sunday.",
+      "file": "sentences/save-the-shoes-for-sunday.mp3",
+      "source": "public/sentences/S vs SH/save-the-shoes-for-sunday.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "She sells sea shells.",
+      "file": "sentences/she-sells-sea-shells.mp3",
+      "source": "public/sentences/S vs SH/she-sells-sea-shells.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Sit on the ship's seat.",
+      "file": "sentences/sit-on-the-ship-s-seat.mp3",
+      "source": "public/sentences/S vs SH/sit-on-the-ships-seat.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Thank you for the thin book.",
+      "file": "sentences/thank-you-for-the-thin-book.mp3",
+      "source": "public/sentences/TH sounds/thank-you-for-the-thin-book.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "The cat sat on the bed.",
+      "file": "sentences/the-cat-sat-on-the-bed.mp3",
+      "source": "public/sentences/Final consonants/the-cat-sat-on-the-bed.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "The red light is on.",
+      "file": "sentences/the-red-light-is-on.mp3",
+      "source": "public/sentences/R vs L/the-red-light-is-on.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "The sheep is on the ship.",
+      "file": "sentences/the-sheep-is-on-the-ship.mp3",
+      "source": "public/sentences/Short I vs Long E/the-sheep-is-on-the-ship.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "The van is very big.",
+      "file": "sentences/the-van-is-very-big.mp3",
+      "source": "public/sentences/B vs V/the-van-is-very-big.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Three thick sandwiches, please.",
+      "file": "sentences/three-thick-sandwiches-please.mp3",
+      "source": "public/sentences/TH sounds/three-thick-sandwiches-please.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Turn right on the long road.",
+      "file": "sentences/turn-right-on-the-long-road.mp3",
+      "source": "public/sentences/R vs L/turn-right-on-the-long-road.mp3"
+    },
+    {
+      "kind": "sentences",
+      "text": "Vote for the best boat.",
+      "file": "sentences/vote-for-the-best-boat.mp3",
+      "source": "public/sentences/B vs V/vote-for-the-best-boat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "about",
+      "file": "words/about.mp3",
+      "source": "public/sound-examples/vowel/about.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "again",
+      "file": "words/again.mp3",
+      "source": "public/sound-examples/consonant/again.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "alive",
+      "file": "words/alive.mp3",
+      "source": "public/words/R vs L/alive.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "around",
+      "file": "words/around.mp3",
+      "source": "public/sound-examples/consonant/around.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "arrive",
+      "file": "words/arrive.mp3",
+      "source": "public/words/R vs L/arrive.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "author",
+      "file": "words/author.mp3",
+      "source": "public/sound-examples/consonant/author.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "away",
+      "file": "words/away.mp3",
+      "source": "public/sound-examples/consonant/away.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "back",
+      "file": "words/back.mp3",
+      "source": "public/words/Final consonants/back.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bad",
+      "file": "words/bad.mp3",
+      "source": "public/words/Final consonants/bad.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bade",
+      "file": "words/bade.mp3",
+      "source": "public/words/TH sounds/bade.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bag",
+      "file": "words/bag.mp3",
+      "source": "public/words/Final consonants/bag.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bail",
+      "file": "words/bail.mp3",
+      "source": "public/words/B vs V/bail.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "ban",
+      "file": "words/ban.mp3",
+      "source": "public/words/B vs V/ban.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "base",
+      "file": "words/base.mp3",
+      "source": "public/words/B vs V/base.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bat",
+      "file": "words/bat.mp3",
+      "source": "public/words/B vs V/bat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bath",
+      "file": "words/bath.mp3",
+      "source": "public/sound-examples/consonant/bath.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bathe",
+      "file": "words/bathe.mp3",
+      "source": "public/words/TH sounds/bathe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "beat",
+      "file": "words/beat.mp3",
+      "source": "public/words/Short I vs Long E/beat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bed",
+      "file": "words/bed.mp3",
+      "source": "public/words/Final consonants/bed.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "beer",
+      "file": "words/beer.mp3",
+      "source": "public/words/B vs V/beer.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "behind",
+      "file": "words/behind.mp3",
+      "source": "public/sound-examples/consonant/behind.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bent",
+      "file": "words/bent.mp3",
+      "source": "public/words/B vs V/bent.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "berry",
+      "file": "words/berry.mp3",
+      "source": "public/words/B vs V/berry.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "best",
+      "file": "words/best.mp3",
+      "source": "public/words/B vs V/best.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bet",
+      "file": "words/bet.mp3",
+      "source": "public/words/B vs V/bet.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "beyond",
+      "file": "words/beyond.mp3",
+      "source": "public/sound-examples/consonant/beyond.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "big",
+      "file": "words/big.mp3",
+      "source": "public/sound-examples/vowel/big.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bile",
+      "file": "words/bile.mp3",
+      "source": "public/words/B vs V/bile.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bit",
+      "file": "words/bit.mp3",
+      "source": "public/words/Short I vs Long E/bit.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "black",
+      "file": "words/black.mp3",
+      "source": "public/sound-examples/vowel/black.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "blew",
+      "file": "words/blew.mp3",
+      "source": "public/words/B vs V/blew.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "blown",
+      "file": "words/blown.mp3",
+      "source": "public/words/R vs L/blown.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "blue",
+      "file": "words/blue.mp3",
+      "source": "public/sound-examples/vowel/blue.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "boat",
+      "file": "words/boat.mp3",
+      "source": "public/words/B vs V/boat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bolt",
+      "file": "words/bolt.mp3",
+      "source": "public/words/B vs V/bolt.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "book",
+      "file": "words/book.mp3",
+      "source": "public/words/Final consonants/book.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bow",
+      "file": "words/bow.mp3",
+      "source": "public/words/B vs V/bow.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "breathe",
+      "file": "words/breathe.mp3",
+      "source": "public/words/TH sounds/breathe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "breed",
+      "file": "words/breed.mp3",
+      "source": "public/words/TH sounds/breed.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bridge",
+      "file": "words/bridge.mp3",
+      "source": "public/sound-examples/consonant/bridge.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "brown",
+      "file": "words/brown.mp3",
+      "source": "public/words/R vs L/brown.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "buck",
+      "file": "words/buck.mp3",
+      "source": "public/words/Final consonants/buck.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bug",
+      "file": "words/bug.mp3",
+      "source": "public/words/Final consonants/bug.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "bus",
+      "file": "words/bus.mp3",
+      "source": "public/sound-examples/consonant/bus.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "buzz",
+      "file": "words/buzz.mp3",
+      "source": "public/sound-examples/consonant/buzz.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cab",
+      "file": "words/cab.mp3",
+      "source": "public/words/Final consonants/cab.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "calm",
+      "file": "words/calm.mp3",
+      "source": "public/sound-examples/vowel/calm.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cap",
+      "file": "words/cap.mp3",
+      "source": "public/words/Final consonants/cap.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "car",
+      "file": "words/car.mp3",
+      "source": "public/sound-examples/consonant/car.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "card",
+      "file": "words/card.mp3",
+      "source": "public/words/Final consonants/card.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cart",
+      "file": "words/cart.mp3",
+      "source": "public/words/Final consonants/cart.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cat",
+      "file": "words/cat.mp3",
+      "source": "public/sound-examples/consonant/cat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "chair",
+      "file": "words/chair.mp3",
+      "source": "public/sound-examples/consonant/chair.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cheap",
+      "file": "words/cheap.mp3",
+      "source": "public/words/Short I vs Long E/cheap.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "chip",
+      "file": "words/chip.mp3",
+      "source": "public/words/Short I vs Long E/chip.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "clash",
+      "file": "words/clash.mp3",
+      "source": "public/words/R vs L/clash.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "clown",
+      "file": "words/clown.mp3",
+      "source": "public/words/R vs L/clown.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "coat",
+      "file": "words/coat.mp3",
+      "source": "public/words/Final consonants/coat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cod",
+      "file": "words/cod.mp3",
+      "source": "public/words/Final consonants/cod.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "coffee",
+      "file": "words/coffee.mp3",
+      "source": "public/sound-examples/consonant/coffee.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "collect",
+      "file": "words/collect.mp3",
+      "source": "public/words/R vs L/collect.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "correct",
+      "file": "words/correct.mp3",
+      "source": "public/words/R vs L/correct.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "crash",
+      "file": "words/crash.mp3",
+      "source": "public/words/R vs L/crash.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "crown",
+      "file": "words/crown.mp3",
+      "source": "public/words/R vs L/crown.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cub",
+      "file": "words/cub.mp3",
+      "source": "public/words/Final consonants/cub.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "cup",
+      "file": "words/cup.mp3",
+      "source": "public/words/Final consonants/cup.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "curb",
+      "file": "words/curb.mp3",
+      "source": "public/words/B vs V/curb.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "curve",
+      "file": "words/curve.mp3",
+      "source": "public/words/B vs V/curve.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "Dan",
+      "file": "words/dan.mp3",
+      "source": "public/words/TH sounds/Dan.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dare",
+      "file": "words/dare.mp3",
+      "source": "public/words/TH sounds/dare.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "day",
+      "file": "words/day.mp3",
+      "source": "public/words/TH sounds/day.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "deep",
+      "file": "words/deep.mp3",
+      "source": "public/words/Short I vs Long E/deep.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "den",
+      "file": "words/den.mp3",
+      "source": "public/words/TH sounds/den.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dip",
+      "file": "words/dip.mp3",
+      "source": "public/words/Short I vs Long E/dip.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dock",
+      "file": "words/dock.mp3",
+      "source": "public/words/Final consonants/dock.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dog",
+      "file": "words/dog.mp3",
+      "source": "public/words/Final consonants/dog.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dough",
+      "file": "words/dough.mp3",
+      "source": "public/words/TH sounds/dough.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "doze",
+      "file": "words/doze.mp3",
+      "source": "public/words/TH sounds/doze.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "dribble",
+      "file": "words/dribble.mp3",
+      "source": "public/words/B vs V/dribble.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "drivel",
+      "file": "words/drivel.mp3",
+      "source": "public/words/B vs V/drivel.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "easy",
+      "file": "words/easy.mp3",
+      "source": "public/sound-examples/consonant/easy.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "eat",
+      "file": "words/eat.mp3",
+      "source": "public/words/Short I vs Long E/eat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fan",
+      "file": "words/fan.mp3",
+      "source": "public/sound-examples/consonant/fan.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "father",
+      "file": "words/father.mp3",
+      "source": "public/sound-examples/vowel/father.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "feel",
+      "file": "words/feel.mp3",
+      "source": "public/words/Short I vs Long E/feel.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "feet",
+      "file": "words/feet.mp3",
+      "source": "public/words/Short I vs Long E/feet.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fiber",
+      "file": "words/fiber.mp3",
+      "source": "public/words/B vs V/fiber.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fill",
+      "file": "words/fill.mp3",
+      "source": "public/words/Short I vs Long E/fill.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fit",
+      "file": "words/fit.mp3",
+      "source": "public/words/Short I vs Long E/fit.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fiver",
+      "file": "words/fiver.mp3",
+      "source": "public/words/B vs V/fiver.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "flame",
+      "file": "words/flame.mp3",
+      "source": "public/words/R vs L/flame.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "flee",
+      "file": "words/flee.mp3",
+      "source": "public/words/R vs L/flee.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fly",
+      "file": "words/fly.mp3",
+      "source": "public/words/R vs L/fly.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "food",
+      "file": "words/food.mp3",
+      "source": "public/sound-examples/vowel/food.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "frame",
+      "file": "words/frame.mp3",
+      "source": "public/words/R vs L/frame.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "free",
+      "file": "words/free.mp3",
+      "source": "public/words/R vs L/free.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "fry",
+      "file": "words/fry.mp3",
+      "source": "public/words/R vs L/fry.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "funny",
+      "file": "words/funny.mp3",
+      "source": "public/sound-examples/consonant/funny.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "general",
+      "file": "words/general.mp3",
+      "source": "public/sound-examples/consonant/general.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "genre",
+      "file": "words/genre.mp3",
+      "source": "public/sound-examples/consonant/genre.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "glass",
+      "file": "words/glass.mp3",
+      "source": "public/words/R vs L/glass.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "glow",
+      "file": "words/glow.mp3",
+      "source": "public/words/R vs L/glow.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "go",
+      "file": "words/go.mp3",
+      "source": "public/sound-examples/consonant/go.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "good",
+      "file": "words/good.mp3",
+      "source": "public/sound-examples/vowel/good.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "grass",
+      "file": "words/grass.mp3",
+      "source": "public/words/R vs L/grass.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "green",
+      "file": "words/green.mp3",
+      "source": "public/words/Short I vs Long E/green.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "grin",
+      "file": "words/grin.mp3",
+      "source": "public/words/Short I vs Long E/grin.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "grow",
+      "file": "words/grow.mp3",
+      "source": "public/words/R vs L/grow.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hand",
+      "file": "words/hand.mp3",
+      "source": "public/sound-examples/vowel/hand.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "happy",
+      "file": "words/happy.mp3",
+      "source": "public/sound-examples/consonant/happy.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hat",
+      "file": "words/hat.mp3",
+      "source": "public/sound-examples/consonant/hat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "head",
+      "file": "words/head.mp3",
+      "source": "public/sound-examples/vowel/head.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "heal",
+      "file": "words/heal.mp3",
+      "source": "public/words/Short I vs Long E/heal.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "heat",
+      "file": "words/heat.mp3",
+      "source": "public/words/Short I vs Long E/heat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hello",
+      "file": "words/hello.mp3",
+      "source": "public/sound-examples/consonant/hello.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hid",
+      "file": "words/hid.mp3",
+      "source": "public/words/Final consonants/hid.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hill",
+      "file": "words/hill.mp3",
+      "source": "public/words/Short I vs Long E/hill.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "hit",
+      "file": "words/hit.mp3",
+      "source": "public/words/Final consonants/hit.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "home",
+      "file": "words/home.mp3",
+      "source": "public/sound-examples/consonant/home.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "it",
+      "file": "words/it.mp3",
+      "source": "public/words/Short I vs Long E/it.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "jibe",
+      "file": "words/jibe.mp3",
+      "source": "public/words/B vs V/jibe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "jive",
+      "file": "words/jive.mp3",
+      "source": "public/words/B vs V/jive.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "judge",
+      "file": "words/judge.mp3",
+      "source": "public/sound-examples/consonant/judge.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lab",
+      "file": "words/lab.mp3",
+      "source": "public/words/Final consonants/lab.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "ladder",
+      "file": "words/ladder.mp3",
+      "source": "public/sound-examples/consonant/ladder.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lane",
+      "file": "words/lane.mp3",
+      "source": "public/words/R vs L/lane.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lap",
+      "file": "words/lap.mp3",
+      "source": "public/words/Final consonants/lap.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "laugh",
+      "file": "words/laugh.mp3",
+      "source": "public/sound-examples/consonant/laugh.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "law",
+      "file": "words/law.mp3",
+      "source": "public/sound-examples/vowel/law.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "leaf",
+      "file": "words/leaf.mp3",
+      "source": "public/words/Final consonants/leaf.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "leak",
+      "file": "words/leak.mp3",
+      "source": "public/words/Short I vs Long E/leak.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "leave",
+      "file": "words/leave.mp3",
+      "source": "public/words/Final consonants/leave.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "led",
+      "file": "words/led.mp3",
+      "source": "public/words/R vs L/led.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lent",
+      "file": "words/lent.mp3",
+      "source": "public/words/R vs L/lent.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lesson",
+      "file": "words/lesson.mp3",
+      "source": "public/sound-examples/consonant/lesson.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lice",
+      "file": "words/lice.mp3",
+      "source": "public/words/R vs L/lice.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lick",
+      "file": "words/lick.mp3",
+      "source": "public/words/Short I vs Long E/lick.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "light",
+      "file": "words/light.mp3",
+      "source": "public/words/R vs L/light.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "live",
+      "file": "words/live.mp3",
+      "source": "public/words/Short I vs Long E/live.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "load",
+      "file": "words/load.mp3",
+      "source": "public/words/R vs L/load.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "lock",
+      "file": "words/lock.mp3",
+      "source": "public/words/Final consonants/lock.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "log",
+      "file": "words/log.mp3",
+      "source": "public/words/Final consonants/log.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "long",
+      "file": "words/long.mp3",
+      "source": "public/words/R vs L/long.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "love",
+      "file": "words/love.mp3",
+      "source": "public/sound-examples/consonant/love.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "loyal",
+      "file": "words/loyal.mp3",
+      "source": "public/words/R vs L/loyal.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "machine",
+      "file": "words/machine.mp3",
+      "source": "public/sound-examples/vowel/machine.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "mad",
+      "file": "words/mad.mp3",
+      "source": "public/words/Final consonants/mad.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "man",
+      "file": "words/man.mp3",
+      "source": "public/sound-examples/consonant/man.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "mat",
+      "file": "words/mat.mp3",
+      "source": "public/words/Final consonants/mat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "meal",
+      "file": "words/meal.mp3",
+      "source": "public/words/Short I vs Long E/meal.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "measure",
+      "file": "words/measure.mp3",
+      "source": "public/sound-examples/consonant/measure.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "meet",
+      "file": "words/meet.mp3",
+      "source": "public/words/Short I vs Long E/meet.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "mill",
+      "file": "words/mill.mp3",
+      "source": "public/words/Short I vs Long E/mill.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "minute",
+      "file": "words/minute.mp3",
+      "source": "public/sound-examples/vowel/minute.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "mitt",
+      "file": "words/mitt.mp3",
+      "source": "public/words/Short I vs Long E/mitt.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "money",
+      "file": "words/money.mp3",
+      "source": "public/sound-examples/vowel/money.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "mother",
+      "file": "words/mother.mp3",
+      "source": "public/sound-examples/consonant/mother.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "move",
+      "file": "words/move.mp3",
+      "source": "public/sound-examples/vowel/move.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "nation",
+      "file": "words/nation.mp3",
+      "source": "public/sound-examples/consonant/nation.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "never",
+      "file": "words/never.mp3",
+      "source": "public/sound-examples/consonant/never.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "no",
+      "file": "words/no.mp3",
+      "source": "public/sound-examples/consonant/no.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "north",
+      "file": "words/north.mp3",
+      "source": "public/sound-examples/vowel/north.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "other",
+      "file": "words/other.mp3",
+      "source": "public/words/TH sounds/other.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "palm",
+      "file": "words/palm.mp3",
+      "source": "public/sound-examples/vowel/palm.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "peak",
+      "file": "words/peak.mp3",
+      "source": "public/words/Short I vs Long E/peak.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "pen",
+      "file": "words/pen.mp3",
+      "source": "public/sound-examples/consonant/pen.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "pick",
+      "file": "words/pick.mp3",
+      "source": "public/words/Final consonants/pick.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "pig",
+      "file": "words/pig.mp3",
+      "source": "public/words/Final consonants/pig.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "place",
+      "file": "words/place.mp3",
+      "source": "public/words/R vs L/place.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "play",
+      "file": "words/play.mp3",
+      "source": "public/words/R vs L/play.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "pray",
+      "file": "words/pray.mp3",
+      "source": "public/words/R vs L/pray.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "price",
+      "file": "words/price.mp3",
+      "source": "public/words/R vs L/price.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "proof",
+      "file": "words/proof.mp3",
+      "source": "public/words/Final consonants/proof.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "prove",
+      "file": "words/prove.mp3",
+      "source": "public/words/Final consonants/prove.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "put",
+      "file": "words/put.mp3",
+      "source": "public/sound-examples/vowel/put.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "quick",
+      "file": "words/quick.mp3",
+      "source": "public/sound-examples/consonant/quick.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rabbit",
+      "file": "words/rabbit.mp3",
+      "source": "public/sound-examples/consonant/rabbit.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rain",
+      "file": "words/rain.mp3",
+      "source": "public/words/R vs L/rain.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "read",
+      "file": "words/read.mp3",
+      "source": "public/words/Short I vs Long E/read.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rebel",
+      "file": "words/rebel.mp3",
+      "source": "public/words/B vs V/rebel.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "red",
+      "file": "words/red.mp3",
+      "source": "public/words/R vs L/red.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rent",
+      "file": "words/rent.mp3",
+      "source": "public/words/R vs L/rent.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "revel",
+      "file": "words/revel.mp3",
+      "source": "public/words/B vs V/revel.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rice",
+      "file": "words/rice.mp3",
+      "source": "public/words/Final consonants/rice.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rid",
+      "file": "words/rid.mp3",
+      "source": "public/words/Short I vs Long E/rid.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "right",
+      "file": "words/right.mp3",
+      "source": "public/words/R vs L/right.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rise",
+      "file": "words/rise.mp3",
+      "source": "public/words/Final consonants/rise.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "road",
+      "file": "words/road.mp3",
+      "source": "public/words/R vs L/road.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "robe",
+      "file": "words/robe.mp3",
+      "source": "public/words/B vs V/robe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rock",
+      "file": "words/rock.mp3",
+      "source": "public/words/R vs L/rock.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rope",
+      "file": "words/rope.mp3",
+      "source": "public/words/Final consonants/rope.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "rove",
+      "file": "words/rove.mp3",
+      "source": "public/words/B vs V/rove.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "royal",
+      "file": "words/royal.mp3",
+      "source": "public/words/R vs L/royal.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sack",
+      "file": "words/sack.mp3",
+      "source": "public/words/S vs SH/sack.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "safe",
+      "file": "words/safe.mp3",
+      "source": "public/words/Final consonants/safe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "said",
+      "file": "words/said.mp3",
+      "source": "public/words/S vs SH/said.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sake",
+      "file": "words/sake.mp3",
+      "source": "public/words/S vs SH/sake.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "same",
+      "file": "words/same.mp3",
+      "source": "public/words/S vs SH/same.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sank",
+      "file": "words/sank.mp3",
+      "source": "public/words/TH sounds/sank.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "save",
+      "file": "words/save.mp3",
+      "source": "public/words/Final consonants/save.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "saw",
+      "file": "words/saw.mp3",
+      "source": "public/words/TH sounds/saw.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "school",
+      "file": "words/school.mp3",
+      "source": "public/sound-examples/consonant/school.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "seal",
+      "file": "words/seal.mp3",
+      "source": "public/words/S vs SH/seal.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "seat",
+      "file": "words/seat.mp3",
+      "source": "public/words/Final consonants/seat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "see",
+      "file": "words/see.mp3",
+      "source": "public/words/S vs SH/see.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "seed",
+      "file": "words/seed.mp3",
+      "source": "public/words/Final consonants/seed.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "seen",
+      "file": "words/seen.mp3",
+      "source": "public/words/Short I vs Long E/seen.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "seep",
+      "file": "words/seep.mp3",
+      "source": "public/words/S vs SH/seep.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sell",
+      "file": "words/sell.mp3",
+      "source": "public/words/S vs SH/sell.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sew",
+      "file": "words/sew.mp3",
+      "source": "public/words/S vs SH/sew.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shack",
+      "file": "words/shack.mp3",
+      "source": "public/words/S vs SH/shack.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shake",
+      "file": "words/shake.mp3",
+      "source": "public/words/S vs SH/shake.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shame",
+      "file": "words/shame.mp3",
+      "source": "public/words/S vs SH/shame.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shave",
+      "file": "words/shave.mp3",
+      "source": "public/words/S vs SH/shave.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "she'll",
+      "file": "words/she-ll.mp3",
+      "source": "public/words/S vs SH/she'll.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "she",
+      "file": "words/she.mp3",
+      "source": "public/words/S vs SH/she.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shed",
+      "file": "words/shed.mp3",
+      "source": "public/words/S vs SH/shed.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sheep",
+      "file": "words/sheep.mp3",
+      "source": "public/words/S vs SH/sheep.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sheet",
+      "file": "words/sheet.mp3",
+      "source": "public/words/S vs SH/sheet.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shell",
+      "file": "words/shell.mp3",
+      "source": "public/words/S vs SH/shell.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shin",
+      "file": "words/shin.mp3",
+      "source": "public/words/S vs SH/shin.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shine",
+      "file": "words/shine.mp3",
+      "source": "public/words/S vs SH/shine.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "ship",
+      "file": "words/ship.mp3",
+      "source": "public/words/S vs SH/ship.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shock",
+      "file": "words/shock.mp3",
+      "source": "public/words/S vs SH/shock.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shoe",
+      "file": "words/shoe.mp3",
+      "source": "public/words/S vs SH/shoe.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shore",
+      "file": "words/shore.mp3",
+      "source": "public/words/S vs SH/shore.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "short",
+      "file": "words/short.mp3",
+      "source": "public/words/S vs SH/short.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "should",
+      "file": "words/should.mp3",
+      "source": "public/sound-examples/vowel/should.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "show",
+      "file": "words/show.mp3",
+      "source": "public/words/S vs SH/show.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shred",
+      "file": "words/shred.mp3",
+      "source": "public/words/TH sounds/shred.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "shy",
+      "file": "words/shy.mp3",
+      "source": "public/words/S vs SH/shy.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sick",
+      "file": "words/sick.mp3",
+      "source": "public/words/TH sounds/sick.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sigh",
+      "file": "words/sigh.mp3",
+      "source": "public/words/S vs SH/sigh.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sight",
+      "file": "words/sight.mp3",
+      "source": "public/words/TH sounds/sight.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sign",
+      "file": "words/sign.mp3",
+      "source": "public/words/S vs SH/sign.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sin",
+      "file": "words/sin.mp3",
+      "source": "public/words/S vs SH/sin.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sing",
+      "file": "words/sing.mp3",
+      "source": "public/sound-examples/consonant/sing.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sink",
+      "file": "words/sink.mp3",
+      "source": "public/words/TH sounds/sink.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sip",
+      "file": "words/sip.mp3",
+      "source": "public/words/S vs SH/sip.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sit",
+      "file": "words/sit.mp3",
+      "source": "public/words/Short I vs Long E/sit.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sleep",
+      "file": "words/sleep.mp3",
+      "source": "public/words/Short I vs Long E/sleep.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "slip",
+      "file": "words/slip.mp3",
+      "source": "public/words/Short I vs Long E/slip.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "so",
+      "file": "words/so.mp3",
+      "source": "public/words/S vs SH/so.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sock",
+      "file": "words/sock.mp3",
+      "source": "public/words/S vs SH/sock.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sore",
+      "file": "words/sore.mp3",
+      "source": "public/words/S vs SH/sore.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sort",
+      "file": "words/sort.mp3",
+      "source": "public/words/S vs SH/sort.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sought",
+      "file": "words/sought.mp3",
+      "source": "public/words/TH sounds/sought.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "steel",
+      "file": "words/steel.mp3",
+      "source": "public/words/Short I vs Long E/steel.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "still",
+      "file": "words/still.mp3",
+      "source": "public/words/Short I vs Long E/still.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "stop",
+      "file": "words/stop.mp3",
+      "source": "public/sound-examples/consonant/stop.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "Sue",
+      "file": "words/sue.mp3",
+      "source": "public/words/S vs SH/Sue.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sum",
+      "file": "words/sum.mp3",
+      "source": "public/words/TH sounds/sum.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "summer",
+      "file": "words/summer.mp3",
+      "source": "public/sound-examples/consonant/summer.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "sun",
+      "file": "words/sun.mp3",
+      "source": "public/sound-examples/consonant/sun.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "support",
+      "file": "words/support.mp3",
+      "source": "public/sound-examples/vowel/support.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "teacher",
+      "file": "words/teacher.mp3",
+      "source": "public/sound-examples/consonant/teacher.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "than",
+      "file": "words/than.mp3",
+      "source": "public/words/TH sounds/than.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thank",
+      "file": "words/thank.mp3",
+      "source": "public/words/TH sounds/thank.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thaw",
+      "file": "words/thaw.mp3",
+      "source": "public/words/TH sounds/thaw.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "then",
+      "file": "words/then.mp3",
+      "source": "public/words/TH sounds/then.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "there",
+      "file": "words/there.mp3",
+      "source": "public/words/TH sounds/there.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "they",
+      "file": "words/they.mp3",
+      "source": "public/words/TH sounds/they.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thick",
+      "file": "words/thick.mp3",
+      "source": "public/words/TH sounds/thick.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thigh",
+      "file": "words/thigh.mp3",
+      "source": "public/words/TH sounds/thigh.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thin",
+      "file": "words/thin.mp3",
+      "source": "public/words/TH sounds/thin.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "think",
+      "file": "words/think.mp3",
+      "source": "public/words/TH sounds/think.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thinking",
+      "file": "words/thinking.mp3",
+      "source": "public/sound-examples/consonant/thinking.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "this",
+      "file": "words/this.mp3",
+      "source": "public/sound-examples/consonant/this.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "those",
+      "file": "words/those.mp3",
+      "source": "public/words/TH sounds/those.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "though",
+      "file": "words/though.mp3",
+      "source": "public/words/TH sounds/though.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thought",
+      "file": "words/thought.mp3",
+      "source": "public/words/TH sounds/thought.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thread",
+      "file": "words/thread.mp3",
+      "source": "public/words/TH sounds/thread.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "three",
+      "file": "words/three.mp3",
+      "source": "public/words/TH sounds/three.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "thumb",
+      "file": "words/thumb.mp3",
+      "source": "public/words/TH sounds/thumb.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "top",
+      "file": "words/top.mp3",
+      "source": "public/sound-examples/consonant/top.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "udder",
+      "file": "words/udder.mp3",
+      "source": "public/words/TH sounds/udder.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "van",
+      "file": "words/van.mp3",
+      "source": "public/words/B vs V/van.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vase",
+      "file": "words/vase.mp3",
+      "source": "public/words/B vs V/vase.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vat",
+      "file": "words/vat.mp3",
+      "source": "public/words/B vs V/vat.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "veer",
+      "file": "words/veer.mp3",
+      "source": "public/words/B vs V/veer.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "veil",
+      "file": "words/veil.mp3",
+      "source": "public/words/B vs V/veil.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vent",
+      "file": "words/vent.mp3",
+      "source": "public/words/B vs V/vent.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "very",
+      "file": "words/very.mp3",
+      "source": "public/words/B vs V/very.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vest",
+      "file": "words/vest.mp3",
+      "source": "public/words/B vs V/vest.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vet",
+      "file": "words/vet.mp3",
+      "source": "public/words/B vs V/vet.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "view",
+      "file": "words/view.mp3",
+      "source": "public/words/B vs V/view.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vile",
+      "file": "words/vile.mp3",
+      "source": "public/words/B vs V/vile.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vision",
+      "file": "words/vision.mp3",
+      "source": "public/sound-examples/consonant/vision.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "voice",
+      "file": "words/voice.mp3",
+      "source": "public/sound-examples/consonant/voice.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "volt",
+      "file": "words/volt.mp3",
+      "source": "public/words/B vs V/volt.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vote",
+      "file": "words/vote.mp3",
+      "source": "public/words/B vs V/vote.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "vow",
+      "file": "words/vow.mp3",
+      "source": "public/words/B vs V/vow.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "watch",
+      "file": "words/watch.mp3",
+      "source": "public/sound-examples/consonant/watch.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "water",
+      "file": "words/water.mp3",
+      "source": "public/sound-examples/consonant/water.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "we",
+      "file": "words/we.mp3",
+      "source": "public/sound-examples/consonant/we.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "wordy",
+      "file": "words/wordy.mp3",
+      "source": "public/words/TH sounds/wordy.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "worthy",
+      "file": "words/worthy.mp3",
+      "source": "public/words/TH sounds/worthy.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "wrong",
+      "file": "words/wrong.mp3",
+      "source": "public/words/R vs L/wrong.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "yellow",
+      "file": "words/yellow.mp3",
+      "source": "public/sound-examples/consonant/yellow.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "yes",
+      "file": "words/yes.mp3",
+      "source": "public/sound-examples/consonant/yes.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "young",
+      "file": "words/young.mp3",
+      "source": "public/sound-examples/consonant/young.mp3"
+    },
+    {
+      "kind": "words",
+      "text": "zoo",
+      "file": "words/zoo.mp3",
+      "source": "public/sound-examples/consonant/zoo.mp3"
+    }
+  ]
+}
