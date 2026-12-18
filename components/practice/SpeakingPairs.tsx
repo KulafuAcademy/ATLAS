@@ -8,9 +8,10 @@ import {
 import type { WordCheckState } from "@/components/pronunciation/WordAssessmentModal";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import {
-  getPublicAudioPath,
+  audioUrl,
   useRecordedAudio,
 } from "@/components/training/audio";
+import { getTongueTwister } from "@/components/training/pairPractice/tongueTwister";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -102,11 +103,7 @@ function PairCard({
   const { language } = useLanguage();
   const copy = pairCardCopy[language];
   const play = useRecordedAudio();
-  const twisterAudioPath = getPublicAudioPath(
-    "twisters",
-    pair.soundFocus,
-    pair.id,
-  );
+  const twisterAudioPath = audioUrl("twisters", getTongueTwister(pair).text);
 
   return (
     <article className="space-y-6">
@@ -116,7 +113,7 @@ function PairCard({
           { word: pair.wordA, ipa: pair.ipaA },
           { word: pair.wordB, ipa: pair.ipaB },
         ].map(({ word, ipa }) => {
-          const audioPath = getPublicAudioPath("words", pair.soundFocus, word);
+          const audioPath = audioUrl("words", word);
 
           return (
             <div

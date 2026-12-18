@@ -7,7 +7,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { WordPicture } from "@/components/words/WordPicture";
-import { getPublicAudioPath, useExclusiveAudio } from "@/components/training/audio";
+import { audioUrl, useExclusiveAudio } from "@/components/training/audio";
 import type { TrainingSection } from "@/data/trainingSections";
 import { wordTypeLabels } from "@/data/words/types";
 import type { WordDetail as WordDetailData } from "@/data/words/types";
@@ -75,7 +75,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
   const { text } = useLanguage();
   const { activeId, play } = useExclusiveAudio();
   const router = useRouter();
-  const wordAudio = (word: string) => getPublicAudioPath("words", pair.soundFocus, word);
+  const wordAudio = (word: string) => audioUrl("words", word);
 
   // The R side is the word that has an R its partner lacks (royal vs loyal, grass vs glass).
   const rlSide =

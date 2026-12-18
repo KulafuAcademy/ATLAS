@@ -17,7 +17,7 @@ import { gradeKeyOf } from "@/lib/pronunciation/grades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
-import { getPublicAudioPath } from "./audio";
+import { audioUrl } from "./audio";
 import {
   playCorrectSound,
   playIncorrectSound,
@@ -172,7 +172,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     setQuizTarget(target);
     showFeedback("listening", "neutral", copy.whichWord);
     void audio.speak(word, "listening", {
-      audioPath: getPublicAudioPath("words", pair.soundFocus, word),
+      audioPath: audioUrl("words", word),
       notify: false,
       slow: wordSlow,
     });
@@ -373,7 +373,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
             key={word}
             onClick={() =>
               void audio.speak(word, "listen", {
-                audioPath: getPublicAudioPath("words", pair.soundFocus, word),
+                audioPath: audioUrl("words", word),
                 slow: wordSlow,
               })
             }
@@ -515,11 +515,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           disabled={isBusy}
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
-              audioPath: getPublicAudioPath(
-                "twisters",
-                pair.soundFocus,
-                pair.id,
-              ),
+              audioPath: audioUrl("twisters", tongueTwister.text),
               slow: twisterSlow,
             })
           }

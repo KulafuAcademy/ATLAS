@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import {
-  getPublicAudioPath,
+  audioUrl,
   useRecordedAudio,
 } from "@/components/training/audio";
 import {
@@ -125,7 +125,7 @@ export function QuickTest({
   const isLast = index === quiz.length - 1;
 
   function playTarget() {
-    play(getPublicAudioPath("words", pair.soundFocus, targetWord), targetWord);
+    play(audioUrl("words", targetWord), targetWord);
     setPlayed(true);
   }
 

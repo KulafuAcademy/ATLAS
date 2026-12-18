@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import type { LocalizedText } from "@/lib/i18n";
 import type { MinimalPair } from "@/types/training";
 
-import { getPublicAudioPath } from "./audio";
+import { audioUrl } from "./audio";
 
 type QuizTarget = "A" | "B";
 
@@ -21,7 +21,7 @@ type ListeningTestSessionProps = {
   onComplete?: (score: number, total: number) => void;
   pairs: MinimalPair[];
   title: LocalizedText;
-  // Play the recorded MP3 in /public/words when it exists, falling back to
+  // Play the recorded MP3 under /public/audio/tts when it exists, falling back to
   // speech synthesis.
   useRecordedAudio?: boolean;
 };
@@ -130,7 +130,7 @@ export function ListeningTestSession({
     }
 
     const audio = new Audio(
-      getPublicAudioPath("words", currentQuestion.pair.soundFocus, word),
+      audioUrl("words", word),
     );
     let fellBack = false;
 

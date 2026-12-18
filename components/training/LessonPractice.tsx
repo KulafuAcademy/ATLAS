@@ -5,8 +5,7 @@ import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import type { LessonPractice as LessonPracticeData } from "@/data/lessonPractice";
 
 import {
-  getPublicAudioPath,
-  getSentenceFilename,
+  audioUrl,
   useRecordedAudio,
 } from "./audio";
 import { GlossedSentence } from "@/components/words/GlossedSentence";
@@ -32,27 +31,19 @@ const practiceCopy = {
 
 export function LessonPractice({
   practice,
-  soundFocus,
 }: {
   practice: LessonPracticeData;
-  // Folder under /public/words and /public/sentences holding this lesson's clips.
-  soundFocus?: string;
 }) {
   const { language, text } = useLanguage();
   const copy = practiceCopy[language];
   const play = useRecordedAudio();
 
   function playWord(word: string) {
-    play(soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
+    play(audioUrl("words", word), word);
   }
 
   function playSentence(sentence: string) {
-    play(
-      soundFocus
-        ? getPublicAudioPath("sentences", soundFocus, getSentenceFilename(sentence))
-        : null,
-      sentence,
-    );
+    play(audioUrl("sentences", sentence), sentence);
   }
 
   return (

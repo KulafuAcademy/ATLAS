@@ -5,7 +5,7 @@ import Link from "next/link";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
-import { getSoundAudioPath, useExclusiveAudio } from "@/components/training/audio";
+import { audioUrl, useExclusiveAudio } from "@/components/training/audio";
 import { formatCategory, getSymbolCopy, uiText } from "@/lib/i18n";
 import type { IpaCategory, IpaSymbol } from "@/types/ipa";
 
@@ -212,7 +212,7 @@ function SoundCard({
                   disabled={locked}
                   aria-pressed={playing}
                   onClick={() =>
-                    play(id, getSoundAudioPath(symbol.category, word), word, 0.8)
+                    play(id, audioUrl("words", word), word, 0.8)
                   }
                   className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-xs transition ${
                     playing
