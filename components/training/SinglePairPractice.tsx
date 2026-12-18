@@ -84,19 +84,23 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   const { countdown } = answerCountdown;
   const aiResultsRef = useRef<HTMLDivElement | null>(null);
   const focusTargetRef = useRef<HTMLDivElement | null>(null);
+  // The "Playing: …" message, so it can go once its clip ends.
+  const playingFeedbackRef = useRef<CardFeedback>(null);
 
   function showFeedback(
     type: FeedbackType,
     tone: FeedbackTone,
     textValue: string,
   ) {
-    setCardFeedback({
+    const feedback = {
       pairId: pair.id,
       type,
       tone,
       text: textValue,
       language,
-    });
+    };
+    setCardFeedback(feedback);
+    return feedback;
   }
 
   function getFeedback(type: FeedbackType) {
@@ -112,8 +116,19 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   }
 
   const audio = usePairAudio({
-    onPlaying: (type, played) =>
-      showFeedback(type, "neutral", copy.playing(played)),
+    onPlaying: (type, played) => {
+      playingFeedbackRef.current = showFeedback(
+        type,
+        "neutral",
+        copy.playing(played),
+      );
+    },
+    // Leaves any message that replaced it, such as an error, in place.
+    onEnded: () => {
+      const playing = playingFeedbackRef.current;
+      playingFeedbackRef.current = null;
+      setCardFeedback((current) => (current === playing ? null : current));
+    },
     onUnsupported: (type) => {
       playIncorrectSound();
       showFeedback(type, "error", copy.speechPlaybackUnsupported);

@@ -9,15 +9,18 @@ import { slowPlaybackRate, type FeedbackType } from "./copy";
  * speech synthesis. Like every audio button, one clip plays at a time on the
  * page and other clicks are ignored until it finishes.
  *
- * `onPlaying` runs when playback starts; `onUnsupported` runs when the
- * browser has no speech synthesis to fall back to. Both get the `type` the
- * sound was played for, so the message shows under the right step.
+ * `onPlaying` runs when playback starts and `onEnded` when it finishes, for
+ * clips played with `notify`; `onUnsupported` runs when the browser has no
+ * speech synthesis to fall back to. `onPlaying` and `onUnsupported` get the
+ * `type` the sound was played for, so the message shows under the right step.
  */
 export function usePairAudio({
   onPlaying,
+  onEnded,
   onUnsupported,
 }: {
   onPlaying: (type: FeedbackType, text: string) => void;
+  onEnded: () => void;
   onUnsupported: (type: FeedbackType) => void;
 }) {
   const { activeId, busy, play } = useExclusiveAudio();
@@ -36,6 +39,7 @@ export function usePairAudio({
       rate: slow ? 0.85 * slowPlaybackRate : 0.85,
       // MP3 files in the public folder are recorded at normal speed.
       playbackRate: slow ? slowPlaybackRate : 1,
+      onEnd: notify ? onEnded : undefined,
       onUnsupported: () => onUnsupported(type),
     });
 

@@ -163,12 +163,13 @@ export function useExclusiveAudio() {
     [owner, clearTimer],
   );
 
-  // Returns false when another clip is already playing.
+  // Returns false when another clip is already playing. onEnd runs once the
+  // clip finishes and the other buttons unlock.
   function playExclusive(
     id: string,
     path: string | null,
     fallbackText: string,
-    options: Omit<PlayOptions, "onEnd"> = {},
+    { onEnd, ...options }: PlayOptions = {},
   ) {
     if (activeClip) return false;
 
@@ -177,6 +178,7 @@ export function useExclusiveAudio() {
       if (activeClip !== mine) return;
       clearTimer();
       setActiveClip(null);
+      onEnd?.();
     };
 
     setActiveClip(mine);
