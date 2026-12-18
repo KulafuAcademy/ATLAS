@@ -129,8 +129,8 @@ function subscribe(listener: () => void) {
 }
 
 // Unlocks a clip that never reports its end (e.g. a stalled download).
-// Speech synthesis has its own, shorter, watchdog in speakWord.
-const maxPlaybackMs = 60000;
+// Speech synthesis also has its own watchdog in speakWord.
+const maxPlaybackMs = 15000;
 
 // The audio button behaviour from the /sounds page, for every audio button:
 // one clip plays at a time on the page and other clicks are ignored until it
