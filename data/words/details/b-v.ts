@@ -189,6 +189,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/bow.svg",
         meaning: { en: "bend your body forward to say hello or thank you", ja: "おじぎする" },
         examples: [
           { en: "We bow to the teacher.", ja: "先生におじぎをします。" },
@@ -564,6 +565,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/dribble-ball.svg",
         meaning: { en: "bounce or kick a ball as you move with it", ja: "ドリブルする" },
         examples: [
           { en: "He can dribble the ball fast.", ja: "彼は速くドリブルできます。" },
@@ -572,6 +574,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "verb",
+        image: "/images/words/dribble-milk.svg",
         meaning: { en: "let liquid fall slowly from your mouth", ja: "よだれ(水)をたらす" },
         examples: [
           { en: "Babies dribble milk.", ja: "赤ちゃんはミルクをたらします。" },

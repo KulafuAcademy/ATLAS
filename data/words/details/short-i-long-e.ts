@@ -164,6 +164,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/read.svg",
         meaning: { en: "look at words and understand them", ja: "読む" },
         examples: [
           { en: "I read a book every night.", ja: "私は毎晩本を読みます。" },
@@ -277,6 +278,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/slip.svg",
         meaning: { en: "slide by accident and almost fall", ja: "すべる" },
         examples: [
           { en: "Don't slip on the ice!", ja: "氷ですべらないでね！" },
@@ -291,6 +293,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/sleep.svg",
         meaning: { en: "rest with your eyes closed, like at night", ja: "ねむる、ねる" },
         examples: [
           { en: "I sleep at nine o'clock.", ja: "私は9時にねます。" },
@@ -369,6 +372,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/lick.svg",
         meaning: { en: "move your tongue on something", ja: "なめる" },
         examples: [
           { en: "I lick my ice cream.", ja: "アイスクリームをなめます。" },
@@ -397,6 +401,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/pick-card.svg",
         meaning: { en: "choose one", ja: "えらぶ" },
         examples: [
           { en: "Pick a card.", ja: "カードを1まいえらんで。" },
@@ -405,6 +410,7 @@ export const shortIVsLongEWords: WordDetail[] = [
       },
       {
         type: "verb",
+        image: "/images/words/pick-fruit.svg",
         meaning: { en: "take a flower or fruit from a plant", ja: "(花や果物を)つむ、とる" },
         examples: [
           { en: "We pick apples in the fall.", ja: "秋にりんごをとります。" },
@@ -517,6 +523,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/eat.svg",
         meaning: { en: "put food in your mouth and swallow it", ja: "食べる" },
         examples: [
           { en: "I eat rice for lunch.", ja: "お昼にごはんを食べます。" },
@@ -531,6 +538,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/hit.svg",
         meaning: { en: "touch something hard and fast", ja: "打つ、ぶつける" },
         examples: [
           { en: "Hit the ball with the bat.", ja: "バットでボールを打ってね。" },
