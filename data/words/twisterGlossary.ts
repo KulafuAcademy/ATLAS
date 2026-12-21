@@ -60,7 +60,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     royal: { type: "adjective", image: "/images/words/crown.svg", meaning: { en: "of a king or queen", ja: "王室の" } },
     leader: { type: "noun", meaning: { en: "a person who guides a group", ja: "指導者" } },
     stayed: { type: "verb", meaning: { en: "continued to be", ja: "~のままでいた" } },
-    loyal: { type: "adjective", meaning: { en: "always supporting someone", ja: "忠実な" } },
+    loyal: { type: "adjective", meaning: { en: "always supporting someone", ja: "大切にしてくれる、忠実な" } },
   },
   "arrive-alive": {
     arrive: { type: "verb", meaning: { en: "reach a place", ja: "到着する" } },
@@ -135,7 +135,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   // B vs V
   "ban-van": {
     ban: { type: "verb", meaning: { en: "say something is not allowed", ja: "禁止する" } },
-    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },
+    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン、ワゴン車(大きめの車)" } },
     next: { type: "adjective", meaning: { en: "coming after this one", ja: "次の" } },
   },
   "bat-vat": {
@@ -181,7 +181,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     veer: { type: "verb", meaning: { en: "change direction suddenly", ja: "急に向きを変える" } },
     left: { type: "adverb", meaning: { en: "toward the left side", ja: "左へ" } },
     beer: { type: "noun", image: "/images/words/beer.svg", meaning: { en: "an alcoholic drink", ja: "ビール" } },
-    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },
+    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン、ワゴン車(大きめの車)" } },
   },
   "bent-vent": {
     bent: { type: "adjective", meaning: { en: "not straight", ja: "曲がった" } },
@@ -335,7 +335,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     said: { type: "verb", meaning: { en: "spoke these words (past of say)", ja: "言った" } },
     save: { type: "verb", meaning: { en: "keep for later", ja: "取っておく" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
-    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },
+    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン、ワゴン車(大きめの車)" } },
     shed: { type: "noun", image: "/images/words/shed.svg", meaning: { en: "a small building for storing things", ja: "物置" } },
   },
   "sue-shoe": {
@@ -581,7 +581,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     faster: { type: "adverb", meaning: { en: "more quickly", ja: "より速く" } },
     than: { type: "conjunction", meaning: { en: "used to compare two things", ja: "~よりも" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
-    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },
+    van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン、ワゴン車(大きめの車)" } },
   },
   "breathe-breed": {
     breathe: { type: "verb", meaning: { en: "take air in and out", ja: "呼吸する" } },
@@ -593,7 +593,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     bade: { type: "verb", meaning: { en: "told someone to do something (past of bid)", ja: "命じた" } },
     bathe: { type: "verb", meaning: { en: "wash your body", ja: "入浴する" } },
     went: { type: "verb", meaning: { en: "moved to a place (past of go)", ja: "行った" } },
-    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
+    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
   },
   "other-udder": {
     cow: { type: "noun", image: "/images/words/cow.svg", meaning: { en: "a large farm animal that gives milk", ja: "牛" } },
@@ -641,7 +641,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     love: { type: "verb", meaning: { en: "like very much", ja: "大好きである" } },
     warm: { type: "adjective", meaning: { en: "a little hot, in a nice way", ja: "暖かい" } },
     cozy: { type: "adjective", meaning: { en: "warm and comfortable", ja: "居心地の良い" } },
-    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
+    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
   },
   "leaf-leave": {
     look: { type: "verb", meaning: { en: "turn your eyes toward something", ja: "見る" } },

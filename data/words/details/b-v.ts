@@ -23,7 +23,7 @@ export const bVsVWords: WordDetail[] = [
       {
         type: "noun",
         image: "/images/words/van.svg",
-        meaning: { en: "a big car for carrying people or things", ja: "バン(大きめの車)" },
+        meaning: { en: "a big car for carrying people or things", ja: "バン、ワゴン車(大きめの車)" },
         examples: [
           { en: "The van is very big.", ja: "そのバンはとても大きいです。" },
           { en: "We go to camp in a van.", ja: "私たちはバンでキャンプに行きます。" },
