@@ -15,7 +15,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "rice-lice": {
     rice: { type: "noun", image: "/images/words/rice.svg", meaning: { en: "small white grains you cook and eat", ja: "米、ごはん" } },
     left: { type: "noun", meaning: { en: "the side opposite the right", ja: "左" } },
-    lice: { type: "noun", meaning: { en: "tiny insects that live in hair", ja: "シラミ" } },
+    lice: { type: "noun", image: "/images/words/lice.svg", meaning: { en: "tiny insects that live in hair", ja: "シラミ" } },
     right: { type: "noun", meaning: { en: "the side opposite the left", ja: "右" } },
   },
   "road-load": {
@@ -81,7 +81,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "price-place": {
     place: { type: "verb", meaning: { en: "put something somewhere", ja: "置く" } },
-    price: { type: "noun", meaning: { en: "how much money something costs", ja: "値段" } },
+    price: { type: "noun", image: "/images/words/price.svg", meaning: { en: "how much money something costs", ja: "値段" } },
     proper: { type: "adjective", meaning: { en: "right for the purpose", ja: "適切な" } },
     "place#2": { type: "noun", meaning: { en: "a certain position or area", ja: "場所" } },
   },
@@ -425,7 +425,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     stand: { type: "verb", meaning: { en: "be on your feet", ja: "立つ" } },
     still: { type: "adjective", meaning: { en: "not moving", ja: "じっとした" } },
     strong: { type: "adjective", meaning: { en: "hard to break", ja: "頑丈な" } },
-    steel: { type: "noun", meaning: { en: "a very hard metal", ja: "鋼鉄" } },
+    steel: { type: "noun", image: "/images/words/steel.svg", meaning: { en: "a very hard metal", ja: "鋼鉄" } },
     gate: { type: "noun", image: "/images/words/gate.svg", meaning: { en: "a door in a fence or wall", ja: "門" } },
   },
   "slip-sleep": {
@@ -437,7 +437,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     cheap: { type: "adjective", meaning: { en: "low in price", ja: "安い" } },
     cup: { type: "noun", image: "/images/words/cup.svg", meaning: { en: "a small container for drinks", ja: "カップ" } },
     small: { type: "adjective", meaning: { en: "not big", ja: "小さい" } },
-    chip: { type: "noun", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
+    chip: { type: "noun", image: "/images/words/chip-cup.svg", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
   },
   "grin-green": {
     green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
@@ -619,7 +619,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     carry: { type: "verb", meaning: { en: "hold something while moving", ja: "運ぶ" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
     bag: { type: "noun", image: "/images/words/bag.svg", meaning: { en: "something for carrying things", ja: "かばん" } },
-    back: { type: "noun", meaning: { en: "the part of your body behind you", ja: "背中" } },
+    back: { type: "noun", image: "/images/words/back.svg", meaning: { en: "the part of your body behind you", ja: "背中" } },
   },
   "rice-rise": {
     watch: { type: "verb", meaning: { en: "look at for some time", ja: "眺める" } },
@@ -727,7 +727,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     computer: { type: "noun", image: "/images/words/computer.svg", meaning: { en: "a machine that works with information", ja: "コンピューター" } },
     lab: { type: "noun", image: "/images/words/computer.svg", meaning: { en: "a room with equipment for study", ja: "実習室" } },
     laptop: { type: "noun", image: "/images/words/laptop.svg", meaning: { en: "a small computer you can carry", ja: "ノートパソコン" } },
-    lap: { type: "noun", meaning: { en: "the top of your legs when you sit", ja: "ひざの上" } },
+    lap: { type: "noun", image: "/images/words/lap.svg", meaning: { en: "the top of your legs when you sit", ja: "ひざの上" } },
   },
   "proof-prove": {
     show: { type: "verb", meaning: { en: "let people see something", ja: "見せる" } },

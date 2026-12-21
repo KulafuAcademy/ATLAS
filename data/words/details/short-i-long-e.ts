@@ -264,6 +264,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/steel.svg",
         meaning: { en: "a very strong metal", ja: "鉄、はがね" },
         examples: [
           { en: "This bridge is made of steel.", ja: "この橋は鉄でできています。" },
@@ -317,6 +318,7 @@ export const shortIVsLongEWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/chip-cup.svg",
         meaning: { en: "a small piece that broke off", ja: "(欠けた)小さなかけら" },
         examples: [
           { en: "This cup has a chip.", ja: "このコップは欠けています。" },

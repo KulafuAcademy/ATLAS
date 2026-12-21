@@ -39,6 +39,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/back.svg",
         meaning: { en: "the part of your body behind you, from your neck to your waist", ja: "背中" },
         examples: [
           { en: "My back hurts.", ja: "背中が痛いです。" },
@@ -395,6 +396,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/lap.svg",
         meaning: { en: "the top of your legs when you sit", ja: "ひざ(すわったときの太ももの上)" },
         examples: [
           { en: "The cat sits on my lap.", ja: "ねこが私のひざの上にすわります。" },

@@ -65,6 +65,7 @@ export const rVsLWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/lice.svg",
         meaning: { en: "very small bugs that live in hair", ja: "シラミ(髪にいる小さな虫)" },
         examples: [
           { en: "Lice are very small.", ja: "シラミはとても小さいです。" },
@@ -377,6 +378,7 @@ export const rVsLWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/price.svg",
         meaning: { en: "how much money something costs", ja: "値段" },
         examples: [
           { en: "What is the price?", ja: "値段はいくらですか？" },
