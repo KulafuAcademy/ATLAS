@@ -707,7 +707,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "coat-cod": {
     fish: { type: "verb", image: "/images/words/fish.svg", meaning: { en: "try to catch fish", ja: "釣りをする" } },
-    cod: { type: "noun", image: "/images/words/fish.svg", meaning: { en: "a large sea fish", ja: "タラ" } },
+    cod: { type: "noun", image: "/images/words/cod.svg", meaning: { en: "a large sea fish", ja: "タラ" } },
     get: { type: "verb", meaning: { en: "go and bring", ja: "取ってくる" } },
     coat: { type: "noun", image: "/images/words/coat.svg", meaning: { en: "warm clothing you wear outside", ja: "コート" } },
   },
