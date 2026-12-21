@@ -2,72 +2,26 @@
 
 import { useEffect, useState } from "react";
 
-import { useLanguage } from "@/components/language/LanguageProvider";
-import { ListeningTestSession } from "@/components/training/ListeningTestSession";
-import { MinimalPairTrainer } from "@/components/training/MinimalPairTrainer";
 import { TrainingCategoryOverview } from "@/components/training/TrainingCategoryOverview";
-import type { TrainingSection } from "@/data/trainingSections";
+import { readStorage, removeStorage } from "@/lib/safeStorage";
 import {
-  getDailyPairs,
   getProgressStorageKey,
-  withTestResult,
   type ProgressByCategory,
 } from "@/lib/trainingProgress";
 import type { TrainingCategory } from "@/types/training";
 
 type TrainingCurriculumProps = {
   categories: TrainingCategory[];
-  sections: TrainingSection[];
 };
 
-type PracticeMode = "all" | "daily";
-
-const smallButtonClassName =
-  "h-10 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none";
-
-const curriculumCopy = {
-  en: {
-    categoryJump: "Jump to category",
-    backToCurriculum: "Back to curriculum",
-    lessons: "Lessons",
-    show: "Open",
-    hide: "Close",
-    pairs: "pairs",
-    allPairs: "All pairs",
-    todaysTen: "Today's 10",
-  },
-  ja: {
-    categoryJump: "カテゴリへ移動",
-    backToCurriculum: "カリキュラムへ戻る",
-    lessons: "レッスン",
-    show: "開く",
-    hide: "閉じる",
-    pairs: "問",
-    allPairs: "全問",
-    todaysTen: "今日の10問",
-  },
-};
-
-export function TrainingCurriculum({
-  categories,
-  sections,
-}: TrainingCurriculumProps) {
-  const { language, text } = useLanguage();
-  const copy = curriculumCopy[language];
-  const [openSectionIds, setOpenSectionIds] = useState<string[]>(["r-vs-l"]);
-  const [practiceModes, setPracticeModes] = useState<
-    Record<string, PracticeMode>
-  >({});
+export function TrainingCurriculum({ categories }: TrainingCurriculumProps) {
   const [progressByCategory, setProgressByCategory] =
     useState<ProgressByCategory>({});
-  const [pendingScrollTargetId, setPendingScrollTargetId] = useState<
-    string | null
-  >(null);
 
   useEffect(() => {
     const frameId = window.requestAnimationFrame(() => {
       const storageKey = getProgressStorageKey();
-      const storedProgress = window.localStorage.getItem(storageKey);
+      const storedProgress = readStorage(storageKey);
 
       if (!storedProgress) {
         return;
@@ -76,74 +30,12 @@ export function TrainingCurriculum({
       try {
         setProgressByCategory(JSON.parse(storedProgress) as ProgressByCategory);
       } catch {
-        window.localStorage.removeItem(storageKey);
+        removeStorage(storageKey);
       }
     });
 
     return () => window.cancelAnimationFrame(frameId);
   }, []);
-
-  useEffect(() => {
-    if (!pendingScrollTargetId) {
-      return;
-    }
-
-    const frameId = window.requestAnimationFrame(() => {
-      document.getElementById(pendingScrollTargetId)?.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-      setPendingScrollTargetId(null);
-    });
-
-    return () => window.cancelAnimationFrame(frameId);
-  }, [openSectionIds, pendingScrollTargetId]);
-
-  function isOpen(sectionId: string) {
-    return openSectionIds.includes(sectionId);
-  }
-
-  function toggleSection(sectionId: string) {
-    setOpenSectionIds((currentSectionIds) =>
-      currentSectionIds.includes(sectionId)
-        ? currentSectionIds.filter(
-            (currentSectionId) => currentSectionId !== sectionId,
-          )
-        : [...currentSectionIds, sectionId],
-    );
-  }
-
-  function setPracticeMode(sectionId: string, mode: PracticeMode) {
-    setPracticeModes((currentModes) => ({
-      ...currentModes,
-      [sectionId]: mode,
-    }));
-  }
-
-  function scrollToElement(elementId: string) {
-    document.getElementById(elementId)?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
-  }
-
-  function recordTestProgress(sectionId: string, score: number, total: number) {
-    setProgressByCategory((currentProgress) => {
-      const nextProgress = withTestResult(
-        currentProgress,
-        sectionId,
-        score,
-        total,
-      );
-
-      window.localStorage.setItem(
-        getProgressStorageKey(),
-        JSON.stringify(nextProgress),
-      );
-
-      return nextProgress;
-    });
-  }
 
   return (
     <div className="space-y-16">
@@ -151,150 +43,6 @@ export function TrainingCurriculum({
         categories={categories}
         progressByCategory={progressByCategory}
       />
-
-      {/*
-      <section
-        id="curriculum"
-        className="scroll-mt-28 space-y-4 border-t border-white/10 pt-10"
-      >
-        <div className="space-y-2">
-          <p className="text-sm uppercase tracking-[0.28em] text-white/70">
-            {copy.lessons}
-          </p>
-        </div>
-
-        <nav
-          aria-label={copy.categoryJump}
-          className="sticky top-[5.25rem] z-10 border-y border-white/10 bg-black/90 py-3 backdrop-blur"
-        >
-          <div className="flex gap-2 overflow-x-auto">
-            {sections.map((section) => (
-              <button
-                key={section.id}
-                type="button"
-                onClick={() => {
-                  setOpenSectionIds((currentSectionIds) =>
-                    currentSectionIds.includes(section.id)
-                      ? currentSectionIds
-                      : [...currentSectionIds, section.id],
-                  );
-                  setPendingScrollTargetId(section.id);
-                }}
-                className="h-10 shrink-0 border border-accent bg-accent px-3 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none"
-              >
-                {text(section.title)}
-              </button>
-            ))}
-          </div>
-        </nav>
-
-        <div className="space-y-4">
-          {sections.map((section) => {
-            const sectionIsOpen = isOpen(section.id);
-            const practiceMode = practiceModes[section.id] ?? "all";
-            const visiblePairs =
-              practiceMode === "daily"
-                ? getDailyPairs(section.id, section.pairs)
-                : section.pairs;
-
-            return (
-              <section
-                key={section.id}
-                id={section.id}
-                className="scroll-mt-28 border border-white/10 bg-black"
-              >
-                <div className="flex flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between">
-                  <button
-                    type="button"
-                    onClick={() => toggleSection(section.id)}
-                    aria-expanded={sectionIsOpen}
-                    className="space-y-2 text-left"
-                  >
-                    <span className="block text-2xl font-semibold text-white">
-                      {text(section.title)}
-                    </span>
-                    <span className="block text-sm leading-6 text-white/75">
-                      {text(section.description)}
-                    </span>
-                  </button>
-
-                  <div className="flex flex-wrap items-center gap-3">
-                    <span className="hidden text-sm text-white/70 sm:inline">
-                      {visiblePairs.length} / {section.pairs.length} {copy.pairs}
-                    </span>
-
-                    <div className="grid grid-cols-2 border border-white/10 text-sm font-medium">
-                      <button
-                        type="button"
-                        onClick={() => setPracticeMode(section.id, "all")}
-                        className={`${smallButtonClassName} ${
-                          practiceMode === "all"
-                            ? ""
-                            : "opacity-80 hover:opacity-100"
-                        }`}
-                      >
-                        {copy.allPairs}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setPracticeMode(section.id, "daily")}
-                        className={`${smallButtonClassName} ${
-                          practiceMode === "daily"
-                            ? ""
-                            : "opacity-80 hover:opacity-100"
-                        }`}
-                      >
-                        {copy.todaysTen}
-                      </button>
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => toggleSection(section.id)}
-                      aria-expanded={sectionIsOpen}
-                      className={smallButtonClassName}
-                    >
-                      {sectionIsOpen ? copy.hide : copy.show}
-                    </button>
-                  </div>
-                </div>
-
-                {sectionIsOpen ? (
-                  <div className="border-t border-white/10 px-5 pb-6">
-                    <div id={`${section.id}-test`} className="scroll-mt-28">
-                      <ListeningTestSession
-                        onComplete={(score, total) =>
-                          recordTestProgress(section.id, score, total)
-                        }
-                        title={section.title}
-                        pairs={getDailyPairs(`${section.id}:listening`, section.pairs)}
-                      />
-                    </div>
-                    <div id={`${section.id}-learn`} className="scroll-mt-28">
-                      <MinimalPairTrainer
-                        title={section.title}
-                        description={section.description}
-                        pairs={visiblePairs}
-                      />
-                    </div>
-                    <div className="border-t border-white/10 pt-6">
-                      <button
-                        type="button"
-                        onClick={() => scrollToElement("curriculum")}
-                        className={smallButtonClassName}
-                      >
-                        {copy.backToCurriculum}
-                      </button>
-                    </div>
-                  </div>
-                ) : null}
-              </section>
-            );
-          })}
-        </div>
-      </section>
-      
-      */}
     </div>
   );
 }

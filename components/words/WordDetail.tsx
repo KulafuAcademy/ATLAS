@@ -73,7 +73,7 @@ function highlightWord(sentence: string, forms: Set<string>) {
 export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailProps) {
   const wordForms = new Set([detail.word, ...(detail.forms ?? [])]);
   const { text } = useLanguage();
-  const { activeId, play } = useExclusiveAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
   const router = useRouter();
   const wordAudio = (word: string) => getPublicAudioPath("words", pair.soundFocus, word);
 
@@ -92,12 +92,15 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
         type="button"
         onClick={() => play(id, path, say)}
         aria-label={`${text(copy.listenTo)} ${label}`}
-        disabled={activeId !== null && !playing}
-        className={`inline-flex h-9 w-9 shrink-0 items-center justify-center border transition focus:outline-none focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-white/60 disabled:opacity-40 ${
-          playing ? "border-accent bg-accent text-on-accent" : "border-white/20 text-white hover:border-white"
+        disabled={busy && !playing}
+        aria-pressed={playing}
+        className={`inline-flex h-9 w-9 shrink-0 items-center justify-center border transition focus:outline-none focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-white/60 ${
+          playing
+            ? "border-accent bg-accent text-on-accent"
+            : `border-white/20 text-white ${busy ? "" : "hover:border-white"}`
         }`}
       >
-        <SpeakerIcon />
+        <SpeakerIcon className={`h-4 w-4 ${playing ? "animate-pulse" : ""}`} />
       </button>
     );
   }
@@ -121,10 +124,17 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
           <button
             type="button"
             onClick={() => play("word", wordAudio(detail.word), detail.word)}
-            disabled={activeId !== null && activeId !== "word"}
-            className="mt-8 inline-flex h-11 items-center gap-2 border border-accent bg-accent px-5 text-sm font-semibold text-on-accent transition hover:bg-black hover:text-white focus:outline-none disabled:opacity-40"
+            disabled={busy && activeId !== "word"}
+            aria-pressed={activeId === "word"}
+            className={`mt-8 inline-flex h-11 items-center gap-2 border border-accent px-5 text-sm font-semibold transition focus:outline-none ${
+              activeId === "word"
+                ? "bg-black text-white"
+                : `bg-accent text-on-accent ${busy ? "" : "hover:bg-black hover:text-white"}`
+            }`}
           >
-            <SpeakerIcon />
+            <SpeakerIcon
+              className={`h-4 w-4 ${activeId === "word" ? "animate-pulse" : ""}`}
+            />
             {text(copy.listen)}
           </button>
         </div>

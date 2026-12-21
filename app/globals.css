@@ -300,3 +300,16 @@ a {
     transform: none;
   }
 }
+
+/*
+ * Keyboard focus ring (WCAG 2.4.7). Unlayered on purpose: Tailwind 4 puts
+ * `focus:outline-none` in @layer utilities, and an unlayered rule beats any
+ * layered one, so this restores a visible ring on every control. Uses the
+ * text colour because some theme accents are under 3:1 on their background.
+ * Browsers match :focus-visible on keyboard focus and in text fields, so a
+ * clicked or tapped button shows no ring.
+ */
+:focus-visible {
+  outline: 2px solid var(--theme-text);
+  outline-offset: 2px;
+}

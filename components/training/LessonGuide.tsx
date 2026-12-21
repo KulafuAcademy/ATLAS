@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import type { LessonGuide as LessonGuideData, SoundGuide } from "@/data/lessonGuides";
 
-import { getPublicAudioPath, useRecordedAudio } from "./audio";
+import { getPublicAudioPath, useExclusiveAudio } from "./audio";
 
 const lessonSteps = [
   {
@@ -68,18 +68,21 @@ export function LessonGuide({
         <p className="leading-7 text-white/75">{copy.description}</p>
       </div>
 
-      <ol aria-label={copy.steps} className="grid gap-4 md:grid-cols-3">
+      {/* Pixel sizes, so the step cards keep their text size when the root font size grows on wide screens. */}
+      <ol aria-label={copy.steps} className="grid gap-[16px] md:grid-cols-3">
         {lessonSteps.map((step, index) => (
           <li
             key={step.title.en}
-            className="flex gap-3 border border-white/10 bg-white/[0.02] p-4"
+            className="flex gap-[12px] border border-white/10 bg-white/[0.02] p-[16px]"
           >
-            <span className="grid h-8 w-8 shrink-0 place-items-center bg-white text-sm font-semibold text-black">
+            <span className="grid h-[32px] w-[32px] shrink-0 place-items-center bg-white text-[14px] font-semibold text-black">
               {index + 1}
             </span>
             <div>
-              <p className="font-semibold text-white">{text(step.title)}</p>
-              <p className="mt-1 text-sm leading-6 text-white/75">
+              <p className="text-[16px] leading-[24px] font-semibold text-white">
+                {text(step.title)}
+              </p>
+              <p className="mt-[4px] text-[14px] leading-[24px] text-white/75">
                 {text(step.detail)}
               </p>
             </div>
@@ -114,11 +117,11 @@ function SoundCard({
   soundFocus?: string;
 }) {
   const { text } = useLanguage();
-  const play = useRecordedAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
 
   // Plays the recorded word when one exists, otherwise speech synthesis.
   function playWord(word: string) {
-    play(soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
+    play(word, soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
   }
 
   return (
@@ -157,17 +160,30 @@ function SoundCard({
           ))}
         </ol>
         <div className="flex flex-wrap gap-2">
-          {sound.words.map((word) => (
-            <button
-              key={word}
-              type="button"
-              onClick={() => playWord(word)}
-              className="flex h-10 items-center gap-2 border border-white/10 px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none"
-            >
-              <SpeakerIcon className="h-4 w-4 text-white/75" />
-              {word}
-            </button>
-          ))}
+          {sound.words.map((word) => {
+            const playing = activeId === word;
+            const locked = busy && !playing;
+
+            return (
+              <button
+                key={word}
+                type="button"
+                disabled={locked}
+                aria-pressed={playing}
+                onClick={() => playWord(word)}
+                className={`flex h-10 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${
+                  playing
+                    ? "border-accent bg-accent text-on-accent"
+                    : `border-white/10 text-white ${locked ? "" : "hover:border-white/35"}`
+                }`}
+              >
+                <SpeakerIcon
+                  className={`h-4 w-4 ${playing ? "animate-pulse" : "text-white/75"}`}
+                />
+                {word}
+              </button>
+            );
+          })}
         </div>
       </div>
     </article>

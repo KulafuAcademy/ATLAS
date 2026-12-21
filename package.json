@@ -9,12 +9,13 @@
     "lint": "eslint",
     "test": "node --test \"lib/**/*.test.mjs\"",
     "test:staff": "node --import tsx --test tests/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "licenses": "node scripts/generate-third-party-licenses.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.119.0",
-    "next": "16.2.4",
+    "next": "^16.5.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "recharts": "^3.11.3"
@@ -25,7 +26,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.4",
+    "eslint-config-next": "^16.5.1",
     "tailwindcss": "^4",
     "tsx": "^4.21.0",
     "typescript": "^5"

@@ -2,12 +2,12 @@
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { Celebration } from "@/components/pronunciation/Celebration";
+import { IpaComparison } from "@/components/pronunciation/IpaComparison";
 import {
-  IpaComparison,
   panelCopy,
   primaryButtonClassName,
   secondaryButtonClassName,
-} from "@/components/pronunciation/PronunciationPanel";
+} from "@/components/pronunciation/panelCopy";
 import type { PronunciationWord } from "@/lib/pronunciation/api";
 import { scoreToColor } from "@/lib/pronunciation/grades";
 import { themeVariables, type Theme } from "@/lib/themes";

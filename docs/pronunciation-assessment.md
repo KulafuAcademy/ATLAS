@@ -2,7 +2,7 @@
 
 On every pair page (e.g. `/lessons/r-vs-l/pairs/right-light`), **step 3 "Say right / Say light"** and **step 4 "Say the sentence"** are scored by the pronunciation assessment server. On this page, each step is its own box. The full result appears in the **Results** panel **right under the step that ran the check**: under "Pronunciation test" for a word, and under "Tongue twister" for the sentence. The result includes the score, grade, a colour for each word, tips, and optional AI coach feedback. The step itself shows a one-line summary ("Good · See the details below.").
 
-This applies on the single-pair page (`SinglePairPractice`, which passes `useAiAssessment`). The lesson grid on the home page (`MinimalPairTrainer`) uses the same card without it, and keeps the browser speech-recognition checks.
+This applies on the single-pair page (`SinglePairPractice`).
 
 The **Practice page** (`/practice`, Speaking mode) also scores single words and tongue twisters, in a simplified form: each word's mic button, and "Say the sentence" in the tongue twister box, opens a modal (`WordAssessmentModal`) that runs the same 3-2-1 countdown and recording (3 s for a word, 10 s for the sentence), then shows only the grade label, "Say it like" with IPA (words only), the IPA comparison (correct, different, missing and extra sounds), one tip (none for a perfect result), "Listen to me" and "Try again". One `useWordCheck()` in `SpeakingPairs` is shared by every card, so `/health` is polled once, and only while Speaking mode is open. Closing the modal (×, Esc or the backdrop) stops the countdown, the mic and any request in flight.
 
@@ -12,9 +12,10 @@ The server is a separate project. This app only records audio, sends it, and sho
 
 | File                                                                                                                  | What it does                                                                                                                                                                                                                                                                                                        |
 | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`components/training/MinimalPairTrainer.tsx`](../components/training/MinimalPairTrainer.tsx)                         | `PairPracticeCard` with `useAiAssessment`: steps 3 and 4 call `startAiAssessment()`. Each step renders as its own box (`TestGroup separate`), and the panel is inserted under the step that matches `assessment.target`. Without `useAiAssessment` (home page grid), the same pieces render as one card, as before. |
+| [`components/training/SinglePairPractice.tsx`](../components/training/SinglePairPractice.tsx) | The pair page: steps 3 and 4 call `startAssessment()`. Each step renders as its own box (`TestGroup`), and the panel is inserted under the step that matches `assessment.target`. The countdown and mic wait are in `pairPractice/useAnswerCountdown.ts`, playback in `pairPractice/usePairAudio.ts`, text and timings in `pairPractice/copy.ts`. |
 | [`components/pronunciation/PronunciationPanel.tsx`](../components/pronunciation/PronunciationPanel.tsx)               | The **Results** panel, shown under step 3 or step 4: server status, current target, live recording meter, "Checking...", notices, the result (see below), "Listen to me" and "Try again".                                                                                                                           |
-| [`components/pronunciation/WordAssessmentModal.tsx`](../components/pronunciation/WordAssessmentModal.tsx)             | Practice page only: `useWordCheck()` (countdown + recording for one word) and the simplified results modal. Reuses `Verdict`, `PlaybackButton`, `CheckingIndicator` and `panelCopy` from `PronunciationPanel.tsx`.                                                                                                  |
+| [`components/pronunciation/results.tsx`](../components/pronunciation/results.tsx), [`IpaComparison.tsx`](../components/pronunciation/IpaComparison.tsx), [`panelCopy.ts`](../components/pronunciation/panelCopy.ts) | The result pieces (`AssessmentResults`, `PlaybackButton`, `CheckingIndicator`, …), the IPA sound tiles, and the panel's text, class names and helpers. Shared by the panel and the word modal. |
+| [`components/pronunciation/WordAssessmentModal.tsx`](../components/pronunciation/WordAssessmentModal.tsx)             | Practice page only: `useWordCheck()` (countdown + recording for one word) and the simplified results modal. Reuses `PlaybackButton`, `CheckingIndicator` and the other result pieces from `results.tsx`, and `panelCopy` from `panelCopy.ts`.                                                                                                  |
 | [`components/pronunciation/usePronunciationAssessment.ts`](../components/pronunciation/usePronunciationAssessment.ts) | Ties the recorder to the API: `prepare(target)` → `startRecording()` → `finish(onDone)`. Holds the target, result and notice.                                                                                                                                                                                       |
 | [`components/pronunciation/useVoiceRecorder.ts`](../components/pronunciation/useVoiceRecorder.ts)                     | MediaRecorder hook: `prepare()` asks for the mic up front, then `start` / `stop` / `cancel`. 15 s safety auto-stop, blob + playback URL.                                                                                                                                                                            |
 | [`components/pronunciation/useServerStatus.ts`](../components/pronunciation/useServerStatus.ts)                       | Polls `GET /health` every 30 s.                                                                                                                                                                                                                                                                                     |
@@ -41,7 +42,7 @@ Both are server-side only: no `NEXT_PUBLIC_` prefix, never bundled into the brow
 ## How it works
 
 ```
-tap "Say right"  ─► prepare(): ask for mic ─► "Get ready" 3-2-1
+tap "Say right"  ─► prepare(): ask for mic ─► mic ready ─► "Get ready" 3-2-1
                                                    │
                          "Speak now" ─► startRecording() (MediaRecorder)
                                                    │  3 s for a word, 10 s for the sentence
@@ -53,7 +54,7 @@ tap "Say right"  ─► prepare(): ask for mic ─► "Get ready" 3-2-1
         └─ HTTP error / offline ─► panel: kid-friendly notice
 ```
 
-The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`, `tongueTwisterAnswerSeconds`) are the card's existing ones. The mic is requested on the tap, not when the countdown ends: iOS Safari is happier with that, and recording starts immediately at "Speak now". If the permission prompt is still open when "Speak now" arrives, recording starts as soon as the learner allows it, and stops at the end of the window.
+The countdown and answer windows (`prepareSeconds`, `pronunciationAnswerSeconds`, `tongueTwisterAnswerSeconds`) are the card's existing ones. The mic is requested on the tap, not when the countdown ends: iOS Safari is happier with that, and recording starts immediately at "Speak now". The countdown starts only once the mic is ready, so a slow answer to the permission prompt can't shorten the answer window. If that takes longer than `micHintDelayMs` (the prompt is probably open), the page shows "Allow the microphone to start."; if access is refused, it shows the mic notice and no countdown runs. Cancelling while the prompt is open (closing the modal, starting another check) drops the mic stream when it arrives.
 
 - **No client-side conversion.** The blob from MediaRecorder is uploaded as-is, and the server decodes it with ffmpeg (16 kHz mono). The mime type is the first one `MediaRecorder.isTypeSupported()` accepts from `audio/webm;codecs=opus`, `audio/webm`, `audio/mp4`, `audio/ogg;codecs=opus`, `audio/ogg`. The file name matches it: `recording.webm` / `.mp4` / `.ogg`.
 - **One attempt at a time.** From the tap until the result arrives, every "Say ..." button and the panel's "Try again" are disabled (`isBusy`), and the panel shows "Checking...". The first request after the server starts can take several seconds.
@@ -149,7 +150,7 @@ Nullable fields:
 - `praise.word`, `focus[].sound`: `null` when there's no single word or sound to name.
 - `feedback`: `null` when the AI coach is offline. The "ATLAS Assessment" box is hidden.
 
-**IPA.** The server sends **no `ipa` field**. `phonemes` are IPA symbols, and the UI builds the IPA by joining them (`formatIpa(ipa, phonemes)` in `PronunciationPanel.tsx`). The types also accept an optional `ipa`, in case the server adds it later:
+**IPA.** The server sends **no `ipa` field**. `phonemes` are IPA symbols, and the UI builds the IPA by joining them (`formatIpa(ipa, phonemes)` in `panelCopy.ts`). The types also accept an optional `ipa`, in case the server adds it later:
 
 - `ipa` (on `expected`, `heard`, or a word): used instead of the joined `phonemes` when present. Any surrounding slashes are stripped, so it never shows as `//laɪt//`.
 - `words[].phonemeScores`: `[{ "phoneme": "θ", "score": 15 }, ...]`, same order and length as `phonemes`; `score` is 0-100 (how close the sound was to the target). Optional: older servers, or a word the server couldn't score, leave it out. Some entries also carry `heard`; the UI ignores it and never shows what a sound was heard as.
@@ -178,7 +179,7 @@ Nullable fields:
 
 ## Results panel
 
-Top to bottom (`AssessmentResults` in `PronunciationPanel.tsx`):
+Top to bottom (`AssessmentResults` in `results.tsx`):
 
 1. **Header:** "RESULTS", plus "N attempts" (scored attempts for this word or sentence during this visit). Before the first result, the header shows the server status instead.
 2. **Target:** `Target: "…"`. When the result has a celebration (`celebrationFor()`), `Celebration.tsx` replaces this line with the target in a black box. `perfect` (`isPerfectResult()`: `grade.key === "perfect"`) gets confetti, a star and "You did it!" / 「やったー！」. `good` gets falling cherry petals and `tryAgain` a bouncing word. An unknown grade (e.g. an old `{ letter, verdict }` grade) gets none. With reduced motion only the still star, word and verdict show. There is no other headline: `praise`, the grade label and the numeric `score` are **not shown**.
@@ -212,12 +213,12 @@ Rules:
 
 ## Copy and language
 
-The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. The one-line step summaries (`aiResult`, `aiChecking`, `aiFailed`, `micUnavailable`) are in `trainerCopy` in `MinimalPairTrainer.tsx`. Both follow the language toggle like the rest of the app. The grade text is the server's `label`, or `labelJa` in Japanese mode. `praise` and `focus` come in both languages from the server (`...Ja` fields); Japanese mode falls back to the English text if a `...Ja` field is empty. Other server text (`issues[].message`, `tip`, `feedback`, and the too-quiet `message`) is English only. In Japanese mode, the too-quiet notice uses the local translation.
+The panel's text is in `panelCopy` (`en` / `ja`) in `panelCopy.ts`. The one-line step summaries (`aiResult`, `aiChecking`, `aiFailed`, `micUnavailable`) are in `trainerCopy` in `components/training/pairPractice/copy.ts`. Both follow the language toggle like the rest of the app. The grade text is the server's `label`, or `labelJa` in Japanese mode. `praise` and `focus` come in both languages from the server (`...Ja` fields); Japanese mode falls back to the English text if a `...Ja` field is empty. Other server text (`issues[].message`, `tip`, `feedback`, and the too-quiet `message`) is English only. In Japanese mode, the too-quiet notice uses the local translation.
 
 ## Changing things
 
 - **What is scored:** step 3 sends `pair.wordA` / `pair.wordB`, and step 4 sends the tongue twister text (`pair.tongueTwister`, or the generated fallback in `getTongueTwister()`).
-- **Answer window length:** `pronunciationAnswerSeconds` / `tongueTwisterAnswerSeconds` in `MinimalPairTrainer.tsx`.
+- **Answer window length:** `pronunciationAnswerSeconds` / `tongueTwisterAnswerSeconds` in `components/training/pairPractice/copy.ts`.
 - **Layout:** the `useAiAssessment` return at the end of `PairPracticeCard`: the pair header box, step boxes, and `resultsKind` deciding where `resultsPanel` goes. Each playback speed toggle is the top row of the step box it affects (`TestGroup header`): words in step 1 ("Check the sounds"), the sentence in step 4 ("Tongue twister").
 - **Focus while speaking:** from the "Say ..." tap until recording ends (`focusKind` in `PairPracticeCard`):
   - the text to read (the "Say this" card or the highlighted sentence box) scrolls to the middle of the screen. This runs from an effect on `focusKind`, so it happens after that element renders, on the first tap and on Try again;
@@ -237,6 +238,8 @@ The panel's text is in `panelCopy` (`en` / `ja`) in `PronunciationPanel.tsx`. Th
 
 - [ ] Status badge shows _ready_ when the server is up and _offline_ when the URL is wrong.
 - [ ] Denying mic permission shows the friendly "allow the microphone" notice, and the page still works after allowing it.
+- [ ] With the site's mic permission reset, tap "Say right" and wait a few seconds before allowing: no countdown runs while the prompt is open, "Allow the microphone to start." appears, and after allowing, the full 3-2-1 and answer window run. Same in the Practice page modal.
+- [ ] With the prompt open, close the modal (or start another check), then allow: no countdown starts and the browser's mic indicator turns off.
 - [ ] "Say right" → countdown → panel shows "Listening..." with a moving level meter → "Checking..." → score.
 - [ ] "Say the sentence" records for the full 10 s window and scores every word.
 - [ ] Step 3/4 shows "<grade label> · See the details below." (no number, ⭕️ when passed, no ❌ otherwise) and plays its grade sound (`playResultSound()`).

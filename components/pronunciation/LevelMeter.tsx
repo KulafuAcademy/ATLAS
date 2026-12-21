@@ -10,8 +10,7 @@ const meterWeights = [0.45, 0.75, 1, 0.75, 0.45];
  * 5-bar mic level meter for a live recording stream. Reads volume (RMS)
  * through an AnalyserNode and sets bar heights via refs to avoid re-renders.
  * Purely visual; the stream itself is owned and stopped by the recorder, so
- * unlike the card's MicLevelMeter it opens no second mic stream and also
- * works on touch devices.
+ * it opens no second mic stream and also works on touch devices.
  */
 export function LevelMeter({
   stream,

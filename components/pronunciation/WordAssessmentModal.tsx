@@ -4,40 +4,43 @@ import { useEffect, useRef, useState } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
-import { useRecordedAudio } from "@/components/training/audio";
+import { useExclusiveAudio } from "@/components/training/audio";
 import {
   playCountdownGo,
   playCountdownTick,
   playIncorrectSound,
   playResultSound,
 } from "@/components/training/feedbackSounds";
-import { stopPronunciationCheckEvent } from "@/components/training/useSentenceCheck";
+import { stopPronunciationCheckEvent } from "@/components/training/pronunciationCheckEvent";
 import type { Language } from "@/lib/i18n";
 import type { AnalyzeSuccess } from "@/lib/pronunciation/api";
 import { celebrationFor, isPerfectResult } from "@/lib/pronunciation/grades";
 
 import { Celebration } from "./Celebration";
 import { LevelMeter } from "./LevelMeter";
+import { IpaDetails } from "./IpaComparison";
 import {
   assessmentNoticeText,
-  CheckingIndicator,
   findWord,
-  FocusTip,
   formatIpa,
-  IpaDetails,
-  IssueItem,
   isPerfect,
   labelClassName,
   panelCopy,
-  PlaybackButton,
   primaryButtonClassName,
+  type PanelCopy,
+} from "./panelCopy";
+import {
+  CheckingIndicator,
+  FocusTip,
+  IssueItem,
+  PlaybackButton,
   ResultHeadline,
-} from "./PronunciationPanel";
-import type { PanelCopy } from "./PronunciationPanel";
+} from "./results";
 import { usePronunciationAssessment } from "./usePronunciationAssessment";
+import { micHintDelayMs, recordingPreRollMs } from "./useVoiceRecorder";
 
 const prepareSeconds = 3;
-// Same answer windows as the pair page (MinimalPairTrainer).
+// Same answer windows as the pair page (SinglePairPractice).
 const answerSeconds = { word: 3, sentence: 10 };
 
 const modalCopy = {
@@ -45,6 +48,7 @@ const modalCopy = {
     title: "Pronunciation check",
     listenModel: "Listen",
     close: "Close",
+    allowMic: "Allow the microphone to start.",
     getReady: "Get ready...",
     speakNow: "Speak now",
     stopSpeaking: "■ Stop, I'm done",
@@ -54,6 +58,7 @@ const modalCopy = {
     title: "発音チェック",
     listenModel: "お手本を聞く",
     close: "閉じる",
+    allowMic: "マイクを許可すると始まります。",
     getReady: "準備してください...",
     speakNow: "今話してください",
     stopSpeaking: "■ ストップ（言えたよ）",
@@ -81,6 +86,14 @@ type CountdownState = {
 } | null;
 
 /**
+ * Before the countdown: "waiting" while the mic is being requested, "slow"
+ * once that takes longer than micHintDelayMs (the permission prompt is
+ * probably open), so the "allow the microphone" hint doesn't flash when
+ * access was already granted.
+ */
+type MicWait = "none" | "waiting" | "slow";
+
+/**
  * AI check for a word or sentence on the practice page: "Get ready" 3-2-1,
  * record for `answerSeconds`, then send the clip. `start()` must run from the tap
  * so the mic is requested inside the gesture (see usePronunciationAssessment).
@@ -89,14 +102,34 @@ export function useWordCheck() {
   const assessment = usePronunciationAssessment();
   const [target, setTarget] = useState<WordTarget | null>(null);
   const [countdown, setCountdown] = useState<CountdownState>(null);
+  const [micWait, setMicWait] = useState<MicWait>("none");
   const timerRef = useRef<number | null>(null);
+  const preRollTimerRef = useRef<number | null>(null);
+  const micHintTimerRef = useRef<number | null>(null);
+  // Bumped on every start and cancel, so a mic request answered late (after
+  // a close or a restart) doesn't start a countdown.
+  const attemptRef = useRef(0);
   // Set only during the answer window, so "Stop" can end it early.
   const endAnswerRef = useRef<(() => void) | null>(null);
 
+  function clearMicWait() {
+    if (micHintTimerRef.current !== null) {
+      window.clearTimeout(micHintTimerRef.current);
+      micHintTimerRef.current = null;
+    }
+    setMicWait("none");
+  }
+
   function clearCountdown() {
+    attemptRef.current += 1;
+    clearMicWait();
     if (timerRef.current !== null) {
       window.clearInterval(timerRef.current);
       timerRef.current = null;
+    }
+    if (preRollTimerRef.current !== null) {
+      window.clearTimeout(preRollTimerRef.current);
+      preRollTimerRef.current = null;
     }
     endAnswerRef.current = null;
     setCountdown(null);
@@ -121,30 +154,60 @@ export function useWordCheck() {
   useEffect(
     () => () => {
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
+      if (preRollTimerRef.current !== null) {
+        window.clearTimeout(preRollTimerRef.current);
+      }
+      if (micHintTimerRef.current !== null) {
+        window.clearTimeout(micHintTimerRef.current);
+      }
     },
     [],
   );
 
+  // Asks for the mic from the tap (iOS Safari needs that) and starts the
+  // countdown only once it's ready, so a slow answer to the permission prompt
+  // can't eat into the answer window.
   function start(next: WordTarget) {
     window.speechSynthesis?.cancel();
     window.dispatchEvent(new Event(stopPronunciationCheckEvent));
     clearCountdown();
     setTarget(next);
 
+    const attempt = attemptRef.current;
+    setMicWait("waiting");
+    micHintTimerRef.current = window.setTimeout(() => {
+      micHintTimerRef.current = null;
+      setMicWait("slow");
+    }, micHintDelayMs);
+
     void assessment
       .prepare(next.word, next.soundFocus, next.pronunciations)
       .then((ready) => {
-        if (ready) return;
+        if (attempt !== attemptRef.current) return;
 
-        clearCountdown();
-        playIncorrectSound();
+        clearMicWait();
+
+        if (!ready) {
+          playIncorrectSound();
+          return;
+        }
+
+        runCountdown(next);
       });
+  }
 
+  function runCountdown(next: WordTarget) {
     let phase: "prepare" | "answer" = "prepare";
     let remaining = prepareSeconds;
 
     setCountdown({ phase, remaining });
     playCountdownTick();
+
+    // Start recording just before "speak now" so the first sound isn't cut.
+    preRollTimerRef.current = window.setTimeout(() => {
+      preRollTimerRef.current = null;
+      assessment.startRecording();
+    }, prepareSeconds * 1000 - recordingPreRollMs);
 
     timerRef.current = window.setInterval(() => {
       remaining -= 1;
@@ -160,6 +223,7 @@ export function useWordCheck() {
         remaining = answerSeconds[next.kind];
         setCountdown({ phase, remaining });
         playCountdownGo();
+        // Normally already recording since the pre-roll; a no-op then.
         assessment.startRecording();
         endAnswerRef.current = endAnswer;
         return;
@@ -176,7 +240,7 @@ export function useWordCheck() {
     setTarget(null);
   }
 
-  return { assessment, target, countdown, start, stopEarly, close };
+  return { assessment, target, countdown, micWait, start, stopEarly, close };
 }
 
 export type WordCheckState = ReturnType<typeof useWordCheck>;
@@ -189,12 +253,12 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
   const { language } = useLanguage();
   const copy = modalCopy[language];
   const resultCopy = panelCopy[language];
-  const playModel = useRecordedAudio();
+  const modelAudio = useExclusiveAudio();
   const dialogRef = useRef<HTMLDialogElement | null>(null);
-  const { assessment, target, countdown } = check;
+  const { assessment, target, countdown, micWait } = check;
   const { recorder, result, isChecking } = assessment;
   const isOpen = target !== null;
-  const isBusy = countdown !== null || assessment.isBusy;
+  const isBusy = countdown !== null || micWait !== "none" || assessment.isBusy;
   const noticeText = assessmentNoticeText(assessment, resultCopy, language);
 
   useEffect(() => {
@@ -273,14 +337,37 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
             </div>
             <button
               type="button"
-              onClick={() => playModel(target.audioPath, target.word)}
-              disabled={isBusy}
-              className="inline-flex h-10 shrink-0 items-center gap-2 border border-white/10 bg-black px-3 text-sm font-semibold text-white transition hover:border-white/35 focus:outline-none disabled:cursor-not-allowed disabled:text-white/30 disabled:hover:border-white/10"
+              onClick={() =>
+                modelAudio.play("model", target.audioPath, target.word)
+              }
+              disabled={
+                isBusy || (modelAudio.busy && modelAudio.activeId === null)
+              }
+              aria-pressed={modelAudio.activeId !== null}
+              className={`inline-flex h-10 shrink-0 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none disabled:cursor-not-allowed ${
+                modelAudio.activeId !== null
+                  ? "border-accent bg-accent text-on-accent"
+                  : isBusy
+                    ? "border-white/10 bg-black text-white/30"
+                    : `border-white/10 bg-black text-white ${modelAudio.busy ? "" : "hover:border-white/35"}`
+              }`}
             >
-              <SpeakerIcon className="h-4 w-4 text-white/75" />
+              <SpeakerIcon
+                className={`h-4 w-4 ${modelAudio.activeId !== null ? "animate-pulse" : "text-white/75"}`}
+              />
               {copy.listenModel}
             </button>
           </div>
+
+          {micWait === "slow" ? (
+            <p
+              role="status"
+              aria-live="polite"
+              className="border border-white/10 bg-black px-4 py-5 text-center text-sm font-medium text-white"
+            >
+              {copy.allowMic}
+            </p>
+          ) : null}
 
           {countdown?.phase === "prepare" ? (
             <div
@@ -361,6 +448,8 @@ export function WordAssessmentModal({ check }: { check: WordCheckState }) {
               ) : null}
               <button
                 type="button"
+                // Recording while a clip plays would pick up the clip.
+                disabled={modelAudio.busy}
                 onClick={() => check.start(target)}
                 className={`${primaryButtonClassName} ${
                   recorder.recording ? "" : "sm:col-span-2"

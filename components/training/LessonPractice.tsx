@@ -7,7 +7,7 @@ import type { LessonPractice as LessonPracticeData } from "@/data/lessonPractice
 import {
   getPublicAudioPath,
   getSentenceFilename,
-  useRecordedAudio,
+  useExclusiveAudio,
 } from "./audio";
 import { GlossedSentence } from "@/components/words/GlossedSentence";
 
@@ -40,14 +40,21 @@ export function LessonPractice({
 }) {
   const { language, text } = useLanguage();
   const copy = practiceCopy[language];
-  const play = useRecordedAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
 
+  // A word can be in more than one pair, so the clip id is the word itself:
+  // every button for that word shows it playing.
   function playWord(word: string) {
-    play(soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
+    play(
+      `word:${word}`,
+      soundFocus ? getPublicAudioPath("words", soundFocus, word) : null,
+      word,
+    );
   }
 
   function playSentence(sentence: string) {
     play(
+      `sentence:${sentence}`,
       soundFocus
         ? getPublicAudioPath("sentences", soundFocus, getSentenceFilename(sentence))
         : null,
@@ -76,11 +83,23 @@ export function LessonPractice({
               key={`${pair.left}-${pair.right}`}
               className="flex min-w-0 items-center gap-2 border border-white/10 bg-white/[0.03] p-2 sm:p-3"
             >
-              <PlayWordButton word={pair.left} hint={text(pair.leftHint)} onPlay={playWord} />
+              <PlayWordButton
+                word={pair.left}
+                hint={text(pair.leftHint)}
+                playing={activeId === `word:${pair.left}`}
+                busy={busy}
+                onPlay={playWord}
+              />
               <span aria-hidden className="shrink-0 text-white/70">
                 →
               </span>
-              <PlayWordButton word={pair.right} hint={text(pair.rightHint)} onPlay={playWord} />
+              <PlayWordButton
+                word={pair.right}
+                hint={text(pair.rightHint)}
+                playing={activeId === `word:${pair.right}`}
+                busy={busy}
+                onPlay={playWord}
+              />
             </div>
           ))}
         </div>
@@ -94,25 +113,38 @@ export function LessonPractice({
         </div>
 
         <ol className="space-y-3">
-          {practice.sentences.map((sentence, index) => (
-            <li
-              key={sentence}
-              className="flex items-center gap-3 border border-white/10 bg-white/[0.03] p-3"
-            >
-              <span className="text-sm font-semibold text-white/75">{index + 1}</span>
-              <p className="flex-1 text-white">
-                <GlossedSentence sentence={sentence} />
-              </p>
-              <button
-                type="button"
-                aria-label={`${copy.play}: ${sentence}`}
-                onClick={() => playSentence(sentence)}
-                className="grid h-10 w-10 shrink-0 place-items-center border border-white/10 transition hover:border-white/35 focus:outline-none"
+          {practice.sentences.map((sentence, index) => {
+            const playing = activeId === `sentence:${sentence}`;
+            const locked = busy && !playing;
+
+            return (
+              <li
+                key={sentence}
+                className="flex items-center gap-3 border border-white/10 bg-white/[0.03] p-3"
               >
-                <SpeakerIcon className="h-4 w-4 text-white/75" />
-              </button>
-            </li>
-          ))}
+                <span className="text-sm font-semibold text-white/75">{index + 1}</span>
+                <p className="flex-1 text-white">
+                  <GlossedSentence sentence={sentence} />
+                </p>
+                <button
+                  type="button"
+                  aria-label={`${copy.play}: ${sentence}`}
+                  disabled={locked}
+                  aria-pressed={playing}
+                  onClick={() => playSentence(sentence)}
+                  className={`grid h-10 w-10 shrink-0 place-items-center border transition focus:outline-none ${
+                    playing
+                      ? "border-accent bg-accent text-on-accent"
+                      : `border-white/10 ${locked ? "" : "hover:border-white/35"}`
+                  }`}
+                >
+                  <SpeakerIcon
+                    className={`h-4 w-4 ${playing ? "animate-pulse" : "text-white/75"}`}
+                  />
+                </button>
+              </li>
+            );
+          })}
         </ol>
       </article>
     </section>
@@ -122,21 +154,39 @@ export function LessonPractice({
 function PlayWordButton({
   word,
   hint,
+  playing,
+  busy,
   onPlay,
 }: {
   word: string;
   hint: string;
+  playing: boolean;
+  busy: boolean;
   onPlay: (word: string) => void;
 }) {
+  const locked = busy && !playing;
+
   return (
     <button
       type="button"
+      disabled={locked}
+      aria-pressed={playing}
       onClick={() => onPlay(word)}
-      className="flex h-11 min-w-0 flex-1 items-center justify-center gap-2 border border-white/10 bg-black px-2 text-white transition hover:border-white/35 focus:outline-none sm:px-3"
+      className={`flex h-11 min-w-0 flex-1 items-center justify-center gap-2 border px-2 transition focus:outline-none sm:px-3 ${
+        playing
+          ? "border-accent bg-accent text-on-accent"
+          : `border-white/10 bg-black text-white ${locked ? "" : "hover:border-white/35"}`
+      }`}
     >
-      <SpeakerIcon className="h-4 w-4 shrink-0 text-white/75" />
+      <SpeakerIcon
+        className={`h-4 w-4 shrink-0 ${playing ? "animate-pulse" : "text-white/75"}`}
+      />
       <span className="shrink-0 font-semibold">{word}</span>
-      <span className="min-w-0 truncate text-xs text-white/75">{hint}</span>
+      <span
+        className={`min-w-0 truncate text-xs ${playing ? "opacity-75" : "text-white/75"}`}
+      >
+        {hint}
+      </span>
     </button>
   );
 }

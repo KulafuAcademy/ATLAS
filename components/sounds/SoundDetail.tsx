@@ -28,7 +28,7 @@ export function SoundDetail({ symbol, related, learningStep, next }: SoundDetail
   const copy = getSymbolCopy(symbol, language);
   // Plays the recorded word when one exists, otherwise speech synthesis.
   // Only one word plays at a time; the others are locked until it ends.
-  const { activeId, play } = useExclusiveAudio();
+  const { activeId, busy, play } = useExclusiveAudio();
   const facts: Array<[string, string]> =
     symbol.category === "vowel"
       ? [
@@ -95,7 +95,7 @@ export function SoundDetail({ symbol, related, learningStep, next }: SoundDetail
             <div className="grid gap-3 sm:grid-cols-3">
               {symbol.exampleWords.map((word) => {
                 const playing = activeId === word;
-                const locked = activeId !== null && !playing;
+                const locked = busy && !playing;
 
                 return (
                   <button
