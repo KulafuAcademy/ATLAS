@@ -46,6 +46,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/baseball-bat.svg",
         meaning: { en: "a stick for hitting the ball in baseball", ja: "(野球の)バット" },
         examples: [
           { en: "I hit the ball with a bat.", ja: "バットでボールを打ちます。" },
@@ -88,6 +89,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/vet.svg",
         meaning: { en: "a doctor for animals", ja: "じゅうい(動物のお医者さん)" },
         examples: [
           { en: "My cat is sick, so we go to the vet.", ja: "ねこが病気なので、じゅういさんに行きます。" },
@@ -283,6 +285,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/vent.svg",
         meaning: { en: "a hole that lets air in or out", ja: "通気口(空気が出入りする穴)" },
         examples: [
           { en: "Cold air comes out of the vent.", ja: "通気口から冷たい空気が出てきます。" },
@@ -306,6 +309,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/lightning.svg",
         meaning: { en: "a line of light in the sky in a storm (lightning bolt)", ja: "いなずま" },
         examples: [
           { en: "I see a bolt of lightning!", ja: "いなずまが見えた！" },
@@ -342,6 +346,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/baseball-base.svg",
         meaning: { en: "one of the four places a runner touches in baseball", ja: "(野球の)ベース、塁" },
         examples: [
           { en: "Run to first base!", ja: "一塁まで走って！" },

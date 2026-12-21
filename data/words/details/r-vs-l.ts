@@ -463,6 +463,7 @@ export const rVsLWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/fly.svg",
         meaning: { en: "a small bug with wings", ja: "ハエ" },
         examples: [
           { en: "A fly is on my cake!", ja: "ケーキにハエがいる！" },

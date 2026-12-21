@@ -118,6 +118,7 @@ export const sVsShWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/paper.svg",
         meaning: { en: "one flat piece of paper", ja: "(紙)1まい" },
         examples: [
           { en: "Take a sheet of paper.", ja: "紙を1まいとってね。" },
@@ -571,6 +572,7 @@ export const sVsShWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/shin.svg",
         meaning: { en: "the front of your leg below the knee", ja: "すね" },
         examples: [
           { en: "I hit my shin on the table.", ja: "テーブルにすねをぶつけました。" },

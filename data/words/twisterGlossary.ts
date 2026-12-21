@@ -146,7 +146,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "bet-vet": {
     bet: { type: "verb", meaning: { en: "feel very sure", ja: "きっと~だと思う" } },
-    vet: { type: "noun", meaning: { en: "a doctor for animals", ja: "獣医" } },
+    vet: { type: "noun", image: "/images/words/vet.svg", meaning: { en: "a doctor for animals", ja: "獣医" } },
     back: { type: "adverb", meaning: { en: "returned to a place", ja: "戻って" } },
     seven: { type: "noun", meaning: { en: "the number 7; here, 7 o'clock", ja: "7、7時" } },
   },
@@ -185,7 +185,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "bent-vent": {
     bent: { type: "adjective", meaning: { en: "not straight", ja: "曲がった" } },
-    vent: { type: "noun", meaning: { en: "a hole that lets air in or out", ja: "通気口" } },
+    vent: { type: "noun", image: "/images/words/vent.svg", meaning: { en: "a hole that lets air in or out", ja: "通気口" } },
     blew: { type: "verb", image: "/images/words/breeze.svg", meaning: { en: "pushed with moving air (past of blow)", ja: "吹き飛ばした" } },
     bolt: { type: "noun", image: "/images/words/bolt.svg", meaning: { en: "a metal pin that holds things together", ja: "ボルト(留め具)" } },
   },
@@ -360,7 +360,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "sin-shin": {
     sin: { type: "noun", meaning: { en: "something very wrong to do", ja: "罪" } },
     kick: { type: "verb", meaning: { en: "hit with your foot", ja: "蹴る" } },
-    shin: { type: "noun", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
+    shin: { type: "noun", image: "/images/words/shin.svg", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
   },
   "sigh-shy": {
     shy: { type: "adjective", meaning: { en: "nervous around other people", ja: "恥ずかしがりの" } },
@@ -441,7 +441,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "grin-green": {
     green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
-    shin: { type: "noun", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
+    shin: { type: "noun", image: "/images/words/shin.svg", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
     grin: { type: "noun", image: "/images/words/grin.svg", meaning: { en: "a wide smile", ja: "にっこりした笑顔" } },
   },
@@ -513,7 +513,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "thigh-sight": {
     run: { type: "verb", meaning: { en: "move fast on your feet", ja: "走る" } },
     strong: { type: "adjective", meaning: { en: "having a lot of power", ja: "強い" } },
-    thighs: { type: "noun", meaning: { en: "the top parts of your legs", ja: "太もも" } },
+    thighs: { type: "noun", image: "/images/words/thigh.svg", meaning: { en: "the top parts of your legs", ja: "太もも" } },
     wonderful: { type: "adjective", meaning: { en: "very good", ja: "すばらしい" } },
     sight: { type: "noun", meaning: { en: "something you see", ja: "光景" } },
   },
@@ -534,7 +534,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     sum: { type: "noun", meaning: { en: "the total of numbers added", ja: "合計" } },
   },
   "three-free": {
-    three: { type: "noun", meaning: { en: "the number 3", ja: "3" } },
+    three: { type: "noun", image: "/images/words/three.svg", meaning: { en: "the number 3", ja: "3" } },
     green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     frogs: { type: "noun", image: "/images/words/frog.svg", meaning: { en: "small green animals that jump", ja: "カエル" } },
     free: { type: "adjective", meaning: { en: "able to do what you want", ja: "自由な" } },
@@ -555,11 +555,11 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     hen: { type: "noun", image: "/images/words/hen.svg", meaning: { en: "a female chicken", ja: "めんどり" } },
     then: { type: "adverb", meaning: { en: "after that", ja: "それから" } },
     ran: { type: "verb", meaning: { en: "moved fast on feet (past of run)", ja: "走った" } },
-    den: { type: "noun", meaning: { en: "the home of a wild animal", ja: "(動物の)巣穴" } },
+    den: { type: "noun", image: "/images/words/den.svg", meaning: { en: "the home of a wild animal", ja: "(動物の)巣穴" } },
   },
   "though-dough": {
     though: { type: "conjunction", meaning: { en: "even if; despite the fact that", ja: "~だけれども" } },
-    dough: { type: "noun", meaning: { en: "a soft mix for making bread", ja: "パン生地" } },
+    dough: { type: "noun", image: "/images/words/dough.svg", meaning: { en: "a soft mix for making bread", ja: "パン生地" } },
     thaw: { type: "verb", meaning: { en: "stop being frozen", ja: "解ける" } },
     oven: { type: "noun", image: "/images/words/oven.svg", meaning: { en: "a machine that bakes food", ja: "オーブン" } },
     goes: { type: "verb", meaning: { en: "moves to a place", ja: "行く" } },
@@ -691,7 +691,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     bug: { type: "noun", image: "/images/words/bug.svg", meaning: { en: "a small insect", ja: "虫" } },
     sat: { type: "verb", image: "/images/words/sit.svg", meaning: { en: "rested on something (past of sit)", ja: "とまった" } },
     brave: { type: "adjective", meaning: { en: "not afraid", ja: "勇敢な" } },
-    buck: { type: "noun", meaning: { en: "a male deer", ja: "オスの鹿" } },
+    buck: { type: "noun", image: "/images/words/buck.svg", meaning: { en: "a male deer", ja: "オスの鹿" } },
   },
   "bat-bad": {
     little: { type: "adjective", meaning: { en: "small", ja: "小さい" } },
@@ -719,7 +719,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "cup-cub": {
     cute: { type: "adjective", meaning: { en: "small and nice to look at", ja: "かわいい" } },
     bear: { type: "noun", image: "/images/words/bear.svg", meaning: { en: "a large, furry wild animal", ja: "クマ" } },
-    cub: { type: "noun", image: "/images/words/bear.svg", meaning: { en: "a baby bear", ja: "(クマなどの)子" } },
+    cub: { type: "noun", image: "/images/words/cub.svg", meaning: { en: "a baby bear", ja: "(クマなどの)子" } },
     cup: { type: "noun", image: "/images/words/cup.svg", meaning: { en: "a small container for drinks", ja: "カップ" } },
   },
   "lap-lab": {

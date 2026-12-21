@@ -305,6 +305,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/chip.svg",
         meaning: { en: "a thin, crispy snack made from potatoes", ja: "ポテトチップス" },
         examples: [
           { en: "Can I have a chip?", ja: "ポテトチップスを1まいもらえる？" },

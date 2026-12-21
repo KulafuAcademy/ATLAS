@@ -252,6 +252,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/buck.svg",
         meaning: { en: "a male deer or rabbit", ja: "オスのシカ(ウサギ)" },
         examples: [
           { en: "The buck has big antlers.", ja: "オスのシカには大きな角があります。" },
@@ -379,6 +380,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/cub.svg",
         meaning: { en: "a baby bear, lion, or fox", ja: "(クマやライオンなどの)赤ちゃん" },
         examples: [
           { en: "The bear cub is cute.", ja: "クマの赤ちゃんはかわいいです。" },
@@ -407,6 +409,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/lab.svg",
         meaning: { en: "a room for science experiments", ja: "実験室、理科室" },
         examples: [
           { en: "We do science in the lab.", ja: "理科室で理科の勉強をします。" },
