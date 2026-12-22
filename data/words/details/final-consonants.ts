@@ -321,7 +321,7 @@ export const finalConsonantWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
-        image: "/images/words/fish.svg",
+        image: "/images/words/cod.svg",
         meaning: { en: "a big fish from the sea that people eat", ja: "タラ(魚)" },
         examples: [
           { en: "We eat cod for dinner.", ja: "夕ごはんにタラを食べます。" },
