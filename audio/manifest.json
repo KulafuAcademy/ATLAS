@@ -1,0 +1,4037 @@
+{
+  "description": "Where each audio clip in public/audio/tts came from: ElevenLabs voice, model, settings and the exact text sent. Update this file whenever a clip is generated, regenerated or replaced.",
+  "defaults": {
+    "provider": "ElevenLabs",
+    "model": "eleven_v4",
+    "language": "en",
+    "format": "mp3_44100_128",
+    "voiceSettings": {
+      "stability": 1,
+      "similarity_boost": 0.85,
+      "style": 0,
+      "use_speaker_boost": true,
+      "speed": 1
+    },
+    "seed": 12345,
+    "note": "Every generated clip uses these unless its entry says otherwise. Words are sent with a full stop so they don't rise like a question."
+  },
+  "voices": {
+    "bogMFSxAKjeEosUPiisN": "Voice A: odd-numbered pairs in each lesson (words and twisters).",
+    "XkY1xtFlFYLoanDtqiJm": "Voice B: even-numbered pairs in each lesson (words and twisters).",
+    "CnZQyXA32iJumppXxZqn": "ATLAS Sample Voice 1. Sounds pages: IPA example words (sound-examples). Lessons: sample sentences (lesson-sentences)."
+  },
+  "sources": {
+    "tongueTwisters": "Google Sheet \"Tongue Twister Content Check\" (15s23G_fBu7f_30McT2SPCSQGHuQqCGfglUFS0r4P9CQ); the Comment column is used when a row has one."
+  },
+  "clips": {
+    "public/audio/tts/v1/lesson-sentences/bring-a-vest-to-the-beach.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Bring a vest to the beach.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/i-feel-it-will-fit.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "I feel it will fit.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/i-think-the-ship-sank.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "I think the ship sank.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/laura-likes-rice.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Laura likes rice.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/lock-the-back-door.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Lock the back door.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/please-sit-in-this-seat.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Please sit in this seat.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/put-the-cap-in-the-bag.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Put the cap in the bag.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/save-the-shoes-for-sunday.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Save the shoes for Sunday.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/she-sells-sea-shells.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "She sells sea shells.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/sit-on-the-ship-s-seat.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Sit on the ship's seat.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/thank-you-for-the-thin-book.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Thank you for the thin book.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/the-cat-sat-on-the-bed.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "The cat sat on the bed.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/the-red-light-is-on.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "The red light is on.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/the-sheep-is-on-the-ship.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "The sheep is on the ship.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/the-van-is-very-big.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "The van is very big.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/three-thick-sandwiches-please.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Three thick sandwiches, please.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/turn-right-on-the-long-road.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Turn right on the long road.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/lesson-sentences/vote-for-the-best-boat.mp3": {
+      "kind": "lesson sentence",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "Vote for the best boat.",
+      "date": "2026-12-22"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/again.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "again.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/again.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/around.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "around.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/around.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/author.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "author.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/author.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/away.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "away.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/away.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/back.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "back.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/back.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/bad.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bad.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/bad.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/bag.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bag.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/bag.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/bath.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bath.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/bath.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/behind.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "behind.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/behind.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/beyond.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "beyond.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/beyond.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/book.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "book.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/book.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/breathe.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "breathe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/breathe.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/bridge.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bridge.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/bridge.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/bus.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bus.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/bus.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/buzz.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "buzz.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/buzz.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/cab.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "cab.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/cab.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/car.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "car.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/car.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/cat.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "cat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/cat.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/chair.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "chair.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/chair.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/coffee.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "coffee.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/coffee.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/dog.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "dog.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/dog.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/easy.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "easy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/easy.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/fan.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "fan.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/fan.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/feel.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "feel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/feel.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/funny.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "funny.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/funny.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/general.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "general.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/general.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/genre.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "genre.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/genre.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/go.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "go.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/go.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/happy.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "happy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/happy.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/hat.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "hat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/hat.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/hello.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "hello.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/hello.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/home.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "home.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/home.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/judge.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "judge.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/judge.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/ladder.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "ladder.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/ladder.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/laugh.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "laugh.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/laugh.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/lesson.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "lesson.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/lesson.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/light.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "light.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/light.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/long.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "long.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/long.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/love.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "love.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/love.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/man.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "man.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/man.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/measure.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "measure.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/measure.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/mother.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "mother.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/mother.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/nation.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "nation.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/nation.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/never.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "never.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/never.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/no.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "no.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/no.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/pen.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "pen.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/pen.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/quick.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "quick.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/quick.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/rabbit.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "rabbit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/rabbit.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/red.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "red.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/red.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/school.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "school.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/school.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/see.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "see.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/see.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/she.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "she.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/she.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/ship.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "ship.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/ship.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/sing.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "sing.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/sing.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/stop.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "stop.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/stop.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/summer.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "summer.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/summer.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/sun.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "sun.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/sun.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/teacher.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "teacher.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/teacher.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/think.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "think.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/think.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/thinking.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "thinking.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/thinking.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/this.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "this.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/this.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/top.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "top.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/top.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/vision.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "vision.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/vision.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/voice.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "voice.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/voice.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/watch.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "watch.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/watch.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/water.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "water.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/water.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/we.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "we.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/we.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/yellow.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "yellow.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/yellow.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/yes.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "yes.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/yes.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/young.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "young.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/young.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/consonant/zoo.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "zoo.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/consonant/zoo.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/about.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "about.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/about.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/bed.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "bed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/bed.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/big.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "big.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/big.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/black.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "black.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/black.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/blue.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "blue.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/blue.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/calm.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "calm.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/calm.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/cat.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "cat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/cat.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/cup.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "cup.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/cup.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/father.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "father.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/father.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/food.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "food.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/food.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/good.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "good.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/good.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/green.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "green.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/green.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/hand.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "hand.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/hand.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/head.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "head.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/head.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/law.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "law.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/law.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/love.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "love.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/love.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/machine.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "machine.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/machine.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/minute.mp3": {
+      "source": "manual",
+      "file": "Downloads/minute.mp3",
+      "note": "Supplied recording; replaced the generated clip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/minute.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/money.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "money.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/money.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/move.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "move.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/move.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/north.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "north.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/north.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/palm.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "palm.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/palm.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/put.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "put.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/put.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/said.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "said.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/said.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/see.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "see.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/see.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/should.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "should.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/should.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/sit.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "sit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/sit.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/support.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "support.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/support.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/teacher.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "teacher.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/teacher.mp3"
+    },
+    "public/audio/tts/v1/sound-examples/vowel/thought.mp3": {
+      "kind": "sound example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "textSent": "thought.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/thought.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-bat-sat-on-the-vat-and-the-vat-shook-the-bat.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "A bat sat on the vat, and the vat shook the bat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bat-vat.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-bent-vent-blew-a-bent-bolt.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "A bent vent blew a bent bolt.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bent-vent.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-bug-bit-the-boy-the-boy-beat-the-bug.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "A bug bit the boy, the boy beat the bug.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/bit-beat.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-crash-and-a-clash-crossed-the-clear-room.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "A crash and a clash crossed the clear room.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/crash-clash.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-cute-bear-cub-is-on-my-cup.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "A cute bear cub is on my cup.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/cup-cub.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-fiver-for-fiber-and-fiber-for-a-fiver.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "A fiver for fiber, and fiber for a fiver.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/fiber-fiver.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-little-brown-bat-is-not-so-bad.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "A little brown bat is not so bad.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/bat-bad.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-little-bug-sat-on-the-brave-buck.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "A little bug sat on the brave buck.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/buck-bug.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-royal-leader-stayed-loyal.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "A royal leader stayed loyal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/royal-loyal.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-thick-coat-kept-the-sick-sheep-warm.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "A thick coat kept the sick sheep warm.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thick-sick.mp3"
+    },
+    "public/audio/tts/v1/twisters/a-worthy-apology-shouldn-t-be-too-wordy.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "A worthy apology shouldn't be too wordy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/worthy-wordy.mp3"
+    },
+    "public/audio/tts/v1/twisters/arrive-alive-and-arrive-alert.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "Arrive alive and arrive alert.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/arrive-alive.mp3"
+    },
+    "public/audio/tts/v1/twisters/bail-out-before-the-veil-falls.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Bail out before the veil falls.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bail-veil.mp3"
+    },
+    "public/audio/tts/v1/twisters/ban-the-van-then-ban-the-next-van.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "Ban the van, then ban the next van.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/ban-van.mp3"
+    },
+    "public/audio/tts/v1/twisters/bay-breeze-blew-by-a-vivid-view.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "Bay breeze blew by a vivid view.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/blew-view.mp3"
+    },
+    "public/audio/tts/v1/twisters/bolt-the-volt-meter-then-check-the-volts.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "Bolt the volt meter, then check the volts.",
+      "note": "Text from the content sheet's Comment column (row marked Needs fix).",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bolt-volt.mp3"
+    },
+    "public/audio/tts/v1/twisters/bow-now-then-vow-to-bow-no-more.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "Bow now, then vow to bow no more.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bow-vow.mp3"
+    },
+    "public/audio/tts/v1/twisters/brown-leaves-were-blown-by-a-brisk-breeze.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "Brown leaves were blown by a brisk breeze.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/brown-blown.mp3"
+    },
+    "public/audio/tts/v1/twisters/carry-the-red-bag-on-your-back.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "Carry the red bag on your back.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/back-bag.mp3"
+    },
+    "public/audio/tts/v1/twisters/correct-the-list-and-collect-the-right-result.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "Correct the list and collect the right result.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/correct-collect.mp3"
+    },
+    "public/audio/tts/v1/twisters/curb-the-curve-before-the-next-curb.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "Curb the curve before the next curb.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/curb-curve.mp3"
+    },
+    "public/audio/tts/v1/twisters/dan-ran-faster-than-the-red-van.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "Dan ran faster than the red van!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/than-dan.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-dare-to-go-over-there.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "Do not dare to go over there!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/there-dare.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-dribble-drivel-on-the-table.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "Do not dribble drivel on the table.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/dribble-drivel.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-get-rid-of-it-till-you-read-it.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "Do not get rid of it till you read it.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/rid-read.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-hit-the-glass-in-the-heat.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "Do not hit the glass in the heat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/hit-heat.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-leave-the-place-you-live.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "Do not leave the place you live.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/live-leave.mp3"
+    },
+    "public/audio/tts/v1/twisters/do-not-lick-the-water-from-the-leak.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "Do not lick the water from the leak.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/lick-leak.mp3"
+    },
+    "public/audio/tts/v1/twisters/don-t-be-mad-your-hat-is-on-the-mat.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "Don't be mad, your hat is on the mat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/mat-mad.mp3"
+    },
+    "public/audio/tts/v1/twisters/don-t-breathe-near-the-rare-dragon-breed.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "Don't breathe near the rare dragon breed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/breathe-breed.mp3"
+    },
+    "public/audio/tts/v1/twisters/feel-free-to-flee-freely.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "Feel free to flee freely.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/free-flee.mp3"
+    },
+    "public/audio/tts/v1/twisters/fill-the-glass-so-you-feel-full.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Fill the glass so you feel full.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/fill-feel.mp3"
+    },
+    "public/audio/tts/v1/twisters/frame-the-flame-before-the-flame-flickers.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "Frame the flame before the flame flickers.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/frame-flame.mp3"
+    },
+    "public/audio/tts/v1/twisters/fresh-fries-fly-from-the-fryer.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "Fresh fries fly from the fryer.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/fry-fly.mp3"
+    },
+    "public/audio/tts/v1/twisters/green-grass-grows-near-a-clear-glass.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "Green grass grows near a clear glass.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/grass-glass.mp3"
+    },
+    "public/audio/tts/v1/twisters/green-plants-grow-under-a-golden-glow.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "Green plants grow under a golden glow.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/grow-glow.mp3"
+    },
+    "public/audio/tts/v1/twisters/he-had-a-big-grin-on-the-green-grass.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "He had a big grin on the green grass.",
+      "note": "Text from the content sheet's Comment column (row marked Needs fix).",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/grin-green.mp3"
+    },
+    "public/audio/tts/v1/twisters/he-will-heal-the-man-on-the-hill.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "He will heal the man on the hill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/hill-heal.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-bet-the-vet-will-be-back-by-seven.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "I bet the vet will be back by seven.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bet-vet.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-bet-you-love-your-warm-cozy-bed.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "I bet you love your warm cozy bed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/bet-bed.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-ll-fish-for-cod-so-get-my-coat.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "I'll fish for cod, so get my coat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/coat-cod.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-saw-the-ice-thaw-yes-i-saw-it-thaw.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "I saw the ice thaw, yes, I saw it thaw!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thaw-saw.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-think-the-ship-will-sink-i-think.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "I think the ship will sink, I think.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/think-sink.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-will-meet-the-man-with-the-mitt.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "I will meet the man with the mitt.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/mitt-meet.mp3"
+    },
+    "public/audio/tts/v1/twisters/i-will-sell-one-shell-and-sell-another-shell.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "I will sell one shell and sell another shell.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sell-shell.mp3"
+    },
+    "public/audio/tts/v1/twisters/is-it-a-sin-to-be-so-thin.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "Is it a sin to be so thin?",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thin-sin.mp3"
+    },
+    "public/audio/tts/v1/twisters/it-is-a-shame-we-have-the-same-name.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "It is a shame we have the same name.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/same-shame.mp3"
+    },
+    "public/audio/tts/v1/twisters/it-is-a-sin-to-be-seen-there.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "It is a sin to be seen there.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/sin-seen.mp3"
+    },
+    "public/audio/tts/v1/twisters/it-is-a-sin-to-kick-his-shin.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "It is a sin to kick his shin.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sin-shin.mp3"
+    },
+    "public/audio/tts/v1/twisters/jibe-with-the-jive-and-jive-with-the-jibe.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "Jibe with the jive, and jive with the jibe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/jibe-jive.mp3"
+    },
+    "public/audio/tts/v1/twisters/keep-the-sheet-on-the-seat-a-clean-sheet.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "Keep the sheet on the seat, a clean sheet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/seat-sheet.mp3"
+    },
+    "public/audio/tts/v1/twisters/leave-your-red-cap-in-the-yellow-cab.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "Leave your red cap in the yellow cab.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/cap-cab.mp3"
+    },
+    "public/audio/tts/v1/twisters/lock-the-big-gate-by-the-wooden-log.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "Lock the big gate by the wooden log.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/lock-log.mp3"
+    },
+    "public/audio/tts/v1/twisters/look-at-that-green-leaf-before-we-leave.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "Look at that green leaf before we leave.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/leaf-leave.mp3"
+    },
+    "public/audio/tts/v1/twisters/my-feet-are-sore-on-the-sandy-shore.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "My feet are sore on the sandy shore.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sore-shore.mp3"
+    },
+    "public/audio/tts/v1/twisters/pick-a-berry-at-the-peak-of-the-hill.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "Pick a berry at the peak of the hill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/pick-peak.mp3"
+    },
+    "public/audio/tts/v1/twisters/pick-a-sweet-red-apple-for-the-little-pig.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "Pick a sweet red apple for the little pig.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/pick-pig.mp3"
+    },
+    "public/audio/tts/v1/twisters/place-the-price-on-the-proper-place.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "Place the price on the proper place.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/price-place.mp3"
+    },
+    "public/audio/tts/v1/twisters/please-pray-first-before-you-play-during-practice.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "Please pray first before you play during practice.",
+      "note": "Text from the content sheet's Comment column (row marked Needs fix).",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/pray-play.mp3"
+    },
+    "public/audio/tts/v1/twisters/put-the-computer-lab-laptop-on-your-lap.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "Put the computer lab laptop on your lap.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/lap-lab.mp3"
+    },
+    "public/audio/tts/v1/twisters/put-the-vase-on-the-base-of-the-table.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "Put the vase on the base of the table.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/base-vase.mp3"
+    },
+    "public/audio/tts/v1/twisters/red-lights-led-ray-along-the-lane.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "Red lights led Ray along the lane.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/red-led.mp3"
+    },
+    "public/audio/tts/v1/twisters/rice-on-the-left-lice-on-the-right.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "Rice on the left, lice on the right.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/rice-lice.mp3"
+    },
+    "public/audio/tts/v1/twisters/right-by-the-light-read-it-right-in-the-light.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "Right by the light, read it right in the light.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/right-light.mp3"
+    },
+    "public/audio/tts/v1/twisters/rock-the-lock-then-lock-the-rock.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "Rock the lock, then lock the rock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/rock-lock.mp3"
+    },
+    "public/audio/tts/v1/twisters/roll-down-the-road-with-a-light-load.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "Roll down the road with a light load.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/road-load.mp3"
+    },
+    "public/audio/tts/v1/twisters/rory-rented-what-larry-lent.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Rory rented what Larry lent.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/rent-lent.mp3"
+    },
+    "public/audio/tts/v1/twisters/rove-in-a-robe-and-rove-in-a-robe-again.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "Rove in a robe, and rove in a robe again.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/robe-rove.mp3"
+    },
+    "public/audio/tts/v1/twisters/run-on-strong-thighs-what-a-wonderful-sight.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "Run on strong thighs, what a wonderful sight!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thigh-sight.mp3"
+    },
+    "public/audio/tts/v1/twisters/save-the-little-bird-and-keep-it-safe.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 7,
+      "textSent": "Save the little bird and keep it safe!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/safe-save.mp3"
+    },
+    "public/audio/tts/v1/twisters/see-it-eat-it-hot-or-eat-it-cold.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "See it, eat it hot or eat it cold",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/it-eat.mp3"
+    },
+    "public/audio/tts/v1/twisters/see-the-water-seep-near-the-sleeping-sheep.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "See the water seep near the sleeping sheep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/seep-sheep.mp3"
+    },
+    "public/audio/tts/v1/twisters/sew-the-dress-and-show-it-at-the-show.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "Sew the dress and show it at the show.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sew-show.mp3"
+    },
+    "public/audio/tts/v1/twisters/shake-the-milkshake-for-my-sake.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "Shake the milkshake for my sake.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sake-shake.mp3"
+    },
+    "public/audio/tts/v1/twisters/shave-well-to-save-the-gel-save-and-shave.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "Shave well to save the gel, save and shave.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/save-shave.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-bade-him-bathe-before-he-went-to-bed.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "She bade him bathe before he went to bed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/bathe-bade.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-can-see-the-sea-she-wants-to-see.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "She can see the sea she wants to see.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/see-she.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-hit-the-ball-then-hid-behind-the-tree.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "She hit the ball then hid behind the tree.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/hit-hid.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-ll-see-a-seal-then-she-ll-save-the-seal.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 18,
+      "textSent": "She'll see a seal then she'll save the seal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/seal-she'll.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-said-to-save-the-red-van-in-the-shed.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 15,
+      "textSent": "She said to save the red van in the shed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/said-shed.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-shredded-the-thin-red-thread.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "She shredded the thin red thread.",
+      "note": "Text from the content sheet's Comment column (row marked Needs fix).",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thread-shred.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-thought-of-the-spot-she-sought.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "She thought of the spot she sought.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thought-sought.mp3"
+    },
+    "public/audio/tts/v1/twisters/she-will-sip-her-soup-on-the-ship.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "She will sip her soup on the ship.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sip-ship.mp3"
+    },
+    "public/audio/tts/v1/twisters/show-the-proof-to-prove-that-you-have-proof.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "Show the proof to prove that you have proof.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/proof-prove.mp3"
+    },
+    "public/audio/tts/v1/twisters/sign-the-sign-to-make-it-shine.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Sign the sign to make it shine.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sign-shine.mp3"
+    },
+    "public/audio/tts/v1/twisters/sit-on-the-red-seat-please-sit.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 1,
+      "textSent": "Sit on the red seat, please sit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/sit-seat.mp3"
+    },
+    "public/audio/tts/v1/twisters/so-show-the-show-so-i-know-what-to-show.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "So show the show, so I know what to show.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/so-show.mp3"
+    },
+    "public/audio/tts/v1/twisters/sort-the-short-pants-then-sort-the-short-socks.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "Sort the short pants then sort the short socks.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sort-short.mp3"
+    },
+    "public/audio/tts/v1/twisters/stand-still-near-the-strong-steel-gate.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "Stand still near the strong steel gate.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/still-steel.mp3"
+    },
+    "public/audio/tts/v1/twisters/sue-lost-one-shoe-so-sue-bought-a-new-shoe.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "Sue lost one shoe, so Sue bought a new shoe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sue-shoe.mp3"
+    },
+    "public/audio/tts/v1/twisters/take-a-deep-breath-and-dip-your-toe.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 16,
+      "textSent": "Take a deep breath and dip your toe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/dip-deep.mp3"
+    },
+    "public/audio/tts/v1/twisters/take-a-seat-to-plant-your-lucky-seed.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "Take a seat to plant your lucky seed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/seat-seed.mp3"
+    },
+    "public/audio/tts/v1/twisters/thank-the-diver-for-the-treasure-that-sank.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "Thank the diver for the treasure that sank.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thank-sank.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-best-vest-was-bought-by-victor.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "The best vest was bought by Victor.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/best-vest.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-cart-has-a-card-the-card-has-a-cart.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "The cart has a card, the card has a cart.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/cart-card.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-cheap-cup-has-a-small-chip.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "The cheap cup has a small chip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/chip-cheap.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-clown-wore-a-crown-in-the-crowd.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "The clown wore a crown in the crowd.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/crown-clown.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-cow-had-a-huge-udder-like-no-other.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "The cow had a huge udder, like no other.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/other-udder.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-dog-dashed-down-the-dock.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "The dog dashed down the dock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/dock-dog.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-hen-then-ran-out-of-the-den.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 12,
+      "textSent": "The hen then ran out of the den.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/then-den.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-rebels-revel-by-the-river.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "The rebels revel by the river.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/rebel-revel.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-red-sock-gave-the-clown-a-big-shock.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 10,
+      "textSent": "The red sock gave the clown a big shock!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sock-shock.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-shack-has-a-sack-a-short-soft-sack.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "The shack has a sack, a short soft sack.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sack-shack.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-sheep-on-the-ship-sailed-the-sea.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 2,
+      "textSent": "The sheep on the ship sailed the sea.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/ship-sheep.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-sheep-will-slip-then-the-sheep-will-sleep.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "The sheep will slip, then the sheep will sleep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/slip-sleep.mp3"
+    },
+    "public/audio/tts/v1/twisters/the-shy-girl-let-out-a-big-sad-sigh.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "The shy girl let out a big sad sigh.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/S vs SH/sigh-shy.mp3"
+    },
+    "public/audio/tts/v1/twisters/there-are-those-that-doze-when-smelling-a-rose.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 14,
+      "textSent": "There are those that doze when smelling a rose.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/those-doze.mp3"
+    },
+    "public/audio/tts/v1/twisters/these-red-shoes-fit-my-feet-they-fit-both-feet.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 5,
+      "textSent": "These red shoes fit my feet, they fit both feet!",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/fit-feet.mp3"
+    },
+    "public/audio/tts/v1/twisters/they-play-all-day-yes-they-play-all-day.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 11,
+      "textSent": "They play all day, yes, they play all day.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/they-day.mp3"
+    },
+    "public/audio/tts/v1/twisters/though-the-dough-won-t-thaw-to-the-oven-it-goes.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 13,
+      "textSent": "Though the dough won't thaw, to the oven it goes.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/though-dough.mp3"
+    },
+    "public/audio/tts/v1/twisters/three-green-frogs-are-free-to-flee-all-three-free.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "Three green frogs are free to flee, all three free.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/three-free.mp3"
+    },
+    "public/audio/tts/v1/twisters/tie-the-long-rope-around-your-warm-robe.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Tie the long rope around your warm robe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/rope-robe.mp3"
+    },
+    "public/audio/tts/v1/twisters/use-your-thumb-to-add-the-sum.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 8,
+      "textSent": "Use your thumb to add the sum.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/TH sounds/thumb-sum.mp3"
+    },
+    "public/audio/tts/v1/twisters/veer-left-at-the-beer-van.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 9,
+      "textSent": "Veer left at the beer van.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/beer-veer.mp3"
+    },
+    "public/audio/tts/v1/twisters/very-ripe-berries-are-very-very-sweet.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 4,
+      "textSent": "Very ripe berries are very, very sweet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/berry-very.mp3"
+    },
+    "public/audio/tts/v1/twisters/vile-bile-is-a-very-bad-brew.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 19,
+      "textSent": "Vile bile is a very bad brew.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/bile-vile.mp3"
+    },
+    "public/audio/tts/v1/twisters/vote-on-the-best-boat-then-board-the-boat-you-voted-for.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 6,
+      "textSent": "Vote on the best boat, then board the boat you voted for.",
+      "note": "Text from the content sheet's Comment column (row marked Needs fix).",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/B vs V/boat-vote.mp3"
+    },
+    "public/audio/tts/v1/twisters/watch-the-sun-rise-as-you-eat-rice.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 3,
+      "textSent": "Watch the sun rise as you eat rice.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Final consonants/rice-rise.mp3"
+    },
+    "public/audio/tts/v1/twisters/we-had-a-big-meal-at-the-old-mill.mp3": {
+      "kind": "twister",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pair": 17,
+      "textSent": "We had a big meal at the old mill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/Short I vs Long E/mill-meal.mp3"
+    },
+    "public/audio/tts/v1/twisters/wrong-roads-make-long-rides-longer.mp3": {
+      "kind": "twister",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pair": 20,
+      "textSent": "Wrong roads make long rides longer.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/twisters/R vs L/wrong-long.mp3"
+    },
+    "public/audio/tts/v1/words/alive.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "alive.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/alive.mp3"
+    },
+    "public/audio/tts/v1/words/arrive.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "arrive.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/arrive.mp3"
+    },
+    "public/audio/tts/v1/words/back.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "back.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/back.mp3"
+    },
+    "public/audio/tts/v1/words/bad.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "bad.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/bad.mp3"
+    },
+    "public/audio/tts/v1/words/bade.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "bayed.",
+      "date": "2026-12-22",
+      "note": "Sent as a homophone so it comes out as intended.",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/bade.mp3"
+    },
+    "public/audio/tts/v1/words/bag.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "bag.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/bag.mp3"
+    },
+    "public/audio/tts/v1/words/bail.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "bail.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bail.mp3"
+    },
+    "public/audio/tts/v1/words/ban.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "ban.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/ban.mp3"
+    },
+    "public/audio/tts/v1/words/base.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "base.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/base.mp3"
+    },
+    "public/audio/tts/v1/words/bat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "bat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bat.mp3"
+    },
+    "public/audio/tts/v1/words/bathe.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "bathe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/bathe.mp3"
+    },
+    "public/audio/tts/v1/words/beat.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "beat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/beat.mp3"
+    },
+    "public/audio/tts/v1/words/bed.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "bed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/bed.mp3"
+    },
+    "public/audio/tts/v1/words/beer.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "beer.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/beer.mp3"
+    },
+    "public/audio/tts/v1/words/bent.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "bent.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bent.mp3"
+    },
+    "public/audio/tts/v1/words/berry.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "berry.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/berry.mp3"
+    },
+    "public/audio/tts/v1/words/best.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "best.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/best.mp3"
+    },
+    "public/audio/tts/v1/words/bet.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "bet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bet.mp3"
+    },
+    "public/audio/tts/v1/words/bile.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "bile.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bile.mp3"
+    },
+    "public/audio/tts/v1/words/bit.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "bit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/bit.mp3"
+    },
+    "public/audio/tts/v1/words/blew.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "blew.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/blew.mp3"
+    },
+    "public/audio/tts/v1/words/blown.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "blown.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/blown.mp3"
+    },
+    "public/audio/tts/v1/words/boat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "boat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/boat.mp3"
+    },
+    "public/audio/tts/v1/words/bolt.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "bolt.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bolt.mp3"
+    },
+    "public/audio/tts/v1/words/bow.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "bough.",
+      "date": "2026-12-22",
+      "note": "Sent as a homophone so it comes out as intended.",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/bow.mp3"
+    },
+    "public/audio/tts/v1/words/breathe.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "breathe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/breathe.mp3"
+    },
+    "public/audio/tts/v1/words/breed.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "breed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/breed.mp3"
+    },
+    "public/audio/tts/v1/words/brown.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "brown.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/brown.mp3"
+    },
+    "public/audio/tts/v1/words/buck.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "buck.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/buck.mp3"
+    },
+    "public/audio/tts/v1/words/bug.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "bug.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/bug.mp3"
+    },
+    "public/audio/tts/v1/words/cab.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "cab.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cab.mp3"
+    },
+    "public/audio/tts/v1/words/cap.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "cap.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cap.mp3"
+    },
+    "public/audio/tts/v1/words/card.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "card.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/card.mp3"
+    },
+    "public/audio/tts/v1/words/cart.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "cart.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cart.mp3"
+    },
+    "public/audio/tts/v1/words/cheap.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "cheap.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/cheap.mp3"
+    },
+    "public/audio/tts/v1/words/chip.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "chip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/chip.mp3"
+    },
+    "public/audio/tts/v1/words/clash.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "clash.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/clash.mp3"
+    },
+    "public/audio/tts/v1/words/clown.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "clown.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/clown.mp3"
+    },
+    "public/audio/tts/v1/words/coat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "coat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/coat.mp3"
+    },
+    "public/audio/tts/v1/words/cod.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "cod.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cod.mp3"
+    },
+    "public/audio/tts/v1/words/collect.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "collect.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/collect.mp3"
+    },
+    "public/audio/tts/v1/words/correct.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "correct.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/correct.mp3"
+    },
+    "public/audio/tts/v1/words/crash.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "crash.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/crash.mp3"
+    },
+    "public/audio/tts/v1/words/crown.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "crown.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/crown.mp3"
+    },
+    "public/audio/tts/v1/words/cub.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "cub.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cub.mp3"
+    },
+    "public/audio/tts/v1/words/cup.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "cup.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/cup.mp3"
+    },
+    "public/audio/tts/v1/words/curb.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "curb.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/curb.mp3"
+    },
+    "public/audio/tts/v1/words/curve.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "curve.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/curve.mp3"
+    },
+    "public/audio/tts/v1/words/dan.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "Dan.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/Dan.mp3"
+    },
+    "public/audio/tts/v1/words/dare.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "dare.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/dare.mp3"
+    },
+    "public/audio/tts/v1/words/day.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "day.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/day.mp3"
+    },
+    "public/audio/tts/v1/words/deep.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "deep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/deep.mp3"
+    },
+    "public/audio/tts/v1/words/den.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "den.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/den.mp3"
+    },
+    "public/audio/tts/v1/words/dip.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "dip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/dip.mp3"
+    },
+    "public/audio/tts/v1/words/dock.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "dock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/dock.mp3"
+    },
+    "public/audio/tts/v1/words/dog.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "dog.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/dog.mp3"
+    },
+    "public/audio/tts/v1/words/dough.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "dough.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/dough.mp3"
+    },
+    "public/audio/tts/v1/words/doze.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "doze.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/doze.mp3"
+    },
+    "public/audio/tts/v1/words/dribble.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "dribble.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/dribble.mp3"
+    },
+    "public/audio/tts/v1/words/drivel.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "drivel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/drivel.mp3"
+    },
+    "public/audio/tts/v1/words/eat.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "eat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/eat.mp3"
+    },
+    "public/audio/tts/v1/words/feel.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "feel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/feel.mp3"
+    },
+    "public/audio/tts/v1/words/feet.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "feet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/feet.mp3"
+    },
+    "public/audio/tts/v1/words/fiber.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "fiber.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/fiber.mp3"
+    },
+    "public/audio/tts/v1/words/fill.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "fill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/fill.mp3"
+    },
+    "public/audio/tts/v1/words/fit.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "fit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/fit.mp3"
+    },
+    "public/audio/tts/v1/words/fiver.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "fiver.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/fiver.mp3"
+    },
+    "public/audio/tts/v1/words/flame.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "flame.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/flame.mp3"
+    },
+    "public/audio/tts/v1/words/flee.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "flee.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/flee.mp3"
+    },
+    "public/audio/tts/v1/words/fly.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "fly.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/fly.mp3"
+    },
+    "public/audio/tts/v1/words/frame.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "frame.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/frame.mp3"
+    },
+    "public/audio/tts/v1/words/free.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "free.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/free.mp3"
+    },
+    "public/audio/tts/v1/words/fry.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "fry.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/fry.mp3"
+    },
+    "public/audio/tts/v1/words/glass.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "glass.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/glass.mp3"
+    },
+    "public/audio/tts/v1/words/glow.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "glow.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/glow.mp3"
+    },
+    "public/audio/tts/v1/words/grass.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "grass.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/grass.mp3"
+    },
+    "public/audio/tts/v1/words/green.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "green.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/green.mp3"
+    },
+    "public/audio/tts/v1/words/grin.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "grin.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/grin.mp3"
+    },
+    "public/audio/tts/v1/words/grow.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "grow.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/grow.mp3"
+    },
+    "public/audio/tts/v1/words/heal.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "heal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/heal.mp3"
+    },
+    "public/audio/tts/v1/words/heat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "heat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/heat.mp3"
+    },
+    "public/audio/tts/v1/words/hid.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "hid.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/hid.mp3"
+    },
+    "public/audio/tts/v1/words/hill.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "hill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/hill.mp3"
+    },
+    "public/audio/tts/v1/words/hit.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "hit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/hit.mp3"
+    },
+    "public/audio/tts/v1/words/it.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "it.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/it.mp3"
+    },
+    "public/audio/tts/v1/words/jibe.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "jibe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/jibe.mp3"
+    },
+    "public/audio/tts/v1/words/jive.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "jive.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/jive.mp3"
+    },
+    "public/audio/tts/v1/words/lab.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "lab.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/lab.mp3"
+    },
+    "public/audio/tts/v1/words/lap.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "lap.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/lap.mp3"
+    },
+    "public/audio/tts/v1/words/leaf.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "leaf.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/leaf.mp3"
+    },
+    "public/audio/tts/v1/words/leak.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "leak.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/leak.mp3"
+    },
+    "public/audio/tts/v1/words/leave.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "leave.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/leave.mp3"
+    },
+    "public/audio/tts/v1/words/led.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "led.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/led.mp3"
+    },
+    "public/audio/tts/v1/words/lent.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "lent.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/lent.mp3"
+    },
+    "public/audio/tts/v1/words/lice.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "lice.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/lice.mp3"
+    },
+    "public/audio/tts/v1/words/lick.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "lick.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/lick.mp3"
+    },
+    "public/audio/tts/v1/words/light.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "light.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/light.mp3"
+    },
+    "public/audio/tts/v1/words/live.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "Liv.",
+      "date": "2026-12-22",
+      "note": "Sent as a homophone so it comes out as intended.",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/live.mp3"
+    },
+    "public/audio/tts/v1/words/load.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "load.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/load.mp3"
+    },
+    "public/audio/tts/v1/words/lock.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "lock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/lock.mp3"
+    },
+    "public/audio/tts/v1/words/log.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "log.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/log.mp3"
+    },
+    "public/audio/tts/v1/words/long.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "long.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/long.mp3"
+    },
+    "public/audio/tts/v1/words/loyal.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "loyal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/loyal.mp3"
+    },
+    "public/audio/tts/v1/words/mad.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "mad.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/mad.mp3"
+    },
+    "public/audio/tts/v1/words/mat.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "mat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/mat.mp3"
+    },
+    "public/audio/tts/v1/words/meal.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "meal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/meal.mp3"
+    },
+    "public/audio/tts/v1/words/meet.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "meet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/meet.mp3"
+    },
+    "public/audio/tts/v1/words/mill.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "mill.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/mill.mp3"
+    },
+    "public/audio/tts/v1/words/mitt.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "mitt.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/mitt.mp3"
+    },
+    "public/audio/tts/v1/words/other.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "other.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/other.mp3"
+    },
+    "public/audio/tts/v1/words/peak.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "peak.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/peak.mp3"
+    },
+    "public/audio/tts/v1/words/pick.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "pick.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/pick.mp3"
+    },
+    "public/audio/tts/v1/words/pig.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "pig.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/pig.mp3"
+    },
+    "public/audio/tts/v1/words/place.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "place.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/place.mp3"
+    },
+    "public/audio/tts/v1/words/play.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "play.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/play.mp3"
+    },
+    "public/audio/tts/v1/words/pray.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "pray.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/pray.mp3"
+    },
+    "public/audio/tts/v1/words/price.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "price.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/price.mp3"
+    },
+    "public/audio/tts/v1/words/proof.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "proof.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/proof.mp3"
+    },
+    "public/audio/tts/v1/words/prove.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "prove.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/prove.mp3"
+    },
+    "public/audio/tts/v1/words/read.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "reed.",
+      "date": "2026-12-22",
+      "note": "Sent as a homophone so it comes out as intended.",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/read.mp3"
+    },
+    "public/audio/tts/v1/words/rebel.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "rebel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/rebel.mp3"
+    },
+    "public/audio/tts/v1/words/red.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "red.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/red.mp3"
+    },
+    "public/audio/tts/v1/words/rent.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "rent.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/rent.mp3"
+    },
+    "public/audio/tts/v1/words/revel.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "revel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/revel.mp3"
+    },
+    "public/audio/tts/v1/words/rice.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "rice.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/rice.mp3"
+    },
+    "public/audio/tts/v1/words/rid.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "rid.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/rid.mp3"
+    },
+    "public/audio/tts/v1/words/right.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "right.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/right.mp3"
+    },
+    "public/audio/tts/v1/words/rise.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "rise.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/rise.mp3"
+    },
+    "public/audio/tts/v1/words/road.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "road.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/road.mp3"
+    },
+    "public/audio/tts/v1/words/robe.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "robe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/robe.mp3"
+    },
+    "public/audio/tts/v1/words/rock.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "rock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/rock.mp3"
+    },
+    "public/audio/tts/v1/words/rope.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "rope.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/rope.mp3"
+    },
+    "public/audio/tts/v1/words/rove.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "rove.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/rove.mp3"
+    },
+    "public/audio/tts/v1/words/royal.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "royal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/royal.mp3"
+    },
+    "public/audio/tts/v1/words/sack.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "sack.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sack.mp3"
+    },
+    "public/audio/tts/v1/words/safe.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "safe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/safe.mp3"
+    },
+    "public/audio/tts/v1/words/said.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "said.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/said.mp3"
+    },
+    "public/audio/tts/v1/words/sake.mp3": {
+      "source": "manual",
+      "file": "Downloads/sake.mp3",
+      "note": "Supplied recording; replaced the generated clip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sake.mp3"
+    },
+    "public/audio/tts/v1/words/same.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "same.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/same.mp3"
+    },
+    "public/audio/tts/v1/words/sank.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "sank.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sank.mp3"
+    },
+    "public/audio/tts/v1/words/save.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "save.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/save.mp3"
+    },
+    "public/audio/tts/v1/words/saw.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "saw.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/saw.mp3"
+    },
+    "public/audio/tts/v1/words/seal.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "seal.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/seal.mp3"
+    },
+    "public/audio/tts/v1/words/seat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "seat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/seat.mp3"
+    },
+    "public/audio/tts/v1/words/see.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "see.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/see.mp3"
+    },
+    "public/audio/tts/v1/words/seed.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "seed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Final consonants/seed.mp3"
+    },
+    "public/audio/tts/v1/words/seen.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "seen.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/seen.mp3"
+    },
+    "public/audio/tts/v1/words/seep.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "seep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/seep.mp3"
+    },
+    "public/audio/tts/v1/words/sell.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "sell.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sell.mp3"
+    },
+    "public/audio/tts/v1/words/sew.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "sew.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sew.mp3"
+    },
+    "public/audio/tts/v1/words/shack.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "shack.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shack.mp3"
+    },
+    "public/audio/tts/v1/words/shake.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "shake.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shake.mp3"
+    },
+    "public/audio/tts/v1/words/shame.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "shame.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shame.mp3"
+    },
+    "public/audio/tts/v1/words/shave.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "shave.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shave.mp3"
+    },
+    "public/audio/tts/v1/words/she-ll.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        18
+      ],
+      "textSent": "she'll.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/she'll.mp3"
+    },
+    "public/audio/tts/v1/words/she.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "she.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/she.mp3"
+    },
+    "public/audio/tts/v1/words/shed.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "shed.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shed.mp3"
+    },
+    "public/audio/tts/v1/words/sheep.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "sheep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sheep.mp3"
+    },
+    "public/audio/tts/v1/words/sheet.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "sheet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sheet.mp3"
+    },
+    "public/audio/tts/v1/words/shell.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "shell.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shell.mp3"
+    },
+    "public/audio/tts/v1/words/shin.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "shin.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shin.mp3"
+    },
+    "public/audio/tts/v1/words/shine.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "shine.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shine.mp3"
+    },
+    "public/audio/tts/v1/words/ship.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "ship.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/ship.mp3"
+    },
+    "public/audio/tts/v1/words/shock.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "shock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shock.mp3"
+    },
+    "public/audio/tts/v1/words/shoe.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "shoe.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shoe.mp3"
+    },
+    "public/audio/tts/v1/words/shore.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "shore.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shore.mp3"
+    },
+    "public/audio/tts/v1/words/short.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "short.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/short.mp3"
+    },
+    "public/audio/tts/v1/words/show.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11,
+        17
+      ],
+      "textSent": "show.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/show.mp3"
+    },
+    "public/audio/tts/v1/words/shred.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "shred.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/shred.mp3"
+    },
+    "public/audio/tts/v1/words/shy.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "shy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/shy.mp3"
+    },
+    "public/audio/tts/v1/words/sick.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "sick.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sick.mp3"
+    },
+    "public/audio/tts/v1/words/sigh.mp3": {
+      "source": "manual",
+      "file": "Downloads/sigh.mp3",
+      "note": "Supplied recording; replaced the generated clip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sigh.mp3"
+    },
+    "public/audio/tts/v1/words/sight.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "sight.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sight.mp3"
+    },
+    "public/audio/tts/v1/words/sign.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "sign.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sign.mp3"
+    },
+    "public/audio/tts/v1/words/sin.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "sin.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sin.mp3"
+    },
+    "public/audio/tts/v1/words/sink.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "sink.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sink.mp3"
+    },
+    "public/audio/tts/v1/words/sip.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "sip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sip.mp3"
+    },
+    "public/audio/tts/v1/words/sit.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "sit.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/sit.mp3"
+    },
+    "public/audio/tts/v1/words/sleep.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "sleep.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/sleep.mp3"
+    },
+    "public/audio/tts/v1/words/slip.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "slip.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/slip.mp3"
+    },
+    "public/audio/tts/v1/words/so.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        17
+      ],
+      "textSent": "so.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/so.mp3"
+    },
+    "public/audio/tts/v1/words/sock.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "sock.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sock.mp3"
+    },
+    "public/audio/tts/v1/words/sore.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "sore.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sore.mp3"
+    },
+    "public/audio/tts/v1/words/sort.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "sort.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/sort.mp3"
+    },
+    "public/audio/tts/v1/words/sought.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "sought.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sought.mp3"
+    },
+    "public/audio/tts/v1/words/steel.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "steel.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/steel.mp3"
+    },
+    "public/audio/tts/v1/words/still.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "still.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/Short I vs Long E/still.mp3"
+    },
+    "public/audio/tts/v1/words/sue.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "Sue.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/S vs SH/Sue.mp3"
+    },
+    "public/audio/tts/v1/words/sum.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "sum.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/sum.mp3"
+    },
+    "public/audio/tts/v1/words/than.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        16
+      ],
+      "textSent": "than.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/than.mp3"
+    },
+    "public/audio/tts/v1/words/thank.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "thank.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thank.mp3"
+    },
+    "public/audio/tts/v1/words/thaw.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "thaw.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thaw.mp3"
+    },
+    "public/audio/tts/v1/words/then.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "then.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/then.mp3"
+    },
+    "public/audio/tts/v1/words/there.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "there.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/there.mp3"
+    },
+    "public/audio/tts/v1/words/they.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "they.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/they.mp3"
+    },
+    "public/audio/tts/v1/words/thick.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "thick.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thick.mp3"
+    },
+    "public/audio/tts/v1/words/thigh.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "thigh.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thigh.mp3"
+    },
+    "public/audio/tts/v1/words/thin.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "thin.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thin.mp3"
+    },
+    "public/audio/tts/v1/words/think.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "think.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/think.mp3"
+    },
+    "public/audio/tts/v1/words/those.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        14
+      ],
+      "textSent": "those.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/those.mp3"
+    },
+    "public/audio/tts/v1/words/though.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        13
+      ],
+      "textSent": "though.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/though.mp3"
+    },
+    "public/audio/tts/v1/words/thought.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "thought.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thought.mp3"
+    },
+    "public/audio/tts/v1/words/thread.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "thread.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thread.mp3"
+    },
+    "public/audio/tts/v1/words/three.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "three.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/three.mp3"
+    },
+    "public/audio/tts/v1/words/thumb.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "thumb.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/thumb.mp3"
+    },
+    "public/audio/tts/v1/words/udder.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "udder.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/udder.mp3"
+    },
+    "public/audio/tts/v1/words/van.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        1
+      ],
+      "textSent": "van.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/van.mp3"
+    },
+    "public/audio/tts/v1/words/vase.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        12
+      ],
+      "textSent": "vase.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vase.mp3"
+    },
+    "public/audio/tts/v1/words/vat.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        2
+      ],
+      "textSent": "vat.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vat.mp3"
+    },
+    "public/audio/tts/v1/words/veer.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        9
+      ],
+      "textSent": "veer.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/veer.mp3"
+    },
+    "public/audio/tts/v1/words/veil.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        8
+      ],
+      "textSent": "veil.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/veil.mp3"
+    },
+    "public/audio/tts/v1/words/vent.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        10
+      ],
+      "textSent": "vent.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vent.mp3"
+    },
+    "public/audio/tts/v1/words/very.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        4
+      ],
+      "textSent": "very.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/very.mp3"
+    },
+    "public/audio/tts/v1/words/vest.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        5
+      ],
+      "textSent": "vest.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vest.mp3"
+    },
+    "public/audio/tts/v1/words/vet.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        3
+      ],
+      "textSent": "vet.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vet.mp3"
+    },
+    "public/audio/tts/v1/words/view.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        15
+      ],
+      "textSent": "view.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/view.mp3"
+    },
+    "public/audio/tts/v1/words/vile.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        19
+      ],
+      "textSent": "vile.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vile.mp3"
+    },
+    "public/audio/tts/v1/words/volt.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        11
+      ],
+      "textSent": "volt.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/volt.mp3"
+    },
+    "public/audio/tts/v1/words/vote.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        6
+      ],
+      "textSent": "vote.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vote.mp3"
+    },
+    "public/audio/tts/v1/words/vow.mp3": {
+      "kind": "word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "pairs": [
+        7
+      ],
+      "textSent": "vow.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/B vs V/vow.mp3"
+    },
+    "public/audio/tts/v1/words/wordy.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "wordy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/wordy.mp3"
+    },
+    "public/audio/tts/v1/words/worthy.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "worthy.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/worthy.mp3"
+    },
+    "public/audio/tts/v1/words/wrong.mp3": {
+      "kind": "word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "pairs": [
+        20
+      ],
+      "textSent": "wrong.",
+      "date": "2026-12-22",
+      "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/wrong.mp3"
+    }
+  }
+}

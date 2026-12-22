@@ -5,7 +5,7 @@ import Link from "next/link";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
-import { getSoundAudioPath, useExclusiveAudio } from "@/components/training/audio";
+import { audioUrl, useExclusiveAudio } from "@/components/training/audio";
 import {
   formatBooleanRounded,
   formatCategory,
@@ -104,7 +104,7 @@ export function SoundDetail({ symbol, related, learningStep, next }: SoundDetail
                     disabled={locked}
                     aria-pressed={playing}
                     onClick={() =>
-                      play(word, getSoundAudioPath(symbol.category, word), word)
+                      play(word, audioUrl.soundExample(symbol.category, word), word)
                     }
                     className={`flex items-center justify-center gap-2 border p-4 text-lg transition ${
                       playing

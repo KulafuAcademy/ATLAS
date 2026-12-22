@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import type { LessonGuide as LessonGuideData, SoundGuide } from "@/data/lessonGuides";
 
-import { getPublicAudioPath, useExclusiveAudio } from "./audio";
+import { audioUrl, useExclusiveAudio } from "./audio";
 
 const lessonSteps = [
   {
@@ -48,10 +48,8 @@ const guideCopy = {
 
 export function LessonGuide({
   guide,
-  soundFocus,
 }: {
   guide: LessonGuideData;
-  soundFocus?: string;
 }) {
   const { language, text } = useLanguage();
   const copy = guideCopy[language];
@@ -97,7 +95,6 @@ export function LessonGuide({
             image={guide.image}
             side={index === 0 ? "left" : "right"}
             sound={sound}
-            soundFocus={soundFocus}
           />
         ))}
       </div>
@@ -109,19 +106,17 @@ function SoundCard({
   image,
   side,
   sound,
-  soundFocus,
 }: {
   image: string;
   side: "left" | "right";
   sound: SoundGuide;
-  soundFocus?: string;
 }) {
   const { text } = useLanguage();
   const { activeId, busy, play } = useExclusiveAudio();
 
   // Plays the recorded word when one exists, otherwise speech synthesis.
   function playWord(word: string) {
-    play(word, soundFocus ? getPublicAudioPath("words", soundFocus, word) : null, word);
+    play(word, audioUrl.word(word), word);
   }
 
   return (

@@ -45,10 +45,10 @@ export default async function LessonPage({ params }: LessonPageProps) {
         description={section.description}
       />
       {guide ? (
-        <LessonGuide guide={guide} soundFocus={section.pairs[0]?.soundFocus} />
+        <LessonGuide guide={guide} />
       ) : null}
       {practice ? (
-        <LessonPractice practice={practice} soundFocus={section.pairs[0]?.soundFocus} />
+        <LessonPractice practice={practice} />
       ) : null}
       <LessonListeningTest section={section} />
       <LessonStepNav

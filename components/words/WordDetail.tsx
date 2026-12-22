@@ -7,7 +7,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { WordPicture } from "@/components/words/WordPicture";
-import { getPublicAudioPath, useExclusiveAudio } from "@/components/training/audio";
+import { audioUrl, useExclusiveAudio } from "@/components/training/audio";
 import type { TrainingSection } from "@/data/trainingSections";
 import { wordTypeLabels } from "@/data/words/types";
 import type { WordDetail as WordDetailData } from "@/data/words/types";
@@ -75,7 +75,6 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
   const { text } = useLanguage();
   const { activeId, busy, play } = useExclusiveAudio();
   const router = useRouter();
-  const wordAudio = (word: string) => getPublicAudioPath("words", pair.soundFocus, word);
 
   // The R side is the word that has an R its partner lacks (royal vs loyal, grass vs glass).
   const rlSide =
@@ -123,7 +122,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
           {ipa ? <p className="mt-4 text-2xl text-white/75">{ipa}</p> : null}
           <button
             type="button"
-            onClick={() => play("word", wordAudio(detail.word), detail.word)}
+            onClick={() => play("word", audioUrl.word(detail.word), detail.word)}
             disabled={busy && activeId !== "word"}
             aria-pressed={activeId === "word"}
             className={`mt-8 inline-flex h-11 items-center gap-2 border border-accent px-5 text-sm font-semibold transition focus:outline-none ${
@@ -176,7 +175,7 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
                   const id = `example-${senseIndex}-${exampleIndex}`;
                   return (
                     <li key={id} className="flex items-start gap-3">
-                      {listenButton({ id, path: null, say: example.en, label: example.en })}
+                      {listenButton({ id, path: audioUrl.wordExample(detail.word, example.en), say: example.en, label: example.en })}
                       <div className="min-w-0">
                         <p className="leading-7 text-white/85">{highlightWord(example.en, wordForms)}</p>
                         <p className="text-sm leading-6 text-white/75">{example.ja}</p>
