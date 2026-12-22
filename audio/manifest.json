@@ -3555,9 +3555,10 @@
       "pairs": [
         16
       ],
-      "textSent": "Dan.",
-      "date": "2026-12-22",
-      "copiedFrom": "experimental-feat/elevenlabs:public/words/TH sounds/Dan.mp3"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-22T11_34_38_QMJ_ivc_s100_sim85_v4.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip, which the pronunciation server heard as /dæm/.",
+      "date": "2026-12-22"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/deep.mp3": {
       "kind": "word",
