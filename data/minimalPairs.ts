@@ -1431,7 +1431,7 @@ export const thPairs: MinimalPair[] = [
     id: "there-dare",
     soundFocus: "TH sounds",
     tongueTwister: {
-      text: "Do not dare to go over there!",
+      text: "Do not dare to go over there.",
       note: {
         en: "Tongue between teeth for voiced TH; tap tongue for D.",
         ja: "thereは舌を歯の間に入れて声を震わせ、dareは舌先ではじいてDの音を出します。",
