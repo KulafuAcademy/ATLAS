@@ -41,7 +41,7 @@ export function LessonPractice({
   // A word can be in more than one pair, so the clip id is the word itself:
   // every button for that word shows it playing.
   function playWord(word: string) {
-    play(`word:${word}`, audioUrl.word(word), word);
+    play(`word:${word}`, audioUrl.lessonWord(word), word);
   }
 
   function playSentence(sentence: string) {

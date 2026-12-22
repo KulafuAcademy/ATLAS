@@ -1,12 +1,13 @@
 // Where recorded TTS audio lives. Kept free of React so scripts can import it.
 //
-// Files are stored once per spoken text, not per lesson:
-//   /public/audio/tts/(version)/words/(word).mp3
-//   /public/audio/tts/(version)/word-examples/(word)/(sentence).mp3
-//   /public/audio/tts/(version)/lesson-sentences/(sentence).mp3
-//   /public/audio/tts/(version)/twisters/(twister).mp3
-//   /public/audio/tts/(version)/sound-examples/(vowel|consonant)/(word).mp3
-// Example: audioUrl.word("alive") -> /audio/tts/v1/words/alive.mp3
+// Files are grouped by the ElevenLabs voice that spoke them, then by kind:
+//   /public/audio/tts/(version)/(voice id)/words/(word).mp3
+//   /public/audio/tts/(version)/(voice id)/twisters/(twister).mp3
+//   /public/audio/tts/(version)/(voice id)/word-examples/(word)/(sentence).mp3
+//   /public/audio/tts/(version)/(voice id)/lesson-words/(word).mp3
+//   /public/audio/tts/(version)/(voice id)/lesson-sentences/(sentence).mp3
+//   /public/audio/tts/(version)/(voice id)/sound-examples/(vowel|consonant)/(word).mp3
+// audio/manifest.json records the voice, model, settings and text of every clip.
 //
 // Names come from the text, so editing a sentence or twister points it at a new
 // file: until that file is recorded, the old clip can't play for the new text and
@@ -15,9 +16,33 @@
 // To switch to a new batch of recordings, generate it into a new version folder
 // (v2, ...) and change AUDIO_VERSION. The new URLs also bypass cached copies.
 
+import { trainingSections } from "@/data/trainingSections";
+import type { MinimalPair } from "@/types/training";
+
 export const AUDIO_VERSION = "v1";
 
-const ROOT = `/audio/tts/${AUDIO_VERSION}`;
+/** ElevenLabs voice ids, which are also the folder names. */
+export const VOICES = {
+  /** ATLAS Sample Voice 1: sounds pages and the lesson page (words and sentences). */
+  sample: "CnZQyXA32iJumppXxZqn",
+  /** Odd-numbered pairs in each lesson (1, 3, 5...): words and twisters. */
+  oddPairs: "bogMFSxAKjeEosUPiisN",
+  /** Even-numbered pairs in each lesson (2, 4, 6...): words and twisters. */
+  evenPairs: "XkY1xtFlFYLoanDtqiJm",
+} as const;
+
+// Pair ids are unique across lessons (checked in tests). Numbers start at 1.
+const pairNumbers = new Map(
+  trainingSections.flatMap((section) =>
+    section.pairs.map((pair, index) => [pair.id, index + 1] as const),
+  ),
+);
+
+/** The voice of a pair's words and twister: it alternates through each lesson. */
+export function pairVoice(pair: Pick<MinimalPair, "id">) {
+  const number = pairNumbers.get(pair.id) ?? 1;
+  return number % 2 === 1 ? VOICES.oddPairs : VOICES.evenPairs;
+}
 
 // Long sentences are cut to this many characters, plus a hash of the full text
 // so two sentences that start the same way still get different names.
@@ -47,20 +72,25 @@ export function toAudioSlug(text: string) {
   return `${slug.slice(0, MAX_SLUG_LENGTH).replace(/-$/, "")}-${shortHash(slug)}`;
 }
 
-const file = (folder: string, text: string) => `${ROOT}/${folder}/${toAudioSlug(text)}.mp3`;
+const file = (voice: string, folder: string, text: string) =>
+  `/audio/tts/${AUDIO_VERSION}/${voice}/${folder}/${toAudioSlug(text)}.mp3`;
 
 /** Public URLs of the recorded audio. */
 export const audioUrl = {
-  /** A single word, shared by every lesson and pair that uses it. */
-  word: (word: string) => file("words", word),
-  /** An example sentence on a word page, kept in a folder per word. */
-  wordExample: (word: string, sentence: string) =>
-    file(`word-examples/${toAudioSlug(word)}`, sentence),
+  /** A word of a minimal pair, in that pair's voice. */
+  pairWord: (pair: Pick<MinimalPair, "id">, word: string) =>
+    file(pairVoice(pair), "words", word),
+  /** A pair's tongue twister, in that pair's voice. */
+  twister: (pair: Pick<MinimalPair, "id">, text: string) =>
+    file(pairVoice(pair), "twisters", text),
+  /** An example sentence on a word page, in the voice of the word's pair. */
+  wordExample: (pair: Pick<MinimalPair, "id">, word: string, sentence: string) =>
+    file(pairVoice(pair), `word-examples/${toAudioSlug(word)}`, sentence),
+  /** A word in a lesson's guide or compare section. */
+  lessonWord: (word: string) => file(VOICES.sample, "lesson-words", word),
   /** A sample sentence in a lesson's practice section. */
-  lessonSentence: (sentence: string) => file("lesson-sentences", sentence),
-  /** A tongue twister. */
-  twister: (text: string) => file("twisters", text),
+  lessonSentence: (sentence: string) => file(VOICES.sample, "lesson-sentences", sentence),
   /** An example word on the sounds pages, recorded separately for vowels and consonants. */
   soundExample: (category: "vowel" | "consonant", word: string) =>
-    file(`sound-examples/${category}`, word),
+    file(VOICES.sample, `sound-examples/${category}`, word),
 };

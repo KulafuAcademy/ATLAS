@@ -116,7 +116,7 @@ function SoundCard({
 
   // Plays the recorded word when one exists, otherwise speech synthesis.
   function playWord(word: string) {
-    play(word, audioUrl.word(word), word);
+    play(word, audioUrl.lessonWord(word), word);
   }
 
   return (

@@ -131,7 +131,7 @@ export function QuickTest({
     // previous question doesn't show on this one's button.
     const started = play(
       `question:${index}`,
-      audioUrl.word(targetWord),
+      audioUrl.pairWord(pair, targetWord),
       targetWord,
     );
     if (started) setPlayed(true);

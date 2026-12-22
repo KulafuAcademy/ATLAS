@@ -187,7 +187,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     setQuizTarget(target);
     showFeedback("listening", "neutral", copy.whichWord);
     void audio.speak(word, "listening", {
-      audioPath: audioUrl.word(word),
+      audioPath: audioUrl.pairWord(pair, word),
       notify: false,
       slow: wordSlow,
     });
@@ -393,7 +393,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
             locked={audio.busy && !audio.isPlaying("listen", word)}
             onClick={() =>
               void audio.speak(word, "listen", {
-                audioPath: audioUrl.word(word),
+                audioPath: audioUrl.pairWord(pair, word),
                 slow: wordSlow,
               })
             }
@@ -546,7 +546,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           }
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
-              audioPath: audioUrl.twister(tongueTwister.text),
+              audioPath: audioUrl.twister(pair, tongueTwister.text),
               slow: twisterSlow,
             })
           }

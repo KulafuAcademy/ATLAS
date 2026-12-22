@@ -104,7 +104,7 @@ function PairCard({
   const copy = pairCardCopy[language];
   const { activeId, busy, play } = useExclusiveAudio();
   const twisterPlaying = activeId === "twister";
-  const twisterAudioPath = audioUrl.twister(getTongueTwister(pair).text);
+  const twisterAudioPath = audioUrl.twister(pair, getTongueTwister(pair).text);
 
   return (
     <article className="space-y-6">
@@ -114,7 +114,7 @@ function PairCard({
           { word: pair.wordA, ipa: pair.ipaA },
           { word: pair.wordB, ipa: pair.ipaB },
         ].map(({ word, ipa }) => {
-          const audioPath = audioUrl.word(word);
+          const audioPath = audioUrl.pairWord(pair, word);
           const playing = activeId === `word:${word}`;
           const locked = busy && !playing;
 

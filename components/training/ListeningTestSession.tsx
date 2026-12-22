@@ -117,7 +117,7 @@ export function ListeningTestSession({
     const started = audio.play(
       `question:${currentIndex}`,
       useRecordedAudio
-        ? audioUrl.word(word)
+        ? audioUrl.pairWord(currentQuestion.pair, word)
         : null,
       word,
       {
