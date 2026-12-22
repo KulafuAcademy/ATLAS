@@ -277,7 +277,7 @@ export const thWords: WordDetail[] = [
   },
   {
     word: "shred",
-    forms: ["shreds"],
+    forms: ["shreds", "shredded"],
     senses: [
       {
         type: "verb",

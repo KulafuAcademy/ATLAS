@@ -169,7 +169,7 @@ export const bVsVWords: WordDetail[] = [
   },
   {
     word: "vote",
-    forms: ["votes"],
+    forms: ["votes", "voted"],
     senses: [
       {
         type: "verb",
