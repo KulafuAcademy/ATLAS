@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sank/my-toy-sank-in-the-bath.mp3": {
+    "text": "My toy sank in the bath.",
+    "duration": 2.4,
+    "words": [
+      { "text": "My", "start": 0.105, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "toy", "start": 0.37, "end": 0.9, "charStart": 3, "charEnd": 6 },
+      { "text": "sank", "start": 0.9, "end": 1.36, "charStart": 7, "charEnd": 11 },
+      { "text": "in", "start": 1.36, "end": 1.49, "charStart": 12, "charEnd": 14 },
+      { "text": "the", "start": 1.49, "end": 1.64, "charStart": 15, "charEnd": 18 },
+      { "text": "bath.", "start": 1.64, "end": 2.33, "charStart": 19, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sank/the-stone-sank-to-the-bottom.mp3": {
+    "text": "The stone sank to the bottom.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.08, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "stone", "start": 0.28, "end": 0.89, "charStart": 4, "charEnd": 9 },
+      { "text": "sank", "start": 0.89, "end": 1.39, "charStart": 10, "charEnd": 14 },
+      { "text": "to", "start": 1.39, "end": 1.58, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.58, "end": 1.72, "charStart": 18, "charEnd": 21 },
+      { "text": "bottom.", "start": 1.72, "end": 2.265, "charStart": 22, "charEnd": 29 }
+    ]
+  }
+}

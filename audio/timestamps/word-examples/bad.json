@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bad/the-weather-is-bad-today.mp3": {
+    "text": "The weather is bad today.",
+    "duration": 2.24,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "weather", "start": 0.3, "end": 0.72, "charStart": 4, "charEnd": 11 },
+      { "text": "is", "start": 0.72, "end": 0.92, "charStart": 12, "charEnd": 14 },
+      { "text": "bad", "start": 0.92, "end": 1.33, "charStart": 15, "charEnd": 18 },
+      { "text": "today.", "start": 1.33, "end": 1.95, "charStart": 19, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bad/too-much-candy-is-bad-for-your-teeth.mp3": {
+    "text": "Too much candy is bad for your teeth.",
+    "duration": 2.88,
+    "words": [
+      { "text": "Too", "start": 0.08, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "much", "start": 0.3, "end": 0.57, "charStart": 4, "charEnd": 8 },
+      { "text": "candy", "start": 0.57, "end": 1.2, "charStart": 9, "charEnd": 14 },
+      { "text": "is", "start": 1.2, "end": 1.44, "charStart": 15, "charEnd": 17 },
+      { "text": "bad", "start": 1.44, "end": 1.8, "charStart": 18, "charEnd": 21 },
+      { "text": "for", "start": 1.8, "end": 1.97, "charStart": 22, "charEnd": 25 },
+      { "text": "your", "start": 1.97, "end": 2.16, "charStart": 26, "charEnd": 30 },
+      { "text": "teeth.", "start": 2.16, "end": 2.57, "charStart": 31, "charEnd": 37 }
+    ]
+  }
+}

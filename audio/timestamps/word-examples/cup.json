@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cup/i-want-a-cup-of-tea.mp3": {
+    "text": "I want a cup of tea.",
+    "duration": 1.68,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "want", "start": 0.27, "end": 0.51, "charStart": 2, "charEnd": 6 },
+      { "text": "a", "start": 0.51, "end": 0.59, "charStart": 7, "charEnd": 8 },
+      { "text": "cup", "start": 0.59, "end": 0.82, "charStart": 9, "charEnd": 12 },
+      { "text": "of", "start": 0.82, "end": 0.97, "charStart": 13, "charEnd": 15 },
+      { "text": "tea.", "start": 0.97, "end": 1.505, "charStart": 16, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cup/my-cup-is-blue.mp3": {
+    "text": "My cup is blue.",
+    "duration": 1.84,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.39, "charStart": 0, "charEnd": 2 },
+      { "text": "cup", "start": 0.39, "end": 0.84, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.84, "end": 1.1, "charStart": 7, "charEnd": 9 },
+      { "text": "blue.", "start": 1.1, "end": 1.645, "charStart": 10, "charEnd": 15 }
+    ]
+  }
+}

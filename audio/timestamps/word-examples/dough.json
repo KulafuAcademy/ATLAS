@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dough/we-make-pizza-dough.mp3": {
+    "text": "We make pizza dough.",
+    "duration": 1.84,
+    "words": [
+      { "text": "We", "start": 0.065, "end": 0.28, "charStart": 0, "charEnd": 2 },
+      { "text": "make", "start": 0.28, "end": 0.62, "charStart": 3, "charEnd": 7 },
+      { "text": "pizza", "start": 0.72, "end": 1.13, "charStart": 8, "charEnd": 13 },
+      { "text": "dough.", "start": 1.13, "end": 1.55, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dough/the-dough-is-soft.mp3": {
+    "text": "The dough is soft.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "dough", "start": 0.27, "end": 0.77, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.77, "end": 1.02, "charStart": 10, "charEnd": 12 },
+      { "text": "soft.", "start": 1.02, "end": 1.79, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seep/water-can-seep-into-the-tent.mp3": {
+    "text": "Water can seep into the tent.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Water", "start": 0.065, "end": 0.6, "charStart": 0, "charEnd": 5 },
+      { "text": "can", "start": 0.6, "end": 0.92, "charStart": 6, "charEnd": 9 },
+      { "text": "seep", "start": 0.92, "end": 1.35, "charStart": 10, "charEnd": 14 },
+      { "text": "into", "start": 1.35, "end": 1.65, "charStart": 15, "charEnd": 19 },
+      { "text": "the", "start": 1.65, "end": 1.8, "charStart": 20, "charEnd": 23 },
+      { "text": "tent.", "start": 1.8, "end": 2.38, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seep/rain-can-seep-through-the-roof.mp3": {
+    "text": "Rain can seep through the roof.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Rain", "start": 0.06, "end": 0.48, "charStart": 0, "charEnd": 4 },
+      { "text": "can", "start": 0.48, "end": 0.82, "charStart": 5, "charEnd": 8 },
+      { "text": "seep", "start": 0.82, "end": 1.23, "charStart": 9, "charEnd": 13 },
+      { "text": "through", "start": 1.23, "end": 1.52, "charStart": 14, "charEnd": 21 },
+      { "text": "the", "start": 1.52, "end": 1.65, "charStart": 22, "charEnd": 25 },
+      { "text": "roof.", "start": 1.65, "end": 2.21, "charStart": 26, "charEnd": 31 }
+    ]
+  }
+}

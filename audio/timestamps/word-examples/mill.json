@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mill/the-mill-makes-flour.mp3": {
+    "text": "The mill makes flour.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.32, "charStart": 0, "charEnd": 3 },
+      { "text": "mill", "start": 0.32, "end": 0.8, "charStart": 4, "charEnd": 8 },
+      { "text": "makes", "start": 0.8, "end": 1.23, "charStart": 9, "charEnd": 14 },
+      { "text": "flour.", "start": 1.23, "end": 1.87, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mill/there-is-an-old-mill-by-the-river.mp3": {
+    "text": "There is an old mill by the river.",
+    "duration": 2.64,
+    "words": [
+      { "text": "There", "start": 0.09, "end": 0.38, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.38, "end": 0.52, "charStart": 6, "charEnd": 8 },
+      { "text": "an", "start": 0.52, "end": 0.74, "charStart": 9, "charEnd": 11 },
+      { "text": "old", "start": 0.74, "end": 1.11, "charStart": 12, "charEnd": 15 },
+      { "text": "mill", "start": 1.11, "end": 1.6, "charStart": 16, "charEnd": 20 },
+      { "text": "by", "start": 1.6, "end": 1.86, "charStart": 21, "charEnd": 23 },
+      { "text": "the", "start": 1.86, "end": 2.0, "charStart": 24, "charEnd": 27 },
+      { "text": "river.", "start": 2.0, "end": 2.455, "charStart": 28, "charEnd": 34 }
+    ]
+  }
+}

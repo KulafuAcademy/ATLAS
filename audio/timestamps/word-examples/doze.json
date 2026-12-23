@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/doze/grandpa-likes-to-doze-on-the-sofa.mp3": {
+    "text": "Grandpa likes to doze on the sofa.",
+    "duration": 2.8,
+    "words": [
+      { "text": "Grandpa", "start": 0.02, "end": 0.59, "charStart": 0, "charEnd": 7 },
+      { "text": "likes", "start": 0.59, "end": 0.92, "charStart": 8, "charEnd": 13 },
+      { "text": "to", "start": 0.92, "end": 1.11, "charStart": 14, "charEnd": 16 },
+      { "text": "doze", "start": 1.11, "end": 1.62, "charStart": 17, "charEnd": 21 },
+      { "text": "on", "start": 1.62, "end": 1.76, "charStart": 22, "charEnd": 24 },
+      { "text": "the", "start": 1.76, "end": 1.91, "charStart": 25, "charEnd": 28 },
+      { "text": "sofa.", "start": 1.91, "end": 2.515, "charStart": 29, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/doze/don-t-doze-in-class.mp3": {
+    "text": "Don't doze in class.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Don't", "start": 0.06, "end": 0.53, "charStart": 0, "charEnd": 5 },
+      { "text": "doze", "start": 0.53, "end": 1.02, "charStart": 6, "charEnd": 10 },
+      { "text": "in", "start": 1.02, "end": 1.16, "charStart": 11, "charEnd": 13 },
+      { "text": "class.", "start": 1.16, "end": 1.88, "charStart": 14, "charEnd": 20 }
+    ]
+  }
+}

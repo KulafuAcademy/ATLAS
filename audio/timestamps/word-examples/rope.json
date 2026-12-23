@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rope/hold-the-rope-tight.mp3": {
+    "text": "Hold the rope tight.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Hold", "start": 0.105, "end": 0.44, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.44, "end": 0.63, "charStart": 5, "charEnd": 8 },
+      { "text": "rope", "start": 0.63, "end": 1.03, "charStart": 9, "charEnd": 13 },
+      { "text": "tight.", "start": 1.03, "end": 1.66, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rope/we-play-jump-rope.mp3": {
+    "text": "We play jump rope.",
+    "duration": 1.68,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "play", "start": 0.27, "end": 0.63, "charStart": 3, "charEnd": 7 },
+      { "text": "jump", "start": 0.63, "end": 0.98, "charStart": 8, "charEnd": 12 },
+      { "text": "rope.", "start": 0.98, "end": 1.475, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

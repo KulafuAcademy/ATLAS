@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dock/the-boat-is-at-the-dock.mp3": {
+    "text": "The boat is at the dock.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "boat", "start": 0.27, "end": 0.78, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.78, "end": 1.1, "charStart": 9, "charEnd": 11 },
+      { "text": "at", "start": 1.1, "end": 1.3, "charStart": 12, "charEnd": 14 },
+      { "text": "the", "start": 1.3, "end": 1.45, "charStart": 15, "charEnd": 18 },
+      { "text": "dock.", "start": 1.45, "end": 1.96, "charStart": 19, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dock/we-fish-from-the-dock.mp3": {
+    "text": "We fish from the dock.",
+    "duration": 2.0,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "fish", "start": 0.3, "end": 0.75, "charStart": 3, "charEnd": 7 },
+      { "text": "from", "start": 0.75, "end": 1.0, "charStart": 8, "charEnd": 12 },
+      { "text": "the", "start": 1.0, "end": 1.14, "charStart": 13, "charEnd": 16 },
+      { "text": "dock.", "start": 1.14, "end": 1.655, "charStart": 17, "charEnd": 22 }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flee/flee-from-the-fire.mp3": {
+    "text": "Flee from the fire.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Flee", "start": 0.21, "end": 0.52, "charStart": 0, "charEnd": 4 },
+      { "text": "from", "start": 0.52, "end": 0.76, "charStart": 5, "charEnd": 9 },
+      { "text": "the", "start": 0.76, "end": 0.895, "charStart": 10, "charEnd": 13 },
+      { "text": "fire.", "start": 0.995, "end": 1.545, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flee/the-birds-flee-from-the-cat.mp3": {
+    "text": "The birds flee from the cat.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "birds", "start": 0.31, "end": 0.85, "charStart": 4, "charEnd": 9 },
+      { "text": "flee", "start": 1.015, "end": 1.38, "charStart": 10, "charEnd": 14 },
+      { "text": "from", "start": 1.38, "end": 1.64, "charStart": 15, "charEnd": 19 },
+      { "text": "the", "start": 1.64, "end": 1.77, "charStart": 20, "charEnd": 23 },
+      { "text": "cat.", "start": 1.77, "end": 2.295, "charStart": 24, "charEnd": 28 }
+    ]
+  }
+}

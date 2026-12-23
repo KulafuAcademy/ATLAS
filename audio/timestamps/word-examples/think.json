@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/think/i-think-it-will-rain.mp3": {
+    "text": "I think it will rain.",
+    "duration": 1.84,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.3, "charStart": 0, "charEnd": 1 },
+      { "text": "think", "start": 0.3, "end": 0.63, "charStart": 2, "charEnd": 7 },
+      { "text": "it", "start": 0.63, "end": 0.74, "charStart": 8, "charEnd": 10 },
+      { "text": "will", "start": 0.74, "end": 0.96, "charStart": 11, "charEnd": 15 },
+      { "text": "rain.", "start": 0.96, "end": 1.53, "charStart": 16, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/think/let-me-think.mp3": {
+    "text": "Let me think.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Let", "start": 0.09, "end": 0.35, "charStart": 0, "charEnd": 3 },
+      { "text": "me", "start": 0.35, "end": 0.57, "charStart": 4, "charEnd": 6 },
+      { "text": "think.", "start": 0.68, "end": 1.17, "charStart": 7, "charEnd": 13 }
+    ]
+  }
+}

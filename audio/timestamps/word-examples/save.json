@@ -1,0 +1,47 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/save-some-cake-for-me.mp3": {
+    "text": "Save some cake for me.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Save", "start": 0.075, "end": 0.45, "charStart": 0, "charEnd": 4 },
+      { "text": "some", "start": 0.45, "end": 0.69, "charStart": 5, "charEnd": 9 },
+      { "text": "cake", "start": 0.69, "end": 0.99, "charStart": 10, "charEnd": 14 },
+      { "text": "for", "start": 0.99, "end": 1.18, "charStart": 15, "charEnd": 18 },
+      { "text": "me.", "start": 1.18, "end": 1.59, "charStart": 19, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/i-save-money-for-a-new-bike.mp3": {
+    "text": "I save money for a new bike.",
+    "duration": 2.32,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "save", "start": 0.27, "end": 0.65, "charStart": 2, "charEnd": 6 },
+      { "text": "money", "start": 0.65, "end": 1.07, "charStart": 7, "charEnd": 12 },
+      { "text": "for", "start": 1.07, "end": 1.33, "charStart": 13, "charEnd": 16 },
+      { "text": "a", "start": 1.33, "end": 1.43, "charStart": 17, "charEnd": 18 },
+      { "text": "new", "start": 1.43, "end": 1.64, "charStart": 19, "charEnd": 22 },
+      { "text": "bike.", "start": 1.64, "end": 2.125, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/the-firefighter-will-save-the-cat.mp3": {
+    "text": "The firefighter will save the cat.",
+    "duration": 2.64,
+    "words": [
+      { "text": "The", "start": 0.11, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "firefighter", "start": 0.3, "end": 1.1, "charStart": 4, "charEnd": 15 },
+      { "text": "will", "start": 1.1, "end": 1.42, "charStart": 16, "charEnd": 20 },
+      { "text": "save", "start": 1.42, "end": 1.8, "charStart": 21, "charEnd": 25 },
+      { "text": "the", "start": 1.8, "end": 1.93, "charStart": 26, "charEnd": 29 },
+      { "text": "cat.", "start": 1.93, "end": 2.435, "charStart": 30, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/doctors-save-lives.mp3": {
+    "text": "Doctors save lives.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Doctors", "start": 0.06, "end": 0.84, "charStart": 0, "charEnd": 7 },
+      { "text": "save", "start": 0.84, "end": 1.39, "charStart": 8, "charEnd": 12 },
+      { "text": "lives.", "start": 1.39, "end": 2.135, "charStart": 13, "charEnd": 19 }
+    ]
+  }
+}

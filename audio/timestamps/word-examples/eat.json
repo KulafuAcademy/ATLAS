@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/eat/i-eat-rice-for-lunch.mp3": {
+    "text": "I eat rice for lunch.",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.31, "charStart": 0, "charEnd": 1 },
+      { "text": "eat", "start": 0.31, "end": 0.6, "charStart": 2, "charEnd": 5 },
+      { "text": "rice", "start": 0.6, "end": 1.07, "charStart": 6, "charEnd": 10 },
+      { "text": "for", "start": 1.07, "end": 1.29, "charStart": 11, "charEnd": 14 },
+      { "text": "lunch.", "start": 1.29, "end": 1.815, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/eat/sheep-eat-grass.mp3": {
+    "text": "Sheep eat grass.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Sheep", "start": 0.075, "end": 0.63, "charStart": 0, "charEnd": 5 },
+      { "text": "eat", "start": 0.63, "end": 0.99, "charStart": 6, "charEnd": 9 },
+      { "text": "grass.", "start": 0.99, "end": 1.73, "charStart": 10, "charEnd": 16 }
+    ]
+  }
+}

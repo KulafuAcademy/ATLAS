@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shell/i-find-a-shell-on-the-beach.mp3": {
+    "text": "I find a shell on the beach.",
+    "duration": 2.32,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.24, "charStart": 0, "charEnd": 1 },
+      { "text": "find", "start": 0.24, "end": 0.61, "charStart": 2, "charEnd": 6 },
+      { "text": "a", "start": 0.61, "end": 0.74, "charStart": 7, "charEnd": 8 },
+      { "text": "shell", "start": 0.74, "end": 1.23, "charStart": 9, "charEnd": 14 },
+      { "text": "on", "start": 1.23, "end": 1.42, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.42, "end": 1.57, "charStart": 18, "charEnd": 21 },
+      { "text": "beach.", "start": 1.57, "end": 2.16, "charStart": 22, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shell/an-egg-has-a-white-shell.mp3": {
+    "text": "An egg has a white shell.",
+    "duration": 2.32,
+    "words": [
+      { "text": "An", "start": 0.085, "end": 0.36, "charStart": 0, "charEnd": 2 },
+      { "text": "egg", "start": 0.36, "end": 0.78, "charStart": 3, "charEnd": 6 },
+      { "text": "has", "start": 0.78, "end": 1.11, "charStart": 7, "charEnd": 10 },
+      { "text": "a", "start": 1.11, "end": 1.25, "charStart": 11, "charEnd": 12 },
+      { "text": "white", "start": 1.25, "end": 1.66, "charStart": 13, "charEnd": 18 },
+      { "text": "shell.", "start": 1.66, "end": 2.15, "charStart": 19, "charEnd": 25 }
+    ]
+  }
+}

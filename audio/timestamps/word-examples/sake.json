@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sake/please-be-careful-for-my-sake.mp3": {
+    "text": "Please be careful, for my sake.",
+    "duration": 2.8,
+    "words": [
+      { "text": "Please", "start": 0.025, "end": 0.45, "charStart": 0, "charEnd": 6 },
+      { "text": "be", "start": 0.45, "end": 0.63, "charStart": 7, "charEnd": 9 },
+      { "text": "careful,", "start": 0.63, "end": 1.31, "charStart": 10, "charEnd": 18 },
+      { "text": "for", "start": 1.7, "end": 1.86, "charStart": 19, "charEnd": 22 },
+      { "text": "my", "start": 1.86, "end": 2.12, "charStart": 23, "charEnd": 25 },
+      { "text": "sake.", "start": 2.12, "end": 2.63, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sake/stay-home-for-your-sake.mp3": {
+    "text": "Stay home, for your sake.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Stay", "start": 0.03, "end": 0.48, "charStart": 0, "charEnd": 4 },
+      { "text": "home,", "start": 0.48, "end": 1.065, "charStart": 5, "charEnd": 10 },
+      { "text": "for", "start": 1.38, "end": 1.59, "charStart": 11, "charEnd": 14 },
+      { "text": "your", "start": 1.59, "end": 1.94, "charStart": 15, "charEnd": 19 },
+      { "text": "sake.", "start": 1.94, "end": 2.49, "charStart": 20, "charEnd": 25 }
+    ]
+  }
+}

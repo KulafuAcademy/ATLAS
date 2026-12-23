@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seed/plant-the-seed-in-the-ground.mp3": {
+    "text": "Plant the seed in the ground.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Plant", "start": 0.085, "end": 0.49, "charStart": 0, "charEnd": 5 },
+      { "text": "the", "start": 0.49, "end": 0.67, "charStart": 6, "charEnd": 9 },
+      { "text": "seed", "start": 0.67, "end": 1.14, "charStart": 10, "charEnd": 14 },
+      { "text": "in", "start": 1.14, "end": 1.34, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.34, "end": 1.49, "charStart": 18, "charEnd": 21 },
+      { "text": "ground.", "start": 1.49, "end": 2.105, "charStart": 22, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seed/a-seed-is-very-small.mp3": {
+    "text": "A seed is very small.",
+    "duration": 2.56,
+    "words": [
+      { "text": "A", "start": 0.105, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "seed", "start": 0.26, "end": 0.88, "charStart": 2, "charEnd": 6 },
+      { "text": "is", "start": 0.88, "end": 1.21, "charStart": 7, "charEnd": 9 },
+      { "text": "very", "start": 1.21, "end": 1.75, "charStart": 10, "charEnd": 14 },
+      { "text": "small.", "start": 1.75, "end": 2.39, "charStart": 15, "charEnd": 21 }
+    ]
+  }
+}

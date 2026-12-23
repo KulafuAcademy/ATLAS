@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flame/the-flame-is-hot.mp3": {
+    "text": "The flame is hot.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.02, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "flame", "start": 0.26, "end": 0.85, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.85, "end": 1.12, "charStart": 10, "charEnd": 12 },
+      { "text": "hot.", "start": 1.12, "end": 1.745, "charStart": 13, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flame/don-t-touch-the-flame.mp3": {
+    "text": "Don't touch the flame.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Don't", "start": 0.06, "end": 0.47, "charStart": 0, "charEnd": 5 },
+      { "text": "touch", "start": 0.47, "end": 0.85, "charStart": 6, "charEnd": 11 },
+      { "text": "the", "start": 0.85, "end": 1.03, "charStart": 12, "charEnd": 15 },
+      { "text": "flame.", "start": 1.03, "end": 1.67, "charStart": 16, "charEnd": 22 }
+    ]
+  }
+}

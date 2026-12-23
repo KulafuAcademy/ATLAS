@@ -1,0 +1,46 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/my-grandpa-has-bad-sight.mp3": {
+    "text": "My grandpa has bad sight.",
+    "duration": 2.64,
+    "words": [
+      { "text": "My", "start": 0.03, "end": 0.28, "charStart": 0, "charEnd": 2 },
+      { "text": "grandpa", "start": 0.28, "end": 0.91, "charStart": 3, "charEnd": 10 },
+      { "text": "has", "start": 0.91, "end": 1.27, "charStart": 11, "charEnd": 14 },
+      { "text": "bad", "start": 1.27, "end": 1.71, "charStart": 15, "charEnd": 18 },
+      { "text": "sight.", "start": 1.71, "end": 2.33, "charStart": 19, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/owls-have-good-sight-at-night.mp3": {
+    "text": "Owls have good sight at night.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Owls", "start": 0.035, "end": 0.49, "charStart": 0, "charEnd": 4 },
+      { "text": "have", "start": 0.49, "end": 0.81, "charStart": 5, "charEnd": 9 },
+      { "text": "good", "start": 0.81, "end": 1.19, "charStart": 10, "charEnd": 14 },
+      { "text": "sight", "start": 1.19, "end": 1.67, "charStart": 15, "charEnd": 20 },
+      { "text": "at", "start": 1.67, "end": 1.89, "charStart": 21, "charEnd": 23 },
+      { "text": "night.", "start": 1.89, "end": 2.395, "charStart": 24, "charEnd": 30 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/the-snow-is-a-pretty-sight.mp3": {
+    "text": "The snow is a pretty sight.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "snow", "start": 0.3, "end": 0.81, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.81, "end": 1.05, "charStart": 9, "charEnd": 11 },
+      { "text": "a", "start": 1.05, "end": 1.2, "charStart": 12, "charEnd": 13 },
+      { "text": "pretty", "start": 1.2, "end": 1.67, "charStart": 14, "charEnd": 20 },
+      { "text": "sight.", "start": 1.67, "end": 2.215, "charStart": 21, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/what-a-sight.mp3": {
+    "text": "What a sight.",
+    "duration": 1.84,
+    "words": [
+      { "text": "What", "start": 0.09, "end": 0.52, "charStart": 0, "charEnd": 4 },
+      { "text": "a", "start": 0.52, "end": 0.75, "charStart": 5, "charEnd": 6 },
+      { "text": "sight.", "start": 0.75, "end": 1.55, "charStart": 7, "charEnd": 13 }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rice/this-rice-is-hot.mp3": {
+    "text": "This rice is hot.",
+    "duration": 2.16,
+    "words": [
+      { "text": "This", "start": 0.065, "end": 0.43, "charStart": 0, "charEnd": 4 },
+      { "text": "rice", "start": 0.43, "end": 0.97, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 0.97, "end": 1.2, "charStart": 10, "charEnd": 12 },
+      { "text": "hot.", "start": 1.2, "end": 1.84, "charStart": 13, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rice/i-eat-rice-every-day.mp3": {
+    "text": "I eat rice every day.",
+    "duration": 2.32,
+    "words": [
+      { "text": "I", "start": 0.11, "end": 0.32, "charStart": 0, "charEnd": 1 },
+      { "text": "eat", "start": 0.32, "end": 0.6, "charStart": 2, "charEnd": 5 },
+      { "text": "rice", "start": 0.6, "end": 1.17, "charStart": 6, "charEnd": 10 },
+      { "text": "every", "start": 1.285, "end": 1.66, "charStart": 11, "charEnd": 16 },
+      { "text": "day.", "start": 1.66, "end": 2.1, "charStart": 17, "charEnd": 21 }
+    ]
+  }
+}

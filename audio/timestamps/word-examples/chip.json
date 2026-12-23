@@ -1,0 +1,45 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/can-i-have-a-chip.mp3": {
+    "text": "Can I have a chip?",
+    "duration": 1.44,
+    "words": [
+      { "text": "Can", "start": 0.03, "end": 0.22, "charStart": 0, "charEnd": 3 },
+      { "text": "I", "start": 0.22, "end": 0.34, "charStart": 4, "charEnd": 5 },
+      { "text": "have", "start": 0.34, "end": 0.58, "charStart": 6, "charEnd": 10 },
+      { "text": "a", "start": 0.58, "end": 0.67, "charStart": 11, "charEnd": 12 },
+      { "text": "chip?", "start": 0.67, "end": 1.21, "charStart": 13, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/this-chip-is-salty.mp3": {
+    "text": "This chip is salty.",
+    "duration": 2.08,
+    "words": [
+      { "text": "This", "start": 0.025, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "chip", "start": 0.39, "end": 0.83, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 0.83, "end": 1.03, "charStart": 10, "charEnd": 12 },
+      { "text": "salty.", "start": 1.03, "end": 1.79, "charStart": 13, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/this-cup-has-a-chip.mp3": {
+    "text": "This cup has a chip.",
+    "duration": 2.16,
+    "words": [
+      { "text": "This", "start": 0.07, "end": 0.41, "charStart": 0, "charEnd": 4 },
+      { "text": "cup", "start": 0.41, "end": 0.92, "charStart": 5, "charEnd": 8 },
+      { "text": "has", "start": 0.92, "end": 1.26, "charStart": 9, "charEnd": 12 },
+      { "text": "a", "start": 1.26, "end": 1.41, "charStart": 13, "charEnd": 14 },
+      { "text": "chip.", "start": 1.41, "end": 2.045, "charStart": 15, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/look-a-chip-of-wood.mp3": {
+    "text": "Look, a chip of wood.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Look,", "start": 0.05, "end": 0.5, "charStart": 0, "charEnd": 5 },
+      { "text": "a", "start": 0.865, "end": 0.99, "charStart": 6, "charEnd": 7 },
+      { "text": "chip", "start": 0.99, "end": 1.26, "charStart": 8, "charEnd": 12 },
+      { "text": "of", "start": 1.26, "end": 1.41, "charStart": 13, "charEnd": 15 },
+      { "text": "wood.", "start": 1.41, "end": 1.905, "charStart": 16, "charEnd": 21 }
+    ]
+  }
+}

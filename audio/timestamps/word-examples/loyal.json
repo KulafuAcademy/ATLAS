@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/loyal/my-dog-is-loyal.mp3": {
+    "text": "My dog is loyal.",
+    "duration": 2.16,
+    "words": [
+      { "text": "My", "start": 0.085, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "dog", "start": 0.37, "end": 0.88, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.88, "end": 1.17, "charStart": 7, "charEnd": 9 },
+      { "text": "loyal.", "start": 1.17, "end": 1.83, "charStart": 10, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/loyal/ken-is-a-loyal-friend.mp3": {
+    "text": "Ken is a loyal friend.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Ken", "start": 0.085, "end": 0.51, "charStart": 0, "charEnd": 3 },
+      { "text": "is", "start": 0.51, "end": 0.77, "charStart": 4, "charEnd": 6 },
+      { "text": "a", "start": 0.77, "end": 0.91, "charStart": 7, "charEnd": 8 },
+      { "text": "loyal", "start": 0.91, "end": 1.39, "charStart": 9, "charEnd": 14 },
+      { "text": "friend.", "start": 1.39, "end": 1.97, "charStart": 15, "charEnd": 22 }
+    ]
+  }
+}

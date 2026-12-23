@@ -1,0 +1,46 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/he-can-dribble-the-ball-fast.mp3": {
+    "text": "He can dribble the ball fast.",
+    "duration": 2.48,
+    "words": [
+      { "text": "He", "start": 0.1, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "can", "start": 0.27, "end": 0.49, "charStart": 3, "charEnd": 6 },
+      { "text": "dribble", "start": 0.49, "end": 0.92, "charStart": 7, "charEnd": 14 },
+      { "text": "the", "start": 0.92, "end": 1.08, "charStart": 15, "charEnd": 18 },
+      { "text": "ball", "start": 1.08, "end": 1.54, "charStart": 19, "charEnd": 23 },
+      { "text": "fast.", "start": 1.685, "end": 2.295, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/dribble-the-ball-to-the-goal.mp3": {
+    "text": "Dribble the ball to the goal.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Dribble", "start": 0.035, "end": 0.51, "charStart": 0, "charEnd": 7 },
+      { "text": "the", "start": 0.51, "end": 0.67, "charStart": 8, "charEnd": 11 },
+      { "text": "ball", "start": 0.67, "end": 1.09, "charStart": 12, "charEnd": 16 },
+      { "text": "to", "start": 1.09, "end": 1.3, "charStart": 17, "charEnd": 19 },
+      { "text": "the", "start": 1.3, "end": 1.44, "charStart": 20, "charEnd": 23 },
+      { "text": "goal.", "start": 1.44, "end": 1.97, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/babies-dribble-milk.mp3": {
+    "text": "Babies dribble milk.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Babies", "start": 0.03, "end": 0.69, "charStart": 0, "charEnd": 6 },
+      { "text": "dribble", "start": 0.69, "end": 1.27, "charStart": 7, "charEnd": 14 },
+      { "text": "milk.", "start": 1.27, "end": 1.815, "charStart": 15, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/don-t-dribble-on-your-shirt.mp3": {
+    "text": "Don't dribble on your shirt.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Don't", "start": 0.02, "end": 0.41, "charStart": 0, "charEnd": 5 },
+      { "text": "dribble", "start": 0.41, "end": 0.93, "charStart": 6, "charEnd": 13 },
+      { "text": "on", "start": 0.93, "end": 1.05, "charStart": 14, "charEnd": 16 },
+      { "text": "your", "start": 1.05, "end": 1.29, "charStart": 17, "charEnd": 21 },
+      { "text": "shirt.", "start": 1.29, "end": 1.91, "charStart": 22, "charEnd": 28 }
+    ]
+  }
+}

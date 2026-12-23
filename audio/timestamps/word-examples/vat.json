@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vat/the-vat-is-full-of-milk.mp3": {
+    "text": "The vat is full of milk.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "vat", "start": 0.31, "end": 0.83, "charStart": 4, "charEnd": 7 },
+      { "text": "is", "start": 0.83, "end": 1.12, "charStart": 8, "charEnd": 10 },
+      { "text": "full", "start": 1.33, "end": 1.63, "charStart": 11, "charEnd": 15 },
+      { "text": "of", "start": 1.63, "end": 1.82, "charStart": 16, "charEnd": 18 },
+      { "text": "milk.", "start": 1.82, "end": 2.32, "charStart": 19, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vat/they-make-soup-in-a-big-vat.mp3": {
+    "text": "They make soup in a big vat.",
+    "duration": 2.72,
+    "words": [
+      { "text": "They", "start": 0.07, "end": 0.28, "charStart": 0, "charEnd": 4 },
+      { "text": "make", "start": 0.28, "end": 0.61, "charStart": 5, "charEnd": 9 },
+      { "text": "soup", "start": 0.61, "end": 1.15, "charStart": 10, "charEnd": 14 },
+      { "text": "in", "start": 1.15, "end": 1.38, "charStart": 15, "charEnd": 17 },
+      { "text": "a", "start": 1.38, "end": 1.57, "charStart": 18, "charEnd": 19 },
+      { "text": "big", "start": 1.695, "end": 1.97, "charStart": 20, "charEnd": 23 },
+      { "text": "vat.", "start": 1.97, "end": 2.53, "charStart": 24, "charEnd": 28 }
+    ]
+  }
+}

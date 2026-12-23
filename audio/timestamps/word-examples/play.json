@@ -1,0 +1,40 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/let-s-play-tag.mp3": {
+    "text": "Let's play tag!",
+    "duration": 1.52,
+    "words": [
+      { "text": "Let's", "start": 0.07, "end": 0.41, "charStart": 0, "charEnd": 5 },
+      { "text": "play", "start": 0.41, "end": 0.68, "charStart": 6, "charEnd": 10 },
+      { "text": "tag!", "start": 0.68, "end": 1.35, "charStart": 11, "charEnd": 15 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-soccer.mp3": {
+    "text": "I play soccer.",
+    "duration": 1.44,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.3, "charStart": 0, "charEnd": 1 },
+      { "text": "play", "start": 0.3, "end": 0.61, "charStart": 2, "charEnd": 6 },
+      { "text": "soccer.", "start": 0.61, "end": 1.24, "charStart": 7, "charEnd": 14 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-the-piano.mp3": {
+    "text": "I play the piano.",
+    "duration": 1.68,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.31, "charStart": 0, "charEnd": 1 },
+      { "text": "play", "start": 0.31, "end": 0.6, "charStart": 2, "charEnd": 6 },
+      { "text": "the", "start": 0.6, "end": 0.74, "charStart": 7, "charEnd": 10 },
+      { "text": "piano.", "start": 0.74, "end": 1.37, "charStart": 11, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-the-drums.mp3": {
+    "text": "I play the drums.",
+    "duration": 1.6,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.3, "charStart": 0, "charEnd": 1 },
+      { "text": "play", "start": 0.3, "end": 0.57, "charStart": 2, "charEnd": 6 },
+      { "text": "the", "start": 0.57, "end": 0.71, "charStart": 7, "charEnd": 10 },
+      { "text": "drums.", "start": 0.71, "end": 1.37, "charStart": 11, "charEnd": 17 }
+    ]
+  }
+}

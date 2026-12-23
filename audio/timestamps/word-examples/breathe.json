@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breathe/breathe-in-slowly.mp3": {
+    "text": "Breathe in slowly.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Breathe", "start": 0.025, "end": 0.59, "charStart": 0, "charEnd": 7 },
+      { "text": "in", "start": 0.59, "end": 0.91, "charStart": 8, "charEnd": 10 },
+      { "text": "slowly.", "start": 0.91, "end": 1.84, "charStart": 11, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breathe/fish-breathe-under-water.mp3": {
+    "text": "Fish breathe under water.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Fish", "start": 0.11, "end": 0.56, "charStart": 0, "charEnd": 4 },
+      { "text": "breathe", "start": 0.56, "end": 1.27, "charStart": 5, "charEnd": 12 },
+      { "text": "under", "start": 1.27, "end": 1.66, "charStart": 13, "charEnd": 18 },
+      { "text": "water.", "start": 1.66, "end": 2.23, "charStart": 19, "charEnd": 25 }
+    ]
+  }
+}

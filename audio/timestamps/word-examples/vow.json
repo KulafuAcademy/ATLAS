@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vow/i-vow-to-try-my-best.mp3": {
+    "text": "I vow to try my best.",
+    "duration": 2.64,
+    "words": [
+      { "text": "I", "start": 0.095, "end": 0.36, "charStart": 0, "charEnd": 1 },
+      { "text": "vow", "start": 0.36, "end": 0.86, "charStart": 2, "charEnd": 5 },
+      { "text": "to", "start": 0.86, "end": 1.14, "charStart": 6, "charEnd": 8 },
+      { "text": "try", "start": 1.14, "end": 1.56, "charStart": 9, "charEnd": 12 },
+      { "text": "my", "start": 1.56, "end": 1.8, "charStart": 13, "charEnd": 15 },
+      { "text": "best.", "start": 1.8, "end": 2.495, "charStart": 16, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vow/i-vow-to-be-kind.mp3": {
+    "text": "I vow to be kind.",
+    "duration": 2.16,
+    "words": [
+      { "text": "I", "start": 0.095, "end": 0.36, "charStart": 0, "charEnd": 1 },
+      { "text": "vow", "start": 0.36, "end": 0.9, "charStart": 2, "charEnd": 5 },
+      { "text": "to", "start": 0.9, "end": 1.16, "charStart": 6, "charEnd": 8 },
+      { "text": "be", "start": 1.16, "end": 1.33, "charStart": 9, "charEnd": 11 },
+      { "text": "kind.", "start": 1.33, "end": 2.01, "charStart": 12, "charEnd": 17 }
+    ]
+  }
+}

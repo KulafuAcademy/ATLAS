@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mat/wipe-your-feet-on-the-mat.mp3": {
+    "text": "Wipe your feet on the mat.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Wipe", "start": 0.065, "end": 0.4, "charStart": 0, "charEnd": 4 },
+      { "text": "your", "start": 0.4, "end": 0.62, "charStart": 5, "charEnd": 9 },
+      { "text": "feet", "start": 0.62, "end": 1.02, "charStart": 10, "charEnd": 14 },
+      { "text": "on", "start": 1.02, "end": 1.2, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.2, "end": 1.33, "charStart": 18, "charEnd": 21 },
+      { "text": "mat.", "start": 1.33, "end": 1.815, "charStart": 22, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mat/the-cat-sleeps-on-the-mat.mp3": {
+    "text": "The cat sleeps on the mat.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "cat", "start": 0.28, "end": 0.78, "charStart": 4, "charEnd": 7 },
+      { "text": "sleeps", "start": 0.78, "end": 1.4, "charStart": 8, "charEnd": 14 },
+      { "text": "on", "start": 1.4, "end": 1.58, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.58, "end": 1.73, "charStart": 18, "charEnd": 21 },
+      { "text": "mat.", "start": 1.73, "end": 2.225, "charStart": 22, "charEnd": 26 }
+    ]
+  }
+}

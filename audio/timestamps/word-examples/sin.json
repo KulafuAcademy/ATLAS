@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sin/in-the-story-lying-is-a-sin.mp3": {
+    "text": "In the story, lying is a sin.",
+    "duration": 3.12,
+    "words": [
+      { "text": "In", "start": 0.055, "end": 0.18, "charStart": 0, "charEnd": 2 },
+      { "text": "the", "start": 0.18, "end": 0.34, "charStart": 3, "charEnd": 6 },
+      { "text": "story,", "start": 0.34, "end": 0.99, "charStart": 7, "charEnd": 13 },
+      { "text": "lying", "start": 1.345, "end": 2.01, "charStart": 14, "charEnd": 19 },
+      { "text": "is", "start": 2.01, "end": 2.24, "charStart": 20, "charEnd": 22 },
+      { "text": "a", "start": 2.24, "end": 2.36, "charStart": 23, "charEnd": 24 },
+      { "text": "sin.", "start": 2.36, "end": 2.905, "charStart": 25, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sin/stealing-is-a-sin.mp3": {
+    "text": "Stealing is a sin.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Stealing", "start": 0.045, "end": 0.81, "charStart": 0, "charEnd": 8 },
+      { "text": "is", "start": 0.81, "end": 1.06, "charStart": 9, "charEnd": 11 },
+      { "text": "a", "start": 1.06, "end": 1.19, "charStart": 12, "charEnd": 13 },
+      { "text": "sin.", "start": 1.19, "end": 1.77, "charStart": 14, "charEnd": 18 }
+    ]
+  }
+}

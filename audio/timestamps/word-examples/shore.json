@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shore/we-walk-on-the-shore.mp3": {
+    "text": "We walk on the shore.",
+    "duration": 1.92,
+    "words": [
+      { "text": "We", "start": 0.19, "end": 0.41, "charStart": 0, "charEnd": 2 },
+      { "text": "walk", "start": 0.41, "end": 0.87, "charStart": 3, "charEnd": 7 },
+      { "text": "on", "start": 0.87, "end": 1.06, "charStart": 8, "charEnd": 10 },
+      { "text": "the", "start": 1.06, "end": 1.21, "charStart": 11, "charEnd": 14 },
+      { "text": "shore.", "start": 1.21, "end": 1.775, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shore/the-boat-comes-to-the-shore.mp3": {
+    "text": "The boat comes to the shore.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "boat", "start": 0.27, "end": 0.72, "charStart": 4, "charEnd": 8 },
+      { "text": "comes", "start": 0.72, "end": 1.17, "charStart": 9, "charEnd": 14 },
+      { "text": "to", "start": 1.17, "end": 1.34, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.34, "end": 1.48, "charStart": 18, "charEnd": 21 },
+      { "text": "shore.", "start": 1.48, "end": 1.98, "charStart": 22, "charEnd": 28 }
+    ]
+  }
+}

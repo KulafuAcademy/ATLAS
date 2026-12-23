@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/deep/the-sea-is-deep.mp3": {
+    "text": "The sea is deep.",
+    "duration": 1.92,
+    "words": [
+      { "text": "The", "start": 0.08, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "sea", "start": 0.31, "end": 0.8, "charStart": 4, "charEnd": 7 },
+      { "text": "is", "start": 0.8, "end": 1.12, "charStart": 8, "charEnd": 10 },
+      { "text": "deep.", "start": 1.22, "end": 1.77, "charStart": 11, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/deep/don-t-swim-in-the-deep-water.mp3": {
+    "text": "Don't swim in the deep water.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Don't", "start": 0.055, "end": 0.53, "charStart": 0, "charEnd": 5 },
+      { "text": "swim", "start": 0.53, "end": 1.08, "charStart": 6, "charEnd": 10 },
+      { "text": "in", "start": 1.08, "end": 1.26, "charStart": 11, "charEnd": 13 },
+      { "text": "the", "start": 1.26, "end": 1.43, "charStart": 14, "charEnd": 17 },
+      { "text": "deep", "start": 1.43, "end": 1.78, "charStart": 18, "charEnd": 22 },
+      { "text": "water.", "start": 1.78, "end": 2.365, "charStart": 23, "charEnd": 29 }
+    ]
+  }
+}

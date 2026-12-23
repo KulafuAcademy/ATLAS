@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heal/my-cut-will-heal-soon.mp3": {
+    "text": "My cut will heal soon.",
+    "duration": 2.16,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.36, "charStart": 0, "charEnd": 2 },
+      { "text": "cut", "start": 0.36, "end": 0.7, "charStart": 3, "charEnd": 6 },
+      { "text": "will", "start": 0.7, "end": 0.95, "charStart": 7, "charEnd": 11 },
+      { "text": "heal", "start": 0.95, "end": 1.29, "charStart": 12, "charEnd": 16 },
+      { "text": "soon.", "start": 1.29, "end": 1.85, "charStart": 17, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heal/rest-helps-you-heal.mp3": {
+    "text": "Rest helps you heal.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Rest", "start": 0.1, "end": 0.74, "charStart": 0, "charEnd": 4 },
+      { "text": "helps", "start": 0.74, "end": 1.21, "charStart": 5, "charEnd": 10 },
+      { "text": "you", "start": 1.21, "end": 1.42, "charStart": 11, "charEnd": 14 },
+      { "text": "heal.", "start": 1.42, "end": 1.995, "charStart": 15, "charEnd": 20 }
+    ]
+  }
+}

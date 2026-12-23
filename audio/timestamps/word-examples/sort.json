@@ -1,0 +1,48 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/what-sort-of-music-do-you-like.mp3": {
+    "text": "What sort of music do you like?",
+    "duration": 2.08,
+    "words": [
+      { "text": "What", "start": 0.095, "end": 0.35, "charStart": 0, "charEnd": 4 },
+      { "text": "sort", "start": 0.35, "end": 0.61, "charStart": 5, "charEnd": 9 },
+      { "text": "of", "start": 0.61, "end": 0.75, "charStart": 10, "charEnd": 12 },
+      { "text": "music", "start": 0.75, "end": 1.22, "charStart": 13, "charEnd": 18 },
+      { "text": "do", "start": 1.22, "end": 1.37, "charStart": 19, "charEnd": 21 },
+      { "text": "you", "start": 1.37, "end": 1.53, "charStart": 22, "charEnd": 25 },
+      { "text": "like?", "start": 1.53, "end": 1.945, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/this-sort-of-apple-is-sweet.mp3": {
+    "text": "This sort of apple is sweet.",
+    "duration": 2.32,
+    "words": [
+      { "text": "This", "start": 0.06, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "sort", "start": 0.36, "end": 0.65, "charStart": 5, "charEnd": 9 },
+      { "text": "of", "start": 0.65, "end": 0.81, "charStart": 10, "charEnd": 12 },
+      { "text": "apple", "start": 0.81, "end": 1.28, "charStart": 13, "charEnd": 18 },
+      { "text": "is", "start": 1.28, "end": 1.51, "charStart": 19, "charEnd": 21 },
+      { "text": "sweet.", "start": 1.51, "end": 2.145, "charStart": 22, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/sort-the-cards-by-color.mp3": {
+    "text": "Sort the cards by color.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Sort", "start": 0.04, "end": 0.42, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.42, "end": 0.57, "charStart": 5, "charEnd": 8 },
+      { "text": "cards", "start": 0.57, "end": 1.09, "charStart": 9, "charEnd": 14 },
+      { "text": "by", "start": 1.09, "end": 1.32, "charStart": 15, "charEnd": 17 },
+      { "text": "color.", "start": 1.32, "end": 1.885, "charStart": 18, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/we-sort-the-trash.mp3": {
+    "text": "We sort the trash.",
+    "duration": 1.76,
+    "words": [
+      { "text": "We", "start": 0.105, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "sort", "start": 0.35, "end": 0.73, "charStart": 3, "charEnd": 7 },
+      { "text": "the", "start": 0.73, "end": 0.9, "charStart": 8, "charEnd": 11 },
+      { "text": "trash.", "start": 0.9, "end": 1.59, "charStart": 12, "charEnd": 18 }
+    ]
+  }
+}

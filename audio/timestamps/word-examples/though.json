@@ -1,0 +1,28 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/though/i-went-out-though-it-was-cold.mp3": {
+    "text": "I went out, though it was cold.",
+    "duration": 2.88,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.24, "charStart": 0, "charEnd": 1 },
+      { "text": "went", "start": 0.24, "end": 0.62, "charStart": 2, "charEnd": 6 },
+      { "text": "out,", "start": 0.62, "end": 0.985, "charStart": 7, "charEnd": 11 },
+      { "text": "though", "start": 1.33, "end": 1.63, "charStart": 12, "charEnd": 18 },
+      { "text": "it", "start": 1.63, "end": 1.73, "charStart": 19, "charEnd": 21 },
+      { "text": "was", "start": 1.73, "end": 1.92, "charStart": 22, "charEnd": 25 },
+      { "text": "cold.", "start": 1.92, "end": 2.575, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/though/though-he-is-small-he-is-strong.mp3": {
+    "text": "Though he is small, he is strong.",
+    "duration": 3.12,
+    "words": [
+      { "text": "Though", "start": 0.065, "end": 0.37, "charStart": 0, "charEnd": 6 },
+      { "text": "he", "start": 0.37, "end": 0.56, "charStart": 7, "charEnd": 9 },
+      { "text": "is", "start": 0.56, "end": 0.73, "charStart": 10, "charEnd": 12 },
+      { "text": "small,", "start": 0.73, "end": 1.315, "charStart": 13, "charEnd": 19 },
+      { "text": "he", "start": 1.695, "end": 1.95, "charStart": 20, "charEnd": 22 },
+      { "text": "is", "start": 1.95, "end": 2.18, "charStart": 23, "charEnd": 25 },
+      { "text": "strong.", "start": 2.18, "end": 2.955, "charStart": 26, "charEnd": 33 }
+    ]
+  }
+}

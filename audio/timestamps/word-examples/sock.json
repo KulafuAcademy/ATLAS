@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sock/i-can-t-find-my-other-sock.mp3": {
+    "text": "I can't find my other sock.",
+    "duration": 2.24,
+    "words": [
+      { "text": "I", "start": 0.12, "end": 0.25, "charStart": 0, "charEnd": 1 },
+      { "text": "can't", "start": 0.25, "end": 0.62, "charStart": 2, "charEnd": 7 },
+      { "text": "find", "start": 0.62, "end": 0.9, "charStart": 8, "charEnd": 12 },
+      { "text": "my", "start": 0.9, "end": 1.1, "charStart": 13, "charEnd": 15 },
+      { "text": "other", "start": 1.1, "end": 1.42, "charStart": 16, "charEnd": 21 },
+      { "text": "sock.", "start": 1.42, "end": 2.105, "charStart": 22, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sock/my-sock-has-a-hole.mp3": {
+    "text": "My sock has a hole.",
+    "duration": 2.0,
+    "words": [
+      { "text": "My", "start": 0.08, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "sock", "start": 0.35, "end": 0.79, "charStart": 3, "charEnd": 7 },
+      { "text": "has", "start": 0.79, "end": 1.03, "charStart": 8, "charEnd": 11 },
+      { "text": "a", "start": 1.03, "end": 1.17, "charStart": 12, "charEnd": 13 },
+      { "text": "hole.", "start": 1.17, "end": 1.85, "charStart": 14, "charEnd": 19 }
+    ]
+  }
+}
