@@ -7288,7 +7288,9 @@
       "kind": "word example",
       "voice": "CnZQyXA32iJumppXxZqn",
       "word": "fiver",
-      "textSent": "Grandma gave me a fiver.",
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-23T01_56_25_ATLAS Voice Sample 1_gen_s100_sim85_v4_grandma gave me a fiver.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip, where \"fiver\" sounded British.",
       "date": "2026-12-23"
     },
     "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiver/this-book-costs-a-fiver.mp3": {
