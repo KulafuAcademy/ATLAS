@@ -5,6 +5,7 @@ import { getTongueTwister } from "../components/training/pairPractice/tongueTwis
 import { lessonGuides } from "../data/lessonGuides";
 import { lessonPractice } from "../data/lessonPractice";
 import { trainingSections } from "../data/trainingSections";
+import { wordDetails } from "../data/words/details";
 import { VOICES, audioUrl, pairVoice, toAudioSlug } from "../lib/audioPaths";
 
 const pairs = trainingSections.flatMap((section) => section.pairs);
@@ -54,4 +55,8 @@ test("every lesson page word and sentence has a clip", () => {
     ]),
   ];
   assert.deepEqual(missing(urls), []);
+});
+
+test("every word page word has a clip", () => {
+  assert.deepEqual(missing(wordDetails.map((detail) => audioUrl.wordPageWord(detail.word))), []);
 });

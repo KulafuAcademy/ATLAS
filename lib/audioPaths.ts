@@ -3,6 +3,7 @@
 // Files are grouped by the ElevenLabs voice that spoke them, then by kind:
 //   /public/audio/tts/(version)/(voice id)/words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/twisters/(twister).mp3
+//   /public/audio/tts/(version)/(voice id)/word-page-words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/word-examples/(word)/(sentence).mp3
 //   /public/audio/tts/(version)/(voice id)/lesson-words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/lesson-sentences/(sentence).mp3
@@ -23,7 +24,7 @@ export const AUDIO_VERSION = "v1";
 
 /** ElevenLabs voice ids, which are also the folder names. */
 export const VOICES = {
-  /** ATLAS Sample Voice 1: sounds pages and the lesson page (words and sentences). */
+  /** ATLAS Sample Voice 1: sounds pages, the lesson page (words and sentences) and word pages (words and example sentences). */
   sample: "CnZQyXA32iJumppXxZqn",
   /** Odd-numbered pairs in each lesson (1, 3, 5...): words and twisters. */
   oddPairs: "bogMFSxAKjeEosUPiisN",
@@ -83,9 +84,11 @@ export const audioUrl = {
   /** A pair's tongue twister, in that pair's voice. */
   twister: (pair: Pick<MinimalPair, "id">, text: string) =>
     file(pairVoice(pair), "twisters", text),
-  /** An example sentence on a word page, in the voice of the word's pair. */
-  wordExample: (pair: Pick<MinimalPair, "id">, word: string, sentence: string) =>
-    file(pairVoice(pair), `word-examples/${toAudioSlug(word)}`, sentence),
+  /** The word at the top of its word page. */
+  wordPageWord: (word: string) => file(VOICES.sample, "word-page-words", word),
+  /** An example sentence on a word page. Not all are recorded yet; the rest are spoken by the browser. */
+  wordExample: (word: string, sentence: string) =>
+    file(VOICES.sample, `word-examples/${toAudioSlug(word)}`, sentence),
   /** A word in a lesson's guide or compare section. */
   lessonWord: (word: string) => file(VOICES.sample, "lesson-words", word),
   /** A sample sentence in a lesson's practice section. */

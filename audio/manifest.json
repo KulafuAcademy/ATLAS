@@ -16,7 +16,7 @@
     "note": "Every generated clip uses these unless its entry says otherwise. Words are sent with a full stop so they don't rise like a question."
   },
   "voices": {
-    "CnZQyXA32iJumppXxZqn": "ATLAS Sample Voice 1: sounds pages (sound-examples) and the lesson page (lesson-words, lesson-sentences).",
+    "CnZQyXA32iJumppXxZqn": "ATLAS Sample Voice 1: sounds pages (sound-examples), the lesson page (lesson-words, lesson-sentences) and word pages (word-page-words, word-examples).",
     "bogMFSxAKjeEosUPiisN": "ST JL: odd-numbered pairs in each lesson (words, twisters).",
     "XkY1xtFlFYLoanDtqiJm": "QMJ: even-numbered pairs in each lesson (words, twisters)."
   },
@@ -4430,6 +4430,2048 @@
       "textSent": "wrong.",
       "date": "2026-12-22",
       "copiedFrom": "experimental-feat/elevenlabs:public/words/R vs L/wrong.mp3"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/right.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "right",
+      "textSent": "right.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rice.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rice",
+      "textSent": "rice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lice.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lice",
+      "textSent": "lice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/road.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "road",
+      "textSent": "road.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/load.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "load",
+      "textSent": "load.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/glass.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glass",
+      "textSent": "glass.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/grass.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grass",
+      "textSent": "grass.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/free.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "free",
+      "textSent": "free.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/flee.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flee",
+      "textSent": "flee.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/red.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "red",
+      "textSent": "red.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/led.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "led",
+      "textSent": "led.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rock.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rock",
+      "textSent": "rock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lock.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lock",
+      "textSent": "lock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rent.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rent",
+      "textSent": "rent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lent.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lent",
+      "textSent": "lent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/play.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "play",
+      "textSent": "play.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/light.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "light",
+      "textSent": "light.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/price.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "price",
+      "textSent": "price.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fry.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fry",
+      "textSent": "fry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/crown.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crown",
+      "textSent": "crown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/clown.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clown",
+      "textSent": "clown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/grow.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grow",
+      "textSent": "grow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fly.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fly",
+      "textSent": "fly.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/glow.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glow",
+      "textSent": "glow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/frame.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "frame",
+      "textSent": "frame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/flame.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flame",
+      "textSent": "flame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/place.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "place",
+      "textSent": "place.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/blown.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blown",
+      "textSent": "blown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/clash.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clash",
+      "textSent": "clash.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/crash.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crash",
+      "textSent": "crash.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/wrong.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wrong",
+      "textSent": "wrong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/long.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "long",
+      "textSent": "long.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/ban.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ban",
+      "textSent": "ban.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/van.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "van",
+      "textSent": "van.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bat",
+      "textSent": "bat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vat",
+      "textSent": "vat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bet.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bet",
+      "textSent": "bet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vet.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vet",
+      "textSent": "vet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/berry.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "berry",
+      "textSent": "berry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/best.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "best",
+      "textSent": "best.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/very.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "very",
+      "textSent": "very.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vest.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vest",
+      "textSent": "vest.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/boat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "boat",
+      "textSent": "boat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vote.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vote",
+      "textSent": "vote.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bow.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bow",
+      "textSent": "bough.",
+      "date": "2026-12-23",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vow.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vow",
+      "textSent": "vow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bail.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bail",
+      "textSent": "bail.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/veil.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veil",
+      "textSent": "veil.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/beer.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beer",
+      "textSent": "beer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/veer.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veer",
+      "textSent": "veer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bent.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bent",
+      "textSent": "bent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vent.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vent",
+      "textSent": "vent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bolt.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bolt",
+      "textSent": "bolt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/volt.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "volt",
+      "textSent": "volt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/base.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "base",
+      "textSent": "base.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vase.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vase",
+      "textSent": "vase.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/robe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "robe",
+      "textSent": "robe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rove.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rove",
+      "textSent": "rove.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/curve.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curve",
+      "textSent": "curve.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/curb.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curb",
+      "textSent": "curb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/jibe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jibe",
+      "textSent": "jibe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/view.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "view",
+      "textSent": "view.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/blew.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blew",
+      "textSent": "blew.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/jive.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jive",
+      "textSent": "jive.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/revel.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "revel",
+      "textSent": "revel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rebel.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rebel",
+      "textSent": "rebel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fiber.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiber",
+      "textSent": "fiber.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fiver.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiver",
+      "textSent": "fiver.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bile.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bile",
+      "textSent": "bile.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dribble.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dribble",
+      "textSent": "dribble.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/drivel.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "drivel",
+      "textSent": "drivel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/see.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "see",
+      "textSent": "see.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/she.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she",
+      "textSent": "she.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/vile.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vile",
+      "textSent": "vile.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sip.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sip",
+      "textSent": "sip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/ship.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ship",
+      "textSent": "ship.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sell.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sell",
+      "textSent": "sell.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shell.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shell",
+      "textSent": "shell.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/seat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seat",
+      "textSent": "seat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sake.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sake",
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-23T00_25_36_ATLAS Voice Sample 1_gen_s100_sim85_v4._sake.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shake.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shake",
+      "textSent": "shake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/save.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "save",
+      "textSent": "save.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shave.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shave",
+      "textSent": "shave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/same.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "same",
+      "textSent": "same.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shame.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shame",
+      "textSent": "shame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sign.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sign",
+      "textSent": "sign.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shine.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shine",
+      "textSent": "shine.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sort.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sort",
+      "textSent": "sort.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/short.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "short",
+      "textSent": "short.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sock.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sock",
+      "textSent": "sock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sew.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sew",
+      "textSent": "sew.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/show.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "show",
+      "textSent": "show.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shock.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shock",
+      "textSent": "shock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sore.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sore",
+      "textSent": "sore.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shore.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shore",
+      "textSent": "shore.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sack.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sack",
+      "textSent": "sack.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shack.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shack",
+      "textSent": "shack.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/seep.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seep",
+      "textSent": "seep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/said.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "said",
+      "textSent": "said.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shed.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shed",
+      "textSent": "shed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sheep.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheep",
+      "textSent": "sheep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shoe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shoe",
+      "textSent": "shoe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/so.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "so",
+      "textSent": "so.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/seal.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seal",
+      "textSent": "seal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/she-ll.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she'll",
+      "textSent": "she'll.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sin.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sin",
+      "textSent": "sin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shin.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shin",
+      "textSent": "shin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sigh.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sigh",
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-23T00_28_13_ATLAS Voice Sample 1_gen_s100_sim85_v4_psi.mp3",
+      "textSent": "psi",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4), sent as the homophone \"psi\"; replaced the generated clip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shy.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shy",
+      "textSent": "shy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sit.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sit",
+      "textSent": "sit.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bit.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bit",
+      "textSent": "bit.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/live.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "live",
+      "textSent": "Liv.",
+      "date": "2026-12-23",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/leave.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leave",
+      "textSent": "leave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fit.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fit",
+      "textSent": "fit.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/beat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beat",
+      "textSent": "beat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/mitt.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mitt",
+      "textSent": "mitt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/meet.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meet",
+      "textSent": "meet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/feet.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feet",
+      "textSent": "feet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rid.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rid",
+      "textSent": "rid.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/read.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "read",
+      "textSent": "reed.",
+      "date": "2026-12-23",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/fill.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fill",
+      "textSent": "fill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/feel.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feel",
+      "textSent": "feel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/hill.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hill",
+      "textSent": "hill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/heal.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heal",
+      "textSent": "heal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/still.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "still",
+      "textSent": "still.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/steel.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "steel",
+      "textSent": "steel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/slip.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "slip",
+      "textSent": "slip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sleep.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sleep",
+      "textSent": "sleep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/chip.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "chip",
+      "textSent": "chip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cheap.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cheap",
+      "textSent": "cheap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/green.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "green",
+      "textSent": "green.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lick.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lick",
+      "textSent": "lick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/leak.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leak",
+      "textSent": "leak.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/pick.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pick",
+      "textSent": "pick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/peak.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "peak",
+      "textSent": "peak.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dip.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dip",
+      "textSent": "dip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/deep.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "deep",
+      "textSent": "deep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/mill.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mill",
+      "textSent": "mill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/meal.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meal",
+      "textSent": "meal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/seen.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seen",
+      "textSent": "seen.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/it.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "it",
+      "textSent": "it.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/eat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "eat",
+      "textSent": "eat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/hit.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hit",
+      "textSent": "hit.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/heat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heat",
+      "textSent": "heat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/think.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "think",
+      "textSent": "think.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sink.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sink",
+      "textSent": "sink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thin.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thin",
+      "textSent": "thin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thank.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thank",
+      "textSent": "thank.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thick.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thick",
+      "textSent": "thick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sick.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sick",
+      "textSent": "sick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thigh.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thigh",
+      "textSent": "thigh.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sank.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sank",
+      "textSent": "sank.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sight.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sight",
+      "textSent": "sight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thought.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thought",
+      "textSent": "thought.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sought.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sought",
+      "textSent": "sought.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thaw.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thaw",
+      "textSent": "thaw.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/saw.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "saw",
+      "textSent": "saw.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thumb.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thumb",
+      "textSent": "thumb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sum.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sum",
+      "textSent": "sum.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/three.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "three",
+      "textSent": "three.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/thread.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thread",
+      "textSent": "thread.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/shred.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shred",
+      "textSent": "shred.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/they.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "they",
+      "textSent": "they.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/day.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "day",
+      "textSent": "day.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/then.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "then",
+      "textSent": "then.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/though.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "though",
+      "textSent": "though.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/den.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "den",
+      "textSent": "den.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dough.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dough",
+      "textSent": "dough.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/those.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "those",
+      "textSent": "those.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/doze.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "doze",
+      "textSent": "doze.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/there.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "there",
+      "textSent": "there.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dare.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dare",
+      "textSent": "dare.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/than.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "than",
+      "textSent": "than.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/breed.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breed",
+      "textSent": "breed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/breathe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breathe",
+      "textSent": "breathe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bathe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bathe",
+      "textSent": "bathe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/other.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "other",
+      "textSent": "other.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bade.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bade",
+      "textSent": "bayed.",
+      "date": "2026-12-23",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/udder.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "udder",
+      "textSent": "udder.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/worthy.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "worthy",
+      "textSent": "worthy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/wordy.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wordy",
+      "textSent": "wordy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cap.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cap",
+      "textSent": "cap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cab.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cab",
+      "textSent": "cab.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bag.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bag",
+      "textSent": "bag.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/back.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "back",
+      "textSent": "back.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/leaf.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leaf",
+      "textSent": "leaf.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bed.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bed",
+      "textSent": "bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/pig.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pig",
+      "textSent": "pig.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/safe.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "safe",
+      "textSent": "safe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/seed.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seed",
+      "textSent": "seed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rope.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rope",
+      "textSent": "rope.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cart.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cart",
+      "textSent": "cart.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/card.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "card",
+      "textSent": "card.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dock.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dock",
+      "textSent": "dock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/dog.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dog",
+      "textSent": "dog.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/buck.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "buck",
+      "textSent": "buck.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bug.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bug",
+      "textSent": "bug.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/log.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "log",
+      "textSent": "log.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/bad.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bad",
+      "textSent": "bad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/hid.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hid",
+      "textSent": "hid.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/coat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "coat",
+      "textSent": "coat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cod.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cod",
+      "textSent": "cod.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/mat.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mat",
+      "textSent": "mat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/mad.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mad",
+      "textSent": "mad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cup.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cup",
+      "textSent": "cup.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/cub.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cub",
+      "textSent": "cub.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lap.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lap",
+      "textSent": "lap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/lab.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lab",
+      "textSent": "lab.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/rise.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rise",
+      "textSent": "rise.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/prove.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "prove",
+      "textSent": "prove.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/proof.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "proof",
+      "textSent": "proof.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/royal.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "royal",
+      "textSent": "royal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/loyal.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "loyal",
+      "textSent": "loyal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/arrive.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "arrive",
+      "textSent": "arrive.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/alive.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "alive",
+      "textSent": "alive.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/correct.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "correct",
+      "textSent": "correct.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/collect.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "collect",
+      "textSent": "collect.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/pray.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pray",
+      "textSent": "pray.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/sheet.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheet",
+      "textSent": "sheet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/brown.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "brown",
+      "textSent": "brown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-page-words/grin.mp3": {
+      "kind": "word page word",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grin",
+      "textSent": "grin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/let-s-play-tag.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "play",
+      "textSent": "Let's play tag!",
+      "date": "2026-12-23",
+      "historyItemId": "Dsj5zuanmCMDGGAZhvGc",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pray/we-pray-before-we-eat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pray",
+      "textSent": "We pray before we eat.",
+      "date": "2026-12-23",
+      "historyItemId": "43SwyKEzAo2tgThhqhtm",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pray/i-pray-for-sunny-weather.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pray",
+      "textSent": "I pray for sunny weather.",
+      "date": "2026-12-23",
+      "historyItemId": "SuvrfWr3cw3HBymqGxhL",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/collect/we-collect-shells-at-the-beach.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "collect",
+      "textSent": "We collect shells at the beach.",
+      "date": "2026-12-23",
+      "historyItemId": "I1fpNt5GOqGlcsCkbvgk",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/collect/i-collect-stickers.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "collect",
+      "textSent": "I collect stickers.",
+      "date": "2026-12-23",
+      "historyItemId": "KSMumvHURnSf2scQNXq1",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/correct/your-answer-is-correct.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "correct",
+      "textSent": "Your answer is correct.",
+      "date": "2026-12-23",
+      "historyItemId": "32FafZVXqW4a6PA1AX5B",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/correct/is-this-correct.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "correct",
+      "textSent": "Is this correct?",
+      "date": "2026-12-23",
+      "historyItemId": "fzSR6t6aMYyQgPwfhgiw",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/alive/the-fish-is-alive.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "alive",
+      "textSent": "The fish is alive.",
+      "date": "2026-12-23",
+      "historyItemId": "SUWbBUmDAf7SN4qt1yOc",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/arrive/the-bus-will-arrive-soon.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "arrive",
+      "textSent": "The bus will arrive soon.",
+      "date": "2026-12-23",
+      "historyItemId": "bM54FB8xty8QH1xwFDqo",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/alive/plants-are-alive.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "alive",
+      "textSent": "Plants are alive.",
+      "date": "2026-12-23",
+      "historyItemId": "qk79ybjOzxvcDbpaylHX",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/arrive/we-arrive-at-school-at-eight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "arrive",
+      "textSent": "We arrive at school at eight.",
+      "date": "2026-12-23",
+      "historyItemId": "ZGUHblqdnvRct8Lwxzu0",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/loyal/my-dog-is-loyal.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "loyal",
+      "textSent": "My dog is loyal.",
+      "date": "2026-12-23",
+      "historyItemId": "a6eYIsnpPuiTCrKm8G1m",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/loyal/ken-is-a-loyal-friend.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "loyal",
+      "textSent": "Ken is a loyal friend.",
+      "date": "2026-12-23",
+      "historyItemId": "GrcXIuMYCdQUxRZFEx0s",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/royal/we-see-the-royal-family.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "royal",
+      "textSent": "We see the royal family.",
+      "date": "2026-12-23",
+      "historyItemId": "ibB4oUcoSTuQ9B7wWIWL",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/royal/this-is-a-royal-castle.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "royal",
+      "textSent": "This is a royal castle.",
+      "date": "2026-12-23",
+      "historyItemId": "tlSS7QyrKKKNke9sjXvq",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lent/i-lent-ken-my-pencil.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lent",
+      "textSent": "I lent Ken my pencil.",
+      "date": "2026-12-23",
+      "historyItemId": "TZjnvFYDGwt1hXSkbBLB",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lent/she-lent-me-a-book.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lent",
+      "textSent": "She lent me a book.",
+      "date": "2026-12-23",
+      "historyItemId": "yZeeEET6scPAWerEvROy",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rent/can-we-rent-bikes-here.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rent",
+      "textSent": "Can we rent bikes here?",
+      "date": "2026-12-23",
+      "historyItemId": "20ozM1velgNwWr5d0G1m",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/lock-the-door-please.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lock",
+      "textSent": "Lock the door, please.",
+      "date": "2026-12-23",
+      "historyItemId": "HTFHiLp0bv7LdkQio39x",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rent/we-rent-a-boat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rent",
+      "textSent": "We rent a boat.",
+      "date": "2026-12-23",
+      "historyItemId": "J7zycPkrtGjY5RnuIYVA",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/i-lock-my-bike.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lock",
+      "textSent": "I lock my bike.",
+      "date": "2026-12-23",
+      "historyItemId": "9iX493nd9p8SQGTyDFOt",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/my-bike-lock-is-blue.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lock",
+      "textSent": "My bike lock is blue.",
+      "date": "2026-12-23",
+      "historyItemId": "xoZCJ9ApnFr3u4smPDpJ",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rock/the-rock-is-big.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rock",
+      "textSent": "The rock is big.",
+      "date": "2026-12-23",
+      "historyItemId": "5RCnmQSpzwCfecsZ9NZI",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rock/i-sit-on-a-rock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rock",
+      "textSent": "I sit on a rock.",
+      "date": "2026-12-23",
+      "historyItemId": "WL0IbhyFPpqLh9q6XsLu",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/led/the-teacher-led-us-to-the-park.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "led",
+      "textSent": "The teacher led us to the park.",
+      "date": "2026-12-23",
+      "historyItemId": "mKDcFgWwKfviPEgwpTA0",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/led/mom-led-the-way.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "led",
+      "textSent": "Mom led the way.",
+      "date": "2026-12-23",
+      "historyItemId": "t2zyWaVCgBjupI0PhR21",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/red/my-cap-is-red.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "red",
+      "textSent": "My cap is red.",
+      "date": "2026-12-23",
+      "historyItemId": "DtIfbJCdpwqZo1j1G8o6",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/red/i-like-red-apples.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "red",
+      "textSent": "I like red apples.",
+      "date": "2026-12-23",
+      "historyItemId": "kVo978Jg0fUuSXi4G39F",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flee/flee-from-the-fire.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flee",
+      "textSent": "Flee from the fire!",
+      "date": "2026-12-23",
+      "historyItemId": "9kPngx6PfUcHEz3weSpr",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flee/the-birds-flee-from-the-cat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flee",
+      "textSent": "The birds flee from the cat.",
+      "date": "2026-12-23",
+      "historyItemId": "GaAYCralPYIVg1JDUX7U",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/free/i-am-free-after-school.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "free",
+      "textSent": "I am free after school.",
+      "date": "2026-12-23",
+      "historyItemId": "Y34ctqA7IjVCbUhIoUY1",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/free/are-you-free-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "free",
+      "textSent": "Are you free today?",
+      "date": "2026-12-23",
+      "historyItemId": "wFLUGtfr7iBJzhWmRogU",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/free/this-toy-is-free.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "free",
+      "textSent": "This toy is free!",
+      "date": "2026-12-23",
+      "historyItemId": "KFbeUAo56ZkgU9b9qt98",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grass/we-sit-on-the-grass.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grass",
+      "textSent": "We sit on the grass.",
+      "date": "2026-12-23",
+      "historyItemId": "KczvfD1ptMKt4E5Hb3wk",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/free/the-water-is-free.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "free",
+      "textSent": "The water is free.",
+      "date": "2026-12-23",
+      "historyItemId": "phwXiUjUnujiA7Dtl8AR",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/load/the-truck-has-a-big-load.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "load",
+      "textSent": "The truck has a big load.",
+      "date": "2026-12-23",
+      "historyItemId": "J93qKr8uV98s4H9wYXac",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/glass/i-want-a-glass-of-milk.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glass",
+      "textSent": "I want a glass of milk.",
+      "date": "2026-12-23",
+      "historyItemId": "V7X06JchArzNDefzykcW",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grass/the-grass-is-soft.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grass",
+      "textSent": "The grass is soft.",
+      "date": "2026-12-23",
+      "historyItemId": "YjsJfi1maOHlGNSAbQgL",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/glass/my-glass-is-empty.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glass",
+      "textSent": "My glass is empty.",
+      "date": "2026-12-23",
+      "historyItemId": "vWR2sbNga9AiiJ1b1dzc",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/load/this-load-is-heavy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "load",
+      "textSent": "This load is heavy.",
+      "date": "2026-12-23",
+      "historyItemId": "i8UxnsplRZiqyDSgvQLN",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/road/look-before-you-cross-the-road.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "road",
+      "textSent": "Look before you cross the road.",
+      "date": "2026-12-23",
+      "historyItemId": "M5WXHXMemrcE2WePKKvV",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/road/the-road-is-long.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "road",
+      "textSent": "The road is long.",
+      "date": "2026-12-23",
+      "historyItemId": "F36UMUH7BlfeKF5wLXy5",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lice/lice-live-in-hair.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lice",
+      "textSent": "Lice live in hair.",
+      "date": "2026-12-23",
+      "historyItemId": "lz2Ot0o0hNTtDAN9Ahh1",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rice/this-rice-is-hot.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rice",
+      "textSent": "This rice is hot.",
+      "date": "2026-12-23",
+      "historyItemId": "PMue7nnIK8hFS96njYRX",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lice/lice-are-very-small.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lice",
+      "textSent": "Lice are very small.",
+      "date": "2026-12-23",
+      "historyItemId": "zdmEEialBWvmpeQSE9to",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rice/i-eat-rice-every-day.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rice",
+      "textSent": "I eat rice every day.",
+      "date": "2026-12-23",
+      "historyItemId": "5eeZtlX2T1zcmcBmtTvO",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/a-feather-is-light.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "light",
+      "textSent": "A feather is light.",
+      "date": "2026-12-23",
+      "historyItemId": "qGG1iDwPqmNzH2s3TPW7",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/turn-on-the-light.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "light",
+      "textSent": "Turn on the light.",
+      "date": "2026-12-23",
+      "historyItemId": "cW9ZgzY48GAwbF9z6bra",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/the-light-is-red.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "light",
+      "textSent": "The light is red.",
+      "date": "2026-12-23",
+      "historyItemId": "dJXTsIHUdsKjQ1NSPnKR",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/my-bag-is-light.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "light",
+      "textSent": "My bag is light.",
+      "date": "2026-12-23",
+      "historyItemId": "yuqgL4qPUYp3NQOWRIu1",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/right/that-is-the-right-answer.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "right",
+      "textSent": "That is the right answer.",
+      "date": "2026-12-23",
+      "historyItemId": "JMP5Q9WIjmAJmeuZXI8W",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/right/raise-your-right-hand.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "right",
+      "textSent": "Raise your right hand.",
+      "date": "2026-12-23",
+      "historyItemId": "cDVDChyAs2fxeTknkGFi",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/right/turn-right-here.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "right",
+      "textSent": "Turn right here.",
+      "date": "2026-12-23",
+      "historyItemId": "oMHi6uoevCJlUJArYfcl",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/right/you-are-right.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "right",
+      "textSent": "You are right!",
+      "date": "2026-12-23",
+      "historyItemId": "pRDGOZ8eYWVc0gDWAAMz",
+      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
     }
   }
 }
