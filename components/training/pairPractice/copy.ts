@@ -34,6 +34,17 @@ export const pronunciationAnswerSeconds = 3;
 export const tongueTwisterAnswerSeconds = 10;
 export const slowPlaybackRate = 0.75;
 
+/**
+ * Playback speeds for the speed toggle: `playbackRate` for recorded MP3s
+ * (recorded at normal speed) and `rate` for the speech synthesis fallback.
+ */
+export function playbackSpeed(slow: boolean) {
+  return {
+    rate: slow ? 0.85 * slowPlaybackRate : 0.85,
+    playbackRate: slow ? slowPlaybackRate : 1,
+  };
+}
+
 export function answerSecondsFor(kind: AssessmentKind) {
   return kind === "pronunciation"
     ? pronunciationAnswerSeconds

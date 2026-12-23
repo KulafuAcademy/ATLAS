@@ -40,6 +40,11 @@ import {
 // The pieces of a pronunciation result, shared by PronunciationPanel and
 // WordAssessmentModal.
 
+/** Plays a word of the result when its "Word by word" chip is tapped. */
+export type WordByWordAudio = {
+  play: (index: number) => void;
+};
+
 // Plays the learner's own recording, locked like every other audio button.
 // There is no spoken fallback: if the recording won't play, nothing does.
 export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) {
@@ -118,11 +123,14 @@ export function AssessmentResults({
   target,
   copy,
   language,
+  wordAudio,
 }: {
   result: AnalyzeSuccess;
   target: string | null;
   copy: PanelCopy;
   language: Language;
+  /** Without it, tapping a word only shows how it should sound. */
+  wordAudio?: WordByWordAudio;
 }) {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const selectedWord =
@@ -152,7 +160,9 @@ export function AssessmentResults({
       ) : null}
 
       <ResultSection title={copy.wordByWord}>
-        <p className="text-sm text-white/75">{copy.tapWord}</p>
+        <p className="text-sm text-white/75">
+          {wordAudio ? copy.tapWordToHear : copy.tapWord}
+        </p>
         <div className="flex flex-wrap gap-2">
           {result.words.map((word, index) => (
             <WordChip
@@ -160,9 +170,10 @@ export function AssessmentResults({
               word={word}
               copy={copy}
               selected={index === selectedIndex}
-              onClick={() =>
-                setSelectedIndex((current) => (current === index ? null : index))
-              }
+              onClick={() => {
+                setSelectedIndex((current) => (current === index ? null : index));
+                wordAudio?.play(index);
+              }}
             />
           ))}
         </div>

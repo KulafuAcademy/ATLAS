@@ -9,7 +9,12 @@ import {
   primaryButtonClassName,
   type PanelCopy,
 } from "./panelCopy";
-import { AssessmentResults, CheckingIndicator, PlaybackButton } from "./results";
+import {
+  AssessmentResults,
+  CheckingIndicator,
+  PlaybackButton,
+  type WordByWordAudio,
+} from "./results";
 import type { PronunciationAssessmentState } from "./usePronunciationAssessment";
 import type { ServerStatus } from "./useServerStatus";
 
@@ -23,6 +28,7 @@ export function PronunciationPanel({
   onTryAgain,
   tryAgainDisabled = false,
   preRolling = false,
+  wordAudio,
 }: {
   assessment: PronunciationAssessmentState;
   /** Re-runs the same check (same word or sentence). */
@@ -33,6 +39,8 @@ export function PronunciationPanel({
    * now" yet (the pre-roll), so "Listening" waits for the cue.
    */
   preRolling?: boolean;
+  /** Plays a word when its "Word by word" chip is tapped. */
+  wordAudio?: WordByWordAudio;
 }) {
   const { language } = useLanguage();
   const copy = panelCopy[language];
@@ -96,6 +104,7 @@ export function PronunciationPanel({
             target={target}
             copy={copy}
             language={language}
+            wordAudio={wordAudio}
           />
         </div>
       ) : null}
