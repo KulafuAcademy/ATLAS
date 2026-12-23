@@ -24,16 +24,9 @@ type PlayOptions = {
   onStart?: (audio: HTMLAudioElement) => void;
 };
 
-type ExclusivePlayOptions = PlayOptions & {
-  // Stop whatever clip is playing on the page and play this one, instead of
-  // ignoring the tap until it finishes.
-  interrupt?: boolean;
-};
-
 // Plays a recorded MP3, falling back to speech synthesis when the file is
 // missing or fails to play. An empty fallbackText skips the fallback.
-// Only one clip plays at a time per component. play() returns a function
-// that stops the clip (or its spoken fallback) early; onEnd still runs.
+// Only one clip plays at a time per component.
 export function useRecordedAudio() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -43,26 +36,15 @@ export function useRecordedAudio() {
     path: string | null,
     fallbackText: string,
     { rate = 0.72, playbackRate = 1, onEnd, onUnsupported, onStart }: PlayOptions = {},
-  ): () => void {
+  ) {
     audioRef.current?.pause();
     audioRef.current = null;
 
     let ended = false;
-    let audio: HTMLAudioElement | null = null;
     const finish = () => {
       if (ended) return;
       ended = true;
       onEnd?.();
-    };
-    const stop = () => {
-      if (ended) return;
-      if (audio && audioRef.current === audio) {
-        audio.pause();
-        audioRef.current = null;
-      }
-      // Not ended yet, so any speech playing is this clip's fallback.
-      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-      finish();
     };
 
     const speak = () => {
@@ -75,45 +57,42 @@ export function useRecordedAudio() {
 
     if (!path) {
       speak();
-      return stop;
+      return;
     }
 
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
 
-    const clip = new Audio(path);
-    audio = clip;
-    clip.playbackRate = playbackRate;
+    const audio = new Audio(path);
+    audio.playbackRate = playbackRate;
     let fellBack = false;
 
     // Skip the fallback when this clip was already replaced by a newer one.
     const fallbackToTts = () => {
-      if (fellBack || audioRef.current !== clip) return;
+      if (fellBack || audioRef.current !== audio) return;
       fellBack = true;
       audioRef.current = null;
       speak();
     };
 
-    audioRef.current = clip;
-    clip.onended = () => {
-      if (audioRef.current === clip) {
+    audioRef.current = audio;
+    audio.onended = () => {
+      if (audioRef.current === audio) {
         audioRef.current = null;
       }
       finish();
     };
-    clip.onerror = fallbackToTts;
-    clip.play().then(() => {
-      if (audioRef.current === clip) onStart?.(clip);
+    audio.onerror = fallbackToTts;
+    audio.play().then(() => {
+      if (audioRef.current === audio) onStart?.(audio);
     }, fallbackToTts);
-    return stop;
   };
 }
 
 // One clip plays at a time across the whole page, whichever component
-// started it. `owner` is the hook instance holding the lock; `stop` ends the
-// clip early (for a play with `interrupt`).
-type ActiveClip = { owner: string; id: string; stop: () => void };
+// started it. `owner` is the hook instance holding the lock.
+type ActiveClip = { owner: string; id: string };
 
 let activeClip: ActiveClip | null = null;
 const listeners = new Set<() => void>();
@@ -163,22 +142,17 @@ export function useExclusiveAudio() {
     [owner, clearTimer],
   );
 
-  // Returns false when another clip is already playing (unless `interrupt`
-  // stops it). onEnd runs once the clip finishes and the other buttons unlock.
+  // Returns false when another clip is already playing. onEnd runs once the
+  // clip finishes and the other buttons unlock.
   function playExclusive(
     id: string,
     path: string | null,
     fallbackText: string,
-    { onEnd, interrupt = false, ...options }: ExclusivePlayOptions = {},
+    { onEnd, ...options }: PlayOptions = {},
   ) {
-    if (activeClip && interrupt) {
-      activeClip.stop();
-      // Stopping releases the lock; make sure, so this clip can't be refused.
-      if (activeClip) setActiveClip(null);
-    }
     if (activeClip) return false;
 
-    const mine: ActiveClip = { owner, id, stop: () => {} };
+    const mine = { owner, id };
     const release = () => {
       if (activeClip !== mine) return;
       clearTimer();
@@ -188,7 +162,7 @@ export function useExclusiveAudio() {
 
     setActiveClip(mine);
     timeoutRef.current = window.setTimeout(release, maxPlaybackMs);
-    mine.stop = play(path, fallbackText, { ...options, onEnd: release });
+    play(path, fallbackText, { ...options, onEnd: release });
     return true;
   }
 

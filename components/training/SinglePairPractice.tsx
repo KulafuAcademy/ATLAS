@@ -45,7 +45,10 @@ import {
 import { getTongueTwister } from "./pairPractice/tongueTwister";
 import { useAnswerCountdown } from "./pairPractice/useAnswerCountdown";
 import { usePairAudio } from "./pairPractice/usePairAudio";
-import { useWordByWordAudio } from "./pairPractice/useWordByWordAudio";
+import {
+  twisterWordClips,
+  useWordByWordAudio,
+} from "./pairPractice/useWordByWordAudio";
 import { stopPronunciationCheckEvent } from "./pronunciationCheckEvent";
 import { SpokenText } from "./SpokenText";
 import { useSpokenWord, useTwisterTimings } from "./useSpokenWord";
@@ -322,15 +325,22 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
 
   const resultsKind =
     assessment.target === null ? null : kindOfTarget(assessment.target);
-  // Step 3's "Word by word" chip plays the word at the word speed (step 1).
-  const wordByWordAudio = useWordByWordAudio({
-    audioPath:
-      resultsKind === "pronunciation" && assessment.target
-        ? audioUrl.pairWord(pair, assessment.target)
+  // The result's "Word by word" chips play their word: in step 3 the pair
+  // word's clip at the word speed (step 1), in step 4 each word's own clip
+  // at the twister speed, once the twister's words are recorded.
+  const resultWords = assessment.result?.words.map(({ word }) => word) ?? [];
+  const checkedWord = assessment.target;
+  const wordByWordAudio = useWordByWordAudio(
+    resultsKind === "pronunciation" && checkedWord
+      ? resultWords.map(() => ({
+          audioPath: audioUrl.pairWord(pair, checkedWord),
+          word: checkedWord,
+        }))
+      : resultsKind === "tongueTwister"
+        ? twisterWordClips(pair, tongueTwister.text, resultWords)
         : null,
-    word: assessment.target ?? "",
-    slow: wordSlow,
-  });
+    resultsKind === "tongueTwister" ? twisterSlow : wordSlow,
+  );
   // The recording's own mic stream drives the step's level meter.
   const recordingStream = assessment.recorder.stream;
   const showMeterFor = (kind: AssessmentKind) =>
@@ -356,9 +366,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
         assessment={assessment}
         tryAgainDisabled={isBusy || audio.busy}
         preRolling={countdown?.phase === "prepare"}
-        wordAudio={
-          resultsKind === "pronunciation" ? wordByWordAudio : undefined
-        }
+        wordAudio={wordByWordAudio ?? undefined}
         onTryAgain={() => {
           const target = assessment.target;
           if (!target) return;
