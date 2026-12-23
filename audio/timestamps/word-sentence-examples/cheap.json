@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cheap/this-pen-is-cheap.mp3": {
+    "text": "This pen is cheap.",
+    "duration": 2.0,
+    "words": [
+      { "text": "This", "start": 0.04, "end": 0.37, "charStart": 0, "charEnd": 4 },
+      { "text": "pen", "start": 0.37, "end": 0.8, "charStart": 5, "charEnd": 8 },
+      { "text": "is", "start": 0.8, "end": 1.04, "charStart": 9, "charEnd": 11 },
+      { "text": "cheap.", "start": 1.04, "end": 1.71, "charStart": 12, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cheap/apples-are-cheap-today.mp3": {
+    "text": "Apples are cheap today.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Apples", "start": 0.095, "end": 0.59, "charStart": 0, "charEnd": 6 },
+      { "text": "are", "start": 0.59, "end": 0.78, "charStart": 7, "charEnd": 10 },
+      { "text": "cheap", "start": 0.78, "end": 1.13, "charStart": 11, "charEnd": 16 },
+      { "text": "today.", "start": 1.13, "end": 1.66, "charStart": 17, "charEnd": 23 }
+    ]
+  }
+}

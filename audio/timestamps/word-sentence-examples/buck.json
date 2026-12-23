@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/buck/the-buck-has-big-antlers.mp3": {
+    "text": "The buck has big antlers.",
+    "duration": 2.64,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "buck", "start": 0.28, "end": 0.72, "charStart": 4, "charEnd": 8 },
+      { "text": "has", "start": 0.72, "end": 1.175, "charStart": 9, "charEnd": 12 },
+      { "text": "big", "start": 1.29, "end": 1.67, "charStart": 13, "charEnd": 16 },
+      { "text": "antlers.", "start": 1.67, "end": 2.435, "charStart": 17, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/buck/a-buck-runs-into-the-woods.mp3": {
+    "text": "A buck runs into the woods.",
+    "duration": 2.48,
+    "words": [
+      { "text": "A", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "buck", "start": 0.27, "end": 0.76, "charStart": 2, "charEnd": 6 },
+      { "text": "runs", "start": 0.76, "end": 1.29, "charStart": 7, "charEnd": 11 },
+      { "text": "into", "start": 1.29, "end": 1.57, "charStart": 12, "charEnd": 16 },
+      { "text": "the", "start": 1.57, "end": 1.71, "charStart": 17, "charEnd": 20 },
+      { "text": "woods.", "start": 1.71, "end": 2.275, "charStart": 21, "charEnd": 27 }
+    ]
+  }
+}

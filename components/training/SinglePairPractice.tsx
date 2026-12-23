@@ -46,6 +46,8 @@ import { getTongueTwister } from "./pairPractice/tongueTwister";
 import { useAnswerCountdown } from "./pairPractice/useAnswerCountdown";
 import { usePairAudio } from "./pairPractice/usePairAudio";
 import { stopPronunciationCheckEvent } from "./pronunciationCheckEvent";
+import { SpokenText } from "./SpokenText";
+import { useSpokenWord, useTwisterTimings } from "./useSpokenWord";
 
 // Random selection happens only in response to the user's quiz-start action.
 function pickQuizTarget(): QuizTarget {
@@ -79,6 +81,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   const [wordSlow, setWordSlow] = useState(false);
   const [twisterSlow, setTwisterSlow] = useState(false);
   const tongueTwister = getTongueTwister(pair);
+  const twisterAudioPath = audioUrl.twister(pair, tongueTwister.text);
+  const twisterTimings = useTwisterTimings(twisterAudioPath, tongueTwister.text);
+  const spoken = useSpokenWord();
   const assessment = usePronunciationAssessment();
   const answerCountdown = useAnswerCountdown();
   const { countdown } = answerCountdown;
@@ -522,11 +527,15 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           >
             {/* Plain text while the learner reads it out, so popovers don't get in the way. */}
             {focusKind === "tongueTwister" ? (
-              tongueTwister.text
+              <SpokenText
+                text={tongueTwister.text}
+                activeWord={spoken.activeWord(twisterAudioPath)}
+              />
             ) : (
               <GlossedSentence
                 sentence={tongueTwister.text}
                 glossary={twisterGlossary[pair.id] ?? {}}
+                activeWord={spoken.activeWord(twisterAudioPath)}
               />
             )}
           </p>
@@ -546,8 +555,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           }
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
-              audioPath: audioUrl.twister(pair, tongueTwister.text),
+              audioPath: twisterAudioPath,
               slow: twisterSlow,
+              onStart: spoken.follow(twisterAudioPath, twisterTimings),
             })
           }
         >

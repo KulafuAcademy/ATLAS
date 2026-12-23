@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiver/this-book-costs-a-fiver.mp3": {
+    "text": "This book costs a fiver.",
+    "duration": 2.24,
+    "words": [
+      { "text": "This", "start": 0.065, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "book", "start": 0.36, "end": 0.78, "charStart": 5, "charEnd": 9 },
+      { "text": "costs", "start": 0.88, "end": 1.31, "charStart": 10, "charEnd": 15 },
+      { "text": "a", "start": 1.31, "end": 1.41, "charStart": 16, "charEnd": 17 },
+      { "text": "fiver.", "start": 1.41, "end": 2.025, "charStart": 18, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiver/grandma-gave-me-a-fiver.mp3": {
+    "text": "Grandma gave me a fiver.",
+    "duration": 2.194,
+    "words": [
+      { "text": "Grandma", "start": 0.055, "end": 0.72, "charStart": 0, "charEnd": 7 },
+      { "text": "gave", "start": 0.72, "end": 1.06, "charStart": 8, "charEnd": 12 },
+      { "text": "me", "start": 1.06, "end": 1.22, "charStart": 13, "charEnd": 15 },
+      { "text": "a", "start": 1.22, "end": 1.34, "charStart": 16, "charEnd": 17 },
+      { "text": "fiver.", "start": 1.34, "end": 2.0, "charStart": 18, "charEnd": 24 }
+    ]
+  }
+}

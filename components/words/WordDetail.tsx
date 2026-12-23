@@ -8,11 +8,13 @@ import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import { WordPicture } from "@/components/words/WordPicture";
 import { audioUrl, useExclusiveAudio } from "@/components/training/audio";
+import { spokenWordClassName, useSpokenWord } from "@/components/training/useSpokenWord";
 import type { TrainingSection } from "@/data/trainingSections";
 import { wordTypeLabels } from "@/data/words/types";
 import type { WordDetail as WordDetailData } from "@/data/words/types";
 import { getLessonHref } from "@/lib/training";
 import { getWordOrigin, markReturningToOrigin } from "@/lib/words/origin";
+import { splitWords, type WordTiming } from "@/lib/wordTimings";
 import type { MinimalPair } from "@/types/training";
 
 type WordDetailProps = {
@@ -21,6 +23,8 @@ type WordDetailProps = {
   pair: MinimalPair;
   ipa: string | null;
   partner: { word: string; ipa: string | null; hasPage: boolean };
+  /** Word timings of the example sentences, by clip URL (lib/sentenceTimings.ts). */
+  sentenceTimings: Record<string, WordTiming[]>;
 };
 
 const copy = {
@@ -54,26 +58,39 @@ const rlTips = {
   },
 };
 
-// Wraps every use of the word (or one of its forms) so it stands out from the rest of the sentence.
-function highlightWord(sentence: string, forms: Set<string>) {
-  return sentence.split(/([A-Za-z']+)/).map((part, index) =>
-    forms.has(part.toLowerCase()) ? (
-      <mark
-        key={index}
-        className="bg-white/10 px-1 font-semibold text-white underline decoration-white/60 decoration-2 underline-offset-4"
-      >
+// Wraps every use of the word (or one of its forms) so it stands out from the rest of the sentence,
+// and tints the word being spoken while the sentence plays (`spokenWord` counts words only).
+function highlightWord(sentence: string, forms: Set<string>, spokenWord: number | null) {
+  // Part 2n + 1 is word n.
+  return splitWords(sentence).map((part, index) => {
+    const spoken = index % 2 === 1 && (index - 1) / 2 === spokenWord;
+    if (forms.has(part.toLowerCase())) {
+      return (
+        <mark
+          key={index}
+          className={`px-1 font-semibold text-white underline decoration-white/60 decoration-2 underline-offset-4 ${
+            spoken ? spokenWordClassName : "bg-white/10"
+          }`}
+        >
+          {part}
+        </mark>
+      );
+    }
+    return spoken ? (
+      <span key={index} className={spokenWordClassName}>
         {part}
-      </mark>
+      </span>
     ) : (
       part
-    ),
-  );
+    );
+  });
 }
 
-export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailProps) {
+export function WordDetail({ detail, section, pair, ipa, partner, sentenceTimings }: WordDetailProps) {
   const wordForms = new Set([detail.word, ...(detail.forms ?? [])]);
   const { text } = useLanguage();
   const { activeId, busy, play } = useExclusiveAudio();
+  const spoken = useSpokenWord();
   const router = useRouter();
 
   // The R side is the word that has an R its partner lacks (royal vs loyal, grass vs glass).
@@ -89,7 +106,9 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
     return (
       <button
         type="button"
-        onClick={() => play(id, path, say)}
+        onClick={() =>
+          play(id, path, say, path ? { onStart: spoken.follow(path, sentenceTimings[path]) } : {})
+        }
         aria-label={`${text(copy.listenTo)} ${label}`}
         disabled={busy && !playing}
         aria-pressed={playing}
@@ -173,11 +192,12 @@ export function WordDetail({ detail, section, pair, ipa, partner }: WordDetailPr
               <ul className="mt-5 space-y-3 border-t border-white/10 pt-5 md:pl-13">
                 {sense.examples.map((example, exampleIndex) => {
                   const id = `example-${senseIndex}-${exampleIndex}`;
+                  const path = audioUrl.wordExample(detail.word, example.en);
                   return (
                     <li key={id} className="flex items-start gap-3">
-                      {listenButton({ id, path: audioUrl.wordExample(detail.word, example.en), say: example.en, label: example.en })}
+                      {listenButton({ id, path, say: example.en, label: example.en })}
                       <div className="min-w-0">
-                        <p className="leading-7 text-white/85">{highlightWord(example.en, wordForms)}</p>
+                        <p className="leading-7 text-white/85">{highlightWord(example.en, wordForms, spoken.activeWord(path))}</p>
                         <p className="text-sm leading-6 text-white/75">{example.ja}</p>
                       </div>
                     </li>

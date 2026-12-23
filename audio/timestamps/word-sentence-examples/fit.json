@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fit/will-this-hat-fit.mp3": {
+    "text": "Will this hat fit?",
+    "duration": 1.68,
+    "words": [
+      { "text": "Will", "start": 0.065, "end": 0.31, "charStart": 0, "charEnd": 4 },
+      { "text": "this", "start": 0.31, "end": 0.54, "charStart": 5, "charEnd": 9 },
+      { "text": "hat", "start": 0.54, "end": 0.89, "charStart": 10, "charEnd": 13 },
+      { "text": "fit?", "start": 0.89, "end": 1.35, "charStart": 14, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fit/these-shoes-fit-me.mp3": {
+    "text": "These shoes fit me.",
+    "duration": 1.76,
+    "words": [
+      { "text": "These", "start": 0.065, "end": 0.41, "charStart": 0, "charEnd": 5 },
+      { "text": "shoes", "start": 0.41, "end": 0.93, "charStart": 6, "charEnd": 11 },
+      { "text": "fit", "start": 0.93, "end": 1.24, "charStart": 12, "charEnd": 15 },
+      { "text": "me.", "start": 1.24, "end": 1.59, "charStart": 16, "charEnd": 19 }
+    ]
+  }
+}

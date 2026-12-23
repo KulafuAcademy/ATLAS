@@ -8,6 +8,7 @@ import { LessonStepNav } from "@/components/training/LessonStepNav";
 import { lessonGuides } from "@/data/lessonGuides";
 import { lessonPractice } from "@/data/lessonPractice";
 import { trainingSections } from "@/data/trainingSections";
+import { getLessonSentenceTimings } from "@/lib/sentenceTimings";
 import {
   getAdjacentSections,
   getLessonHref,
@@ -35,6 +36,9 @@ export default async function LessonPage({ params }: LessonPageProps) {
   const guide = lessonGuides[section.id];
   const practice = lessonPractice[section.id];
   const { previous, next } = getAdjacentSections(section.id);
+  const sentenceTimings = practice
+    ? await getLessonSentenceTimings(section.id, practice.sentences)
+    : {};
 
   return (
     <div className="space-y-10">
@@ -48,7 +52,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
         <LessonGuide guide={guide} />
       ) : null}
       {practice ? (
-        <LessonPractice practice={practice} />
+        <LessonPractice practice={practice} sentenceTimings={sentenceTimings} />
       ) : null}
       <LessonListeningTest section={section} />
       <LessonStepNav

@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grow/plants-grow-in-the-sun.mp3": {
+    "text": "Plants grow in the sun.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Plants", "start": 0.08, "end": 0.6, "charStart": 0, "charEnd": 6 },
+      { "text": "grow", "start": 0.6, "end": 1.09, "charStart": 7, "charEnd": 11 },
+      { "text": "in", "start": 1.09, "end": 1.3, "charStart": 12, "charEnd": 14 },
+      { "text": "the", "start": 1.3, "end": 1.47, "charStart": 15, "charEnd": 18 },
+      { "text": "sun.", "start": 1.47, "end": 1.995, "charStart": 19, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grow/kids-grow-fast.mp3": {
+    "text": "Kids grow fast.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Kids", "start": 0.09, "end": 0.49, "charStart": 0, "charEnd": 4 },
+      { "text": "grow", "start": 0.49, "end": 0.9, "charStart": 5, "charEnd": 9 },
+      { "text": "fast.", "start": 0.9, "end": 1.72, "charStart": 10, "charEnd": 15 }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vase/put-the-flowers-in-the-vase.mp3": {
+    "text": "Put the flowers in the vase.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Put", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.3, "end": 0.45, "charStart": 4, "charEnd": 7 },
+      { "text": "flowers", "start": 0.45, "end": 1.1, "charStart": 8, "charEnd": 15 },
+      { "text": "in", "start": 1.1, "end": 1.28, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.28, "end": 1.41, "charStart": 19, "charEnd": 22 },
+      { "text": "vase.", "start": 1.41, "end": 1.99, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vase/the-vase-is-on-the-table.mp3": {
+    "text": "The vase is on the table.",
+    "duration": 2.24,
+    "words": [
+      { "text": "The", "start": 0.105, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "vase", "start": 0.31, "end": 0.9, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.9, "end": 1.19, "charStart": 9, "charEnd": 11 },
+      { "text": "on", "start": 1.19, "end": 1.38, "charStart": 12, "charEnd": 14 },
+      { "text": "the", "start": 1.38, "end": 1.52, "charStart": 15, "charEnd": 18 },
+      { "text": "table.", "start": 1.52, "end": 2.075, "charStart": 19, "charEnd": 25 }
+    ]
+  }
+}

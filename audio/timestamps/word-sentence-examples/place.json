@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/place/this-is-my-favorite-place.mp3": {
+    "text": "This is my favorite place.",
+    "duration": 2.48,
+    "words": [
+      { "text": "This", "start": 0.075, "end": 0.51, "charStart": 0, "charEnd": 4 },
+      { "text": "is", "start": 0.51, "end": 0.75, "charStart": 5, "charEnd": 7 },
+      { "text": "my", "start": 0.75, "end": 1.05, "charStart": 8, "charEnd": 10 },
+      { "text": "favorite", "start": 1.215, "end": 1.72, "charStart": 11, "charEnd": 19 },
+      { "text": "place.", "start": 1.72, "end": 2.33, "charStart": 20, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/place/the-park-is-a-fun-place.mp3": {
+    "text": "The park is a fun place.",
+    "duration": 2.24,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "park", "start": 0.26, "end": 0.72, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.72, "end": 0.92, "charStart": 9, "charEnd": 11 },
+      { "text": "a", "start": 0.92, "end": 1.01, "charStart": 12, "charEnd": 13 },
+      { "text": "fun", "start": 1.2, "end": 1.43, "charStart": 14, "charEnd": 17 },
+      { "text": "place.", "start": 1.43, "end": 2.085, "charStart": 18, "charEnd": 24 }
+    ]
+  }
+}

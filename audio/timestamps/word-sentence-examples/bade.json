@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bade/mom-bade-us-good-night.mp3": {
+    "text": "Mom bade us good night.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Mom", "start": 0.1, "end": 0.53, "charStart": 0, "charEnd": 3 },
+      { "text": "bade", "start": 0.53, "end": 0.9, "charStart": 4, "charEnd": 8 },
+      { "text": "us", "start": 0.9, "end": 1.05, "charStart": 9, "charEnd": 11 },
+      { "text": "good", "start": 1.05, "end": 1.29, "charStart": 12, "charEnd": 16 },
+      { "text": "night.", "start": 1.29, "end": 1.755, "charStart": 17, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bade/the-king-bade-them-come-in.mp3": {
+    "text": "The king bade them come in.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "king", "start": 0.27, "end": 0.65, "charStart": 4, "charEnd": 8 },
+      { "text": "bade", "start": 0.65, "end": 1.02, "charStart": 9, "charEnd": 13 },
+      { "text": "them", "start": 1.02, "end": 1.28, "charStart": 14, "charEnd": 18 },
+      { "text": "come", "start": 1.28, "end": 1.62, "charStart": 19, "charEnd": 23 },
+      { "text": "in.", "start": 1.62, "end": 1.95, "charStart": 24, "charEnd": 27 }
+    ]
+  }
+}

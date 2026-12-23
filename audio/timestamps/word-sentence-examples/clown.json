@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clown/the-clown-is-funny.mp3": {
+    "text": "The clown is funny.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.105, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "clown", "start": 0.3, "end": 0.87, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.87, "end": 1.16, "charStart": 10, "charEnd": 12 },
+      { "text": "funny.", "start": 1.315, "end": 1.77, "charStart": 13, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clown/the-clown-has-a-red-nose.mp3": {
+    "text": "The clown has a red nose.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.25, "charStart": 0, "charEnd": 3 },
+      { "text": "clown", "start": 0.25, "end": 0.79, "charStart": 4, "charEnd": 9 },
+      { "text": "has", "start": 0.79, "end": 1.1, "charStart": 10, "charEnd": 13 },
+      { "text": "a", "start": 1.1, "end": 1.25, "charStart": 14, "charEnd": 15 },
+      { "text": "red", "start": 1.25, "end": 1.61, "charStart": 16, "charEnd": 19 },
+      { "text": "nose.", "start": 1.61, "end": 2.26, "charStart": 20, "charEnd": 25 }
+    ]
+  }
+}

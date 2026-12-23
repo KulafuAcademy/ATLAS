@@ -1,0 +1,31 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vet/my-cat-is-sick-so-we-go-to-the-vet.mp3": {
+    "text": "My cat is sick, so we go to the vet.",
+    "duration": 3.44,
+    "words": [
+      { "text": "My", "start": 0.105, "end": 0.33, "charStart": 0, "charEnd": 2 },
+      { "text": "cat", "start": 0.33, "end": 0.71, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.71, "end": 0.87, "charStart": 7, "charEnd": 9 },
+      { "text": "sick,", "start": 0.87, "end": 1.52, "charStart": 10, "charEnd": 15 },
+      { "text": "so", "start": 1.69, "end": 2.14, "charStart": 16, "charEnd": 18 },
+      { "text": "we", "start": 2.14, "end": 2.44, "charStart": 19, "charEnd": 21 },
+      { "text": "go", "start": 2.44, "end": 2.6, "charStart": 22, "charEnd": 24 },
+      { "text": "to", "start": 2.6, "end": 2.72, "charStart": 25, "charEnd": 27 },
+      { "text": "the", "start": 2.72, "end": 2.85, "charStart": 28, "charEnd": 31 },
+      { "text": "vet.", "start": 2.85, "end": 3.325, "charStart": 32, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vet/the-vet-is-kind-to-my-dog.mp3": {
+    "text": "The vet is kind to my dog.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "vet", "start": 0.27, "end": 0.74, "charStart": 4, "charEnd": 7 },
+      { "text": "is", "start": 0.74, "end": 0.98, "charStart": 8, "charEnd": 10 },
+      { "text": "kind", "start": 0.98, "end": 1.5, "charStart": 11, "charEnd": 15 },
+      { "text": "to", "start": 1.5, "end": 1.67, "charStart": 16, "charEnd": 18 },
+      { "text": "my", "start": 1.67, "end": 1.86, "charStart": 19, "charEnd": 21 },
+      { "text": "dog.", "start": 1.86, "end": 2.37, "charStart": 22, "charEnd": 26 }
+    ]
+  }
+}

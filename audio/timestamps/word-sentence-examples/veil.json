@@ -1,0 +1,28 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veil/the-bride-wears-a-white-veil.mp3": {
+    "text": "The bride wears a white veil.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.055, "end": 0.24, "charStart": 0, "charEnd": 3 },
+      { "text": "bride", "start": 0.24, "end": 0.68, "charStart": 4, "charEnd": 9 },
+      { "text": "wears", "start": 0.68, "end": 1.11, "charStart": 10, "charEnd": 15 },
+      { "text": "a", "start": 1.11, "end": 1.29, "charStart": 16, "charEnd": 17 },
+      { "text": "white", "start": 1.29, "end": 1.67, "charStart": 18, "charEnd": 23 },
+      { "text": "veil.", "start": 1.67, "end": 2.22, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veil/i-can-see-her-face-under-the-veil.mp3": {
+    "text": "I can see her face under the veil.",
+    "duration": 2.72,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.24, "charStart": 0, "charEnd": 1 },
+      { "text": "can", "start": 0.24, "end": 0.45, "charStart": 2, "charEnd": 5 },
+      { "text": "see", "start": 0.45, "end": 0.76, "charStart": 6, "charEnd": 9 },
+      { "text": "her", "start": 0.76, "end": 1.02, "charStart": 10, "charEnd": 13 },
+      { "text": "face", "start": 1.02, "end": 1.56, "charStart": 14, "charEnd": 18 },
+      { "text": "under", "start": 1.56, "end": 1.85, "charStart": 19, "charEnd": 24 },
+      { "text": "the", "start": 1.85, "end": 1.99, "charStart": 25, "charEnd": 28 },
+      { "text": "veil.", "start": 1.99, "end": 2.57, "charStart": 29, "charEnd": 34 }
+    ]
+  }
+}

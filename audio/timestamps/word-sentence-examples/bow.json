@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bow/we-bow-to-the-teacher.mp3": {
+    "text": "We bow to the teacher.",
+    "duration": 1.84,
+    "words": [
+      { "text": "We", "start": 0.055, "end": 0.31, "charStart": 0, "charEnd": 2 },
+      { "text": "bow", "start": 0.31, "end": 0.73, "charStart": 3, "charEnd": 6 },
+      { "text": "to", "start": 0.73, "end": 0.93, "charStart": 7, "charEnd": 9 },
+      { "text": "the", "start": 0.93, "end": 1.07, "charStart": 10, "charEnd": 13 },
+      { "text": "teacher.", "start": 1.07, "end": 1.68, "charStart": 14, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bow/in-japan-people-bow-a-lot.mp3": {
+    "text": "In Japan, people bow a lot.",
+    "duration": 3.12,
+    "words": [
+      { "text": "In", "start": 0.1, "end": 0.22, "charStart": 0, "charEnd": 2 },
+      { "text": "Japan,", "start": 0.22, "end": 0.91, "charStart": 3, "charEnd": 9 },
+      { "text": "people", "start": 1.205, "end": 1.65, "charStart": 10, "charEnd": 16 },
+      { "text": "bow", "start": 1.65, "end": 2.13, "charStart": 17, "charEnd": 20 },
+      { "text": "a", "start": 2.13, "end": 2.36, "charStart": 21, "charEnd": 22 },
+      { "text": "lot.", "start": 2.36, "end": 2.955, "charStart": 23, "charEnd": 27 }
+    ]
+  }
+}

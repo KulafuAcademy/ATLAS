@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sack/the-sack-is-full-of-rice.mp3": {
+    "text": "The sack is full of rice.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.29, "charStart": 0, "charEnd": 3 },
+      { "text": "sack", "start": 0.29, "end": 0.81, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.81, "end": 1.105, "charStart": 9, "charEnd": 11 },
+      { "text": "full", "start": 1.265, "end": 1.48, "charStart": 12, "charEnd": 16 },
+      { "text": "of", "start": 1.48, "end": 1.64, "charStart": 17, "charEnd": 19 },
+      { "text": "rice.", "start": 1.64, "end": 2.25, "charStart": 20, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sack/santa-has-a-big-sack.mp3": {
+    "text": "Santa has a big sack.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Santa", "start": 0.04, "end": 0.65, "charStart": 0, "charEnd": 5 },
+      { "text": "has", "start": 0.65, "end": 0.93, "charStart": 6, "charEnd": 9 },
+      { "text": "a", "start": 0.93, "end": 1.11, "charStart": 10, "charEnd": 11 },
+      { "text": "big", "start": 1.235, "end": 1.58, "charStart": 12, "charEnd": 15 },
+      { "text": "sack.", "start": 1.58, "end": 2.215, "charStart": 16, "charEnd": 21 }
+    ]
+  }
+}

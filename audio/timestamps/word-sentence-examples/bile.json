@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bile/bile-helps-your-body-break-down-food.mp3": {
+    "text": "Bile helps your body break down food.",
+    "duration": 3.12,
+    "words": [
+      { "text": "Bile", "start": 0.065, "end": 0.67, "charStart": 0, "charEnd": 4 },
+      { "text": "helps", "start": 0.67, "end": 1.05, "charStart": 5, "charEnd": 10 },
+      { "text": "your", "start": 1.05, "end": 1.24, "charStart": 11, "charEnd": 15 },
+      { "text": "body", "start": 1.24, "end": 1.67, "charStart": 16, "charEnd": 20 },
+      { "text": "break", "start": 1.67, "end": 2.04, "charStart": 21, "charEnd": 26 },
+      { "text": "down", "start": 2.04, "end": 2.38, "charStart": 27, "charEnd": 31 },
+      { "text": "food.", "start": 2.38, "end": 2.92, "charStart": 32, "charEnd": 37 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bile/bile-is-made-in-the-body.mp3": {
+    "text": "Bile is made in the body.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Bile", "start": 0.06, "end": 0.7, "charStart": 0, "charEnd": 4 },
+      { "text": "is", "start": 0.7, "end": 0.96, "charStart": 5, "charEnd": 7 },
+      { "text": "made", "start": 0.96, "end": 1.38, "charStart": 8, "charEnd": 12 },
+      { "text": "in", "start": 1.38, "end": 1.54, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.54, "end": 1.69, "charStart": 16, "charEnd": 19 },
+      { "text": "body.", "start": 1.69, "end": 2.165, "charStart": 20, "charEnd": 25 }
+    ]
+  }
+}

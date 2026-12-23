@@ -15,7 +15,15 @@ export type Theme = {
   background: string;
   text: string;
   accent: string;
+  /**
+   * How strongly the spoken-word highlight tints the accent over the page
+   * (0-100). Defaults to 35. Themes where that looks heavy use less: Mizu
+   * 30, ATLAS, Hiyoko and Sakura 25, Mikan and Kokuban 20, Anzu, Kawa and Sora 15.
+   */
+  spokenTint?: number;
 };
+
+export const defaultSpokenTint = 35;
 
 export const defaultThemeId = "atlas";
 
@@ -40,17 +48,17 @@ export const themeStorageKey = "atlas-theme";
  * Sora's is darker than the original #4A97DB for that reason.
  */
 export const themes: Theme[] = [
-  { id: "atlas", name: { en: "ATLAS (default)", ja: "ATLAS（標準）" }, background: "#000000", text: "#FFFFFF", accent: "#FFFFFF" },
-  { id: "mikan", name: { en: "Mikan", ja: "みかん" }, background: "#FFF7EC", text: "#3A2918", accent: "#F28C28" },
+  { id: "atlas", name: { en: "ATLAS (default)", ja: "ATLAS（標準）" }, background: "#000000", text: "#FFFFFF", accent: "#FFFFFF", spokenTint: 25 },
+  { id: "mikan", name: { en: "Mikan", ja: "みかん" }, background: "#FFF7EC", text: "#3A2918", accent: "#F28C28", spokenTint: 20 },
   { id: "ai", name: { en: "Ai & Kiiro", ja: "あいときいろ" }, background: "#FFFFFF", text: "#22305C", accent: "#F6C445" },
-  { id: "hiyoko", name: { en: "Hiyoko", ja: "ひよこ" }, background: "#FFFBEA", text: "#3A3220", accent: "#F2B705" },
-  { id: "book-178", name: { en: "Mizu", ja: "みず" }, background: "#F4F1EA", text: "#04252F", accent: "#97B5CE" },
-  { id: "book-172", name: { en: "Anzu", ja: "あんず" }, background: "#FBF3ED", text: "#2A1A12", accent: "#074C7D" },
-  { id: "book-208", name: { en: "Kawa", ja: "かわ" }, background: "#F4F3EF", text: "#04253C", accent: "#216D7A" },
-  { id: "sora", name: { en: "Sora", ja: "そら" }, background: "#F1F7FC", text: "#1D3452", accent: "#3974A9" },
+  { id: "hiyoko", name: { en: "Hiyoko", ja: "ひよこ" }, background: "#FFFBEA", text: "#3A3220", accent: "#F2B705", spokenTint: 25 },
+  { id: "book-178", name: { en: "Mizu", ja: "みず" }, background: "#F4F1EA", text: "#04252F", accent: "#97B5CE", spokenTint: 30 },
+  { id: "book-172", name: { en: "Anzu", ja: "あんず" }, background: "#FBF3ED", text: "#2A1A12", accent: "#074C7D", spokenTint: 15 },
+  { id: "book-208", name: { en: "Kawa", ja: "かわ" }, background: "#F4F3EF", text: "#04253C", accent: "#216D7A", spokenTint: 15 },
+  { id: "sora", name: { en: "Sora", ja: "そら" }, background: "#F1F7FC", text: "#1D3452", accent: "#3974A9", spokenTint: 15 },
   { id: "book-nikuiro", name: { en: "Momo", ja: "もも" }, background: "#F6F3E6", text: "#20201F", accent: "#C9A0B3" },
-  { id: "sakura", name: { en: "Sakura", ja: "さくら" }, background: "#FFF6F7", text: "#3B2B33", accent: "#E9798F" },
-  { id: "kokuban", name: { en: "Kokuban", ja: "こくばん" }, background: "#1F3A30", text: "#F1F5EC", accent: "#F7E27A" },
+  { id: "sakura", name: { en: "Sakura", ja: "さくら" }, background: "#FFF6F7", text: "#3B2B33", accent: "#E9798F", spokenTint: 25 },
+  { id: "kokuban", name: { en: "Kokuban", ja: "こくばん" }, background: "#1F3A30", text: "#F1F5EC", accent: "#F7E27A", spokenTint: 20 },
 ];
 
 export function findTheme(id: string | null | undefined) {
@@ -103,6 +111,7 @@ export function themeVariables(theme: Theme): Record<string, string> {
     "--theme-text": theme.text,
     "--theme-accent": theme.accent,
     "--theme-on-accent": onAccentColor(theme),
+    "--theme-spoken-tint": `${theme.spokenTint ?? defaultSpokenTint}%`,
     // Score colours (lib/pronunciation/grades.ts) were made for black.
     "--score-text-lightness": light ? "28%" : "65%",
     "--practice-color": light ? "#b45309" : "#fbbf24",

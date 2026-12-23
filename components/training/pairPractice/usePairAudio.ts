@@ -29,10 +29,11 @@ export function usePairAudio({
   function speak(
     text: string,
     type: FeedbackType,
-    { audioPath, notify = true, slow = false }: {
+    { audioPath, notify = true, slow = false, onStart }: {
       audioPath?: string;
       notify?: boolean;
       slow?: boolean;
+      onStart?: (audio: HTMLAudioElement) => void;
     } = {},
   ) {
     const started = play(`${type}:${text}`, audioPath ?? null, text, {
@@ -41,6 +42,7 @@ export function usePairAudio({
       playbackRate: slow ? slowPlaybackRate : 1,
       onEnd: notify ? onEnded : undefined,
       onUnsupported: () => onUnsupported(type),
+      onStart,
     });
 
     if (started && notify) {

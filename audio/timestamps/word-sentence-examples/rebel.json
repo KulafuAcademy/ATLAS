@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rebel/the-rebel-did-not-follow-the-king.mp3": {
+    "text": "The rebel did not follow the king.",
+    "duration": 2.64,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "rebel", "start": 0.27, "end": 0.7, "charStart": 4, "charEnd": 9 },
+      { "text": "did", "start": 0.7, "end": 1.01, "charStart": 10, "charEnd": 13 },
+      { "text": "not", "start": 1.01, "end": 1.45, "charStart": 14, "charEnd": 17 },
+      { "text": "follow", "start": 1.45, "end": 1.84, "charStart": 18, "charEnd": 24 },
+      { "text": "the", "start": 1.84, "end": 1.99, "charStart": 25, "charEnd": 28 },
+      { "text": "king.", "start": 1.99, "end": 2.45, "charStart": 29, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rebel/in-the-movie-the-rebel-wins.mp3": {
+    "text": "In the movie, the rebel wins.",
+    "duration": 2.8,
+    "words": [
+      { "text": "In", "start": 0.05, "end": 0.17, "charStart": 0, "charEnd": 2 },
+      { "text": "the", "start": 0.17, "end": 0.29, "charStart": 3, "charEnd": 6 },
+      { "text": "movie,", "start": 0.29, "end": 0.85, "charStart": 7, "charEnd": 13 },
+      { "text": "the", "start": 1.13, "end": 1.38, "charStart": 14, "charEnd": 17 },
+      { "text": "rebel", "start": 1.38, "end": 1.89, "charStart": 18, "charEnd": 23 },
+      { "text": "wins.", "start": 1.89, "end": 2.575, "charStart": 24, "charEnd": 29 }
+    ]
+  }
+}

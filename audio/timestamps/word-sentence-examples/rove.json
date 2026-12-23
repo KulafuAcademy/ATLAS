@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rove/the-cows-rove-on-the-hill.mp3": {
+    "text": "The cows rove on the hill.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "cows", "start": 0.28, "end": 0.87, "charStart": 4, "charEnd": 8 },
+      { "text": "rove", "start": 0.87, "end": 1.49, "charStart": 9, "charEnd": 13 },
+      { "text": "on", "start": 1.49, "end": 1.69, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.69, "end": 1.83, "charStart": 17, "charEnd": 20 },
+      { "text": "hill.", "start": 1.83, "end": 2.3, "charStart": 21, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rove/we-rove-around-the-town.mp3": {
+    "text": "We rove around the town.",
+    "duration": 2.0,
+    "words": [
+      { "text": "We", "start": 0.055, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "rove", "start": 0.3, "end": 0.77, "charStart": 3, "charEnd": 7 },
+      { "text": "around", "start": 0.77, "end": 1.14, "charStart": 8, "charEnd": 14 },
+      { "text": "the", "start": 1.14, "end": 1.29, "charStart": 15, "charEnd": 18 },
+      { "text": "town.", "start": 1.29, "end": 1.805, "charStart": 19, "charEnd": 24 }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vote/we-vote-for-the-class-leader.mp3": {
+    "text": "We vote for the class leader.",
+    "duration": 2.16,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.29, "charStart": 0, "charEnd": 2 },
+      { "text": "vote", "start": 0.29, "end": 0.74, "charStart": 3, "charEnd": 7 },
+      { "text": "for", "start": 0.74, "end": 0.95, "charStart": 8, "charEnd": 11 },
+      { "text": "the", "start": 0.95, "end": 1.09, "charStart": 12, "charEnd": 15 },
+      { "text": "class", "start": 1.09, "end": 1.5, "charStart": 16, "charEnd": 21 },
+      { "text": "leader.", "start": 1.5, "end": 1.99, "charStart": 22, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vote/let-s-vote-for-a-name.mp3": {
+    "text": "Let's vote for a name.",
+    "duration": 1.76,
+    "words": [
+      { "text": "Let's", "start": 0.065, "end": 0.47, "charStart": 0, "charEnd": 5 },
+      { "text": "vote", "start": 0.47, "end": 0.82, "charStart": 6, "charEnd": 10 },
+      { "text": "for", "start": 0.82, "end": 1.03, "charStart": 11, "charEnd": 14 },
+      { "text": "a", "start": 1.03, "end": 1.13, "charStart": 15, "charEnd": 16 },
+      { "text": "name.", "start": 1.13, "end": 1.555, "charStart": 17, "charEnd": 22 }
+    ]
+  }
+}

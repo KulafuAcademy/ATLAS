@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thaw/the-snow-will-thaw-in-spring.mp3": {
+    "text": "The snow will thaw in spring.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.095, "end": 0.29, "charStart": 0, "charEnd": 3 },
+      { "text": "snow", "start": 0.29, "end": 0.68, "charStart": 4, "charEnd": 8 },
+      { "text": "will", "start": 0.68, "end": 0.955, "charStart": 9, "charEnd": 13 },
+      { "text": "thaw", "start": 1.07, "end": 1.48, "charStart": 14, "charEnd": 18 },
+      { "text": "in", "start": 1.48, "end": 1.71, "charStart": 19, "charEnd": 21 },
+      { "text": "spring.", "start": 1.71, "end": 2.335, "charStart": 22, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thaw/thaw-the-fish-before-you-cook-it.mp3": {
+    "text": "Thaw the fish before you cook it.",
+    "duration": 2.48,
+    "words": [
+      { "text": "Thaw", "start": 0.165, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.39, "end": 0.59, "charStart": 5, "charEnd": 8 },
+      { "text": "fish", "start": 0.59, "end": 1.04, "charStart": 9, "charEnd": 13 },
+      { "text": "before", "start": 1.04, "end": 1.57, "charStart": 14, "charEnd": 20 },
+      { "text": "you", "start": 1.57, "end": 1.74, "charStart": 21, "charEnd": 24 },
+      { "text": "cook", "start": 1.74, "end": 2.02, "charStart": 25, "charEnd": 29 },
+      { "text": "it.", "start": 2.02, "end": 2.285, "charStart": 30, "charEnd": 33 }
+    ]
+  }
+}

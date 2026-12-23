@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/those/those-are-my-shoes.mp3": {
+    "text": "Those are my shoes.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Those", "start": 0.065, "end": 0.53, "charStart": 0, "charEnd": 5 },
+      { "text": "are", "start": 0.53, "end": 0.77, "charStart": 6, "charEnd": 9 },
+      { "text": "my", "start": 0.77, "end": 1.05, "charStart": 10, "charEnd": 12 },
+      { "text": "shoes.", "start": 1.05, "end": 1.69, "charStart": 13, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/those/i-like-those-flowers.mp3": {
+    "text": "I like those flowers.",
+    "duration": 1.84,
+    "words": [
+      { "text": "I", "start": 0.12, "end": 0.3, "charStart": 0, "charEnd": 1 },
+      { "text": "like", "start": 0.3, "end": 0.63, "charStart": 2, "charEnd": 6 },
+      { "text": "those", "start": 0.63, "end": 0.92, "charStart": 7, "charEnd": 12 },
+      { "text": "flowers.", "start": 0.92, "end": 1.66, "charStart": 13, "charEnd": 21 }
+    ]
+  }
+}

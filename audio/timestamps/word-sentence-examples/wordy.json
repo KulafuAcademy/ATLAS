@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wordy/this-letter-is-too-wordy.mp3": {
+    "text": "This letter is too wordy.",
+    "duration": 2.32,
+    "words": [
+      { "text": "This", "start": 0.04, "end": 0.37, "charStart": 0, "charEnd": 4 },
+      { "text": "letter", "start": 0.37, "end": 0.88, "charStart": 5, "charEnd": 11 },
+      { "text": "is", "start": 0.88, "end": 1.11, "charStart": 12, "charEnd": 14 },
+      { "text": "too", "start": 1.11, "end": 1.5, "charStart": 15, "charEnd": 18 },
+      { "text": "wordy.", "start": 1.5, "end": 2.23, "charStart": 19, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wordy/make-your-answer-short-not-wordy.mp3": {
+    "text": "Make your answer short, not wordy.",
+    "duration": 3.04,
+    "words": [
+      { "text": "Make", "start": 0.065, "end": 0.33, "charStart": 0, "charEnd": 4 },
+      { "text": "your", "start": 0.33, "end": 0.55, "charStart": 5, "charEnd": 9 },
+      { "text": "answer", "start": 0.55, "end": 0.99, "charStart": 10, "charEnd": 16 },
+      { "text": "short,", "start": 0.99, "end": 1.525, "charStart": 17, "charEnd": 23 },
+      { "text": "not", "start": 1.9, "end": 2.29, "charStart": 24, "charEnd": 27 },
+      { "text": "wordy.", "start": 2.29, "end": 2.88, "charStart": 28, "charEnd": 34 }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blown/my-hat-was-blown-away.mp3": {
+    "text": "My hat was blown away!",
+    "duration": 2.4,
+    "words": [
+      { "text": "My", "start": 0.06, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "hat", "start": 0.37, "end": 0.78, "charStart": 3, "charEnd": 6 },
+      { "text": "was", "start": 0.78, "end": 1.03, "charStart": 7, "charEnd": 10 },
+      { "text": "blown", "start": 1.03, "end": 1.56, "charStart": 11, "charEnd": 16 },
+      { "text": "away!", "start": 1.56, "end": 2.225, "charStart": 17, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blown/the-leaves-were-blown-away.mp3": {
+    "text": "The leaves were blown away.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.035, "end": 0.24, "charStart": 0, "charEnd": 3 },
+      { "text": "leaves", "start": 0.24, "end": 0.79, "charStart": 4, "charEnd": 10 },
+      { "text": "were", "start": 0.79, "end": 1.05, "charStart": 11, "charEnd": 15 },
+      { "text": "blown", "start": 1.05, "end": 1.52, "charStart": 16, "charEnd": 21 },
+      { "text": "away.", "start": 1.52, "end": 2.11, "charStart": 22, "charEnd": 27 }
+    ]
+  }
+}

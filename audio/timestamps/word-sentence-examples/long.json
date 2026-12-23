@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/long/my-hair-is-long.mp3": {
+    "text": "My hair is long.",
+    "duration": 1.92,
+    "words": [
+      { "text": "My", "start": 0.08, "end": 0.38, "charStart": 0, "charEnd": 2 },
+      { "text": "hair", "start": 0.38, "end": 0.87, "charStart": 3, "charEnd": 7 },
+      { "text": "is", "start": 0.87, "end": 1.14, "charStart": 8, "charEnd": 10 },
+      { "text": "long.", "start": 1.14, "end": 1.74, "charStart": 11, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/long/a-snake-is-long.mp3": {
+    "text": "A snake is long.",
+    "duration": 2.08,
+    "words": [
+      { "text": "A", "start": 0.11, "end": 0.25, "charStart": 0, "charEnd": 1 },
+      { "text": "snake", "start": 0.25, "end": 0.92, "charStart": 2, "charEnd": 7 },
+      { "text": "is", "start": 0.92, "end": 1.21, "charStart": 8, "charEnd": 10 },
+      { "text": "long.", "start": 1.21, "end": 1.88, "charStart": 11, "charEnd": 16 }
+    ]
+  }
+}

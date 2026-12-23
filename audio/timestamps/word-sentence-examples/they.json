@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/they/they-are-my-friends.mp3": {
+    "text": "They are my friends.",
+    "duration": 1.76,
+    "words": [
+      { "text": "They", "start": 0.215, "end": 0.5, "charStart": 0, "charEnd": 4 },
+      { "text": "are", "start": 0.5, "end": 0.67, "charStart": 5, "charEnd": 8 },
+      { "text": "my", "start": 0.67, "end": 0.88, "charStart": 9, "charEnd": 11 },
+      { "text": "friends.", "start": 0.88, "end": 1.61, "charStart": 12, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/they/they-play-soccer-after-school.mp3": {
+    "text": "They play soccer after school.",
+    "duration": 2.4,
+    "words": [
+      { "text": "They", "start": 0.1, "end": 0.34, "charStart": 0, "charEnd": 4 },
+      { "text": "play", "start": 0.34, "end": 0.64, "charStart": 5, "charEnd": 9 },
+      { "text": "soccer", "start": 0.64, "end": 1.29, "charStart": 10, "charEnd": 16 },
+      { "text": "after", "start": 1.29, "end": 1.68, "charStart": 17, "charEnd": 22 },
+      { "text": "school.", "start": 1.68, "end": 2.22, "charStart": 23, "charEnd": 30 }
+    ]
+  }
+}

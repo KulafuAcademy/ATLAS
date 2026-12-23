@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sew/grandma-can-sew.mp3": {
+    "text": "Grandma can sew.",
+    "duration": 1.76,
+    "words": [
+      { "text": "Grandma", "start": 0.055, "end": 0.72, "charStart": 0, "charEnd": 7 },
+      { "text": "can", "start": 0.72, "end": 1.02, "charStart": 8, "charEnd": 11 },
+      { "text": "sew.", "start": 1.02, "end": 1.575, "charStart": 12, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sew/can-you-sew-this-button.mp3": {
+    "text": "Can you sew this button?",
+    "duration": 1.76,
+    "words": [
+      { "text": "Can", "start": 0.08, "end": 0.25, "charStart": 0, "charEnd": 3 },
+      { "text": "you", "start": 0.25, "end": 0.49, "charStart": 4, "charEnd": 7 },
+      { "text": "sew", "start": 0.49, "end": 0.82, "charStart": 8, "charEnd": 11 },
+      { "text": "this", "start": 0.82, "end": 1.09, "charStart": 12, "charEnd": 16 },
+      { "text": "button?", "start": 1.09, "end": 1.56, "charStart": 17, "charEnd": 24 }
+    ]
+  }
+}

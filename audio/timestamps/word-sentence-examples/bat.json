@@ -1,0 +1,50 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/a-bat-sleeps-in-the-day.mp3": {
+    "text": "A bat sleeps in the day.",
+    "duration": 2.4,
+    "words": [
+      { "text": "A", "start": 0.115, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "bat", "start": 0.26, "end": 0.755, "charStart": 2, "charEnd": 5 },
+      { "text": "sleeps", "start": 0.865, "end": 1.48, "charStart": 6, "charEnd": 12 },
+      { "text": "in", "start": 1.48, "end": 1.66, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.66, "end": 1.79, "charStart": 16, "charEnd": 19 },
+      { "text": "day.", "start": 1.79, "end": 2.215, "charStart": 20, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/the-bat-flies-at-night.mp3": {
+    "text": "The bat flies at night.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "bat", "start": 0.31, "end": 0.81, "charStart": 4, "charEnd": 7 },
+      { "text": "flies", "start": 0.97, "end": 1.43, "charStart": 8, "charEnd": 13 },
+      { "text": "at", "start": 1.43, "end": 1.65, "charStart": 14, "charEnd": 16 },
+      { "text": "night.", "start": 1.65, "end": 2.205, "charStart": 17, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/i-hit-the-ball-with-a-bat.mp3": {
+    "text": "I hit the ball with a bat.",
+    "duration": 2.24,
+    "words": [
+      { "text": "I", "start": 0.095, "end": 0.24, "charStart": 0, "charEnd": 1 },
+      { "text": "hit", "start": 0.24, "end": 0.54, "charStart": 2, "charEnd": 5 },
+      { "text": "the", "start": 0.54, "end": 0.69, "charStart": 6, "charEnd": 9 },
+      { "text": "ball", "start": 0.69, "end": 1.12, "charStart": 10, "charEnd": 14 },
+      { "text": "with", "start": 1.12, "end": 1.41, "charStart": 15, "charEnd": 19 },
+      { "text": "a", "start": 1.41, "end": 1.51, "charStart": 20, "charEnd": 21 },
+      { "text": "bat.", "start": 1.51, "end": 2.045, "charStart": 22, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/my-bat-is-made-of-wood.mp3": {
+    "text": "My bat is made of wood.",
+    "duration": 2.24,
+    "words": [
+      { "text": "My", "start": 0.06, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "bat", "start": 0.37, "end": 0.92, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.92, "end": 1.16, "charStart": 7, "charEnd": 9 },
+      { "text": "made", "start": 1.16, "end": 1.42, "charStart": 10, "charEnd": 14 },
+      { "text": "of", "start": 1.42, "end": 1.55, "charStart": 15, "charEnd": 17 },
+      { "text": "wood.", "start": 1.55, "end": 2.035, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

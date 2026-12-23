@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lent/i-lent-ken-my-pencil.mp3": {
+    "text": "I lent Ken my pencil.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "lent", "start": 0.26, "end": 0.61, "charStart": 2, "charEnd": 6 },
+      { "text": "Ken", "start": 0.61, "end": 1.02, "charStart": 7, "charEnd": 10 },
+      { "text": "my", "start": 1.02, "end": 1.24, "charStart": 11, "charEnd": 13 },
+      { "text": "pencil.", "start": 1.24, "end": 1.865, "charStart": 14, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lent/she-lent-me-a-book.mp3": {
+    "text": "She lent me a book.",
+    "duration": 1.68,
+    "words": [
+      { "text": "She", "start": 0.07, "end": 0.35, "charStart": 0, "charEnd": 3 },
+      { "text": "lent", "start": 0.35, "end": 0.69, "charStart": 4, "charEnd": 8 },
+      { "text": "me", "start": 0.69, "end": 0.9, "charStart": 9, "charEnd": 11 },
+      { "text": "a", "start": 0.9, "end": 1.02, "charStart": 12, "charEnd": 13 },
+      { "text": "book.", "start": 1.02, "end": 1.495, "charStart": 14, "charEnd": 19 }
+    ]
+  }
+}

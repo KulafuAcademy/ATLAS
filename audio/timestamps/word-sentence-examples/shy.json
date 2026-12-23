@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shy/my-little-sister-is-shy.mp3": {
+    "text": "My little sister is shy.",
+    "duration": 2.32,
+    "words": [
+      { "text": "My", "start": 0.11, "end": 0.39, "charStart": 0, "charEnd": 2 },
+      { "text": "little", "start": 0.39, "end": 0.74, "charStart": 3, "charEnd": 9 },
+      { "text": "sister", "start": 0.74, "end": 1.3, "charStart": 10, "charEnd": 16 },
+      { "text": "is", "start": 1.3, "end": 1.5, "charStart": 17, "charEnd": 19 },
+      { "text": "shy.", "start": 1.5, "end": 2.13, "charStart": 20, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shy/don-t-be-shy-say-hello.mp3": {
+    "text": "Don't be shy. Say hello!",
+    "duration": 2.4,
+    "words": [
+      { "text": "Don't", "start": 0.1, "end": 0.37, "charStart": 0, "charEnd": 5 },
+      { "text": "be", "start": 0.37, "end": 0.54, "charStart": 6, "charEnd": 8 },
+      { "text": "shy.", "start": 0.54, "end": 1.085, "charStart": 9, "charEnd": 13 },
+      { "text": "Say", "start": 1.375, "end": 1.65, "charStart": 14, "charEnd": 17 },
+      { "text": "hello!", "start": 1.65, "end": 2.23, "charStart": 18, "charEnd": 24 }
+    ]
+  }
+}

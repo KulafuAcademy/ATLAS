@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lap/the-cat-sits-on-my-lap.mp3": {
+    "text": "The cat sits on my lap.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "cat", "start": 0.28, "end": 0.79, "charStart": 4, "charEnd": 7 },
+      { "text": "sits", "start": 0.79, "end": 1.23, "charStart": 8, "charEnd": 12 },
+      { "text": "on", "start": 1.23, "end": 1.38, "charStart": 13, "charEnd": 15 },
+      { "text": "my", "start": 1.38, "end": 1.57, "charStart": 16, "charEnd": 18 },
+      { "text": "lap.", "start": 1.57, "end": 2.045, "charStart": 19, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lap/put-your-hands-in-your-lap.mp3": {
+    "text": "Put your hands in your lap.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Put", "start": 0.09, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "your", "start": 0.28, "end": 0.51, "charStart": 4, "charEnd": 8 },
+      { "text": "hands", "start": 0.51, "end": 1.01, "charStart": 9, "charEnd": 14 },
+      { "text": "in", "start": 1.01, "end": 1.17, "charStart": 15, "charEnd": 17 },
+      { "text": "your", "start": 1.17, "end": 1.35, "charStart": 18, "charEnd": 22 },
+      { "text": "lap.", "start": 1.35, "end": 1.82, "charStart": 23, "charEnd": 27 }
+    ]
+  }
+}

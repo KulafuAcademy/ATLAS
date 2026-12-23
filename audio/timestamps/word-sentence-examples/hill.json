@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hill/we-run-up-the-hill.mp3": {
+    "text": "We run up the hill.",
+    "duration": 1.92,
+    "words": [
+      { "text": "We", "start": 0.1, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "run", "start": 0.37, "end": 0.84, "charStart": 3, "charEnd": 6 },
+      { "text": "up", "start": 0.84, "end": 1.12, "charStart": 7, "charEnd": 9 },
+      { "text": "the", "start": 1.12, "end": 1.31, "charStart": 10, "charEnd": 13 },
+      { "text": "hill.", "start": 1.31, "end": 1.76, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hill/there-is-a-tree-on-the-hill.mp3": {
+    "text": "There is a tree on the hill.",
+    "duration": 2.16,
+    "words": [
+      { "text": "There", "start": 0.07, "end": 0.38, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.38, "end": 0.53, "charStart": 6, "charEnd": 8 },
+      { "text": "a", "start": 0.53, "end": 0.67, "charStart": 9, "charEnd": 10 },
+      { "text": "tree", "start": 0.67, "end": 1.14, "charStart": 11, "charEnd": 15 },
+      { "text": "on", "start": 1.14, "end": 1.36, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.36, "end": 1.51, "charStart": 19, "charEnd": 22 },
+      { "text": "hill.", "start": 1.51, "end": 1.97, "charStart": 23, "charEnd": 28 }
+    ]
+  }
+}

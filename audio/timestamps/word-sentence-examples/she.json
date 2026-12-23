@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she/she-is-my-friend.mp3": {
+    "text": "She is my friend.",
+    "duration": 1.6,
+    "words": [
+      { "text": "She", "start": 0.06, "end": 0.42, "charStart": 0, "charEnd": 3 },
+      { "text": "is", "start": 0.42, "end": 0.62, "charStart": 4, "charEnd": 6 },
+      { "text": "my", "start": 0.62, "end": 0.82, "charStart": 7, "charEnd": 9 },
+      { "text": "friend.", "start": 0.82, "end": 1.41, "charStart": 10, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she/she-is-my-sister.mp3": {
+    "text": "She is my sister.",
+    "duration": 1.68,
+    "words": [
+      { "text": "She", "start": 0.045, "end": 0.41, "charStart": 0, "charEnd": 3 },
+      { "text": "is", "start": 0.41, "end": 0.63, "charStart": 4, "charEnd": 6 },
+      { "text": "my", "start": 0.63, "end": 0.85, "charStart": 7, "charEnd": 9 },
+      { "text": "sister.", "start": 0.85, "end": 1.52, "charStart": 10, "charEnd": 17 }
+    ]
+  }
+}

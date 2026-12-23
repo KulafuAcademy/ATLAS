@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/same/we-are-in-the-same-class.mp3": {
+    "text": "We are in the same class.",
+    "duration": 2.08,
+    "words": [
+      { "text": "We", "start": 0.1, "end": 0.34, "charStart": 0, "charEnd": 2 },
+      { "text": "are", "start": 0.34, "end": 0.51, "charStart": 3, "charEnd": 6 },
+      { "text": "in", "start": 0.51, "end": 0.63, "charStart": 7, "charEnd": 9 },
+      { "text": "the", "start": 0.63, "end": 0.78, "charStart": 10, "charEnd": 13 },
+      { "text": "same", "start": 0.78, "end": 1.1, "charStart": 14, "charEnd": 18 },
+      { "text": "class.", "start": 1.1, "end": 1.77, "charStart": 19, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/same/we-have-the-same-bag.mp3": {
+    "text": "We have the same bag.",
+    "duration": 1.76,
+    "words": [
+      { "text": "We", "start": 0.065, "end": 0.26, "charStart": 0, "charEnd": 2 },
+      { "text": "have", "start": 0.26, "end": 0.51, "charStart": 3, "charEnd": 7 },
+      { "text": "the", "start": 0.51, "end": 0.68, "charStart": 8, "charEnd": 11 },
+      { "text": "same", "start": 0.68, "end": 1.02, "charStart": 12, "charEnd": 16 },
+      { "text": "bag.", "start": 1.02, "end": 1.595, "charStart": 17, "charEnd": 21 }
+    ]
+  }
+}
