@@ -5455,7 +5455,10 @@
         "bat-bad",
         "cup-cub"
       ],
-      "textSent": "a.",
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-23T08_23_34_QMJ_ivc_s100_sim85_v4_QMJ_a.mp3",
+      "textSent": "[unstressed short] a",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) with the [unstressed short] audio tag, so it is the weak form (\"uh\"); replaced the generated clip.",
       "date": "2026-12-23"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/add.mp3": {
