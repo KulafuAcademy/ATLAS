@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import {
-  getPublicAudioPath,
+  audioUrl,
   useExclusiveAudio,
 } from "@/components/training/audio";
 import {
@@ -131,7 +131,7 @@ export function QuickTest({
     // previous question doesn't show on this one's button.
     const started = play(
       `question:${index}`,
-      getPublicAudioPath("words", pair.soundFocus, targetWord),
+      audioUrl.pairWord(pair, targetWord),
       targetWord,
     );
     if (started) setPlayed(true);
