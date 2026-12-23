@@ -24,6 +24,2634 @@
     "tongueTwisters": "Google Sheet \"Tongue Twister Content Check\" (15s23G_fBu7f_30McT2SPCSQGHuQqCGfglUFS0r4P9CQ); the Comment column is used when a row has one."
   },
   "clips": {
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/a.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load",
+        "royal-loyal",
+        "crash-clash",
+        "robe-rove",
+        "blew-view",
+        "bile-vile",
+        "same-shame",
+        "sack-shack",
+        "sin-shin",
+        "bit-beat",
+        "grin-green",
+        "pick-peak",
+        "mill-meal",
+        "thigh-sight",
+        "other-udder",
+        "seat-seed",
+        "buck-bug"
+      ],
+      "textSent": "a.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/again.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "robe-rove"
+      ],
+      "textSent": "again.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/all.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "three-free",
+        "they-day"
+      ],
+      "textSent": "all.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/and.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "correct-collect",
+        "crash-clash",
+        "robe-rove",
+        "sell-shell",
+        "sew-show",
+        "safe-save"
+      ],
+      "textSent": "and.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/another.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sell-shell"
+      ],
+      "textSent": "another.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/are.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "three-free"
+      ],
+      "textSent": "are.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/as.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rice-rise"
+      ],
+      "textSent": "as.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/at.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "beer-veer",
+        "sew-show",
+        "pick-peak",
+        "mill-meal"
+      ],
+      "textSent": "at.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/back.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet"
+      ],
+      "textSent": "back.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bad.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile"
+      ],
+      "textSent": "bad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/ball.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hit-hid"
+      ],
+      "textSent": "ball.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/ban.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "ban-van"
+      ],
+      "textSent": "ban.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/ban.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bay.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "blew-view"
+      ],
+      "textSent": "bay.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/be.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet",
+        "mat-mad"
+      ],
+      "textSent": "be.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/beat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bit-beat"
+      ],
+      "textSent": "beat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/beat.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-bed"
+      ],
+      "textSent": "bed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bed.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/beer.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "beer-veer"
+      ],
+      "textSent": "beer.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/beer.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/before.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "frame-flame"
+      ],
+      "textSent": "before.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/behind.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hit-hid"
+      ],
+      "textSent": "behind.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/berry.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "pick-peak"
+      ],
+      "textSent": "berry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/best.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "best-vest"
+      ],
+      "textSent": "best.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/best.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bet.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet",
+        "bet-bed"
+      ],
+      "textSent": "bet.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bet.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/big.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "grin-green",
+        "mill-meal"
+      ],
+      "textSent": "big.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bile.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile"
+      ],
+      "textSent": "bile.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bile.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bird.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "safe-save"
+      ],
+      "textSent": "bird.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bit.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bit-beat"
+      ],
+      "textSent": "bit.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bit.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/blew.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "blew-view"
+      ],
+      "textSent": "blew.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/blew.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bolt.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bolt-volt"
+      ],
+      "textSent": "bolt.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bolt.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/both.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet"
+      ],
+      "textSent": "both.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bought.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "best-vest"
+      ],
+      "textSent": "bought.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bow.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bow-vow"
+      ],
+      "textSent": "bough.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bow.mp3",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/boy.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bit-beat"
+      ],
+      "textSent": "boy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/brave.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "buck-bug"
+      ],
+      "textSent": "brave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/breathe.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed"
+      ],
+      "textSent": "breathe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/breathe.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/breed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed"
+      ],
+      "textSent": "breed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/breed.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/breeze.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "blew-view"
+      ],
+      "textSent": "breeze.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/brew.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile"
+      ],
+      "textSent": "brew.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/buck.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "buck-bug"
+      ],
+      "textSent": "buck.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/buck.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/bug.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bit-beat",
+        "buck-bug"
+      ],
+      "textSent": "bug.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/bug.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/by.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "bet-vet",
+        "best-vest",
+        "blew-view",
+        "rebel-revel"
+      ],
+      "textSent": "by.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/cab.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "cap-cab"
+      ],
+      "textSent": "cab.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/cab.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/can.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "see-she"
+      ],
+      "textSent": "can.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/cap.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "cap-cab"
+      ],
+      "textSent": "cap.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/cap.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/check.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bolt-volt"
+      ],
+      "textSent": "check.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/clash.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "crash-clash"
+      ],
+      "textSent": "clash.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/clash.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/clear.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "crash-clash"
+      ],
+      "textSent": "clear.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/cold.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "it-eat"
+      ],
+      "textSent": "cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/collect.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "correct-collect"
+      ],
+      "textSent": "collect.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/collect.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/computer.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "lap-lab"
+      ],
+      "textSent": "computer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/correct.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "correct-collect"
+      ],
+      "textSent": "correct.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/correct.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/cow.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "other-udder"
+      ],
+      "textSent": "cow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/cozy.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-bed"
+      ],
+      "textSent": "cozy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/crash.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "crash-clash"
+      ],
+      "textSent": "crash.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/crash.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/crossed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "crash-clash"
+      ],
+      "textSent": "crossed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dare.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "there-dare"
+      ],
+      "textSent": "dare.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/dare.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dashed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "dock-dog"
+      ],
+      "textSent": "dashed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/day.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "they-day"
+      ],
+      "textSent": "day.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/day.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/diver.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thank-sank"
+      ],
+      "textSent": "diver.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/do.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read",
+        "there-dare"
+      ],
+      "textSent": "do.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dock.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "dock-dog"
+      ],
+      "textSent": "dock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/dock.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dog.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "dock-dog"
+      ],
+      "textSent": "dog.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/dog.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/don-t.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed",
+        "mat-mad"
+      ],
+      "textSent": "don't.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dough.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "though-dough"
+      ],
+      "textSent": "dough.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/dough.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/down.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load",
+        "dock-dog"
+      ],
+      "textSent": "down.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dragon.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed"
+      ],
+      "textSent": "dragon.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/dress.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sew-show"
+      ],
+      "textSent": "dress.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/eat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "it-eat",
+        "rice-rise"
+      ],
+      "textSent": "eat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/eat.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/feel.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "free-flee"
+      ],
+      "textSent": "feel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/feet.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet"
+      ],
+      "textSent": "feet.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/feet.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/fit.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet"
+      ],
+      "textSent": "fit.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/fit.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/flame.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "frame-flame"
+      ],
+      "textSent": "flame.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/flame.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/flee.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "free-flee",
+        "three-free"
+      ],
+      "textSent": "flee.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/flee.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/flickers.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "frame-flame"
+      ],
+      "textSent": "flickers.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/fly.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fry-fly"
+      ],
+      "textSent": "fly.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/fly.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/for.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sake-shake",
+        "thank-sank"
+      ],
+      "textSent": "for.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/frame.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "frame-flame"
+      ],
+      "textSent": "frame.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/frame.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/free.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "free-flee",
+        "three-free"
+      ],
+      "textSent": "free.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/free.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/freely.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "free-flee"
+      ],
+      "textSent": "freely.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/fresh.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fry-fly"
+      ],
+      "textSent": "fresh.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/fries.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fry-fly"
+      ],
+      "textSent": "fries.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/frogs.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "three-free"
+      ],
+      "textSent": "frogs.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/from.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fry-fly"
+      ],
+      "textSent": "from.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/fryer.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fry-fly"
+      ],
+      "textSent": "fryer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/get.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read"
+      ],
+      "textSent": "get.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/go.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "there-dare"
+      ],
+      "textSent": "go.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/goes.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "though-dough"
+      ],
+      "textSent": "goes.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/grass.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "grin-green"
+      ],
+      "textSent": "grass.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/green.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "grin-green",
+        "three-free"
+      ],
+      "textSent": "green.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/green.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/grin.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "grin-green"
+      ],
+      "textSent": "grin.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/grin.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/had.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "grin-green",
+        "mill-meal",
+        "other-udder"
+      ],
+      "textSent": "had.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/has.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sack-shack"
+      ],
+      "textSent": "has.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/hat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mat-mad"
+      ],
+      "textSent": "hat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/have.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "same-shame"
+      ],
+      "textSent": "have.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/he.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hill-heal",
+        "grin-green"
+      ],
+      "textSent": "he.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/heal.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hill-heal"
+      ],
+      "textSent": "heal.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/heal.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/hid.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hit-hid"
+      ],
+      "textSent": "hid.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/hid.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/hill.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hill-heal",
+        "pick-peak"
+      ],
+      "textSent": "hill.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/hill.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/his.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sin-shin"
+      ],
+      "textSent": "his.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/hit.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hit-hid"
+      ],
+      "textSent": "hit.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/hit.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/hot.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "it-eat"
+      ],
+      "textSent": "hot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/huge.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "other-udder"
+      ],
+      "textSent": "huge.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/i.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet",
+        "sell-shell",
+        "so-show",
+        "think-sink",
+        "thaw-saw",
+        "bet-bed"
+      ],
+      "textSent": "I.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/ice.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thaw-saw"
+      ],
+      "textSent": "ice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/in.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "robe-rove",
+        "said-shed",
+        "cap-cab"
+      ],
+      "textSent": "in.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/is.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile",
+        "same-shame",
+        "sin-shin",
+        "mat-mad"
+      ],
+      "textSent": "is.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/it.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "same-shame",
+        "sew-show",
+        "sin-shin",
+        "rid-read",
+        "it-eat",
+        "thaw-saw",
+        "though-dough",
+        "safe-save"
+      ],
+      "textSent": "it.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/it.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/keep.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "safe-save"
+      ],
+      "textSent": "keep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/kick.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sin-shin"
+      ],
+      "textSent": "kick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/know.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "so-show"
+      ],
+      "textSent": "know.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/lab.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "lap-lab"
+      ],
+      "textSent": "lab.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/lab.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/lap.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "lap-lab"
+      ],
+      "textSent": "lap.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/lap.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/laptop.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "lap-lab"
+      ],
+      "textSent": "laptop.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/leader.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "royal-loyal"
+      ],
+      "textSent": "leader.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/leave.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "cap-cab"
+      ],
+      "textSent": "leave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/left.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "beer-veer"
+      ],
+      "textSent": "left.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/light.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "road-load"
+      ],
+      "textSent": "light.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/light.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/like.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "other-udder"
+      ],
+      "textSent": "like.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/list.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "correct-collect"
+      ],
+      "textSent": "list.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/little.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "safe-save",
+        "buck-bug"
+      ],
+      "textSent": "little.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/load.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load"
+      ],
+      "textSent": "load.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/load.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/lock.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rock-lock"
+      ],
+      "textSent": "lock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/lock.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/love.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-bed"
+      ],
+      "textSent": "love.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/loyal.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "royal-loyal"
+      ],
+      "textSent": "loyal.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/loyal.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/lucky.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "seat-seed"
+      ],
+      "textSent": "lucky.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/mad.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mat-mad"
+      ],
+      "textSent": "mad.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/mad.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/man.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hill-heal"
+      ],
+      "textSent": "man.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/mat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mat-mad"
+      ],
+      "textSent": "mat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/mat.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/meal.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mill-meal"
+      ],
+      "textSent": "meal.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/meal.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/meter.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bolt-volt"
+      ],
+      "textSent": "meter.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/milkshake.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sake-shake"
+      ],
+      "textSent": "milkshake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/mill.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mill-meal"
+      ],
+      "textSent": "mill.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/mill.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/more.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bow-vow"
+      ],
+      "textSent": "more.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/my.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sake-shake",
+        "fit-feet"
+      ],
+      "textSent": "my.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/name.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "same-shame"
+      ],
+      "textSent": "name.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/near.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed"
+      ],
+      "textSent": "near.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/next.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "ban-van"
+      ],
+      "textSent": "next.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/no.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bow-vow",
+        "other-udder"
+      ],
+      "textSent": "no.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/not.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read",
+        "there-dare"
+      ],
+      "textSent": "not.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/now.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bow-vow"
+      ],
+      "textSent": "now.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/of.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read",
+        "pick-peak"
+      ],
+      "textSent": "of.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/old.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "mill-meal"
+      ],
+      "textSent": "old.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/on.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "price-place",
+        "sit-seat",
+        "hill-heal",
+        "grin-green",
+        "thigh-sight",
+        "buck-bug",
+        "mat-mad",
+        "lap-lab"
+      ],
+      "textSent": "on.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/one.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sell-shell"
+      ],
+      "textSent": "one.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/or.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "it-eat"
+      ],
+      "textSent": "or.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/other.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "other-udder"
+      ],
+      "textSent": "other.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/other.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/oven.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "though-dough"
+      ],
+      "textSent": "oven.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/over.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "there-dare"
+      ],
+      "textSent": "over.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/pants.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sort-short"
+      ],
+      "textSent": "pants.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/peak.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "pick-peak"
+      ],
+      "textSent": "peak.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/peak.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/pick.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "pick-peak"
+      ],
+      "textSent": "pick.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/pick.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/place.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "price-place"
+      ],
+      "textSent": "place.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/place.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/plant.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "seat-seed"
+      ],
+      "textSent": "plant.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/play.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "they-day"
+      ],
+      "textSent": "play.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/please.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sit-seat"
+      ],
+      "textSent": "please.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/price.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "price-place"
+      ],
+      "textSent": "price.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/price.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/proper.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "price-place"
+      ],
+      "textSent": "proper.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/put.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "lap-lab"
+      ],
+      "textSent": "put.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rare.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "breathe-breed"
+      ],
+      "textSent": "rare.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/read.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "rid-read"
+      ],
+      "textSent": "reed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/read.mp3",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rebels.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rebel-revel"
+      ],
+      "textSent": "rebels.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/red.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "said-shed",
+        "sit-seat",
+        "fit-feet",
+        "cap-cab"
+      ],
+      "textSent": "red.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/result.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "correct-collect"
+      ],
+      "textSent": "result.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/revel.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rebel-revel"
+      ],
+      "textSent": "revel.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/revel.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rice.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rice-rise"
+      ],
+      "textSent": "rice.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/rice.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rid.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read"
+      ],
+      "textSent": "rid.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/rid.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/right.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "correct-collect"
+      ],
+      "textSent": "right.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/right.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rise.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rice-rise"
+      ],
+      "textSent": "rise.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/rise.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/river.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rebel-revel"
+      ],
+      "textSent": "river.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/road.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load"
+      ],
+      "textSent": "road.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/road.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/robe.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "robe-rove"
+      ],
+      "textSent": "robe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/robe.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rock.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rock-lock"
+      ],
+      "textSent": "rock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/rock.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/roll.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load"
+      ],
+      "textSent": "roll.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/room.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "crash-clash"
+      ],
+      "textSent": "room.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/rove.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "robe-rove"
+      ],
+      "textSent": "rove.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/rove.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/royal.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "royal-loyal"
+      ],
+      "textSent": "royal.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/royal.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/run.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thigh-sight"
+      ],
+      "textSent": "run.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sack.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sack-shack"
+      ],
+      "textSent": "sack.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sack.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/safe.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "safe-save"
+      ],
+      "textSent": "safe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/safe.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/said.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "said-shed"
+      ],
+      "textSent": "said.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/said.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sake.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sake-shake"
+      ],
+      "source": "manual",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sake.mp3",
+      "note": "Supplied recording; replaced the generated clip."
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/same.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "same-shame"
+      ],
+      "textSent": "same.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/same.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sank.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thank-sank"
+      ],
+      "textSent": "sank.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sank.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "buck-bug"
+      ],
+      "textSent": "sat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/save.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "said-shed",
+        "safe-save"
+      ],
+      "textSent": "save.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/save.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/saw.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thaw-saw"
+      ],
+      "textSent": "saw.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/saw.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sea.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "see-she"
+      ],
+      "textSent": "sea.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/seat.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sit-seat",
+        "seat-seed"
+      ],
+      "textSent": "seat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/seat.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/see.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "see-she",
+        "it-eat"
+      ],
+      "textSent": "see.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/see.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/seed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "seat-seed"
+      ],
+      "textSent": "seed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/seed.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sell.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sell-shell"
+      ],
+      "textSent": "sell.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sell.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/seven.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet"
+      ],
+      "textSent": "seven.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sew.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sew-show"
+      ],
+      "textSent": "sew.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sew.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shack.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sack-shack"
+      ],
+      "textSent": "shack.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shack.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shake.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sake-shake"
+      ],
+      "textSent": "shake.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shake.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shame.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "same-shame"
+      ],
+      "textSent": "shame.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shame.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/she.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "see-she",
+        "said-shed",
+        "hit-hid"
+      ],
+      "textSent": "she.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/she.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "said-shed"
+      ],
+      "textSent": "shed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shed.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sheep.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "slip-sleep"
+      ],
+      "textSent": "sheep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shell.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sell-shell"
+      ],
+      "textSent": "shell.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shell.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shin.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sin-shin"
+      ],
+      "textSent": "shin.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/shin.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/ship.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "think-sink"
+      ],
+      "textSent": "ship.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/shoes.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet"
+      ],
+      "textSent": "shoes.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/short.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sort-short",
+        "sack-shack"
+      ],
+      "textSent": "short.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/short.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/show.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sew-show",
+        "so-show"
+      ],
+      "textSent": "show.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/show.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sight.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thigh-sight"
+      ],
+      "textSent": "sight.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sight.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sin.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sin-shin"
+      ],
+      "textSent": "sin.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sin.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sink.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "think-sink"
+      ],
+      "textSent": "sink.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sink.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sit.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sit-seat"
+      ],
+      "textSent": "sit.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sit.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sleep.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "slip-sleep"
+      ],
+      "textSent": "sleep.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sleep.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/slip.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "slip-sleep"
+      ],
+      "textSent": "slip.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/slip.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/so.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "so-show"
+      ],
+      "textSent": "so.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/so.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/socks.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sort-short"
+      ],
+      "textSent": "socks.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/soft.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sack-shack"
+      ],
+      "textSent": "soft.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sort.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "sort-short"
+      ],
+      "textSent": "sort.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/sort.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/stayed.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "royal-loyal"
+      ],
+      "textSent": "stayed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/strong.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thigh-sight"
+      ],
+      "textSent": "strong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/sun.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rice-rise"
+      ],
+      "textSent": "sun.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/take.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "seat-seed"
+      ],
+      "textSent": "take.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/thank.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thank-sank"
+      ],
+      "textSent": "thank.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/thank.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/that.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thank-sank"
+      ],
+      "textSent": "that.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/thaw.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thaw-saw",
+        "though-dough"
+      ],
+      "textSent": "thaw.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/thaw.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/the.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "right-light",
+        "road-load",
+        "rock-lock",
+        "correct-collect",
+        "price-place",
+        "fry-fly",
+        "frame-flame",
+        "crash-clash",
+        "ban-van",
+        "bet-vet",
+        "best-vest",
+        "beer-veer",
+        "bolt-volt",
+        "rebel-revel",
+        "see-she",
+        "sake-shake",
+        "same-shame",
+        "sort-short",
+        "sew-show",
+        "sack-shack",
+        "said-shed",
+        "so-show",
+        "sit-seat",
+        "bit-beat",
+        "hill-heal",
+        "slip-sleep",
+        "grin-green",
+        "pick-peak",
+        "mill-meal",
+        "think-sink",
+        "thank-sank",
+        "thaw-saw",
+        "though-dough",
+        "breathe-breed",
+        "other-udder",
+        "cap-cab",
+        "rice-rise",
+        "safe-save",
+        "dock-dog",
+        "buck-bug",
+        "hit-hid",
+        "mat-mad",
+        "lap-lab"
+      ],
+      "textSent": "the.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/then.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rock-lock",
+        "ban-van",
+        "bow-vow",
+        "bolt-volt",
+        "sort-short",
+        "slip-sleep",
+        "hit-hid"
+      ],
+      "textSent": "then.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/there.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "there-dare"
+      ],
+      "textSent": "there.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/there.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/these.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet"
+      ],
+      "textSent": "these.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/they.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "fit-feet",
+        "they-day"
+      ],
+      "textSent": "they.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/they.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/thighs.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thigh-sight"
+      ],
+      "textSent": "thighs.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/think.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "think-sink"
+      ],
+      "textSent": "think.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/think.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/though.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "though-dough"
+      ],
+      "textSent": "though.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/though.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/three.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "three-free"
+      ],
+      "textSent": "three.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/three.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/till.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read"
+      ],
+      "textSent": "till.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/to.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "free-flee",
+        "bow-vow",
+        "see-she",
+        "said-shed",
+        "so-show",
+        "sin-shin",
+        "three-free",
+        "though-dough",
+        "there-dare",
+        "seat-seed"
+      ],
+      "textSent": "to.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/treasure.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thank-sank"
+      ],
+      "textSent": "treasure.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/tree.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "hit-hid"
+      ],
+      "textSent": "tree.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/udder.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "other-udder"
+      ],
+      "textSent": "udder.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/udder.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/van.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "ban-van",
+        "beer-veer",
+        "said-shed"
+      ],
+      "textSent": "van.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/van.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/veer.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "beer-veer"
+      ],
+      "textSent": "veer.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/veer.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/very.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile"
+      ],
+      "textSent": "very.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/vest.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "best-vest"
+      ],
+      "textSent": "vest.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/vest.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/vet.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet"
+      ],
+      "textSent": "vet.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/vet.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/victor.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "best-vest"
+      ],
+      "textSent": "Victor.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/view.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "blew-view"
+      ],
+      "textSent": "view.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/view.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/vile.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bile-vile"
+      ],
+      "textSent": "vile.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/vile.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/vivid.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "blew-view"
+      ],
+      "textSent": "vivid.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/volt.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bolt-volt"
+      ],
+      "textSent": "volt.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/volt.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/volts.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bolt-volt"
+      ],
+      "textSent": "volts.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/vow.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bow-vow"
+      ],
+      "textSent": "vow.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/words/vow.mp3"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/wants.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "see-she"
+      ],
+      "textSent": "wants.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/warm.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-bed"
+      ],
+      "textSent": "warm.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/was.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "best-vest"
+      ],
+      "textSent": "was.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/watch.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rice-rise"
+      ],
+      "textSent": "watch.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/we.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "same-shame",
+        "mill-meal"
+      ],
+      "textSent": "we.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/what.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "so-show",
+        "thigh-sight"
+      ],
+      "textSent": "what.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/will.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "bet-vet",
+        "sell-shell",
+        "hill-heal",
+        "slip-sleep",
+        "think-sink"
+      ],
+      "textSent": "will.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/with.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "road-load"
+      ],
+      "textSent": "with.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/won-t.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "though-dough"
+      ],
+      "textSent": "won't.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/wonderful.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thigh-sight"
+      ],
+      "textSent": "wonderful.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/yellow.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "cap-cab"
+      ],
+      "textSent": "yellow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/yes.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "thaw-saw",
+        "they-day"
+      ],
+      "textSent": "yes.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/you.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "rid-read",
+        "rice-rise",
+        "bet-bed"
+      ],
+      "textSent": "you.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/your.mp3": {
+      "kind": "twister word",
+      "voice": "bogMFSxAKjeEosUPiisN",
+      "twisters": [
+        "cap-cab",
+        "bet-bed",
+        "seat-seed",
+        "mat-mad",
+        "lap-lab"
+      ],
+      "textSent": "your.",
+      "date": "2026-12-23"
+    },
     "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/a-bug-bit-the-boy-the-boy-beat-the-bug.mp3": {
       "kind": "twister",
       "voice": "bogMFSxAKjeEosUPiisN",
@@ -2795,6 +5423,2587 @@
       "textSent": "thought.",
       "date": "2026-12-22",
       "copiedFrom": "experimental-feat/elevenlabs:public/sound-examples/vowel/thought.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/a.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass",
+        "crown-clown",
+        "grow-glow",
+        "brown-blown",
+        "bat-vat",
+        "bent-vent",
+        "fiber-fiver",
+        "seat-sheet",
+        "sock-shock",
+        "sue-shoe",
+        "seal-she'll",
+        "sigh-shy",
+        "chip-cheap",
+        "dip-deep",
+        "sin-seen",
+        "thin-sin",
+        "thick-sick",
+        "those-doze",
+        "worthy-wordy",
+        "pick-pig",
+        "cart-card",
+        "bat-bad",
+        "cup-cub"
+      ],
+      "textSent": "a.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/add.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thumb-sum"
+      ],
+      "textSent": "add.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/alert.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "arrive-alive"
+      ],
+      "textSent": "alert.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/alive.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "arrive-alive"
+      ],
+      "textSent": "alive.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/alive.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/along.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led"
+      ],
+      "textSent": "along.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/and.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "arrive-alive",
+        "bat-vat",
+        "jibe-jive",
+        "fiber-fiver",
+        "save-shave",
+        "dip-deep"
+      ],
+      "textSent": "and.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/apology.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "worthy-wordy"
+      ],
+      "textSent": "apology.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/apple.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pick-pig"
+      ],
+      "textSent": "apple.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/are.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "berry-very",
+        "sore-shore",
+        "those-doze"
+      ],
+      "textSent": "are.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/around.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rope-robe"
+      ],
+      "textSent": "around.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/arrive.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "arrive-alive"
+      ],
+      "textSent": "arrive.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/arrive.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/at.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "leaf-leave"
+      ],
+      "textSent": "at.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/back.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "back-bag"
+      ],
+      "textSent": "back.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/back.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bad.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bat-bad"
+      ],
+      "textSent": "bad.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bad.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bade.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "bayed.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bade.mp3",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bag.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "back-bag"
+      ],
+      "textSent": "bag.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bag.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bail.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bail-veil"
+      ],
+      "textSent": "bail.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bail.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/base.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "base-vase"
+      ],
+      "textSent": "base.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/base.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bat-vat",
+        "bat-bad"
+      ],
+      "textSent": "bat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bathe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "bathe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bathe.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/be.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sin-seen",
+        "thin-sin",
+        "worthy-wordy"
+      ],
+      "textSent": "be.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bear.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "cup-cub"
+      ],
+      "textSent": "bear.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bed.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/before.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play",
+        "bail-veil",
+        "curb-curve",
+        "bathe-bade",
+        "leaf-leave"
+      ],
+      "textSent": "before.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bent.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bent-vent"
+      ],
+      "textSent": "bent.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/bent.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/berries.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "berry-very"
+      ],
+      "textSent": "berries.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/best.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote"
+      ],
+      "textSent": "best.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/big.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sock-shock",
+        "sigh-shy",
+        "lock-log"
+      ],
+      "textSent": "big.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/blew.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bent-vent"
+      ],
+      "textSent": "blew.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/blown.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown"
+      ],
+      "textSent": "blown.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/blown.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/board.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote"
+      ],
+      "textSent": "board.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/boat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote"
+      ],
+      "textSent": "boat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/boat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bolt.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bent-vent"
+      ],
+      "textSent": "bolt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/bought.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "bought.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/breath.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep"
+      ],
+      "textSent": "breath.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/breeze.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown"
+      ],
+      "textSent": "breeze.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/brisk.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown"
+      ],
+      "textSent": "brisk.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/brown.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown",
+        "bat-bad"
+      ],
+      "textSent": "brown.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/brown.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/by.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown",
+        "lock-log"
+      ],
+      "textSent": "by.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/card.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "cart-card"
+      ],
+      "textSent": "card.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/card.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/carry.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "back-bag"
+      ],
+      "textSent": "carry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cart.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "cart-card"
+      ],
+      "textSent": "cart.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/cart.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cheap.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "chip-cheap"
+      ],
+      "textSent": "cheap.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/cheap.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/chip.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "chip-cheap"
+      ],
+      "textSent": "chip.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/chip.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/clean.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seat-sheet"
+      ],
+      "textSent": "clean.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/clear.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass"
+      ],
+      "textSent": "clear.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/clown.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "crown-clown",
+        "sock-shock"
+      ],
+      "textSent": "clown.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/clown.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/coat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thick-sick",
+        "coat-cod"
+      ],
+      "textSent": "coat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/coat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cod.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "coat-cod"
+      ],
+      "textSent": "cod.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/cod.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/crowd.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "crown-clown"
+      ],
+      "textSent": "crowd.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/crown.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "crown-clown"
+      ],
+      "textSent": "crown.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/crown.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cub.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "cup-cub"
+      ],
+      "textSent": "cub.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/cub.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cup.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "chip-cheap",
+        "cup-cub"
+      ],
+      "textSent": "cup.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/cup.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/curb.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "curb-curve"
+      ],
+      "textSent": "curb.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/curb.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/curve.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "curb-curve"
+      ],
+      "textSent": "curve.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/curve.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/cute.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "cup-cub"
+      ],
+      "textSent": "cute.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/dan.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "than-dan"
+      ],
+      "source": "manual",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/dan.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip, which the pronunciation server heard as /dæm/."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/deep.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep"
+      ],
+      "textSent": "deep.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/deep.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/den.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "then-den"
+      ],
+      "textSent": "den.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/den.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/dip.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep"
+      ],
+      "textSent": "dip.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/dip.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/do.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dribble-drivel",
+        "live-leave",
+        "lick-leak",
+        "hit-heat"
+      ],
+      "textSent": "do.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/doze.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze"
+      ],
+      "textSent": "doze.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/doze.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/dribble.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dribble-drivel"
+      ],
+      "textSent": "dribble.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/dribble.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/drivel.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dribble-drivel"
+      ],
+      "textSent": "drivel.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/drivel.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/during.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "during.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/falls.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bail-veil"
+      ],
+      "textSent": "falls.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/faster.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "than-dan"
+      ],
+      "textSent": "faster.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/feel.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "fill-feel"
+      ],
+      "textSent": "feel.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/feel.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/feet.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sore-shore"
+      ],
+      "textSent": "feet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/fiber.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "fiber-fiver"
+      ],
+      "textSent": "fyber.",
+      "date": "2026-12-23",
+      "note": "Sent as \"fyber\": the correct spelling comes out British."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/fill.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "fill-feel"
+      ],
+      "textSent": "fill.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/fill.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/first.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "first.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/fish.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "coat-cod"
+      ],
+      "textSent": "fish.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/fiver.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "fiber-fiver"
+      ],
+      "textSent": "fyver.",
+      "date": "2026-12-23",
+      "note": "Sent as \"fyver\": the correct spelling comes out British."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/for.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote",
+        "fiber-fiver",
+        "pick-pig",
+        "coat-cod"
+      ],
+      "textSent": "for.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/from.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lick-leak"
+      ],
+      "textSent": "from.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/full.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "fill-feel"
+      ],
+      "textSent": "full.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/gate.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "still-steel",
+        "lock-log"
+      ],
+      "textSent": "gate.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/gave.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sock-shock"
+      ],
+      "textSent": "gave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/gel.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "save-shave"
+      ],
+      "textSent": "gel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/get.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "coat-cod"
+      ],
+      "textSent": "get.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/girl.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sigh-shy"
+      ],
+      "textSent": "girl.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/glass.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass",
+        "fill-feel",
+        "hit-heat"
+      ],
+      "textSent": "glass.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/glass.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/glow.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grow-glow"
+      ],
+      "textSent": "glow.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/glow.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/golden.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grow-glow"
+      ],
+      "textSent": "golden.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/grass.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass"
+      ],
+      "textSent": "grass.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/grass.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/green.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass",
+        "grow-glow",
+        "leaf-leave"
+      ],
+      "textSent": "green.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/grow.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grow-glow"
+      ],
+      "textSent": "grow.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/grow.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/grows.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass"
+      ],
+      "textSent": "grows.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/has.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "chip-cheap",
+        "cart-card"
+      ],
+      "textSent": "has.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/have.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "proof-prove"
+      ],
+      "textSent": "have.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/he.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "he.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/heat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "hit-heat"
+      ],
+      "textSent": "heat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/heat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/hen.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "then-den"
+      ],
+      "textSent": "hen.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/her.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship"
+      ],
+      "textSent": "her.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/him.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "him.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/hit.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "hit-heat"
+      ],
+      "textSent": "hit.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/hit.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/i-ll.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "coat-cod"
+      ],
+      "textSent": "I'll.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/i.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "mitt-meet"
+      ],
+      "textSent": "I.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/in.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "crown-clown",
+        "hit-heat"
+      ],
+      "textSent": "in.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/is.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sin-seen",
+        "thin-sin",
+        "bat-bad",
+        "cup-cub"
+      ],
+      "textSent": "is.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/it.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sign-shine",
+        "sin-seen",
+        "thin-sin"
+      ],
+      "textSent": "it.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/jibe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "jibe-jive"
+      ],
+      "textSent": "jibe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/jibe.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/jive.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "jibe-jive"
+      ],
+      "textSent": "jive.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/jive.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/keep.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seat-sheet"
+      ],
+      "textSent": "keep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/kept.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thick-sick"
+      ],
+      "textSent": "kept.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lane.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led"
+      ],
+      "textSent": "lane.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/larry.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rent-lent"
+      ],
+      "textSent": "Larry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/leaf.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "leaf-leave"
+      ],
+      "textSent": "leaf.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/leaf.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/leak.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lick-leak"
+      ],
+      "textSent": "leak.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/leak.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/leave.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "live-leave",
+        "leaf-leave"
+      ],
+      "textSent": "leave.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/leave.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/leaves.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown"
+      ],
+      "textSent": "leaves.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/led.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led"
+      ],
+      "textSent": "led.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/led.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/left.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice"
+      ],
+      "textSent": "left.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lent.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rent-lent"
+      ],
+      "textSent": "lent.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/lent.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/let.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sigh-shy"
+      ],
+      "textSent": "let.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lice.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice"
+      ],
+      "textSent": "lice.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/lice.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lick.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lick-leak"
+      ],
+      "textSent": "lick.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/lick.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lights.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led"
+      ],
+      "textSent": "lights.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/little.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pick-pig",
+        "bat-bad"
+      ],
+      "textSent": "little.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/live.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "live-leave"
+      ],
+      "textSent": "Liv.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/live.mp3",
+      "note": "Sent as a homophone so it comes out as intended."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lock.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lock-log"
+      ],
+      "textSent": "lock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/lock.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/log.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lock-log"
+      ],
+      "textSent": "log.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/log.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/long.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long",
+        "rope-robe"
+      ],
+      "textSent": "long.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/long.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/longer.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long"
+      ],
+      "textSent": "longer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/look.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "leaf-leave"
+      ],
+      "textSent": "look.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/lost.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "lost.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/make.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long",
+        "sign-shine"
+      ],
+      "textSent": "make.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/man.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "mitt-meet"
+      ],
+      "textSent": "man.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/meet.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "mitt-meet"
+      ],
+      "textSent": "meet.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/meet.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/mitt.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "mitt-meet"
+      ],
+      "textSent": "mitt.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/mitt.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/my.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sore-shore",
+        "coat-cod",
+        "cup-cub"
+      ],
+      "textSent": "my.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/near.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grass-glass",
+        "seep-sheep",
+        "still-steel"
+      ],
+      "textSent": "near.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/new.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "new.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/next.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "curb-curve"
+      ],
+      "textSent": "next.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/not.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dribble-drivel",
+        "live-leave",
+        "lick-leak",
+        "hit-heat",
+        "bat-bad"
+      ],
+      "textSent": "not.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/of.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "base-vase",
+        "thought-sought",
+        "then-den"
+      ],
+      "textSent": "of.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/on.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice",
+        "bat-vat",
+        "boat-vote",
+        "base-vase",
+        "dribble-drivel",
+        "sip-ship",
+        "seat-sheet",
+        "sore-shore",
+        "ship-sheep",
+        "back-bag",
+        "cup-cub"
+      ],
+      "textSent": "on.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/one.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "one.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/out.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bail-veil",
+        "sigh-shy",
+        "then-den"
+      ],
+      "textSent": "out.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/pick.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pick-pig"
+      ],
+      "textSent": "pick.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/pick.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/pig.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pick-pig"
+      ],
+      "textSent": "pig.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/pig.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/place.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "live-leave"
+      ],
+      "textSent": "place.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/plants.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grow-glow"
+      ],
+      "textSent": "plants.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/play.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "play.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/play.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/please.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "please.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/practice.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "practice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/pray.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play"
+      ],
+      "textSent": "pray.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/pray.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/proof.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "proof-prove"
+      ],
+      "textSent": "proof.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/proof.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/prove.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "proof-prove"
+      ],
+      "textSent": "prove.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/prove.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/put.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "base-vase"
+      ],
+      "textSent": "put.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/ran.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "then-den",
+        "than-dan"
+      ],
+      "textSent": "ran.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/ray.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led"
+      ],
+      "textSent": "ray.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/red.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "red-led",
+        "sock-shock",
+        "thread-shred",
+        "than-dan",
+        "back-bag",
+        "pick-pig"
+      ],
+      "textSent": "red.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/red.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rented.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rent-lent"
+      ],
+      "textSent": "rented.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rice.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice"
+      ],
+      "textSent": "rice.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/rice.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rides.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long"
+      ],
+      "textSent": "rides.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/right.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice"
+      ],
+      "textSent": "right.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/ripe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "berry-very"
+      ],
+      "textSent": "ripe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/roads.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long"
+      ],
+      "textSent": "roads.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/robe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rope-robe"
+      ],
+      "textSent": "robe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/robe.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rope.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rope-robe"
+      ],
+      "textSent": "rope.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/rope.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rory.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rent-lent"
+      ],
+      "textSent": "Rory.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/rose.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze"
+      ],
+      "textSent": "rose.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sad.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sigh-shy"
+      ],
+      "textSent": "sad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sailed.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "ship-sheep"
+      ],
+      "textSent": "sailed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sandy.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sore-shore"
+      ],
+      "textSent": "sandy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bat-vat"
+      ],
+      "textSent": "sat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/save.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "save-shave",
+        "seal-she'll"
+      ],
+      "textSent": "save.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/save.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sea.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "ship-sheep"
+      ],
+      "textSent": "sea.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/seal.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seal-she'll"
+      ],
+      "textSent": "seal.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/seal.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/seat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seat-sheet"
+      ],
+      "textSent": "seat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/seat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/see.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seep-sheep",
+        "seal-she'll"
+      ],
+      "textSent": "see.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/seen.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sin-seen"
+      ],
+      "textSent": "seen.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/seen.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/seep.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seep-sheep"
+      ],
+      "textSent": "seep.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/seep.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shave.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "save-shave"
+      ],
+      "textSent": "shave.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shave.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/she-ll.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seal-she'll"
+      ],
+      "textSent": "she'll.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/she-ll.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/she.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship",
+        "thought-sought",
+        "thread-shred",
+        "bathe-bade"
+      ],
+      "textSent": "she.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sheep.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seep-sheep",
+        "ship-sheep",
+        "thick-sick"
+      ],
+      "textSent": "sheep.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sheep.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sheet.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seat-sheet"
+      ],
+      "textSent": "sheet.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sheet.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shine.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sign-shine"
+      ],
+      "textSent": "shine.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shine.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/ship.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship",
+        "ship-sheep"
+      ],
+      "textSent": "ship.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/ship.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shock.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sock-shock"
+      ],
+      "textSent": "shock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shock.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shoe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "shoe.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shoe.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shook.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bat-vat"
+      ],
+      "textSent": "shook.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shore.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sore-shore"
+      ],
+      "textSent": "shore.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shore.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shouldn-t.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "worthy-wordy"
+      ],
+      "textSent": "shouldn't.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/show.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "proof-prove"
+      ],
+      "textSent": "show.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shredded.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thread-shred"
+      ],
+      "textSent": "shredded.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/shy.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sigh-shy"
+      ],
+      "textSent": "shy.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/shy.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sick.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thick-sick"
+      ],
+      "textSent": "sick.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sick.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sigh.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sigh-shy"
+      ],
+      "source": "manual",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sigh.mp3",
+      "note": "Supplied recording; replaced the generated clip."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sign.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sign-shine"
+      ],
+      "textSent": "sign.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sign.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sin.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sin-seen",
+        "thin-sin"
+      ],
+      "textSent": "sin.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sin.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sip.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship"
+      ],
+      "textSent": "sip.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sip.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sleeping.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seep-sheep"
+      ],
+      "textSent": "sleeping.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/small.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "chip-cheap"
+      ],
+      "textSent": "small.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/smelling.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze"
+      ],
+      "textSent": "smelling.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/so.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe",
+        "fill-feel",
+        "thin-sin",
+        "bat-bad",
+        "coat-cod"
+      ],
+      "textSent": "so.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sock.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sock-shock"
+      ],
+      "textSent": "sock.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sock.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sore.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sore-shore"
+      ],
+      "textSent": "sore.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sore.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sought.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thought-sought"
+      ],
+      "textSent": "sought.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sought.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/soup.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship"
+      ],
+      "textSent": "soup.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/spot.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thought-sought"
+      ],
+      "textSent": "spot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/stand.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "still-steel"
+      ],
+      "textSent": "stand.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/steel.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "still-steel"
+      ],
+      "textSent": "steel.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/steel.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/still.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "still-steel"
+      ],
+      "textSent": "still.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/still.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/strong.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "still-steel"
+      ],
+      "textSent": "strong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sue.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sue-shoe"
+      ],
+      "textSent": "Sue.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sue.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sum.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thumb-sum"
+      ],
+      "textSent": "sum.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/sum.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/sweet.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "berry-very",
+        "pick-pig"
+      ],
+      "textSent": "sweet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/table.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "base-vase",
+        "dribble-drivel"
+      ],
+      "textSent": "table.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/take.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep"
+      ],
+      "textSent": "take.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/than.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "than-dan"
+      ],
+      "textSent": "than.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/than.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/that.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze",
+        "leaf-leave",
+        "proof-prove"
+      ],
+      "textSent": "that.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/the.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rice-lice",
+        "red-led",
+        "crown-clown",
+        "bat-vat",
+        "boat-vote",
+        "bail-veil",
+        "base-vase",
+        "curb-curve",
+        "jibe-jive",
+        "dribble-drivel",
+        "sip-ship",
+        "seat-sheet",
+        "save-shave",
+        "sign-shine",
+        "sock-shock",
+        "sore-shore",
+        "seep-sheep",
+        "seal-she'll",
+        "sigh-shy",
+        "ship-sheep",
+        "live-leave",
+        "mitt-meet",
+        "fill-feel",
+        "still-steel",
+        "chip-cheap",
+        "lick-leak",
+        "hit-heat",
+        "thick-sick",
+        "thought-sought",
+        "thumb-sum",
+        "thread-shred",
+        "then-den",
+        "than-dan",
+        "back-bag",
+        "pick-pig",
+        "rope-robe",
+        "cart-card",
+        "lock-log",
+        "proof-prove"
+      ],
+      "textSent": "the.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/then.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote",
+        "seal-she'll",
+        "then-den"
+      ],
+      "textSent": "then.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/then.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/there.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sin-seen",
+        "those-doze"
+      ],
+      "textSent": "there.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/thick.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thick-sick"
+      ],
+      "textSent": "thick.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/thick.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/thin.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thin-sin",
+        "thread-shred"
+      ],
+      "textSent": "thin.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/thin.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/those.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze"
+      ],
+      "textSent": "those.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/those.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/thought.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thought-sought"
+      ],
+      "textSent": "thought.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/thought.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/thread.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thread-shred"
+      ],
+      "textSent": "thread.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/thread.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/thumb.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thumb-sum"
+      ],
+      "textSent": "thumb.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/thumb.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/tie.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rope-robe"
+      ],
+      "textSent": "tie.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/to.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "save-shave",
+        "sign-shine",
+        "sin-seen",
+        "thin-sin",
+        "thumb-sum",
+        "bathe-bade",
+        "proof-prove"
+      ],
+      "textSent": "to.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/toe.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep"
+      ],
+      "textSent": "toe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/too.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "worthy-wordy"
+      ],
+      "textSent": "too.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/under.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "grow-glow"
+      ],
+      "textSent": "under.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/use.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thumb-sum"
+      ],
+      "textSent": "ewes.",
+      "date": "2026-12-23",
+      "note": "Sent as the homophone \"ewes\" so it comes out /juːz/ (\"Use your thumb\")."
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/van.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "than-dan"
+      ],
+      "textSent": "van.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/vase.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "base-vase"
+      ],
+      "textSent": "vase.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/vase.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/vat.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bat-vat"
+      ],
+      "textSent": "vat.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/vat.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/veil.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bail-veil"
+      ],
+      "textSent": "veil.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/veil.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/vent.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bent-vent"
+      ],
+      "textSent": "vent.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/vent.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/very.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "berry-very"
+      ],
+      "textSent": "very.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/very.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/vote.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote"
+      ],
+      "textSent": "vote.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/vote.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/voted.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "boat-vote"
+      ],
+      "textSent": "voted.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/warm.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "thick-sick",
+        "rope-robe"
+      ],
+      "textSent": "warm.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/water.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "seep-sheep",
+        "lick-leak"
+      ],
+      "textSent": "water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/we.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "leaf-leave"
+      ],
+      "textSent": "we.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/well.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "save-shave"
+      ],
+      "textSent": "well.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/went.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "bathe-bade"
+      ],
+      "textSent": "went.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/were.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "brown-blown"
+      ],
+      "textSent": "were.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/what.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "rent-lent"
+      ],
+      "textSent": "what.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/when.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "those-doze"
+      ],
+      "textSent": "when.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/will.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "sip-ship",
+        "mitt-meet"
+      ],
+      "textSent": "will.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/with.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "jibe-jive",
+        "mitt-meet"
+      ],
+      "textSent": "with.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/wooden.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "lock-log"
+      ],
+      "textSent": "wooden.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/wordy.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "worthy-wordy"
+      ],
+      "textSent": "wordy.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/wordy.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/wore.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "crown-clown"
+      ],
+      "textSent": "wore.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/worthy.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "worthy-wordy"
+      ],
+      "textSent": "worthy.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/worthy.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/wrong.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "wrong-long"
+      ],
+      "textSent": "wrong.",
+      "date": "2026-12-23",
+      "copiedFrom": "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/words/wrong.mp3"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/you.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "pray-play",
+        "boat-vote",
+        "live-leave",
+        "fill-feel",
+        "proof-prove"
+      ],
+      "textSent": "you.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/your.mp3": {
+      "kind": "twister word",
+      "voice": "XkY1xtFlFYLoanDtqiJm",
+      "twisters": [
+        "dip-deep",
+        "thumb-sum",
+        "back-bag",
+        "rope-robe"
+      ],
+      "textSent": "your.",
+      "date": "2026-12-23"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-bat-sat-on-the-vat-and-the-vat-shook-the-bat.mp3": {
       "kind": "twister",
