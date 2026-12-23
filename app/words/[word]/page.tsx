@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { WordDetail } from "@/components/words/WordDetail";
 import { wordDetails } from "@/data/words/details";
 import { getWordPage } from "@/lib/words/pages";
+import { getSentenceTimings } from "@/lib/words/sentenceTimings";
 
 type WordPageProps = {
   params: Promise<{
@@ -22,5 +23,10 @@ export default async function WordPage({ params }: WordPageProps) {
     notFound();
   }
 
-  return <WordDetail {...page} />;
+  const sentenceTimings = await getSentenceTimings(
+    page.detail.word,
+    page.detail.senses.flatMap((sense) => sense.examples.map((example) => example.en)),
+  );
+
+  return <WordDetail {...page} sentenceTimings={sentenceTimings} />;
 }

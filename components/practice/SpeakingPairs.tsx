@@ -13,7 +13,7 @@ import {
 } from "@/components/training/audio";
 import { getTongueTwister } from "@/components/training/pairPractice/tongueTwister";
 import { SpokenText } from "@/components/training/SpokenText";
-import { useSpokenWord } from "@/components/training/useSpokenWord";
+import { useSpokenWord, useTwisterTimings } from "@/components/training/useSpokenWord";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -108,7 +108,8 @@ function PairCard({
   const twisterPlaying = activeId === "twister";
   const twisterText = getTongueTwister(pair).text;
   const twisterAudioPath = audioUrl.twister(pair, twisterText);
-  const spokenTwister = useSpokenWord(twisterAudioPath, twisterText);
+  const twisterTimings = useTwisterTimings(twisterAudioPath, twisterText);
+  const spoken = useSpokenWord();
 
   return (
     <article className="space-y-6">
@@ -181,7 +182,7 @@ function PairCard({
           <p className="font-semibold text-white">
             <SpokenText
               text={pair.tongueTwister.text}
-              activeWord={spokenTwister.activeWord}
+              activeWord={spoken.activeWord(twisterAudioPath)}
             />
           </p>
           <p className="text-sm leading-6 text-white/75">
@@ -194,7 +195,7 @@ function PairCard({
               aria-pressed={twisterPlaying}
               onClick={() =>
                 play("twister", twisterAudioPath, pair.tongueTwister!.text, {
-                  onStart: spokenTwister.follow,
+                  onStart: spoken.follow(twisterAudioPath, twisterTimings),
                 })
               }
               className={`flex h-10 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${

@@ -12,6 +12,7 @@ import { wordTypeLabels } from "@/data/words/types";
 import type { GlossaryEntry } from "@/data/words/types";
 import { rememberWordOrigin, restoreWordOriginScroll } from "@/lib/words/origin";
 import { getWordHrefForForm } from "@/lib/words/pages";
+import { splitWords } from "@/lib/wordTimings";
 
 const TAP_POPOVER_MS = 4000;
 const VIEWPORT_GUTTER_PX = 16;
@@ -27,7 +28,7 @@ let closeOpenPopover: (() => void) | null = null;
 // Defaults to the lesson sentence glossary. A tongue twister passes its own, where
 // "word#2" is the entry for the second time that word appears.
 // `activeWord` highlights the word being spoken in a recording, counting words
-// only (sentenceWords in lib/twisterTimings.ts).
+// only (sentenceWords in lib/wordTimings.ts).
 export function GlossedSentence({
   sentence,
   glossary = lessonGlossary,
@@ -44,8 +45,8 @@ export function GlossedSentence({
     restoreWordOriginScroll();
   }, []);
 
-  // split keeps the captured words at the odd positions, so part 2n + 1 is word n.
-  return sentence.split(/([A-Za-z']+)/).map((part, index) => {
+  // Part 2n + 1 is word n.
+  return splitWords(sentence).map((part, index) => {
     const spoken = index % 2 === 1 && (index - 1) / 2 === activeWord;
     const key = part.toLowerCase();
     const count = (seen.get(key) ?? 0) + 1;

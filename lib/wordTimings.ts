@@ -1,7 +1,11 @@
-// When each word of a recorded tongue twister is spoken, so the word being
-// said can be highlighted during playback.
+// When each word of a recorded sentence is spoken, so the word being said can
+// be highlighted during playback. Timings are made by forced alignment of each
+// clip against its text in audio/manifest.json, and live in audio/timestamps.
 //
-// The times come from audio/timestamps/twisters/(lesson category id).json,
+// Word page example sentences: audio/timestamps/word-sentence-examples, one
+// file per word, read on the server (lib/words/sentenceTimings.ts).
+//
+// Tongue twisters: audio/timestamps/twisters/(lesson category id).json,
 // made by forced alignment of each clip against the text in
 // audio/manifest.json (see scripts/split-twister-timestamps.ts). Each file is
 // keyed by the clip's path under public/ and is loaded the first time one of
@@ -14,7 +18,7 @@ import { audioUrl } from "./audioPaths";
 /** Seconds into the clip. */
 export type WordTiming = { start: number; end: number };
 
-type TimestampFile = Record<
+export type TimestampFile = Record<
   string,
   { text: string; words: { text: string; start: number; end: number }[] }
 >;
@@ -43,12 +47,23 @@ const categoryOfClip = new Map(
 
 const loaded = new Map<string, Promise<TimestampFile>>();
 
+// A word is letters, digits ("100") and apostrophes ("Let's").
+const word = /[A-Za-z0-9']+/;
+
 /** The words of a sentence as the page shows them, punctuation left out. */
 export function sentenceWords(text: string) {
-  return text.match(/[A-Za-z']+/g) ?? [];
+  return text.match(new RegExp(word, "g")) ?? [];
 }
 
-const normalize = (word: string) => word.toLowerCase().replace(/[^a-z']/g, "");
+/**
+ * A sentence cut into words and the text between them. Words are at the odd
+ * positions, so part 2n + 1 is word n, as counted by sentenceWords.
+ */
+export function splitWords(text: string) {
+  return text.split(new RegExp(`(${word.source})`));
+}
+
+const normalize = (text: string) => text.toLowerCase().replace(/[^a-z0-9']/g, "");
 
 /**
  * One timing per word of `text`, in order, or null when the clip has no

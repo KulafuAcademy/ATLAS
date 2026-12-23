@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { getTongueTwister } from "../components/training/pairPractice/tongueTwister";
 import { trainingSections } from "../data/trainingSections";
 import { audioUrl } from "../lib/audioPaths";
-import { matchTimings, sentenceWords } from "../lib/twisterTimings";
+import { matchTimings, sentenceWords } from "../lib/wordTimings";
 
 const dir = "audio/timestamps/twisters";
 const byCategory = Object.fromEntries(
@@ -15,7 +15,7 @@ const timestamps = Object.assign({}, ...Object.values(byCategory));
 test("there is one twister timings file per lesson category, and the loader lists each", () => {
   const ids = trainingSections.map((section) => section.id).sort();
   assert.deepEqual(Object.keys(byCategory).sort(), ids);
-  const loader = readFileSync("lib/twisterTimings.ts", "utf8");
+  const loader = readFileSync("lib/wordTimings.ts", "utf8");
   for (const id of ids) assert.ok(loader.includes(`twisters/${id}.json`), id);
 });
 
