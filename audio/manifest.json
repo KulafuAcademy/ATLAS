@@ -46,7 +46,10 @@
         "seat-seed",
         "buck-bug"
       ],
-      "textSent": "a.",
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-23T08_06_47_STJL_ivc_s100_sim85_v4 _STJL_uh.mp3",
+      "textSent": "[unstressed] a",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) with the [unstressed] audio tag, so it is the weak form (\"uh\") like QMJ's \"a\"; replaced the generated clip, which came out \"ay\".",
       "date": "2026-12-23"
     },
     "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/again.mp3": {
