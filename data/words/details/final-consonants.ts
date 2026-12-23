@@ -109,7 +109,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "a piece of furniture you sleep on", ja: "ベッド" },
         examples: [
           { en: "The cat sat on the bed.", ja: "ねこがベッドの上にすわりました。" },
-          { en: "Time for bed!", ja: "ねる時間だよ！" },
+          { en: "Time for bed.", ja: "ねる時間だよ。" },
         ],
       },
     ],
@@ -269,8 +269,8 @@ export const finalConsonantWords: WordDetail[] = [
         image: "/images/words/bug.svg",
         meaning: { en: "a small insect", ja: "虫" },
         examples: [
-          { en: "There is a bug on my arm!", ja: "うでに虫がいる！" },
-          { en: "Look at the bug!", ja: "虫を見て！" },
+          { en: "There is a bug on my arm.", ja: "うでに虫がいる。" },
+          { en: "Look at the bug.", ja: "虫を見て。" },
         ],
       },
     ],
@@ -353,7 +353,7 @@ export const finalConsonantWords: WordDetail[] = [
         meaning: { en: "angry", ja: "怒った" },
         examples: [
           { en: "Mom is mad at me.", ja: "お母さんは私に怒っています。" },
-          { en: "Don't be mad!", ja: "怒らないで！" },
+          { en: "Don't be mad.", ja: "怒らないで。" },
         ],
       },
     ],
