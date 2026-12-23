@@ -1,0 +1,283 @@
+{
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/ban-the-van-then-ban-the-next-van.mp3": {
+    "text": "Ban the van, then ban the next van.",
+    "duration": 3.2,
+    "words": [
+      { "text": "Ban", "start": 0.025, "end": 0.35, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.35, "end": 0.49, "charStart": 4, "charEnd": 7 },
+      { "text": "van,", "start": 0.49, "end": 0.93, "charStart": 8, "charEnd": 12 },
+      { "text": "then", "start": 1.3, "end": 1.75, "charStart": 13, "charEnd": 17 },
+      { "text": "ban", "start": 1.75, "end": 2.14, "charStart": 18, "charEnd": 21 },
+      { "text": "the", "start": 2.14, "end": 2.29, "charStart": 22, "charEnd": 25 },
+      { "text": "next", "start": 2.29, "end": 2.6, "charStart": 26, "charEnd": 30 },
+      { "text": "van.", "start": 2.6, "end": 3.025, "charStart": 31, "charEnd": 35 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/bay-breeze-blew-by-a-vivid-view.mp3": {
+    "text": "Bay breeze blew by a vivid view.",
+    "duration": 3.04,
+    "words": [
+      { "text": "Bay", "start": 0.025, "end": 0.35, "charStart": 0, "charEnd": 3 },
+      { "text": "breeze", "start": 0.35, "end": 0.86, "charStart": 4, "charEnd": 10 },
+      { "text": "blew", "start": 0.86, "end": 1.26, "charStart": 11, "charEnd": 15 },
+      { "text": "by", "start": 1.26, "end": 1.66, "charStart": 16, "charEnd": 18 },
+      { "text": "a", "start": 1.66, "end": 1.88, "charStart": 19, "charEnd": 20 },
+      { "text": "vivid", "start": 1.88, "end": 2.34, "charStart": 21, "charEnd": 26 },
+      { "text": "view.", "start": 2.34, "end": 2.85, "charStart": 27, "charEnd": 32 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/bolt-the-volt-meter-then-check-the-volts.mp3": {
+    "text": "Bolt the volt meter, then check the volts.",
+    "duration": 3.12,
+    "words": [
+      { "text": "Bolt", "start": 0.025, "end": 0.37, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.37, "end": 0.52, "charStart": 5, "charEnd": 8 },
+      { "text": "volt", "start": 0.52, "end": 0.82, "charStart": 9, "charEnd": 13 },
+      { "text": "meter,", "start": 0.82, "end": 1.255, "charStart": 14, "charEnd": 20 },
+      { "text": "then", "start": 1.64, "end": 1.97, "charStart": 21, "charEnd": 25 },
+      { "text": "check", "start": 1.97, "end": 2.3, "charStart": 26, "charEnd": 31 },
+      { "text": "the", "start": 2.3, "end": 2.43, "charStart": 32, "charEnd": 35 },
+      { "text": "volts.", "start": 2.43, "end": 3.015, "charStart": 36, "charEnd": 42 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/bow-now-then-vow-to-bow-no-more.mp3": {
+    "text": "Bow now, then vow to bow no more.",
+    "duration": 3.28,
+    "words": [
+      { "text": "Bow", "start": 0.03, "end": 0.37, "charStart": 0, "charEnd": 3 },
+      { "text": "now,", "start": 0.37, "end": 0.86, "charStart": 4, "charEnd": 8 },
+      { "text": "then", "start": 1.155, "end": 1.45, "charStart": 9, "charEnd": 13 },
+      { "text": "vow", "start": 1.45, "end": 1.84, "charStart": 14, "charEnd": 17 },
+      { "text": "to", "start": 1.84, "end": 2.08, "charStart": 18, "charEnd": 20 },
+      { "text": "bow", "start": 2.08, "end": 2.43, "charStart": 21, "charEnd": 24 },
+      { "text": "no", "start": 2.43, "end": 2.66, "charStart": 25, "charEnd": 27 },
+      { "text": "more.", "start": 2.66, "end": 3.15, "charStart": 28, "charEnd": 33 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/i-bet-the-vet-will-be-back-by-seven.mp3": {
+    "text": "I bet the vet will be back by seven.",
+    "duration": 2.16,
+    "words": [
+      { "text": "I", "start": 0.035, "end": 0.14, "charStart": 0, "charEnd": 1 },
+      { "text": "bet", "start": 0.14, "end": 0.37, "charStart": 2, "charEnd": 5 },
+      { "text": "the", "start": 0.37, "end": 0.51, "charStart": 6, "charEnd": 9 },
+      { "text": "vet", "start": 0.51, "end": 0.75, "charStart": 10, "charEnd": 13 },
+      { "text": "will", "start": 0.75, "end": 0.94, "charStart": 14, "charEnd": 18 },
+      { "text": "be", "start": 0.94, "end": 1.05, "charStart": 19, "charEnd": 21 },
+      { "text": "back", "start": 1.05, "end": 1.28, "charStart": 22, "charEnd": 26 },
+      { "text": "by", "start": 1.28, "end": 1.48, "charStart": 27, "charEnd": 29 },
+      { "text": "seven.", "start": 1.48, "end": 2.015, "charStart": 30, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/rove-in-a-robe-and-rove-in-a-robe-again.mp3": {
+    "text": "Rove in a robe, and rove in a robe again.",
+    "duration": 3.44,
+    "words": [
+      { "text": "Rove", "start": 0.03, "end": 0.49, "charStart": 0, "charEnd": 4 },
+      { "text": "in", "start": 0.49, "end": 0.64, "charStart": 5, "charEnd": 7 },
+      { "text": "a", "start": 0.64, "end": 0.73, "charStart": 8, "charEnd": 9 },
+      { "text": "robe,", "start": 0.73, "end": 1.32, "charStart": 10, "charEnd": 15 },
+      { "text": "and", "start": 1.625, "end": 2.01, "charStart": 16, "charEnd": 19 },
+      { "text": "rove", "start": 2.01, "end": 2.43, "charStart": 20, "charEnd": 24 },
+      { "text": "in", "start": 2.43, "end": 2.53, "charStart": 25, "charEnd": 27 },
+      { "text": "a", "start": 2.53, "end": 2.61, "charStart": 28, "charEnd": 29 },
+      { "text": "robe", "start": 2.61, "end": 2.91, "charStart": 30, "charEnd": 34 },
+      { "text": "again.", "start": 2.91, "end": 3.295, "charStart": 35, "charEnd": 41 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/the-best-vest-was-bought-by-victor.mp3": {
+    "text": "The best vest was bought by Victor.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.02, "end": 0.21, "charStart": 0, "charEnd": 3 },
+      { "text": "best", "start": 0.21, "end": 0.57, "charStart": 4, "charEnd": 8 },
+      { "text": "vest", "start": 0.57, "end": 1.06, "charStart": 9, "charEnd": 13 },
+      { "text": "was", "start": 1.06, "end": 1.32, "charStart": 14, "charEnd": 17 },
+      { "text": "bought", "start": 1.32, "end": 1.63, "charStart": 18, "charEnd": 24 },
+      { "text": "by", "start": 1.63, "end": 1.83, "charStart": 25, "charEnd": 27 },
+      { "text": "Victor.", "start": 1.83, "end": 2.37, "charStart": 28, "charEnd": 35 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/the-rebels-revel-by-the-river.mp3": {
+    "text": "The rebels revel by the river.",
+    "duration": 2.32,
+    "words": [
+      { "text": "The", "start": 0.055, "end": 0.25, "charStart": 0, "charEnd": 3 },
+      { "text": "rebels", "start": 0.25, "end": 0.82, "charStart": 4, "charEnd": 10 },
+      { "text": "revel", "start": 0.82, "end": 1.31, "charStart": 11, "charEnd": 16 },
+      { "text": "by", "start": 1.31, "end": 1.54, "charStart": 17, "charEnd": 19 },
+      { "text": "the", "start": 1.54, "end": 1.69, "charStart": 20, "charEnd": 23 },
+      { "text": "river.", "start": 1.69, "end": 2.16, "charStart": 24, "charEnd": 30 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/veer-left-at-the-beer-van.mp3": {
+    "text": "Veer left at the beer van.",
+    "duration": 2,
+    "words": [
+      { "text": "Veer", "start": 0.015, "end": 0.45, "charStart": 0, "charEnd": 4 },
+      { "text": "left", "start": 0.45, "end": 0.84, "charStart": 5, "charEnd": 9 },
+      { "text": "at", "start": 0.84, "end": 1, "charStart": 10, "charEnd": 12 },
+      { "text": "the", "start": 1, "end": 1.13, "charStart": 13, "charEnd": 16 },
+      { "text": "beer", "start": 1.13, "end": 1.41, "charStart": 17, "charEnd": 21 },
+      { "text": "van.", "start": 1.41, "end": 1.83, "charStart": 22, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/vile-bile-is-a-very-bad-brew.mp3": {
+    "text": "Vile bile is a very bad brew.",
+    "duration": 3.2,
+    "words": [
+      { "text": "Vile", "start": 0.015, "end": 0.53, "charStart": 0, "charEnd": 4 },
+      { "text": "bile", "start": 0.53, "end": 1.13, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 1.13, "end": 1.37, "charStart": 10, "charEnd": 12 },
+      { "text": "a", "start": 1.37, "end": 1.56, "charStart": 13, "charEnd": 14 },
+      { "text": "very", "start": 1.56, "end": 2.05, "charStart": 15, "charEnd": 19 },
+      { "text": "bad", "start": 2.05, "end": 2.36, "charStart": 20, "charEnd": 23 },
+      { "text": "brew.", "start": 2.36, "end": 2.91, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-bat-sat-on-the-vat-and-the-vat-shook-the-bat.mp3": {
+    "text": "A bat sat on the vat, and the vat shook the bat.",
+    "duration": 4,
+    "words": [
+      { "text": "A", "start": 0.09, "end": 0.23, "charStart": 0, "charEnd": 1 },
+      { "text": "bat", "start": 0.23, "end": 0.64, "charStart": 2, "charEnd": 5 },
+      { "text": "sat", "start": 0.64, "end": 1.02, "charStart": 6, "charEnd": 9 },
+      { "text": "on", "start": 1.02, "end": 1.16, "charStart": 10, "charEnd": 12 },
+      { "text": "the", "start": 1.16, "end": 1.31, "charStart": 13, "charEnd": 16 },
+      { "text": "vat,", "start": 1.31, "end": 1.595, "charStart": 17, "charEnd": 21 },
+      { "text": "and", "start": 2.125, "end": 2.25, "charStart": 22, "charEnd": 25 },
+      { "text": "the", "start": 2.25, "end": 2.4, "charStart": 26, "charEnd": 29 },
+      { "text": "vat", "start": 2.4, "end": 2.86, "charStart": 30, "charEnd": 33 },
+      { "text": "shook", "start": 2.86, "end": 3.13, "charStart": 34, "charEnd": 39 },
+      { "text": "the", "start": 3.275, "end": 3.37, "charStart": 40, "charEnd": 43 },
+      { "text": "bat.", "start": 3.37, "end": 3.635, "charStart": 44, "charEnd": 48 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-bent-vent-blew-a-bent-bolt.mp3": {
+    "text": "A bent vent blew a bent bolt.",
+    "duration": 2.8,
+    "words": [
+      { "text": "A", "start": 0.05, "end": 0.17, "charStart": 0, "charEnd": 1 },
+      { "text": "bent", "start": 0.17, "end": 0.53, "charStart": 2, "charEnd": 6 },
+      { "text": "vent", "start": 0.53, "end": 1.03, "charStart": 7, "charEnd": 11 },
+      { "text": "blew", "start": 1.03, "end": 1.51, "charStart": 12, "charEnd": 16 },
+      { "text": "a", "start": 1.51, "end": 1.67, "charStart": 17, "charEnd": 18 },
+      { "text": "bent", "start": 1.67, "end": 2.015, "charStart": 19, "charEnd": 23 },
+      { "text": "bolt.", "start": 2.115, "end": 2.37, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-fiver-for-fiber-and-fiber-for-a-fiver.mp3": {
+    "text": "A fiver for fiber, and fiber for a fiver.",
+    "duration": 3.971,
+    "words": [
+      { "text": "A", "start": 0.08, "end": 0.2, "charStart": 0, "charEnd": 1 },
+      { "text": "fiver", "start": 0.2, "end": 0.71, "charStart": 2, "charEnd": 7 },
+      { "text": "for", "start": 0.71, "end": 0.95, "charStart": 8, "charEnd": 11 },
+      { "text": "fiber,", "start": 0.95, "end": 1.585, "charStart": 12, "charEnd": 18 },
+      { "text": "and", "start": 1.97, "end": 2.18, "charStart": 19, "charEnd": 22 },
+      { "text": "fiber", "start": 2.18, "end": 2.825, "charStart": 23, "charEnd": 28 },
+      { "text": "for", "start": 2.97, "end": 3.11, "charStart": 29, "charEnd": 32 },
+      { "text": "a", "start": 3.11, "end": 3.22, "charStart": 33, "charEnd": 34 },
+      { "text": "fiver.", "start": 3.22, "end": 3.785, "charStart": 35, "charEnd": 41 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/bail-out-before-the-veil-falls.mp3": {
+    "text": "Bail out before the veil falls.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Bail", "start": 0.025, "end": 0.46, "charStart": 0, "charEnd": 4 },
+      { "text": "out", "start": 0.46, "end": 0.81, "charStart": 5, "charEnd": 8 },
+      { "text": "before", "start": 0.81, "end": 1.3, "charStart": 9, "charEnd": 15 },
+      { "text": "the", "start": 1.3, "end": 1.44, "charStart": 16, "charEnd": 19 },
+      { "text": "veil", "start": 1.44, "end": 1.8, "charStart": 20, "charEnd": 24 },
+      { "text": "falls.", "start": 1.8, "end": 2.47, "charStart": 25, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/curb-the-curve-before-the-next-curb.mp3": {
+    "text": "Curb the curve before the next curb.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Curb", "start": 0.025, "end": 0.33, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.33, "end": 0.5, "charStart": 5, "charEnd": 8 },
+      { "text": "curve", "start": 0.5, "end": 0.98, "charStart": 9, "charEnd": 14 },
+      { "text": "before", "start": 0.98, "end": 1.54, "charStart": 15, "charEnd": 21 },
+      { "text": "the", "start": 1.54, "end": 1.7, "charStart": 22, "charEnd": 25 },
+      { "text": "next", "start": 1.7, "end": 2.04, "charStart": 26, "charEnd": 30 },
+      { "text": "curb.", "start": 2.04, "end": 2.49, "charStart": 31, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/do-not-dribble-drivel-on-the-table.mp3": {
+    "text": "Do not dribble drivel on the table.",
+    "duration": 2.88,
+    "words": [
+      { "text": "Do", "start": 0.01, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "not", "start": 0.27, "end": 0.67, "charStart": 3, "charEnd": 6 },
+      { "text": "dribble", "start": 0.67, "end": 1.2, "charStart": 7, "charEnd": 14 },
+      { "text": "drivel", "start": 1.2, "end": 1.79, "charStart": 15, "charEnd": 21 },
+      { "text": "on", "start": 1.79, "end": 1.98, "charStart": 22, "charEnd": 24 },
+      { "text": "the", "start": 1.98, "end": 2.12, "charStart": 25, "charEnd": 28 },
+      { "text": "table.", "start": 2.12, "end": 2.71, "charStart": 29, "charEnd": 35 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/jibe-with-the-jive-and-jive-with-the-jibe.mp3": {
+    "text": "Jibe with the jive, and jive with the jibe.",
+    "duration": 3.36,
+    "words": [
+      { "text": "Jibe", "start": 0.03, "end": 0.43, "charStart": 0, "charEnd": 4 },
+      { "text": "with", "start": 0.43, "end": 0.61, "charStart": 5, "charEnd": 9 },
+      { "text": "the", "start": 0.61, "end": 0.75, "charStart": 10, "charEnd": 13 },
+      { "text": "jive,", "start": 0.75, "end": 1.25, "charStart": 14, "charEnd": 19 },
+      { "text": "and", "start": 1.59, "end": 2, "charStart": 20, "charEnd": 23 },
+      { "text": "jive", "start": 2, "end": 2.44, "charStart": 24, "charEnd": 28 },
+      { "text": "with", "start": 2.44, "end": 2.59, "charStart": 29, "charEnd": 33 },
+      { "text": "the", "start": 2.59, "end": 2.71, "charStart": 34, "charEnd": 37 },
+      { "text": "jibe.", "start": 2.71, "end": 3.235, "charStart": 38, "charEnd": 43 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/put-the-vase-on-the-base-of-the-table.mp3": {
+    "text": "Put the vase on the base of the table.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Put", "start": 0.065, "end": 0.2, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.3, "end": 0.42, "charStart": 4, "charEnd": 7 },
+      { "text": "vase", "start": 0.42, "end": 0.88, "charStart": 8, "charEnd": 12 },
+      { "text": "on", "start": 0.88, "end": 1.06, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.06, "end": 1.21, "charStart": 16, "charEnd": 19 },
+      { "text": "base", "start": 1.21, "end": 1.58, "charStart": 20, "charEnd": 24 },
+      { "text": "of", "start": 1.58, "end": 1.7, "charStart": 25, "charEnd": 27 },
+      { "text": "the", "start": 1.7, "end": 1.84, "charStart": 28, "charEnd": 31 },
+      { "text": "table.", "start": 1.84, "end": 2.4, "charStart": 32, "charEnd": 38 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/very-ripe-berries-are-very-very-sweet.mp3": {
+    "text": "Very ripe berries are very, very sweet.",
+    "duration": 3.76,
+    "words": [
+      { "text": "Very", "start": 0.02, "end": 0.52, "charStart": 0, "charEnd": 4 },
+      { "text": "ripe", "start": 0.52, "end": 0.775, "charStart": 5, "charEnd": 9 },
+      { "text": "berries", "start": 0.91, "end": 1.42, "charStart": 10, "charEnd": 17 },
+      { "text": "are", "start": 1.42, "end": 1.71, "charStart": 18, "charEnd": 21 },
+      { "text": "very,", "start": 1.71, "end": 2.465, "charStart": 22, "charEnd": 27 },
+      { "text": "very", "start": 2.54, "end": 2.98, "charStart": 28, "charEnd": 32 },
+      { "text": "sweet.", "start": 2.98, "end": 3.35, "charStart": 33, "charEnd": 39 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/vote-on-the-best-boat-then-board-the-boat-you-voted-for.mp3": {
+    "text": "Vote on the best boat, then board the boat you voted for.",
+    "duration": 4.08,
+    "words": [
+      { "text": "Vote", "start": 0.025, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "on", "start": 0.38, "end": 0.53, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.53, "end": 0.68, "charStart": 8, "charEnd": 11 },
+      { "text": "best", "start": 0.68, "end": 1.01, "charStart": 12, "charEnd": 16 },
+      { "text": "boat,", "start": 1.01, "end": 1.465, "charStart": 17, "charEnd": 22 },
+      { "text": "then", "start": 1.77, "end": 2.16, "charStart": 23, "charEnd": 27 },
+      { "text": "board", "start": 2.16, "end": 2.57, "charStart": 28, "charEnd": 33 },
+      { "text": "the", "start": 2.57, "end": 2.72, "charStart": 34, "charEnd": 37 },
+      { "text": "boat", "start": 2.72, "end": 2.98, "charStart": 38, "charEnd": 42 },
+      { "text": "you", "start": 2.98, "end": 3.17, "charStart": 43, "charEnd": 46 },
+      { "text": "voted", "start": 3.17, "end": 3.55, "charStart": 47, "charEnd": 52 },
+      { "text": "for.", "start": 3.55, "end": 3.925, "charStart": 53, "charEnd": 57 }
+    ]
+  }
+}

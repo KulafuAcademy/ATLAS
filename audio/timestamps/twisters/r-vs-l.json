@@ -1,0 +1,263 @@
+{
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/a-crash-and-a-clash-crossed-the-clear-room.mp3": {
+    "text": "A crash and a clash crossed the clear room.",
+    "duration": 3.12,
+    "words": [
+      { "text": "A", "start": 0.045, "end": 0.18, "charStart": 0, "charEnd": 1 },
+      { "text": "crash", "start": 0.18, "end": 0.68, "charStart": 2, "charEnd": 7 },
+      { "text": "and", "start": 0.68, "end": 0.87, "charStart": 8, "charEnd": 11 },
+      { "text": "a", "start": 0.87, "end": 0.96, "charStart": 12, "charEnd": 13 },
+      { "text": "clash", "start": 0.96, "end": 1.54, "charStart": 14, "charEnd": 19 },
+      { "text": "crossed", "start": 1.54, "end": 2.03, "charStart": 20, "charEnd": 27 },
+      { "text": "the", "start": 2.03, "end": 2.17, "charStart": 28, "charEnd": 31 },
+      { "text": "clear", "start": 2.17, "end": 2.54, "charStart": 32, "charEnd": 37 },
+      { "text": "room.", "start": 2.54, "end": 3, "charStart": 38, "charEnd": 43 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/a-royal-leader-stayed-loyal.mp3": {
+    "text": "A royal leader stayed loyal.",
+    "duration": 2.48,
+    "words": [
+      { "text": "A", "start": 0.095, "end": 0.23, "charStart": 0, "charEnd": 1 },
+      { "text": "royal", "start": 0.23, "end": 0.68, "charStart": 2, "charEnd": 7 },
+      { "text": "leader", "start": 0.68, "end": 1.18, "charStart": 8, "charEnd": 14 },
+      { "text": "stayed", "start": 1.18, "end": 1.69, "charStart": 15, "charEnd": 21 },
+      { "text": "loyal.", "start": 1.69, "end": 2.3, "charStart": 22, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/correct-the-list-and-collect-the-right-result.mp3": {
+    "text": "Correct the list and collect the right result.",
+    "duration": 3.04,
+    "words": [
+      { "text": "Correct", "start": 0.07, "end": 0.43, "charStart": 0, "charEnd": 7 },
+      { "text": "the", "start": 0.43, "end": 0.58, "charStart": 8, "charEnd": 11 },
+      { "text": "list", "start": 0.58, "end": 1.03, "charStart": 12, "charEnd": 16 },
+      { "text": "and", "start": 1.03, "end": 1.33, "charStart": 17, "charEnd": 20 },
+      { "text": "collect", "start": 1.33, "end": 1.8, "charStart": 21, "charEnd": 28 },
+      { "text": "the", "start": 1.8, "end": 2.02, "charStart": 29, "charEnd": 32 },
+      { "text": "right", "start": 2.02, "end": 2.3, "charStart": 33, "charEnd": 38 },
+      { "text": "result.", "start": 2.3, "end": 2.945, "charStart": 39, "charEnd": 46 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/feel-free-to-flee-freely.mp3": {
+    "text": "Feel free to flee freely.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Feel", "start": 0.025, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "free", "start": 0.38, "end": 0.75, "charStart": 5, "charEnd": 9 },
+      { "text": "to", "start": 0.75, "end": 1.01, "charStart": 10, "charEnd": 12 },
+      { "text": "flee", "start": 1.01, "end": 1.48, "charStart": 13, "charEnd": 17 },
+      { "text": "freely.", "start": 1.48, "end": 2.15, "charStart": 18, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/frame-the-flame-before-the-flame-flickers.mp3": {
+    "text": "Frame the flame before the flame flickers.",
+    "duration": 3.2,
+    "words": [
+      { "text": "Frame", "start": 0.045, "end": 0.45, "charStart": 0, "charEnd": 5 },
+      { "text": "the", "start": 0.45, "end": 0.62, "charStart": 6, "charEnd": 9 },
+      { "text": "flame", "start": 0.62, "end": 1.14, "charStart": 10, "charEnd": 15 },
+      { "text": "before", "start": 1.14, "end": 1.66, "charStart": 16, "charEnd": 22 },
+      { "text": "the", "start": 1.66, "end": 1.82, "charStart": 23, "charEnd": 26 },
+      { "text": "flame", "start": 1.82, "end": 2.25, "charStart": 27, "charEnd": 32 },
+      { "text": "flickers.", "start": 2.25, "end": 3.03, "charStart": 33, "charEnd": 42 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/fresh-fries-fly-from-the-fryer.mp3": {
+    "text": "Fresh fries fly from the fryer.",
+    "duration": 2.48,
+    "words": [
+      { "text": "Fresh", "start": 0.04, "end": 0.39, "charStart": 0, "charEnd": 5 },
+      { "text": "fries", "start": 0.39, "end": 0.95, "charStart": 6, "charEnd": 11 },
+      { "text": "fly", "start": 0.95, "end": 1.42, "charStart": 12, "charEnd": 15 },
+      { "text": "from", "start": 1.42, "end": 1.64, "charStart": 16, "charEnd": 20 },
+      { "text": "the", "start": 1.64, "end": 1.78, "charStart": 21, "charEnd": 24 },
+      { "text": "fryer.", "start": 1.78, "end": 2.315, "charStart": 25, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/place-the-price-on-the-proper-place.mp3": {
+    "text": "Place the price on the proper place.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Place", "start": 0.065, "end": 0.41, "charStart": 0, "charEnd": 5 },
+      { "text": "the", "start": 0.41, "end": 0.58, "charStart": 6, "charEnd": 9 },
+      { "text": "price", "start": 0.58, "end": 1.06, "charStart": 10, "charEnd": 15 },
+      { "text": "on", "start": 1.06, "end": 1.26, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.26, "end": 1.41, "charStart": 19, "charEnd": 22 },
+      { "text": "proper", "start": 1.41, "end": 1.84, "charStart": 23, "charEnd": 29 },
+      { "text": "place.", "start": 1.84, "end": 2.47, "charStart": 30, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/right-by-the-light-read-it-right-in-the-light.mp3": {
+    "text": "Right by the light, read it right in the light.",
+    "duration": 3.2,
+    "words": [
+      { "text": "Right", "start": 0.04, "end": 0.35, "charStart": 0, "charEnd": 5 },
+      { "text": "by", "start": 0.35, "end": 0.54, "charStart": 6, "charEnd": 8 },
+      { "text": "the", "start": 0.54, "end": 0.69, "charStart": 9, "charEnd": 12 },
+      { "text": "light,", "start": 0.69, "end": 0.94, "charStart": 13, "charEnd": 19 },
+      { "text": "read", "start": 1.56, "end": 1.82, "charStart": 20, "charEnd": 24 },
+      { "text": "it", "start": 1.82, "end": 2.01, "charStart": 25, "charEnd": 27 },
+      { "text": "right", "start": 2.01, "end": 2.37, "charStart": 28, "charEnd": 33 },
+      { "text": "in", "start": 2.37, "end": 2.5, "charStart": 34, "charEnd": 36 },
+      { "text": "the", "start": 2.5, "end": 2.63, "charStart": 37, "charEnd": 40 },
+      { "text": "light.", "start": 2.63, "end": 3.11, "charStart": 41, "charEnd": 47 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/rock-the-lock-then-lock-the-rock.mp3": {
+    "text": "Rock the lock, then lock the rock.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Rock", "start": 0.05, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.36, "end": 0.53, "charStart": 5, "charEnd": 8 },
+      { "text": "lock,", "start": 0.53, "end": 0.89, "charStart": 9, "charEnd": 14 },
+      { "text": "then", "start": 1.225, "end": 1.46, "charStart": 15, "charEnd": 19 },
+      { "text": "lock", "start": 1.46, "end": 1.79, "charStart": 20, "charEnd": 24 },
+      { "text": "the", "start": 1.79, "end": 1.97, "charStart": 25, "charEnd": 28 },
+      { "text": "rock.", "start": 1.97, "end": 2.455, "charStart": 29, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/roll-down-the-road-with-a-light-load.mp3": {
+    "text": "Roll down the road with a light load.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Roll", "start": 0.05, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "down", "start": 0.36, "end": 0.58, "charStart": 5, "charEnd": 9 },
+      { "text": "the", "start": 0.58, "end": 0.73, "charStart": 10, "charEnd": 13 },
+      { "text": "road", "start": 0.73, "end": 1.17, "charStart": 14, "charEnd": 18 },
+      { "text": "with", "start": 1.17, "end": 1.48, "charStart": 19, "charEnd": 23 },
+      { "text": "a", "start": 1.48, "end": 1.58, "charStart": 24, "charEnd": 25 },
+      { "text": "light", "start": 1.58, "end": 1.88, "charStart": 26, "charEnd": 31 },
+      { "text": "load.", "start": 1.88, "end": 2.435, "charStart": 32, "charEnd": 37 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/arrive-alive-and-arrive-alert.mp3": {
+    "text": "Arrive alive and arrive alert.",
+    "duration": 2.72,
+    "words": [
+      { "text": "Arrive", "start": 0.03, "end": 0.49, "charStart": 0, "charEnd": 6 },
+      { "text": "alive", "start": 0.49, "end": 1.13, "charStart": 7, "charEnd": 12 },
+      { "text": "and", "start": 1.235, "end": 1.42, "charStart": 13, "charEnd": 16 },
+      { "text": "arrive", "start": 1.42, "end": 1.95, "charStart": 17, "charEnd": 23 },
+      { "text": "alert.", "start": 1.95, "end": 2.325, "charStart": 24, "charEnd": 30 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/brown-leaves-were-blown-by-a-brisk-breeze.mp3": {
+    "text": "Brown leaves were blown by a brisk breeze.",
+    "duration": 3.28,
+    "words": [
+      { "text": "Brown", "start": 0.025, "end": 0.47, "charStart": 0, "charEnd": 5 },
+      { "text": "leaves", "start": 0.47, "end": 0.9, "charStart": 6, "charEnd": 12 },
+      { "text": "were", "start": 0.9, "end": 1.16, "charStart": 13, "charEnd": 17 },
+      { "text": "blown", "start": 1.16, "end": 1.62, "charStart": 18, "charEnd": 23 },
+      { "text": "by", "start": 1.62, "end": 1.83, "charStart": 24, "charEnd": 26 },
+      { "text": "a", "start": 1.83, "end": 1.97, "charStart": 27, "charEnd": 28 },
+      { "text": "brisk", "start": 1.97, "end": 2.43, "charStart": 29, "charEnd": 34 },
+      { "text": "breeze.", "start": 2.43, "end": 3.105, "charStart": 35, "charEnd": 42 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/green-grass-grows-near-a-clear-glass.mp3": {
+    "text": "Green grass grows near a clear glass.",
+    "duration": 3.12,
+    "words": [
+      { "text": "Green", "start": 0.03, "end": 0.42, "charStart": 0, "charEnd": 5 },
+      { "text": "grass", "start": 0.42, "end": 0.89, "charStart": 6, "charEnd": 11 },
+      { "text": "grows", "start": 0.89, "end": 1.45, "charStart": 12, "charEnd": 17 },
+      { "text": "near", "start": 1.45, "end": 1.83, "charStart": 18, "charEnd": 22 },
+      { "text": "a", "start": 1.83, "end": 1.98, "charStart": 23, "charEnd": 24 },
+      { "text": "clear", "start": 1.98, "end": 2.39, "charStart": 25, "charEnd": 30 },
+      { "text": "glass.", "start": 2.39, "end": 3.03, "charStart": 31, "charEnd": 37 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/green-plants-grow-under-a-golden-glow.mp3": {
+    "text": "Green plants grow under a golden glow.",
+    "duration": 3.28,
+    "words": [
+      { "text": "Green", "start": 0.03, "end": 0.42, "charStart": 0, "charEnd": 5 },
+      { "text": "plants", "start": 0.42, "end": 0.91, "charStart": 6, "charEnd": 12 },
+      { "text": "grow", "start": 0.91, "end": 1.44, "charStart": 13, "charEnd": 17 },
+      { "text": "under", "start": 1.44, "end": 1.85, "charStart": 18, "charEnd": 23 },
+      { "text": "a", "start": 1.85, "end": 1.99, "charStart": 24, "charEnd": 25 },
+      { "text": "golden", "start": 1.99, "end": 2.57, "charStart": 26, "charEnd": 32 },
+      { "text": "glow.", "start": 2.57, "end": 3.12, "charStart": 33, "charEnd": 38 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/please-pray-first-before-you-play-during-practice.mp3": {
+    "text": "Please pray first before you play during practice.",
+    "duration": 3.44,
+    "words": [
+      { "text": "Please", "start": 0.02, "end": 0.41, "charStart": 0, "charEnd": 6 },
+      { "text": "pray", "start": 0.41, "end": 0.8, "charStart": 7, "charEnd": 11 },
+      { "text": "first", "start": 0.8, "end": 1.29, "charStart": 12, "charEnd": 17 },
+      { "text": "before", "start": 1.29, "end": 1.68, "charStart": 18, "charEnd": 24 },
+      { "text": "you", "start": 1.68, "end": 1.84, "charStart": 25, "charEnd": 28 },
+      { "text": "play", "start": 1.84, "end": 2.22, "charStart": 29, "charEnd": 33 },
+      { "text": "during", "start": 2.22, "end": 2.56, "charStart": 34, "charEnd": 40 },
+      { "text": "practice.", "start": 2.56, "end": 3.345, "charStart": 41, "charEnd": 50 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/red-lights-led-ray-along-the-lane.mp3": {
+    "text": "Red lights led Ray along the lane.",
+    "duration": 2.72,
+    "words": [
+      { "text": "Red", "start": 0.03, "end": 0.35, "charStart": 0, "charEnd": 3 },
+      { "text": "lights", "start": 0.35, "end": 0.81, "charStart": 4, "charEnd": 10 },
+      { "text": "led", "start": 0.81, "end": 1.2, "charStart": 11, "charEnd": 14 },
+      { "text": "Ray", "start": 1.2, "end": 1.58, "charStart": 15, "charEnd": 18 },
+      { "text": "along", "start": 1.58, "end": 1.96, "charStart": 19, "charEnd": 24 },
+      { "text": "the", "start": 1.96, "end": 2.11, "charStart": 25, "charEnd": 28 },
+      { "text": "lane.", "start": 2.11, "end": 2.54, "charStart": 29, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/rice-on-the-left-lice-on-the-right.mp3": {
+    "text": "Rice on the left, lice on the right.",
+    "duration": 2.88,
+    "words": [
+      { "text": "Rice", "start": 0.055, "end": 0.41, "charStart": 0, "charEnd": 4 },
+      { "text": "on", "start": 0.41, "end": 0.54, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.54, "end": 0.7, "charStart": 8, "charEnd": 11 },
+      { "text": "left,", "start": 0.7, "end": 1.04, "charStart": 12, "charEnd": 17 },
+      { "text": "lice", "start": 1.565, "end": 2.01, "charStart": 18, "charEnd": 22 },
+      { "text": "on", "start": 2.01, "end": 2.15, "charStart": 23, "charEnd": 25 },
+      { "text": "the", "start": 2.15, "end": 2.29, "charStart": 26, "charEnd": 29 },
+      { "text": "right.", "start": 2.29, "end": 2.59, "charStart": 30, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/rory-rented-what-larry-lent.mp3": {
+    "text": "Rory rented what Larry lent.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Rory", "start": 0.04, "end": 0.56, "charStart": 0, "charEnd": 4 },
+      { "text": "rented", "start": 0.56, "end": 1.18, "charStart": 5, "charEnd": 11 },
+      { "text": "what", "start": 1.18, "end": 1.48, "charStart": 12, "charEnd": 16 },
+      { "text": "Larry", "start": 1.48, "end": 1.95, "charStart": 17, "charEnd": 22 },
+      { "text": "lent.", "start": 1.95, "end": 2.52, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/the-clown-wore-a-crown-in-the-crowd.mp3": {
+    "text": "The clown wore a crown in the crowd.",
+    "duration": 2.72,
+    "words": [
+      { "text": "The", "start": 0.045, "end": 0.21, "charStart": 0, "charEnd": 3 },
+      { "text": "clown", "start": 0.21, "end": 0.67, "charStart": 4, "charEnd": 9 },
+      { "text": "wore", "start": 0.67, "end": 1.03, "charStart": 10, "charEnd": 14 },
+      { "text": "a", "start": 1.03, "end": 1.18, "charStart": 15, "charEnd": 16 },
+      { "text": "crown", "start": 1.18, "end": 1.71, "charStart": 17, "charEnd": 22 },
+      { "text": "in", "start": 1.71, "end": 1.87, "charStart": 23, "charEnd": 25 },
+      { "text": "the", "start": 1.87, "end": 2.01, "charStart": 26, "charEnd": 29 },
+      { "text": "crowd.", "start": 2.01, "end": 2.575, "charStart": 30, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/wrong-roads-make-long-rides-longer.mp3": {
+    "text": "Wrong roads make long rides longer.",
+    "duration": 3.04,
+    "words": [
+      { "text": "Wrong", "start": 0.055, "end": 0.44, "charStart": 0, "charEnd": 5 },
+      { "text": "roads", "start": 0.44, "end": 0.93, "charStart": 6, "charEnd": 11 },
+      { "text": "make", "start": 0.93, "end": 1.28, "charStart": 12, "charEnd": 16 },
+      { "text": "long", "start": 1.28, "end": 1.66, "charStart": 17, "charEnd": 21 },
+      { "text": "rides", "start": 1.66, "end": 2.17, "charStart": 22, "charEnd": 27 },
+      { "text": "longer.", "start": 2.17, "end": 2.82, "charStart": 28, "charEnd": 35 }
+    ]
+  }
+}

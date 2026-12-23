@@ -1,0 +1,284 @@
+{
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/do-not-dare-to-go-over-there.mp3": {
+    "text": "Do not dare to go over there.",
+    "duration": 2.351,
+    "words": [
+      { "text": "Do", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "not", "start": 0.3, "end": 0.745, "charStart": 3, "charEnd": 6 },
+      { "text": "dare", "start": 0.895, "end": 1.21, "charStart": 7, "charEnd": 11 },
+      { "text": "to", "start": 1.21, "end": 1.35, "charStart": 12, "charEnd": 14 },
+      { "text": "go", "start": 1.35, "end": 1.55, "charStart": 15, "charEnd": 17 },
+      { "text": "over", "start": 1.55, "end": 1.81, "charStart": 18, "charEnd": 22 },
+      { "text": "there.", "start": 1.81, "end": 2.17, "charStart": 23, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/don-t-breathe-near-the-rare-dragon-breed.mp3": {
+    "text": "Don't breathe near the rare dragon breed.",
+    "duration": 2.72,
+    "words": [
+      { "text": "Don't", "start": 0.08, "end": 0.33, "charStart": 0, "charEnd": 5 },
+      { "text": "breathe", "start": 0.43, "end": 0.85, "charStart": 6, "charEnd": 13 },
+      { "text": "near", "start": 0.85, "end": 1.09, "charStart": 14, "charEnd": 18 },
+      { "text": "the", "start": 1.09, "end": 1.27, "charStart": 19, "charEnd": 22 },
+      { "text": "rare", "start": 1.27, "end": 1.63, "charStart": 23, "charEnd": 27 },
+      { "text": "dragon", "start": 1.63, "end": 2.09, "charStart": 28, "charEnd": 34 },
+      { "text": "breed.", "start": 2.09, "end": 2.59, "charStart": 35, "charEnd": 41 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/i-saw-the-ice-thaw-yes-i-saw-it-thaw.mp3": {
+    "text": "I saw the ice thaw, yes, I saw it thaw!",
+    "duration": 3.76,
+    "words": [
+      { "text": "I", "start": 0.095, "end": 0.23, "charStart": 0, "charEnd": 1 },
+      { "text": "saw", "start": 0.23, "end": 0.49, "charStart": 2, "charEnd": 5 },
+      { "text": "the", "start": 0.49, "end": 0.73, "charStart": 6, "charEnd": 9 },
+      { "text": "ice", "start": 0.73, "end": 1, "charStart": 10, "charEnd": 13 },
+      { "text": "thaw,", "start": 1, "end": 1.395, "charStart": 14, "charEnd": 19 },
+      { "text": "yes,", "start": 1.63, "end": 2.16, "charStart": 20, "charEnd": 24 },
+      { "text": "I", "start": 2.3, "end": 2.57, "charStart": 25, "charEnd": 26 },
+      { "text": "saw", "start": 2.57, "end": 2.87, "charStart": 27, "charEnd": 30 },
+      { "text": "it", "start": 2.87, "end": 3.04, "charStart": 31, "charEnd": 33 },
+      { "text": "thaw!", "start": 3.04, "end": 3.645, "charStart": 34, "charEnd": 39 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/i-think-the-ship-will-sink-i-think.mp3": {
+    "text": "I think the ship will sink, I think.",
+    "duration": 3.12,
+    "words": [
+      { "text": "I", "start": 0.04, "end": 0.19, "charStart": 0, "charEnd": 1 },
+      { "text": "think", "start": 0.19, "end": 0.49, "charStart": 2, "charEnd": 7 },
+      { "text": "the", "start": 0.49, "end": 0.64, "charStart": 8, "charEnd": 11 },
+      { "text": "ship", "start": 0.64, "end": 0.89, "charStart": 12, "charEnd": 16 },
+      { "text": "will", "start": 0.89, "end": 1.14, "charStart": 17, "charEnd": 21 },
+      { "text": "sink,", "start": 1.14, "end": 1.73, "charStart": 22, "charEnd": 27 },
+      { "text": "I", "start": 2.11, "end": 2.34, "charStart": 28, "charEnd": 29 },
+      { "text": "think.", "start": 2.34, "end": 2.91, "charStart": 30, "charEnd": 36 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/run-on-strong-thighs-what-a-wonderful-sight.mp3": {
+    "text": "Run on strong thighs, what a wonderful sight!",
+    "duration": 3.92,
+    "words": [
+      { "text": "Run", "start": 0.055, "end": 0.36, "charStart": 0, "charEnd": 3 },
+      { "text": "on", "start": 0.36, "end": 0.56, "charStart": 4, "charEnd": 6 },
+      { "text": "strong", "start": 0.56, "end": 1.08, "charStart": 7, "charEnd": 13 },
+      { "text": "thighs,", "start": 1.08, "end": 1.755, "charStart": 14, "charEnd": 21 },
+      { "text": "what", "start": 2.11, "end": 2.29, "charStart": 22, "charEnd": 26 },
+      { "text": "a", "start": 2.29, "end": 2.45, "charStart": 27, "charEnd": 28 },
+      { "text": "wonderful", "start": 2.45, "end": 3.13, "charStart": 29, "charEnd": 38 },
+      { "text": "sight!", "start": 3.13, "end": 3.77, "charStart": 39, "charEnd": 45 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/thank-the-diver-for-the-treasure-that-sank.mp3": {
+    "text": "Thank the diver for the treasure that sank.",
+    "duration": 2.88,
+    "words": [
+      { "text": "Thank", "start": 0.055, "end": 0.36, "charStart": 0, "charEnd": 5 },
+      { "text": "the", "start": 0.36, "end": 0.54, "charStart": 6, "charEnd": 9 },
+      { "text": "diver", "start": 0.54, "end": 1.04, "charStart": 10, "charEnd": 15 },
+      { "text": "for", "start": 1.04, "end": 1.27, "charStart": 16, "charEnd": 19 },
+      { "text": "the", "start": 1.27, "end": 1.43, "charStart": 20, "charEnd": 23 },
+      { "text": "treasure", "start": 1.43, "end": 1.88, "charStart": 24, "charEnd": 32 },
+      { "text": "that", "start": 1.88, "end": 2.11, "charStart": 33, "charEnd": 37 },
+      { "text": "sank.", "start": 2.11, "end": 2.69, "charStart": 38, "charEnd": 43 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/the-cow-had-a-huge-udder-like-no-other.mp3": {
+    "text": "The cow had a huge udder, like no other.",
+    "duration": 3.6,
+    "words": [
+      { "text": "The", "start": 0.055, "end": 0.2, "charStart": 0, "charEnd": 3 },
+      { "text": "cow", "start": 0.2, "end": 0.55, "charStart": 4, "charEnd": 7 },
+      { "text": "had", "start": 0.55, "end": 0.79, "charStart": 8, "charEnd": 11 },
+      { "text": "a", "start": 0.79, "end": 0.95, "charStart": 12, "charEnd": 13 },
+      { "text": "huge", "start": 0.95, "end": 1.54, "charStart": 14, "charEnd": 18 },
+      { "text": "udder,", "start": 1.54, "end": 1.98, "charStart": 19, "charEnd": 25 },
+      { "text": "like", "start": 2.28, "end": 2.57, "charStart": 26, "charEnd": 30 },
+      { "text": "no", "start": 2.57, "end": 2.97, "charStart": 31, "charEnd": 33 },
+      { "text": "other.", "start": 2.97, "end": 3.485, "charStart": 34, "charEnd": 40 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/they-play-all-day-yes-they-play-all-day.mp3": {
+    "text": "They play all day, yes, they play all day.",
+    "duration": 4,
+    "words": [
+      { "text": "They", "start": 0.03, "end": 0.24, "charStart": 0, "charEnd": 4 },
+      { "text": "play", "start": 0.24, "end": 0.62, "charStart": 5, "charEnd": 9 },
+      { "text": "all", "start": 0.62, "end": 0.94, "charStart": 10, "charEnd": 13 },
+      { "text": "day,", "start": 0.94, "end": 1.425, "charStart": 14, "charEnd": 18 },
+      { "text": "yes,", "start": 1.845, "end": 2.41, "charStart": 19, "charEnd": 23 },
+      { "text": "they", "start": 2.58, "end": 2.81, "charStart": 24, "charEnd": 28 },
+      { "text": "play", "start": 2.81, "end": 3.14, "charStart": 29, "charEnd": 33 },
+      { "text": "all", "start": 3.14, "end": 3.37, "charStart": 34, "charEnd": 37 },
+      { "text": "day.", "start": 3.37, "end": 3.795, "charStart": 38, "charEnd": 42 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/though-the-dough-won-t-thaw-to-the-oven-it-goes.mp3": {
+    "text": "Though the dough won't thaw, to the oven it goes.",
+    "duration": 3.28,
+    "words": [
+      { "text": "Though", "start": 0.005, "end": 0.29, "charStart": 0, "charEnd": 6 },
+      { "text": "the", "start": 0.29, "end": 0.41, "charStart": 7, "charEnd": 10 },
+      { "text": "dough", "start": 0.41, "end": 0.71, "charStart": 11, "charEnd": 16 },
+      { "text": "won't", "start": 0.71, "end": 1.03, "charStart": 17, "charEnd": 22 },
+      { "text": "thaw,", "start": 1.03, "end": 1.5, "charStart": 23, "charEnd": 28 },
+      { "text": "to", "start": 1.84, "end": 1.96, "charStart": 29, "charEnd": 31 },
+      { "text": "the", "start": 1.96, "end": 2.15, "charStart": 32, "charEnd": 35 },
+      { "text": "oven", "start": 2.15, "end": 2.43, "charStart": 36, "charEnd": 40 },
+      { "text": "it", "start": 2.43, "end": 2.53, "charStart": 41, "charEnd": 43 },
+      { "text": "goes.", "start": 2.53, "end": 3.125, "charStart": 44, "charEnd": 49 }
+    ]
+  },
+  "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twisters/three-green-frogs-are-free-to-flee-all-three-free.mp3": {
+    "text": "Three green frogs are free to flee, all three free.",
+    "duration": 4.32,
+    "words": [
+      { "text": "Three", "start": 0.05, "end": 0.4, "charStart": 0, "charEnd": 5 },
+      { "text": "green", "start": 0.4, "end": 0.73, "charStart": 6, "charEnd": 11 },
+      { "text": "frogs", "start": 0.73, "end": 1.32, "charStart": 12, "charEnd": 17 },
+      { "text": "are", "start": 1.32, "end": 1.57, "charStart": 18, "charEnd": 21 },
+      { "text": "free", "start": 1.57, "end": 1.9, "charStart": 22, "charEnd": 26 },
+      { "text": "to", "start": 1.9, "end": 2.08, "charStart": 27, "charEnd": 29 },
+      { "text": "flee,", "start": 2.08, "end": 2.475, "charStart": 30, "charEnd": 35 },
+      { "text": "all", "start": 2.96, "end": 3.24, "charStart": 36, "charEnd": 39 },
+      { "text": "three", "start": 3.24, "end": 3.62, "charStart": 40, "charEnd": 45 },
+      { "text": "free.", "start": 3.62, "end": 4.12, "charStart": 46, "charEnd": 51 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-thick-coat-kept-the-sick-sheep-warm.mp3": {
+    "text": "A thick coat kept the sick sheep warm.",
+    "duration": 3.04,
+    "words": [
+      { "text": "A", "start": 0.05, "end": 0.18, "charStart": 0, "charEnd": 1 },
+      { "text": "thick", "start": 0.18, "end": 0.42, "charStart": 2, "charEnd": 7 },
+      { "text": "coat", "start": 0.565, "end": 1.01, "charStart": 8, "charEnd": 12 },
+      { "text": "kept", "start": 1.01, "end": 1.325, "charStart": 13, "charEnd": 17 },
+      { "text": "the", "start": 1.475, "end": 1.6, "charStart": 18, "charEnd": 21 },
+      { "text": "sick", "start": 1.6, "end": 1.88, "charStart": 22, "charEnd": 26 },
+      { "text": "sheep", "start": 1.88, "end": 2.165, "charStart": 27, "charEnd": 32 },
+      { "text": "warm.", "start": 2.31, "end": 2.825, "charStart": 33, "charEnd": 38 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/a-worthy-apology-shouldn-t-be-too-wordy.mp3": {
+    "text": "A worthy apology shouldn't be too wordy.",
+    "duration": 3.04,
+    "words": [
+      { "text": "A", "start": 0.095, "end": 0.2, "charStart": 0, "charEnd": 1 },
+      { "text": "worthy", "start": 0.2, "end": 0.65, "charStart": 2, "charEnd": 8 },
+      { "text": "apology", "start": 0.65, "end": 1.38, "charStart": 9, "charEnd": 16 },
+      { "text": "shouldn't", "start": 1.38, "end": 1.83, "charStart": 17, "charEnd": 26 },
+      { "text": "be", "start": 1.83, "end": 2.01, "charStart": 27, "charEnd": 29 },
+      { "text": "too", "start": 2.01, "end": 2.32, "charStart": 30, "charEnd": 33 },
+      { "text": "wordy.", "start": 2.32, "end": 2.88, "charStart": 34, "charEnd": 40 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/dan-ran-faster-than-the-red-van.mp3": {
+    "text": "Dan ran faster than the red van!",
+    "duration": 2.72,
+    "words": [
+      { "text": "Dan", "start": 0.035, "end": 0.44, "charStart": 0, "charEnd": 3 },
+      { "text": "ran", "start": 0.44, "end": 0.82, "charStart": 4, "charEnd": 7 },
+      { "text": "faster", "start": 0.92, "end": 1.43, "charStart": 8, "charEnd": 14 },
+      { "text": "than", "start": 1.43, "end": 1.62, "charStart": 15, "charEnd": 19 },
+      { "text": "the", "start": 1.62, "end": 1.76, "charStart": 20, "charEnd": 23 },
+      { "text": "red", "start": 1.76, "end": 2.03, "charStart": 24, "charEnd": 27 },
+      { "text": "van!", "start": 2.03, "end": 2.5, "charStart": 28, "charEnd": 32 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/is-it-a-sin-to-be-so-thin.mp3": {
+    "text": "Is it a sin to be so thin?",
+    "duration": 2.56,
+    "words": [
+      { "text": "Is", "start": 0.085, "end": 0.25, "charStart": 0, "charEnd": 2 },
+      { "text": "it", "start": 0.25, "end": 0.39, "charStart": 3, "charEnd": 5 },
+      { "text": "a", "start": 0.39, "end": 0.55, "charStart": 6, "charEnd": 7 },
+      { "text": "sin", "start": 0.55, "end": 0.98, "charStart": 8, "charEnd": 11 },
+      { "text": "to", "start": 0.98, "end": 1.21, "charStart": 12, "charEnd": 14 },
+      { "text": "be", "start": 1.21, "end": 1.43, "charStart": 15, "charEnd": 17 },
+      { "text": "so", "start": 1.43, "end": 1.81, "charStart": 18, "charEnd": 20 },
+      { "text": "thin?", "start": 1.81, "end": 2.41, "charStart": 21, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/she-bade-him-bathe-before-he-went-to-bed.mp3": {
+    "text": "She bade him bathe before he went to bed.",
+    "duration": 2.88,
+    "words": [
+      { "text": "She", "start": 0.055, "end": 0.29, "charStart": 0, "charEnd": 3 },
+      { "text": "bade", "start": 0.29, "end": 0.6, "charStart": 4, "charEnd": 8 },
+      { "text": "him", "start": 0.6, "end": 0.82, "charStart": 9, "charEnd": 12 },
+      { "text": "bathe", "start": 0.82, "end": 1.33, "charStart": 13, "charEnd": 18 },
+      { "text": "before", "start": 1.33, "end": 1.77, "charStart": 19, "charEnd": 25 },
+      { "text": "he", "start": 1.77, "end": 1.92, "charStart": 26, "charEnd": 28 },
+      { "text": "went", "start": 1.92, "end": 2.15, "charStart": 29, "charEnd": 33 },
+      { "text": "to", "start": 2.15, "end": 2.3, "charStart": 34, "charEnd": 36 },
+      { "text": "bed.", "start": 2.3, "end": 2.715, "charStart": 37, "charEnd": 41 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/she-shredded-the-thin-red-thread.mp3": {
+    "text": "She shredded the thin red thread.",
+    "duration": 2.48,
+    "words": [
+      { "text": "She", "start": 0.055, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "shredded", "start": 0.3, "end": 0.83, "charStart": 4, "charEnd": 12 },
+      { "text": "the", "start": 0.83, "end": 1.015, "charStart": 13, "charEnd": 16 },
+      { "text": "thin", "start": 1.16, "end": 1.41, "charStart": 17, "charEnd": 21 },
+      { "text": "red", "start": 1.41, "end": 1.725, "charStart": 22, "charEnd": 25 },
+      { "text": "thread.", "start": 1.86, "end": 2.32, "charStart": 26, "charEnd": 33 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/she-thought-of-the-spot-she-sought.mp3": {
+    "text": "She thought of the spot she sought.",
+    "duration": 2.32,
+    "words": [
+      { "text": "She", "start": 0.04, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "thought", "start": 0.26, "end": 0.61, "charStart": 4, "charEnd": 11 },
+      { "text": "of", "start": 0.61, "end": 0.74, "charStart": 12, "charEnd": 14 },
+      { "text": "the", "start": 0.74, "end": 0.9, "charStart": 15, "charEnd": 18 },
+      { "text": "spot", "start": 0.9, "end": 1.33, "charStart": 19, "charEnd": 23 },
+      { "text": "she", "start": 1.33, "end": 1.58, "charStart": 24, "charEnd": 27 },
+      { "text": "sought.", "start": 1.58, "end": 1.895, "charStart": 28, "charEnd": 35 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/the-hen-then-ran-out-of-the-den.mp3": {
+    "text": "The hen then ran out of the den.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.035, "end": 0.22, "charStart": 0, "charEnd": 3 },
+      { "text": "hen", "start": 0.22, "end": 0.55, "charStart": 4, "charEnd": 7 },
+      { "text": "then", "start": 0.55, "end": 0.88, "charStart": 8, "charEnd": 12 },
+      { "text": "ran", "start": 0.88, "end": 1.29, "charStart": 13, "charEnd": 16 },
+      { "text": "out", "start": 1.29, "end": 1.5, "charStart": 17, "charEnd": 20 },
+      { "text": "of", "start": 1.5, "end": 1.62, "charStart": 21, "charEnd": 23 },
+      { "text": "the", "start": 1.62, "end": 1.75, "charStart": 24, "charEnd": 27 },
+      { "text": "den.", "start": 1.75, "end": 2.18, "charStart": 28, "charEnd": 32 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/there-are-those-that-doze-when-smelling-a-rose.mp3": {
+    "text": "There are those that doze when smelling a rose.",
+    "duration": 3.12,
+    "words": [
+      { "text": "There", "start": 0.015, "end": 0.27, "charStart": 0, "charEnd": 5 },
+      { "text": "are", "start": 0.27, "end": 0.43, "charStart": 6, "charEnd": 9 },
+      { "text": "those", "start": 0.43, "end": 0.75, "charStart": 10, "charEnd": 15 },
+      { "text": "that", "start": 0.75, "end": 0.945, "charStart": 16, "charEnd": 20 },
+      { "text": "doze", "start": 1.055, "end": 1.51, "charStart": 21, "charEnd": 25 },
+      { "text": "when", "start": 1.51, "end": 1.84, "charStart": 26, "charEnd": 30 },
+      { "text": "smelling", "start": 1.84, "end": 2.32, "charStart": 31, "charEnd": 39 },
+      { "text": "a", "start": 2.32, "end": 2.41, "charStart": 40, "charEnd": 41 },
+      { "text": "rose.", "start": 2.41, "end": 3.01, "charStart": 42, "charEnd": 47 }
+    ]
+  },
+  "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twisters/use-your-thumb-to-add-the-sum.mp3": {
+    "text": "Use your thumb to add the sum.",
+    "duration": 2.24,
+    "words": [
+      { "text": "Use", "start": 0.03, "end": 0.33, "charStart": 0, "charEnd": 3 },
+      { "text": "your", "start": 0.33, "end": 0.57, "charStart": 4, "charEnd": 8 },
+      { "text": "thumb", "start": 0.57, "end": 0.97, "charStart": 9, "charEnd": 14 },
+      { "text": "to", "start": 0.97, "end": 1.21, "charStart": 15, "charEnd": 17 },
+      { "text": "add", "start": 1.21, "end": 1.45, "charStart": 18, "charEnd": 21 },
+      { "text": "the", "start": 1.45, "end": 1.61, "charStart": 22, "charEnd": 25 },
+      { "text": "sum.", "start": 1.61, "end": 2.08, "charStart": 26, "charEnd": 30 }
+    ]
+  }
+}
