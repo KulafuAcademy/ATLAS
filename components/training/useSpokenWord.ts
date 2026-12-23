@@ -6,12 +6,13 @@ import { loadTwisterTimings, type WordTiming } from "@/lib/wordTimings";
 
 /**
  * The word being spoken: a light tint of the theme's accent behind the usual
- * text colour. At 35% the text reads at 4.5:1 or better on every theme in
- * lib/themes.ts (Kokuban is the lowest); check it again before raising it.
+ * text colour. Its strength is each theme's spokenTint in lib/themes.ts
+ * (35% by default, less on themes where that looks heavy). At 35% the text
+ * reads at 4.5:1 or better on every theme; check again before raising one.
  * The ring widens the tint a little past the letters without moving them.
  */
 export const spokenWordClassName =
-  "bg-accent/35 text-white ring-[0.08em] ring-accent/35";
+  "bg-spoken text-white ring-[0.08em] ring-spoken";
 
 /**
  * Follows recorded clips and tells which word of which clip is being spoken.
