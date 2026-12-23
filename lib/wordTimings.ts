@@ -7,7 +7,7 @@
 //
 // Tongue twisters: audio/timestamps/twisters/(lesson category id).json,
 // made by forced alignment of each clip against the text in
-// audio/manifest.json (see scripts/split-twister-timestamps.ts). Each file is
+// audio/manifest.json (see scripts/split-timestamps.ts). Each file is
 // keyed by the clip's path under public/ and is loaded the first time one of
 // its twisters is shown, rather than bundled with every page.
 
