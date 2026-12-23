@@ -23,7 +23,7 @@ type WordDetailProps = {
   pair: MinimalPair;
   ipa: string | null;
   partner: { word: string; ipa: string | null; hasPage: boolean };
-  /** Word timings of the example sentences, by clip URL (lib/words/sentenceTimings.ts). */
+  /** Word timings of the example sentences, by clip URL (lib/sentenceTimings.ts). */
   sentenceTimings: Record<string, WordTiming[]>;
 };
 

@@ -3,7 +3,7 @@
 // clip against its text in audio/manifest.json, and live in audio/timestamps.
 //
 // Word page example sentences: audio/timestamps/word-sentence-examples, one
-// file per word, read on the server (lib/words/sentenceTimings.ts).
+// file per word, read on the server (lib/sentenceTimings.ts).
 //
 // Tongue twisters: audio/timestamps/twisters/(lesson category id).json,
 // made by forced alignment of each clip against the text in

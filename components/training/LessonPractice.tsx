@@ -3,12 +3,14 @@
 import { useLanguage } from "@/components/language/LanguageProvider";
 import { SpeakerIcon } from "@/components/sounds/SpeakerIcon";
 import type { LessonPractice as LessonPracticeData } from "@/data/lessonPractice";
+import type { WordTiming } from "@/lib/wordTimings";
 
 import {
   audioUrl,
   useExclusiveAudio,
 } from "./audio";
 import { GlossedSentence } from "@/components/words/GlossedSentence";
+import { useSpokenWord } from "./useSpokenWord";
 
 const practiceCopy = {
   en: {
@@ -31,12 +33,16 @@ const practiceCopy = {
 
 export function LessonPractice({
   practice,
+  sentenceTimings,
 }: {
   practice: LessonPracticeData;
+  /** Word timings of the sentences, by clip URL (lib/sentenceTimings.ts). */
+  sentenceTimings: Record<string, WordTiming[]>;
 }) {
   const { language, text } = useLanguage();
   const copy = practiceCopy[language];
   const { activeId, busy, play } = useExclusiveAudio();
+  const spoken = useSpokenWord();
 
   // A word can be in more than one pair, so the clip id is the word itself:
   // every button for that word shows it playing.
@@ -45,7 +51,10 @@ export function LessonPractice({
   }
 
   function playSentence(sentence: string) {
-    play(`sentence:${sentence}`, audioUrl.lessonSentence(sentence), sentence);
+    const path = audioUrl.lessonSentence(sentence);
+    play(`sentence:${sentence}`, path, sentence, {
+      onStart: spoken.follow(path, sentenceTimings[path]),
+    });
   }
 
   return (
@@ -110,7 +119,10 @@ export function LessonPractice({
               >
                 <span className="text-sm font-semibold text-white/75">{index + 1}</span>
                 <p className="flex-1 text-white">
-                  <GlossedSentence sentence={sentence} />
+                  <GlossedSentence
+                    sentence={sentence}
+                    activeWord={spoken.activeWord(audioUrl.lessonSentence(sentence))}
+                  />
                 </p>
                 <button
                   type="button"
