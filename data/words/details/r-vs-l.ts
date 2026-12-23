@@ -160,7 +160,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "run away from danger", ja: "にげる" },
         examples: [
           { en: "The birds flee from the cat.", ja: "鳥たちはネコからにげます。" },
-          { en: "Flee from the fire!", ja: "火からにげて！" },
+          { en: "Flee from the fire.", ja: "火からにげて。" },
         ],
       },
     ],
@@ -465,7 +465,7 @@ export const rVsLWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "a small bug with wings", ja: "ハエ" },
         examples: [
-          { en: "A fly is on my cake!", ja: "ケーキにハエがいる！" },
+          { en: "A fly is on my cake.", ja: "ケーキにハエがいる。" },
           { en: "The fly is small.", ja: "そのハエは小さいです。" },
         ],
       },
