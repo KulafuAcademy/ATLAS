@@ -19,6 +19,9 @@ type PlayOptions = {
   onEnd?: () => void;
   // Runs when the MP3 failed and the browser has no speech synthesis.
   onUnsupported?: () => void;
+  // Runs once the MP3 starts playing (not the spoken fallback), with its
+  // audio element, so the page can follow its playback position.
+  onStart?: (audio: HTMLAudioElement) => void;
 };
 
 // Plays a recorded MP3, falling back to speech synthesis when the file is
@@ -32,7 +35,7 @@ export function useRecordedAudio() {
   return function play(
     path: string | null,
     fallbackText: string,
-    { rate = 0.72, playbackRate = 1, onEnd, onUnsupported }: PlayOptions = {},
+    { rate = 0.72, playbackRate = 1, onEnd, onUnsupported, onStart }: PlayOptions = {},
   ) {
     audioRef.current?.pause();
     audioRef.current = null;
@@ -81,7 +84,9 @@ export function useRecordedAudio() {
       finish();
     };
     audio.onerror = fallbackToTts;
-    audio.play().catch(fallbackToTts);
+    audio.play().then(() => {
+      if (audioRef.current === audio) onStart?.(audio);
+    }, fallbackToTts);
   };
 }
 

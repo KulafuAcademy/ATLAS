@@ -12,6 +12,8 @@ import {
   useExclusiveAudio,
 } from "@/components/training/audio";
 import { getTongueTwister } from "@/components/training/pairPractice/tongueTwister";
+import { SpokenText } from "@/components/training/SpokenText";
+import { useSpokenWord } from "@/components/training/useSpokenWord";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
@@ -104,7 +106,9 @@ function PairCard({
   const copy = pairCardCopy[language];
   const { activeId, busy, play } = useExclusiveAudio();
   const twisterPlaying = activeId === "twister";
-  const twisterAudioPath = audioUrl.twister(pair, getTongueTwister(pair).text);
+  const twisterText = getTongueTwister(pair).text;
+  const twisterAudioPath = audioUrl.twister(pair, twisterText);
+  const spokenTwister = useSpokenWord(twisterAudioPath, twisterText);
 
   return (
     <article className="space-y-6">
@@ -174,7 +178,12 @@ function PairCard({
       </div>
       {pair.tongueTwister ? (
         <div className="space-y-3 border border-white/10 bg-white/[0.03] p-4">
-          <p className="font-semibold text-white">{pair.tongueTwister.text}</p>
+          <p className="font-semibold text-white">
+            <SpokenText
+              text={pair.tongueTwister.text}
+              activeWord={spokenTwister.activeWord}
+            />
+          </p>
           <p className="text-sm leading-6 text-white/75">
             {pair.tongueTwister.note[language]}
           </p>
@@ -184,7 +193,9 @@ function PairCard({
               disabled={busy && !twisterPlaying}
               aria-pressed={twisterPlaying}
               onClick={() =>
-                play("twister", twisterAudioPath, pair.tongueTwister!.text)
+                play("twister", twisterAudioPath, pair.tongueTwister!.text, {
+                  onStart: spokenTwister.follow,
+                })
               }
               className={`flex h-10 items-center gap-2 border px-3 text-sm font-semibold transition focus:outline-none ${
                 twisterPlaying
