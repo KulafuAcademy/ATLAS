@@ -60,3 +60,10 @@ test("every lesson page word and sentence has a clip", () => {
 test("every word page word has a clip", () => {
   assert.deepEqual(missing(wordDetails.map((detail) => audioUrl.wordPageWord(detail.word))), []);
 });
+
+test("every word page example sentence has a clip", () => {
+  const urls = wordDetails.flatMap((detail) =>
+    detail.senses.flatMap((sense) => sense.examples.map((example) => audioUrl.wordExample(detail.word, example.en))),
+  );
+  assert.deepEqual(missing(urls), []);
+});

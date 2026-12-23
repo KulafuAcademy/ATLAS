@@ -86,7 +86,7 @@ export const audioUrl = {
     file(pairVoice(pair), "twisters", text),
   /** The word at the top of its word page. */
   wordPageWord: (word: string) => file(VOICES.sample, "word-page-words", word),
-  /** An example sentence on a word page. Not all are recorded yet; the rest are spoken by the browser. */
+  /** An example sentence on a word page. */
   wordExample: (word: string, sentence: string) =>
     file(VOICES.sample, `word-examples/${toAudioSlug(word)}`, sentence),
   /** A word in a lesson's guide or compare section. */

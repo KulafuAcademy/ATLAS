@@ -6243,10 +6243,9 @@
       "kind": "word example",
       "voice": "CnZQyXA32iJumppXxZqn",
       "word": "flee",
-      "textSent": "Flee from the fire!",
+      "textSent": "Flee from the fire.",
       "date": "2026-12-23",
-      "historyItemId": "9kPngx6PfUcHEz3weSpr",
-      "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+      "note": "Regenerated with a full stop so it doesn't sound shouted; the first take (from ElevenLabs history 9kPngx6PfUcHEz3weSpr) was sent with an exclamation mark."
     },
     "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flee/the-birds-flee-from-the-cat.mp3": {
       "kind": "word example",
@@ -6472,6 +6471,3198 @@
       "date": "2026-12-23",
       "historyItemId": "pRDGOZ8eYWVc0gDWAAMz",
       "note": "Downloaded from ElevenLabs history after the generated file was deleted locally."
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-soccer.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "play",
+      "textSent": "I play soccer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/the-door-has-a-lock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lock",
+      "textSent": "The door has a lock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-the-piano.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "play",
+      "textSent": "I play the piano.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/play/i-play-the-drums.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "play",
+      "textSent": "I play the drums.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/price/what-is-the-price.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "price",
+      "textSent": "What is the price?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/price/the-price-is-100-yen.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "price",
+      "textSent": "The price is 100 yen.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/place/this-is-my-favorite-place.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "place",
+      "textSent": "This is my favorite place.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/place/the-park-is-a-fun-place.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "place",
+      "textSent": "The park is a fun place.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crown/the-king-has-a-crown.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crown",
+      "textSent": "The king has a crown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crown/her-crown-is-gold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crown",
+      "textSent": "Her crown is gold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clown/the-clown-is-funny.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clown",
+      "textSent": "The clown is funny.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clown/the-clown-has-a-red-nose.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clown",
+      "textSent": "The clown has a red nose.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fry/mom-fries-the-fish.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fry",
+      "textSent": "Mom fries the fish.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fry/let-s-fry-an-egg.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fry",
+      "textSent": "Let's fry an egg.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fry/the-fries-are-hot.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fry",
+      "textSent": "The fries are hot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fry/i-like-fries.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fry",
+      "textSent": "I like fries.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fly/birds-fly.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fly",
+      "textSent": "Birds fly.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fly/i-can-fly-a-kite.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fly",
+      "textSent": "I can fly a kite.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fly/a-fly-is-on-my-cake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fly",
+      "textSent": "A fly is on my cake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fly/the-fly-is-small.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fly",
+      "textSent": "The fly is small.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grow/plants-grow-in-the-sun.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grow",
+      "textSent": "Plants grow in the sun.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grow/kids-grow-fast.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grow",
+      "textSent": "Kids grow fast.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/glow/see-the-moon-glow.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glow",
+      "textSent": "See the moon glow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/glow/my-stickers-glow-in-the-dark.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "glow",
+      "textSent": "My stickers glow in the dark.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/frame/the-frame-is-blue.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "frame",
+      "textSent": "The frame is blue.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/frame/put-the-picture-in-the-frame.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "frame",
+      "textSent": "Put the picture in the frame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flame/the-flame-is-hot.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flame",
+      "textSent": "The flame is hot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/flame/don-t-touch-the-flame.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "flame",
+      "textSent": "Don't touch the flame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/brown/i-have-brown-eyes.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "brown",
+      "textSent": "I have brown eyes.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/brown/my-dog-is-brown.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "brown",
+      "textSent": "My dog is brown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blown/my-hat-was-blown-away.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blown",
+      "textSent": "My hat was blown away!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blown/the-leaves-were-blown-away.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blown",
+      "textSent": "The leaves were blown away.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crash/i-hear-a-crash.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crash",
+      "textSent": "I hear a crash.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crash/the-car-crash-was-loud.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "crash",
+      "textSent": "The car crash was loud.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clash/i-hear-a-clash-of-pots.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clash",
+      "textSent": "I hear a clash of pots.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/clash/the-clash-is-very-loud.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "clash",
+      "textSent": "The clash is very loud.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wrong/that-answer-is-wrong.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wrong",
+      "textSent": "That answer is wrong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wrong/oops-wrong-way.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wrong",
+      "textSent": "Oops, wrong way.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/long/my-hair-is-long.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "long",
+      "textSent": "My hair is long.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/long/a-snake-is-long.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "long",
+      "textSent": "A snake is long.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ban/we-ban-phones-in-class.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ban",
+      "textSent": "We ban phones in class.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ban/they-ban-dogs-in-this-park.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ban",
+      "textSent": "They ban dogs in this park.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/van/the-van-is-very-big.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "van",
+      "textSent": "The van is very big.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/van/we-go-to-camp-in-a-van.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "van",
+      "textSent": "We go to camp in a van.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/a-bat-sleeps-in-the-day.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bat",
+      "textSent": "A bat sleeps in the day.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/the-bat-flies-at-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bat",
+      "textSent": "The bat flies at night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/i-hit-the-ball-with-a-bat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bat",
+      "textSent": "I hit the ball with a bat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bat/my-bat-is-made-of-wood.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bat",
+      "textSent": "My bat is made of wood.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vat/the-vat-is-full-of-milk.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vat",
+      "textSent": "The vat is full of milk.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vat/they-make-soup-in-a-big-vat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vat",
+      "textSent": "They make soup in a big vat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bet/i-bet-it-will-rain-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bet",
+      "textSent": "I bet it will rain today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bet/i-bet-you-can-do-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bet",
+      "textSent": "I bet you can do it!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vet/my-cat-is-sick-so-we-go-to-the-vet.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vet",
+      "textSent": "My cat is sick, so we go to the vet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vet/the-vet-is-kind-to-my-dog.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vet",
+      "textSent": "The vet is kind to my dog.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/berry/this-berry-is-red-and-sweet.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "berry",
+      "textSent": "This berry is red and sweet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/berry/i-put-a-berry-on-my-cake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "berry",
+      "textSent": "I put a berry on my cake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/very/this-cake-is-very-good.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "very",
+      "textSent": "This cake is very good.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/very/i-am-very-happy-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "very",
+      "textSent": "I am very happy today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/best/this-is-the-best-day.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "best",
+      "textSent": "This is the best day!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/best/ken-is-my-best-friend.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "best",
+      "textSent": "Ken is my best friend.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vest/bring-a-vest-to-the-beach.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vest",
+      "textSent": "Bring a vest to the beach.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vest/my-vest-is-blue.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vest",
+      "textSent": "My vest is blue.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/boat/we-ride-a-boat-on-the-lake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "boat",
+      "textSent": "We ride a boat on the lake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/boat/the-boat-is-white.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "boat",
+      "textSent": "The boat is white.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vote/we-vote-for-the-class-leader.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vote",
+      "textSent": "We vote for the class leader.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vote/let-s-vote-for-a-name.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vote",
+      "textSent": "Let's vote for a name.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bow/we-bow-to-the-teacher.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bow",
+      "textSent": "We bow to the teacher.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bow/in-japan-people-bow-a-lot.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bow",
+      "textSent": "In Japan, people bow a lot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vow/i-vow-to-try-my-best.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vow",
+      "textSent": "I vow to try my best.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vow/i-vow-to-be-kind.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vow",
+      "textSent": "I vow to be kind.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bail/bail-the-water-out-of-the-boat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bail",
+      "textSent": "Bail the water out of the boat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bail/we-bail-with-a-small-bucket.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bail",
+      "textSent": "We bail with a small bucket.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veil/the-bride-wears-a-white-veil.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veil",
+      "textSent": "The bride wears a white veil.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veil/i-can-see-her-face-under-the-veil.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veil",
+      "textSent": "I can see her face under the veil.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beer/my-dad-drinks-beer.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beer",
+      "textSent": "My dad drinks beer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beer/beer-is-for-adults.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beer",
+      "textSent": "Beer is for adults.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veer/the-car-will-veer-left.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veer",
+      "textSent": "The car will veer left.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/veer/don-t-veer-off-the-path.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "veer",
+      "textSent": "Don't veer off the path.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bent/this-spoon-is-bent.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bent",
+      "textSent": "This spoon is bent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bent/the-old-tree-is-bent.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bent",
+      "textSent": "The old tree is bent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vent/do-not-cover-the-vent.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vent",
+      "textSent": "Do not cover the vent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vent/cold-air-comes-out-of-the-vent.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vent",
+      "textSent": "Cold air comes out of the vent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/dad-turns-the-bolt.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bolt",
+      "textSent": "Dad turns the bolt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/this-bolt-holds-the-chair-together.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bolt",
+      "textSent": "This bolt holds the chair together.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/i-see-a-bolt-of-lightning.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bolt",
+      "textSent": "I see a bolt of lightning.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/volt/a-volt-measures-electricity.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "volt",
+      "textSent": "A volt measures electricity.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/the-bolt-lights-up-the-sky.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bolt",
+      "textSent": "The bolt lights up the sky.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/volt/this-light-needs-one-volt.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "volt",
+      "textSent": "This light needs one volt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/base/the-lamp-has-a-heavy-base.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "base",
+      "textSent": "The lamp has a heavy base.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/base/the-base-of-the-tower-is-wide.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "base",
+      "textSent": "The base of the tower is wide.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/base/run-to-first-base.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "base",
+      "textSent": "Run to first base.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/base/she-is-safe-on-base.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "base",
+      "textSent": "She is safe on base.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vase/put-the-flowers-in-the-vase.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vase",
+      "textSent": "Put the flowers in the vase.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vase/the-vase-is-on-the-table.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vase",
+      "textSent": "The vase is on the table.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/robe/i-wear-a-robe-after-my-bath.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "robe",
+      "textSent": "I wear a robe after my bath.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/robe/grandpa-s-robe-is-warm.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "robe",
+      "textSent": "Grandpa's robe is warm.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rove/the-cows-rove-on-the-hill.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rove",
+      "textSent": "The cows rove on the hill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rove/we-rove-around-the-town.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rove",
+      "textSent": "We rove around the town.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curb/stop-at-the-curb.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curb",
+      "textSent": "Stop at the curb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curb/the-car-is-next-to-the-curb.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curb",
+      "textSent": "The car is next to the curb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curve/slow-down-at-the-curve.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curve",
+      "textSent": "Slow down at the curve.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curve/draw-a-curve-on-the-paper.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "curve",
+      "textSent": "Draw a curve on the paper.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blew/i-blew-out-the-candles.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blew",
+      "textSent": "I blew out the candles.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blew/the-wind-blew-my-hat-away.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "blew",
+      "textSent": "The wind blew my hat away.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/view/the-view-from-the-hill-is-nice.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "view",
+      "textSent": "The view from the hill is nice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/view/my-room-has-a-view-of-the-sea.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "view",
+      "textSent": "My room has a view of the sea.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/jibe/that-jibe-made-her-sad.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jibe",
+      "textSent": "That jibe made her sad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/jive/they-dance-the-jive.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jive",
+      "textSent": "They dance the jive.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/jibe/don-t-make-a-jibe-at-your-friend.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jibe",
+      "textSent": "Don't make a jibe at your friend.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/jive/the-jive-is-a-fun-dance.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "jive",
+      "textSent": "The jive is a fun dance.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rebel/the-rebel-did-not-follow-the-king.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rebel",
+      "textSent": "The rebel did not follow the king.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rebel/in-the-movie-the-rebel-wins.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rebel",
+      "textSent": "In the movie, the rebel wins.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/revel/we-revel-in-the-summer-sun.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "revel",
+      "textSent": "We revel in the summer sun.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/revel/the-kids-revel-at-the-party.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "revel",
+      "textSent": "The kids revel at the party.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiber/vegetables-have-a-lot-of-fiber.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiber",
+      "textSent": "Vegetables have a lot of fiber.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiber/fiber-is-good-for-you.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiber",
+      "textSent": "Fiber is good for you.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiver/grandma-gave-me-a-fiver.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiver",
+      "textSent": "Grandma gave me a fiver.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiver/this-book-costs-a-fiver.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fiver",
+      "textSent": "This book costs a fiver.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bile/bile-helps-your-body-break-down-food.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bile",
+      "textSent": "Bile helps your body break down food.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bile/bile-is-made-in-the-body.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bile",
+      "textSent": "Bile is made in the body.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vile/this-medicine-tastes-vile.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vile",
+      "textSent": "This medicine tastes vile.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vile/what-a-vile-smell.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "vile",
+      "textSent": "What a vile smell.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/he-can-dribble-the-ball-fast.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dribble",
+      "textSent": "He can dribble the ball fast.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/dribble-the-ball-to-the-goal.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dribble",
+      "textSent": "Dribble the ball to the goal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/babies-dribble-milk.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dribble",
+      "textSent": "Babies dribble milk.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dribble/don-t-dribble-on-your-shirt.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dribble",
+      "textSent": "Don't dribble on your shirt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/drivel/stop-talking-drivel.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "drivel",
+      "textSent": "Stop talking drivel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/drivel/that-story-is-drivel.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "drivel",
+      "textSent": "That story is drivel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/see/i-see-a-bird-in-the-tree.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "see",
+      "textSent": "I see a bird in the tree.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/see/can-you-see-the-moon.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "see",
+      "textSent": "Can you see the moon?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she/she-is-my-friend.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she",
+      "textSent": "She is my friend.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she/she-is-my-sister.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she",
+      "textSent": "She is my sister.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sip/sip-the-hot-tea-slowly.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sip",
+      "textSent": "Sip the hot tea slowly.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sip/i-sip-my-juice.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sip",
+      "textSent": "I sip my juice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ship/we-go-on-a-ship.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ship",
+      "textSent": "We go on a ship.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ship/the-ship-is-big.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "ship",
+      "textSent": "The ship is big.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sell/i-sell-my-old-toys.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sell",
+      "textSent": "I sell my old toys.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sell/let-s-sell-lemonade.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sell",
+      "textSent": "Let's sell lemonade.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shell/i-find-a-shell-on-the-beach.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shell",
+      "textSent": "I find a shell on the beach.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shell/an-egg-has-a-white-shell.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shell",
+      "textSent": "An egg has a white shell.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seat/please-take-a-seat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seat",
+      "textSent": "Please take a seat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seat/is-this-seat-free.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seat",
+      "textSent": "Is this seat free?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheet/the-sheet-on-my-bed-is-white.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheet",
+      "textSent": "The sheet on my bed is white.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheet/mom-washes-the-sheets.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheet",
+      "textSent": "Mom washes the sheets.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheet/take-a-sheet-of-paper.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheet",
+      "textSent": "Take a sheet of paper.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheet/write-your-name-on-the-sheet.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheet",
+      "textSent": "Write your name on the sheet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sake/please-be-careful-for-my-sake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sake",
+      "textSent": "Please be careful, for my sake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sake/stay-home-for-your-sake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sake",
+      "textSent": "Stay home, for your sake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shake/shake-the-bottle-before-you-drink.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shake",
+      "textSent": "Shake the bottle before you drink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shake/let-s-shake-hands.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shake",
+      "textSent": "Let's shake hands.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shake/i-want-a-chocolate-shake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shake",
+      "textSent": "I want a chocolate shake.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shake/this-shake-is-very-cold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shake",
+      "textSent": "This shake is very cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/save-some-cake-for-me.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "save",
+      "textSent": "Save some cake for me.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/i-save-money-for-a-new-bike.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "save",
+      "textSent": "I save money for a new bike.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/the-firefighter-will-save-the-cat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "save",
+      "textSent": "The firefighter will save the cat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/save/doctors-save-lives.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "save",
+      "textSent": "Doctors save lives.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shave/dad-has-to-shave-every-morning.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shave",
+      "textSent": "Dad has to shave every morning.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shave/dad-uses-a-razor-to-shave.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shave",
+      "textSent": "Dad uses a razor to shave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/same/we-are-in-the-same-class.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "same",
+      "textSent": "We are in the same class.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/same/we-have-the-same-bag.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "same",
+      "textSent": "We have the same bag.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shame/it-s-a-shame-you-can-t-come.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shame",
+      "textSent": "It's a shame you can't come.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shame/it-s-raining-what-a-shame.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shame",
+      "textSent": "It's raining. What a shame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shame/his-face-turned-red-with-shame.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shame",
+      "textSent": "His face turned red with shame.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shame/there-is-no-shame-in-asking-for-help.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shame",
+      "textSent": "There is no shame in asking for help.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/the-sign-says-stop.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sign",
+      "textSent": "The sign says \"Stop\".",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/look-at-the-sign.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sign",
+      "textSent": "Look at the sign.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/please-sign-here.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sign",
+      "textSent": "Please sign here.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/sign-your-name-on-the-card.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sign",
+      "textSent": "Sign your name on the card.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shine/the-sun-will-shine-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shine",
+      "textSent": "The sun will shine today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shine/the-stars-shine-at-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shine",
+      "textSent": "The stars shine at night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/what-sort-of-music-do-you-like.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sort",
+      "textSent": "What sort of music do you like?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/this-sort-of-apple-is-sweet.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sort",
+      "textSent": "This sort of apple is sweet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/sort-the-cards-by-color.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sort",
+      "textSent": "Sort the cards by color.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sort/we-sort-the-trash.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sort",
+      "textSent": "We sort the trash.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/my-hair-is-short.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "short",
+      "textSent": "My hair is short.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/it-is-a-short-story.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "short",
+      "textSent": "It is a short story.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/my-brother-is-short.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "short",
+      "textSent": "My brother is short.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/grandma-is-short.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "short",
+      "textSent": "Grandma is short.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sock/i-can-t-find-my-other-sock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sock",
+      "textSent": "I can't find my other sock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sock/my-sock-has-a-hole.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sock",
+      "textSent": "My sock has a hole.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shock/the-news-was-a-shock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shock",
+      "textSent": "The news was a shock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shock/i-jumped-in-shock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shock",
+      "textSent": "I jumped in shock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sew/grandma-can-sew.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sew",
+      "textSent": "Grandma can sew.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sew/can-you-sew-this-button.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sew",
+      "textSent": "Can you sew this button?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/show/show-me-your-picture.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "show",
+      "textSent": "Show me your picture.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/show/i-show-my-card-to-the-teacher.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "show",
+      "textSent": "I show my card to the teacher.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/show/i-like-this-tv-show.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "show",
+      "textSent": "I like this TV show.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/show/the-show-starts-at-six.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "show",
+      "textSent": "The show starts at six.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sore/i-have-a-sore-throat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sore",
+      "textSent": "I have a sore throat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sore/my-legs-are-sore-after-running.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sore",
+      "textSent": "My legs are sore after running.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shore/we-walk-on-the-shore.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shore",
+      "textSent": "We walk on the shore.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shore/the-boat-comes-to-the-shore.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shore",
+      "textSent": "The boat comes to the shore.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sack/the-sack-is-full-of-rice.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sack",
+      "textSent": "The sack is full of rice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sack/santa-has-a-big-sack.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sack",
+      "textSent": "Santa has a big sack.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shack/there-is-an-old-shack-in-the-woods.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shack",
+      "textSent": "There is an old shack in the woods.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shack/the-shack-has-one-room.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shack",
+      "textSent": "The shack has one room.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seep/water-can-seep-into-the-tent.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seep",
+      "textSent": "Water can seep into the tent.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seep/rain-can-seep-through-the-roof.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seep",
+      "textSent": "Rain can seep through the roof.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheep/the-sheep-has-soft-wool.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheep",
+      "textSent": "The sheep has soft wool.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheep/sheep-eat-grass.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sheep",
+      "textSent": "Sheep eat grass.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/said/she-said-hello-to-me.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "said",
+      "textSent": "She said \"hello\" to me.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shed/the-bikes-are-in-the-shed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shed",
+      "textSent": "The bikes are in the shed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/said/mom-said-no.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "said",
+      "textSent": "Mom said no.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shoe/put-on-your-shoe.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shoe",
+      "textSent": "Put on your shoe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shed/dad-keeps-his-tools-in-the-shed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shed",
+      "textSent": "Dad keeps his tools in the shed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shoe/my-shoe-is-wet.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shoe",
+      "textSent": "My shoe is wet.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/i-am-so-happy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "so",
+      "textSent": "I am so happy!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/it-is-so-cold-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "so",
+      "textSent": "It is so cold today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/i-was-hungry-so-i-ate.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "so",
+      "textSent": "I was hungry, so I ate.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/it-s-raining-so-take-an-umbrella.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "so",
+      "textSent": "It's raining, so take an umbrella.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seal/a-seal-can-swim-fast.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seal",
+      "textSent": "A seal can swim fast.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she-ll/she-ll-come-tomorrow.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she'll",
+      "textSent": "She'll come tomorrow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seal/the-seal-swims-in-the-sea.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seal",
+      "textSent": "The seal swims in the sea.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she-ll/she-ll-be-here-soon.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "she'll",
+      "textSent": "She'll be here soon.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sin/in-the-story-lying-is-a-sin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sin",
+      "textSent": "In the story, lying is a sin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sin/stealing-is-a-sin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sin",
+      "textSent": "Stealing is a sin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shin/my-shin-hurts.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shin",
+      "textSent": "My shin hurts.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shin/i-hit-my-shin-on-the-table.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shin",
+      "textSent": "I hit my shin on the table.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sigh/don-t-sigh-you-can-do-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sigh",
+      "textSent": "Don't sigh. You can do it!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sigh/i-sigh-when-i-am-tired.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sigh",
+      "textSent": "I sigh when I am tired.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shy/my-little-sister-is-shy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shy",
+      "textSent": "My little sister is shy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shy/don-t-be-shy-say-hello.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shy",
+      "textSent": "Don't be shy. Say hello!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sit/please-sit-down.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sit",
+      "textSent": "Please sit down.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sit/sit-on-the-chair.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sit",
+      "textSent": "Sit on the chair.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bit/i-am-a-bit-tired.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bit",
+      "textSent": "I am a bit tired.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bit/can-i-have-a-bit-of-cake.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bit",
+      "textSent": "Can I have a bit of cake?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bit/the-dog-bit-my-shoe.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bit",
+      "textSent": "The dog bit my shoe.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bit/i-bit-into-the-apple.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bit",
+      "textSent": "I bit into the apple.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beat/our-team-beat-them.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beat",
+      "textSent": "Our team beat them.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beat/can-you-beat-me-in-a-race.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beat",
+      "textSent": "Can you beat me in a race?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beat/clap-to-the-beat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beat",
+      "textSent": "Clap to the beat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beat/i-can-feel-my-heart-beat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "beat",
+      "textSent": "I can feel my heart beat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/live/i-live-in-tokyo.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "live",
+      "textSent": "I live in Tokyo.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leave/we-leave-home-at-eight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leave",
+      "textSent": "We leave home at eight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/live/fish-live-in-water.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "live",
+      "textSent": "Fish live in water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leave/it-s-time-to-leave.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leave",
+      "textSent": "It's time to leave.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fit/will-this-hat-fit.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fit",
+      "textSent": "Will this hat fit?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fit/these-shoes-fit-me.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fit",
+      "textSent": "These shoes fit me.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feet/my-feet-are-cold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feet",
+      "textSent": "My feet are cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feet/wipe-your-feet-on-the-mat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feet",
+      "textSent": "Wipe your feet on the mat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mitt/catch-the-ball-with-your-mitt.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mitt",
+      "textSent": "Catch the ball with your mitt.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mitt/my-mitt-is-brown.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mitt",
+      "textSent": "My mitt is brown.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/meet/nice-to-meet-you.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meet",
+      "textSent": "Nice to meet you!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/meet/let-s-meet-at-the-park.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meet",
+      "textSent": "Let's meet at the park.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rid/get-rid-of-the-old-toys.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rid",
+      "textSent": "Get rid of the old toys.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rid/let-s-get-rid-of-the-trash.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rid",
+      "textSent": "Let's get rid of the trash.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/read/i-read-a-book-every-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "read",
+      "textSent": "I read a book every night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/read/can-you-read-this-word.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "read",
+      "textSent": "Can you read this word?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fill/fill-the-cup-with-water.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fill",
+      "textSent": "Fill the cup with water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fill/please-fill-in-your-name.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "fill",
+      "textSent": "Please fill in your name.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feel/i-feel-happy-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feel",
+      "textSent": "I feel happy today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feel/i-feel-cold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feel",
+      "textSent": "I feel cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feel/i-feel-you-are-right.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feel",
+      "textSent": "I feel you are right.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/feel/i-feel-this-is-right.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "feel",
+      "textSent": "I feel this is right.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hill/we-run-up-the-hill.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hill",
+      "textSent": "We run up the hill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hill/there-is-a-tree-on-the-hill.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hill",
+      "textSent": "There is a tree on the hill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heal/my-cut-will-heal-soon.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heal",
+      "textSent": "My cut will heal soon.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heal/rest-helps-you-heal.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heal",
+      "textSent": "Rest helps you heal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/i-am-still-hungry.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "still",
+      "textSent": "I am still hungry.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/is-it-still-raining.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "still",
+      "textSent": "Is it still raining?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/please-sit-still.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "still",
+      "textSent": "Please sit still.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/the-lake-is-very-still.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "still",
+      "textSent": "The lake is very still.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/steel/this-bridge-is-made-of-steel.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "steel",
+      "textSent": "This bridge is made of steel.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/steel/steel-is-hard-and-strong.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "steel",
+      "textSent": "Steel is hard and strong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/slip/don-t-slip-on-the-ice.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "slip",
+      "textSent": "Don't slip on the ice.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/slip/i-slip-on-the-wet-floor.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "slip",
+      "textSent": "I slip on the wet floor.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sleep/i-sleep-at-nine-o-clock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sleep",
+      "textSent": "I sleep at nine o'clock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sleep/babies-sleep-a-lot.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sleep",
+      "textSent": "Babies sleep a lot.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/can-i-have-a-chip.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "chip",
+      "textSent": "Can I have a chip?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/this-chip-is-salty.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "chip",
+      "textSent": "This chip is salty.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/this-cup-has-a-chip.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "chip",
+      "textSent": "This cup has a chip.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/chip/look-a-chip-of-wood.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "chip",
+      "textSent": "Look, a chip of wood.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cheap/this-pen-is-cheap.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cheap",
+      "textSent": "This pen is cheap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cheap/apples-are-cheap-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cheap",
+      "textSent": "Apples are cheap today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grin/he-has-a-big-grin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grin",
+      "textSent": "He has a big grin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grin/give-me-a-big-grin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "grin",
+      "textSent": "Give me a big grin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/green/my-shirt-is-green.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "green",
+      "textSent": "My shirt is green.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/green/i-have-a-green-pen.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "green",
+      "textSent": "I have a green pen.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lick/i-lick-my-ice-cream.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lick",
+      "textSent": "I lick my ice cream.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lick/my-dog-likes-to-lick-me.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lick",
+      "textSent": "My dog likes to lick me.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leak/does-your-bottle-leak.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leak",
+      "textSent": "Does your bottle leak?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leak/the-roof-can-leak-in-the-rain.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leak",
+      "textSent": "The roof can leak in the rain.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/pick-a-card.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pick",
+      "textSent": "Pick a card.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/i-pick-the-red-one.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pick",
+      "textSent": "I pick the red one.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/we-pick-apples-in-the-fall.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pick",
+      "textSent": "We pick apples in the fall.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/don-t-pick-the-flowers.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pick",
+      "textSent": "Don't pick the flowers.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/peak/there-is-snow-on-the-peak.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "peak",
+      "textSent": "There is snow on the peak.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/peak/we-climb-to-the-peak.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "peak",
+      "textSent": "We climb to the peak.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dip/dip-the-bread-in-the-soup.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dip",
+      "textSent": "Dip the bread in the soup.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dip/i-dip-my-cookie-in-milk.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dip",
+      "textSent": "I dip my cookie in milk.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/deep/the-sea-is-deep.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "deep",
+      "textSent": "The sea is deep.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mill/the-mill-makes-flour.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mill",
+      "textSent": "The mill makes flour.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/deep/don-t-swim-in-the-deep-water.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "deep",
+      "textSent": "Don't swim in the deep water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mill/there-is-an-old-mill-by-the-river.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mill",
+      "textSent": "There is an old mill by the river.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/meal/breakfast-is-my-favorite-meal.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meal",
+      "textSent": "Breakfast is my favorite meal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seen/have-you-seen-my-bag.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seen",
+      "textSent": "Have you seen my bag?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/meal/lunch-is-a-big-meal.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "meal",
+      "textSent": "Lunch is a big meal.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/it/it-is-my-pen.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "it",
+      "textSent": "It is my pen.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seen/i-have-seen-this-movie.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seen",
+      "textSent": "I have seen this movie.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/eat/i-eat-rice-for-lunch.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "eat",
+      "textSent": "I eat rice for lunch.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/it/where-is-my-ball-i-can-t-find-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "it",
+      "textSent": "Where is my ball? I can't find it.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/eat/sheep-eat-grass.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "eat",
+      "textSent": "Sheep eat grass.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hit/hit-the-ball-with-the-bat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hit",
+      "textSent": "Hit the ball with the bat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hit/i-hit-my-head-on-the-door.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hit",
+      "textSent": "I hit my head on the door.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/i-don-t-like-the-summer-heat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heat",
+      "textSent": "I don't like the summer heat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/feel-the-heat-from-the-fire.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heat",
+      "textSent": "Feel the heat from the fire.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/heat-the-soup-please.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heat",
+      "textSent": "Heat the soup, please.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/mom-will-heat-the-milk.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "heat",
+      "textSent": "Mom will heat the milk.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/think/i-think-it-will-rain.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "think",
+      "textSent": "I think it will rain.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/think/let-me-think.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "think",
+      "textSent": "Let me think.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/put-the-dishes-in-the-sink.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sink",
+      "textSent": "Put the dishes in the sink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/wash-your-hands-at-the-sink.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sink",
+      "textSent": "Wash your hands at the sink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/a-rock-will-sink-in-water.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sink",
+      "textSent": "A rock will sink in water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/wood-does-not-sink.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sink",
+      "textSent": "Wood does not sink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thin/my-book-is-thin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thin",
+      "textSent": "My book is thin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thin/this-paper-is-very-thin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thin",
+      "textSent": "This paper is very thin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thin/the-cat-is-thin.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thin",
+      "textSent": "The cat is thin.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thin/he-has-thin-arms.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thin",
+      "textSent": "He has thin arms.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thank/thank-you-for-the-gift.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thank",
+      "textSent": "Thank you for the gift.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thank/i-thank-my-teacher.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thank",
+      "textSent": "I thank my teacher.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sank/my-toy-sank-in-the-bath.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sank",
+      "textSent": "My toy sank in the bath.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sank/the-stone-sank-to-the-bottom.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sank",
+      "textSent": "The stone sank to the bottom.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thick/this-bread-is-thick.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thick",
+      "textSent": "This bread is thick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thick/this-book-is-thick.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thick",
+      "textSent": "This book is thick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sick/i-am-sick-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sick",
+      "textSent": "I am sick today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sick/my-dog-is-sick.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sick",
+      "textSent": "My dog is sick.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thigh/i-hurt-my-thigh.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thigh",
+      "textSent": "I hurt my thigh.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thigh/put-your-hand-on-your-thigh.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thigh",
+      "textSent": "Put your hand on your thigh.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/my-grandpa-has-bad-sight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sight",
+      "textSent": "My grandpa has bad sight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/owls-have-good-sight-at-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sight",
+      "textSent": "Owls have good sight at night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/the-snow-is-a-pretty-sight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sight",
+      "textSent": "The snow is a pretty sight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sight/what-a-sight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sight",
+      "textSent": "What a sight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thought/i-thought-it-was-your-bag.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thought",
+      "textSent": "I thought it was your bag.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thought/she-thought-about-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thought",
+      "textSent": "She thought about it.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thought/that-is-a-nice-thought.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thought",
+      "textSent": "That is a nice thought.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thought/what-a-kind-thought.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thought",
+      "textSent": "What a kind thought!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sought/they-sought-the-lost-cat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sought",
+      "textSent": "They sought the lost cat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sought/the-king-sought-a-brave-knight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sought",
+      "textSent": "The king sought a brave knight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thaw/the-snow-will-thaw-in-spring.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thaw",
+      "textSent": "The snow will thaw in spring.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thaw/thaw-the-fish-before-you-cook-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thaw",
+      "textSent": "Thaw the fish before you cook it.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/saw/i-saw-a-rainbow.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "saw",
+      "textSent": "I saw a rainbow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/saw/we-saw-a-movie-yesterday.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "saw",
+      "textSent": "We saw a movie yesterday.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/saw/dad-cuts-the-wood-with-a-saw.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "saw",
+      "textSent": "Dad cuts the wood with a saw.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/saw/be-careful-with-the-saw.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "saw",
+      "textSent": "Be careful with the saw.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thumb/show-me-your-thumb.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thumb",
+      "textSent": "Show me your thumb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thumb/i-hurt-my-thumb.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thumb",
+      "textSent": "I hurt my thumb.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sum/the-sum-of-2-and-3-is-5.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sum",
+      "textSent": "The sum of 2 and 3 is 5.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sum/i-can-do-this-sum.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "sum",
+      "textSent": "I can do this sum.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/three/i-am-three-years-old.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "three",
+      "textSent": "I am three years old.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/three/i-have-three-cats.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "three",
+      "textSent": "I have three cats.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thread/this-thread-is-red.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thread",
+      "textSent": "This thread is red.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thread/i-need-a-needle-and-thread.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "thread",
+      "textSent": "I need a needle and thread.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shred/do-not-shred-the-paper.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shred",
+      "textSent": "Do not shred the paper.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shred/shred-the-cabbage-for-the-salad.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "shred",
+      "textSent": "Shred the cabbage for the salad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/they/they-are-my-friends.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "they",
+      "textSent": "They are my friends.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/they/they-play-soccer-after-school.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "they",
+      "textSent": "They play soccer after school.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/day/have-a-nice-day.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "day",
+      "textSent": "Have a nice day!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/day/today-is-a-fun-day.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "day",
+      "textSent": "Today is a fun day.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/wash-your-hands-then-eat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "then",
+      "textSent": "Wash your hands, then eat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/first-we-swim-then-we-have-lunch.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "then",
+      "textSent": "First we swim, then we have lunch.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/i-was-five-then.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "then",
+      "textSent": "I was five then.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/see-you-then.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "then",
+      "textSent": "See you then!",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/den/the-fox-sleeps-in-its-den.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "den",
+      "textSent": "The fox sleeps in its den.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/den/the-bear-has-a-den-in-the-hill.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "den",
+      "textSent": "The bear has a den in the hill.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/though/i-went-out-though-it-was-cold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "though",
+      "textSent": "I went out, though it was cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dough/we-make-pizza-dough.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dough",
+      "textSent": "We make pizza dough.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/though/though-he-is-small-he-is-strong.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "though",
+      "textSent": "Though he is small, he is strong.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/those/those-are-my-shoes.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "those",
+      "textSent": "Those are my shoes.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dough/the-dough-is-soft.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dough",
+      "textSent": "The dough is soft.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/doze/grandpa-likes-to-doze-on-the-sofa.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "doze",
+      "textSent": "Grandpa likes to doze on the sofa.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/those/i-like-those-flowers.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "those",
+      "textSent": "I like those flowers.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/doze/don-t-doze-in-class.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "doze",
+      "textSent": "Don't doze in class.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/there/put-the-bag-over-there.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "there",
+      "textSent": "Put the bag over there.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/there/there-is-a-cat-on-the-bed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "there",
+      "textSent": "There is a cat on the bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dare/i-don-t-dare-to-jump.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dare",
+      "textSent": "I don't dare to jump.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/than/i-am-taller-than-my-sister.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "than",
+      "textSent": "I am taller than my sister.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dare/i-dare-you-to-touch-the-frog.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dare",
+      "textSent": "I dare you to touch the frog.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breathe/breathe-in-slowly.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breathe",
+      "textSent": "Breathe in slowly.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/than/a-dog-is-bigger-than-a-cat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "than",
+      "textSent": "A dog is bigger than a cat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breathe/fish-breathe-under-water.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breathe",
+      "textSent": "Fish breathe under water.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breed/what-breed-is-your-dog.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breed",
+      "textSent": "What breed is your dog?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bathe/i-bathe-every-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bathe",
+      "textSent": "I bathe every night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/breed/this-breed-of-cat-has-long-hair.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "breed",
+      "textSent": "This breed of cat has long hair.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bathe/we-bathe-the-baby.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bathe",
+      "textSent": "We bathe the baby.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bade/mom-bade-us-good-night.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bade",
+      "textSent": "Mom bade us good night.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bade/the-king-bade-them-come-in.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bade",
+      "textSent": "The king bade them come in.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/other/play-with-the-other-kids.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "other",
+      "textSent": "Play with the other kids.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/other/where-is-my-other-sock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "other",
+      "textSent": "Where is my other sock?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/udder/the-farmer-cleans-the-udder.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "udder",
+      "textSent": "The farmer cleans the udder.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/udder/milk-comes-from-the-cow-s-udder.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "udder",
+      "textSent": "Milk comes from the cow's udder.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/worthy/she-is-worthy-of-the-prize.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "worthy",
+      "textSent": "She is worthy of the prize.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/worthy/the-hero-is-worthy-of-thanks.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "worthy",
+      "textSent": "The hero is worthy of thanks.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wordy/this-letter-is-too-wordy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wordy",
+      "textSent": "This letter is too wordy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wordy/make-your-answer-short-not-wordy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "wordy",
+      "textSent": "Make your answer short, not wordy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cap/put-the-cap-in-the-bag.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cap",
+      "textSent": "Put the cap in the bag.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cap/i-wear-a-cap-in-summer.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cap",
+      "textSent": "I wear a cap in summer.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cab/let-s-take-a-cab.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cab",
+      "textSent": "Let's take a cab.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cab/the-cab-is-yellow.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cab",
+      "textSent": "The cab is yellow.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/back/my-back-hurts.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "back",
+      "textSent": "My back hurts.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/back/i-sleep-on-my-back.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "back",
+      "textSent": "I sleep on my back.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/back/lock-the-back-door.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "back",
+      "textSent": "Lock the back door.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/back/i-sit-in-the-back-seat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "back",
+      "textSent": "I sit in the back seat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bag/my-bag-is-red.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bag",
+      "textSent": "My bag is red.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bag/my-school-bag-is-heavy.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bag",
+      "textSent": "My school bag is heavy.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rise/the-sun-will-rise-soon.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rise",
+      "textSent": "The sun will rise soon.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rise/watch-the-balloon-rise.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rise",
+      "textSent": "Watch the balloon rise.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pig/the-pig-is-pink.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pig",
+      "textSent": "The pig is pink.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pig/the-pig-plays-in-the-mud.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "pig",
+      "textSent": "The pig plays in the mud.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bed/the-cat-sat-on-the-bed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bed",
+      "textSent": "The cat sat on the bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bed/time-for-bed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bed",
+      "textSent": "Time for bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leaf/a-leaf-falls-from-the-tree.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leaf",
+      "textSent": "A leaf falls from the tree.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leaf/the-leaf-turns-red-in-fall.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "leaf",
+      "textSent": "The leaf turns red in fall.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/safe/you-are-safe-now.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "safe",
+      "textSent": "You are safe now.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/safe/keep-your-money-in-a-safe-place.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "safe",
+      "textSent": "Keep your money in a safe place.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rope/hold-the-rope-tight.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rope",
+      "textSent": "Hold the rope tight.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rope/we-play-jump-rope.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "rope",
+      "textSent": "We play jump rope.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seed/plant-the-seed-in-the-ground.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seed",
+      "textSent": "Plant the seed in the ground.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seed/a-seed-is-very-small.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "seed",
+      "textSent": "A seed is very small.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cart/put-the-milk-in-the-cart.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cart",
+      "textSent": "Put the milk in the cart.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cart/can-i-push-the-cart.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cart",
+      "textSent": "Can I push the cart?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/card/i-write-a-birthday-card.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "card",
+      "textSent": "I write a birthday card.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/card/this-card-is-from-grandma.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "card",
+      "textSent": "This card is from Grandma.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dock/the-boat-is-at-the-dock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dock",
+      "textSent": "The boat is at the dock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dock/we-fish-from-the-dock.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dock",
+      "textSent": "We fish from the dock.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dog/my-dog-likes-to-run.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dog",
+      "textSent": "My dog likes to run.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dog/the-dog-barks-at-the-cat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "dog",
+      "textSent": "The dog barks at the cat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/log/we-sit-on-a-log.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "log",
+      "textSent": "We sit on a log.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/log/put-a-log-on-the-fire.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "log",
+      "textSent": "Put a log on the fire.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/buck/the-buck-has-big-antlers.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "buck",
+      "textSent": "The buck has big antlers.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/buck/a-buck-runs-into-the-woods.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "buck",
+      "textSent": "A buck runs into the woods.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bug/there-is-a-bug-on-my-arm.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bug",
+      "textSent": "There is a bug on my arm.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bug/look-at-the-bug.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bug",
+      "textSent": "Look at the bug.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bad/the-weather-is-bad-today.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bad",
+      "textSent": "The weather is bad today.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hid/the-cat-hid-under-the-bed.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hid",
+      "textSent": "The cat hid under the bed.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bad/too-much-candy-is-bad-for-your-teeth.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "bad",
+      "textSent": "Too much candy is bad for your teeth.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/hid/i-hid-the-present-in-my-room.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "hid",
+      "textSent": "I hid the present in my room.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/coat/put-on-your-coat-it-s-cold.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "coat",
+      "textSent": "Put on your coat. It's cold.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/coat/my-coat-is-red.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "coat",
+      "textSent": "My coat is red.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cod/we-eat-cod-for-dinner.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cod",
+      "textSent": "We eat cod for dinner.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cod/cod-lives-in-cold-seas.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cod",
+      "textSent": "Cod lives in cold seas.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mat/wipe-your-feet-on-the-mat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mat",
+      "textSent": "Wipe your feet on the mat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mat/the-cat-sleeps-on-the-mat.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mat",
+      "textSent": "The cat sleeps on the mat.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mad/mom-is-mad-at-me.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mad",
+      "textSent": "Mom is mad at me.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/mad/don-t-be-mad.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "mad",
+      "textSent": "Don't be mad.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cup/i-want-a-cup-of-tea.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cup",
+      "textSent": "I want a cup of tea.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cup/my-cup-is-blue.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cup",
+      "textSent": "My cup is blue.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cub/the-bear-cub-is-cute.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cub",
+      "textSent": "The bear cub is cute.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cub/the-lion-cub-plays-with-its-mom.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "cub",
+      "textSent": "The lion cub plays with its mom.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lap/the-cat-sits-on-my-lap.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lap",
+      "textSent": "The cat sits on my lap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lap/put-your-hands-in-your-lap.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lap",
+      "textSent": "Put your hands in your lap.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lab/wear-glasses-in-the-lab.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lab",
+      "textSent": "Wear glasses in the lab.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lab/we-do-science-in-the-lab.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "lab",
+      "textSent": "We do science in the lab.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/proof/do-you-have-proof.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "proof",
+      "textSent": "Do you have proof?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/proof/this-photo-is-proof.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "proof",
+      "textSent": "This photo is proof.",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/prove/can-you-prove-it.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "prove",
+      "textSent": "Can you prove it?",
+      "date": "2026-12-23"
+    },
+    "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/prove/i-will-prove-i-can-swim.mp3": {
+      "kind": "word example",
+      "voice": "CnZQyXA32iJumppXxZqn",
+      "word": "prove",
+      "textSent": "I will prove I can swim.",
+      "date": "2026-12-23"
     }
   }
 }
