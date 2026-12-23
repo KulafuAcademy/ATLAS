@@ -106,7 +106,7 @@ export const finalConsonantWords: WordDetail[] = [
       {
         type: "noun",
         image: "/images/words/bed.svg",
-        meaning: { en: "a piece of furniture you sleep on", ja: "ベッド" },
+        meaning: { en: "a thing you sleep on", ja: "ベッド" },
         examples: [
           { en: "The cat sat on the bed.", ja: "ねこがベッドの上にすわりました。" },
           { en: "Time for bed.", ja: "ねる時間だよ。" },

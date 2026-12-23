@@ -14,7 +14,7 @@ export const lessonGlossary: Record<string, GlossaryEntry> = {
   road: { type: "noun", image: "/images/words/road.svg", meaning: { en: "a way for cars to travel on", ja: "道路" } },
 
   // b-v
-  van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン(大きめの車)" } },
+  van: { type: "noun", image: "/images/words/van.svg", meaning: { en: "a large car for carrying things", ja: "バン、ワゴン車(大きめの車)" } },
   big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
   vote: { type: "verb", meaning: { en: "choose in an election", ja: "投票する" } },
   best: { type: "adjective", meaning: { en: "better than all others", ja: "最も良い" } },
@@ -55,7 +55,7 @@ export const lessonGlossary: Record<string, GlossaryEntry> = {
   bag: { type: "noun", image: "/images/words/bag.svg", meaning: { en: "something for carrying things", ja: "かばん" } },
   cat: { type: "noun", image: "/images/words/cat.svg", meaning: { en: "a small furry pet", ja: "猫" } },
   sat: { type: "verb", image: "/images/words/sit.svg", meaning: { en: "rested on something (past of sit)", ja: "座った" } },
-  bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
+  bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
   lock: { type: "verb", image: "/images/words/lock.svg", meaning: { en: "close with a key", ja: "鍵をかける" } },
   back: { type: "adjective", meaning: { en: "at the rear", ja: "後ろの" } },
   door: { type: "noun", image: "/images/words/door.svg", meaning: { en: "what you open to enter a room", ja: "ドア" } },

@@ -9,7 +9,7 @@ export const rVsLWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "correct; not wrong", ja: "正しい" },
         examples: [
-          { en: "You are right!", ja: "あなたの言うとおり！" },
+          { en: "You are right!", ja: "そのとおりです！" },
           { en: "That is the right answer.", ja: "それは正しい答えです。" },
         ],
       },
@@ -136,7 +136,7 @@ export const rVsLWords: WordDetail[] = [
     senses: [
       {
         type: "adjective",
-        meaning: { en: "costs no money", ja: "無料の、ただの" },
+        meaning: { en: "costs no money", ja: "無料の、ただ" },
         examples: [
           { en: "The water is free.", ja: "お水は無料です。" },
           { en: "This toy is free!", ja: "このおもちゃはただです！" },
@@ -250,7 +250,7 @@ export const rVsLWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
-        meaning: { en: "let someone use your thing (past of \"lend\")", ja: "貸した" },
+        meaning: { en: "let someone use your thing for a short time, and they give it back later (past of \"lend\")", ja: "貸した" },
         examples: [
           { en: "I lent Ken my pencil.", ja: "私はケンにえんぴつを貸しました。" },
           { en: "She lent me a book.", ja: "彼女は私に本を貸してくれました。" },
@@ -276,7 +276,7 @@ export const rVsLWords: WordDetail[] = [
     senses: [
       {
         type: "adjective",
-        meaning: { en: "always on your side; a true friend", ja: "いつも味方でいる、忠実な" },
+        meaning: { en: "always on your side; a true friend", ja: "いつも味方でいる、大切にしてくれる、忠実な" },
         examples: [
           { en: "My dog is loyal.", ja: "私の犬は忠実です。" },
           { en: "Ken is a loyal friend.", ja: "ケンはいつも味方でいてくれる友だちです。" },

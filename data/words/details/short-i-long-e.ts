@@ -242,7 +242,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "adverb",
-        meaning: { en: "even now; not stopped yet", ja: "まだ" },
+        meaning: { en: "even now; not stopped yet", ja: "まだ(今も続いている)" },
         examples: [
           { en: "I am still hungry.", ja: "まだおなかがすいています。" },
           { en: "Is it still raining?", ja: "まだ雨がふっていますか？" },
@@ -368,7 +368,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
-        meaning: { en: "move your tongue on something", ja: "なめる" },
+        meaning: { en: "touch something with your tongue", ja: "なめる" },
         examples: [
           { en: "I lick my ice cream.", ja: "アイスクリームをなめます。" },
           { en: "My dog likes to lick me.", ja: "私の犬は私をなめるのが好きです。" },
@@ -446,7 +446,7 @@ export const shortIVsLongEWords: WordDetail[] = [
     senses: [
       {
         type: "adjective",
-        meaning: { en: "going a long way down", ja: "深い" },
+        meaning: { en: "going a long way down; not shallow", ja: "深い" },
         examples: [
           { en: "The sea is deep.", ja: "海は深いです。" },
           { en: "Don't swim in the deep water.", ja: "深いところで泳がないでね。" },
