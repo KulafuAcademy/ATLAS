@@ -69,7 +69,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "correct-collect": {
     correct: { type: "verb", meaning: { en: "fix the mistakes in something", ja: "訂正する" } },
-    list: { type: "noun", meaning: { en: "names or things written one after another", ja: "リスト、一覧" } },
+    list: { type: "noun", image: "/images/words/list.svg", meaning: { en: "names or things written one after another", ja: "リスト、一覧" } },
     collect: { type: "verb", meaning: { en: "gather things together", ja: "集める" } },
     right: { type: "adjective", meaning: { en: "correct", ja: "正しい" } },
     result: { type: "noun", meaning: { en: "what you get at the end", ja: "結果" } },
@@ -90,7 +90,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     clown: { type: "noun", image: "/images/words/clown.svg", meaning: { en: "a funny performer with a painted face", ja: "ピエロ" } },
     wore: { type: "verb", meaning: { en: "had on the body (past of wear)", ja: "身につけていた" } },
     crown: { type: "noun", image: "/images/words/crown.svg", meaning: { en: "what a king or queen wears on the head", ja: "王冠" } },
-    crowd: { type: "noun", meaning: { en: "a large group of people", ja: "群衆、人混み" } },
+    crowd: { type: "noun", image: "/images/words/crowd.svg", meaning: { en: "a large group of people", ja: "群衆、人混み" } },
   },
   "fry-fly": {
     fresh: { type: "adjective", meaning: { en: "just made", ja: "出来たての" } },
@@ -122,7 +122,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     clash: { type: "noun", meaning: { en: "the loud noise of metal things hitting", ja: "ぶつかり合う音" } },
     crossed: { type: "verb", meaning: { en: "went from one side to the other", ja: "横切った" } },
     clear: { type: "adjective", meaning: { en: "with nothing in the way", ja: "何もない" } },
-    room: { type: "noun", meaning: { en: "a space inside a building", ja: "部屋" } },
+    room: { type: "noun", image: "/images/words/room.svg", meaning: { en: "a space inside a building", ja: "部屋" } },
   },
   "wrong-long": {
     wrong: { type: "adjective", meaning: { en: "not correct", ja: "間違った" } },
@@ -366,7 +366,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "sigh-shy": {
     shy: { type: "adjective", meaning: { en: "nervous around other people", ja: "恥ずかしがりの" } },
-    girl: { type: "noun", meaning: { en: "a young female person", ja: "女の子" } },
+    girl: { type: "noun", image: "/images/words/girl.svg", meaning: { en: "a young female person", ja: "女の子" } },
     let: { type: "verb", meaning: { en: "\"let out\": make a sound", ja: "(let out で)声を出す" } },
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
     sad: { type: "adjective", meaning: { en: "not happy", ja: "悲しい" } },
@@ -388,7 +388,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "bit-beat": {
     bug: { type: "noun", image: "/images/words/bug.svg", meaning: { en: "a small insect", ja: "虫" } },
     bit: { type: "verb", meaning: { en: "cut with teeth (past of bite)", ja: "かんだ、刺した" } },
-    boy: { type: "noun", meaning: { en: "a young male person", ja: "男の子" } },
+    boy: { type: "noun", image: "/images/words/boy.svg", meaning: { en: "a young male person", ja: "男の子" } },
     beat: { type: "verb", meaning: { en: "hit many times; also, won against (past of beat)", ja: "たたいた、打ち負かした" } },
   },
   "live-leave": {
@@ -500,7 +500,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "thank-sank": {
     thank: { type: "verb", meaning: { en: "say you are grateful", ja: "感謝する" } },
-    diver: { type: "noun", meaning: { en: "a person who works under water", ja: "潜水士、ダイバー" } },
+    diver: { type: "noun", image: "/images/words/diver.svg", meaning: { en: "a person who works under water", ja: "潜水士、ダイバー" } },
     treasure: { type: "noun", image: "/images/words/treasure.svg", meaning: { en: "gold and other valuable things", ja: "宝物" } },
     sank: { type: "verb", meaning: { en: "went down under water", ja: "沈んだ" } },
   },
@@ -588,7 +588,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "breathe-breed": {
     breathe: { type: "verb", meaning: { en: "take air in and out", ja: "呼吸する" } },
     rare: { type: "adjective", meaning: { en: "not often found", ja: "珍しい" } },
-    dragon: { type: "noun", meaning: { en: "a large imaginary animal that breathes fire", ja: "竜、ドラゴン" } },
+    dragon: { type: "noun", image: "/images/words/dragon.svg", meaning: { en: "a large imaginary animal that breathes fire", ja: "竜、ドラゴン" } },
     breed: { type: "noun", meaning: { en: "a certain kind of animal", ja: "品種" } },
   },
   "bathe-bade": {
