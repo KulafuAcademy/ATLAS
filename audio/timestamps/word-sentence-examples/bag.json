@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bag/my-bag-is-red.mp3": {
+    "text": "My bag is red.",
+    "duration": 1.84,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.39, "charStart": 0, "charEnd": 2 },
+      { "text": "bag", "start": 0.39, "end": 0.88, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.88, "end": 1.15, "charStart": 7, "charEnd": 9 },
+      { "text": "red.", "start": 1.15, "end": 1.66, "charStart": 10, "charEnd": 14 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bag/my-school-bag-is-heavy.mp3": {
+    "text": "My school bag is heavy.",
+    "duration": 2.32,
+    "words": [
+      { "text": "My", "start": 0.11, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "school", "start": 0.37, "end": 0.81, "charStart": 3, "charEnd": 9 },
+      { "text": "bag", "start": 0.81, "end": 1.1, "charStart": 10, "charEnd": 13 },
+      { "text": "is", "start": 1.1, "end": 1.32, "charStart": 14, "charEnd": 16 },
+      { "text": "heavy.", "start": 1.32, "end": 2.01, "charStart": 17, "charEnd": 23 }
+    ]
+  }
+}

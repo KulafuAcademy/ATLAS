@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sore/i-have-a-sore-throat.mp3": {
+    "text": "I have a sore throat.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.085, "end": 0.24, "charStart": 0, "charEnd": 1 },
+      { "text": "have", "start": 0.24, "end": 0.54, "charStart": 2, "charEnd": 6 },
+      { "text": "a", "start": 0.54, "end": 0.66, "charStart": 7, "charEnd": 8 },
+      { "text": "sore", "start": 0.66, "end": 1.01, "charStart": 9, "charEnd": 13 },
+      { "text": "throat.", "start": 1.01, "end": 1.69, "charStart": 14, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sore/my-legs-are-sore-after-running.mp3": {
+    "text": "My legs are sore after running.",
+    "duration": 2.8,
+    "words": [
+      { "text": "My", "start": 0.025, "end": 0.31, "charStart": 0, "charEnd": 2 },
+      { "text": "legs", "start": 0.31, "end": 0.76, "charStart": 3, "charEnd": 7 },
+      { "text": "are", "start": 0.76, "end": 1.01, "charStart": 8, "charEnd": 11 },
+      { "text": "sore", "start": 1.01, "end": 1.57, "charStart": 12, "charEnd": 16 },
+      { "text": "after", "start": 1.57, "end": 1.9, "charStart": 17, "charEnd": 22 },
+      { "text": "running.", "start": 1.9, "end": 2.53, "charStart": 23, "charEnd": 31 }
+    ]
+  }
+}

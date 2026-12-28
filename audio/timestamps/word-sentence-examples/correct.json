@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/correct/your-answer-is-correct.mp3": {
+    "text": "Your answer is correct.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Your", "start": 0.11, "end": 0.43, "charStart": 0, "charEnd": 4 },
+      { "text": "answer", "start": 0.43, "end": 0.99, "charStart": 5, "charEnd": 11 },
+      { "text": "is", "start": 0.99, "end": 1.24, "charStart": 12, "charEnd": 14 },
+      { "text": "correct.", "start": 1.24, "end": 1.905, "charStart": 15, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/correct/is-this-correct.mp3": {
+    "text": "Is this correct?",
+    "duration": 1.36,
+    "words": [
+      { "text": "Is", "start": 0.085, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "this", "start": 0.27, "end": 0.53, "charStart": 3, "charEnd": 7 },
+      { "text": "correct?", "start": 0.53, "end": 1.2, "charStart": 8, "charEnd": 16 }
+    ]
+  }
+}

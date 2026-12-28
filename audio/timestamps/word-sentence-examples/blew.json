@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blew/i-blew-out-the-candles.mp3": {
+    "text": "I blew out the candles.",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "blew", "start": 0.26, "end": 0.62, "charStart": 2, "charEnd": 6 },
+      { "text": "out", "start": 0.62, "end": 0.82, "charStart": 7, "charEnd": 10 },
+      { "text": "the", "start": 0.82, "end": 0.95, "charStart": 11, "charEnd": 14 },
+      { "text": "candles.", "start": 0.95, "end": 1.705, "charStart": 15, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/blew/the-wind-blew-my-hat-away.mp3": {
+    "text": "The wind blew my hat away.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.33, "charStart": 0, "charEnd": 3 },
+      { "text": "wind", "start": 0.33, "end": 0.81, "charStart": 4, "charEnd": 8 },
+      { "text": "blew", "start": 0.81, "end": 1.25, "charStart": 9, "charEnd": 13 },
+      { "text": "my", "start": 1.25, "end": 1.49, "charStart": 14, "charEnd": 16 },
+      { "text": "hat", "start": 1.49, "end": 1.85, "charStart": 17, "charEnd": 20 },
+      { "text": "away.", "start": 1.85, "end": 2.345, "charStart": 21, "charEnd": 26 }
+    ]
+  }
+}

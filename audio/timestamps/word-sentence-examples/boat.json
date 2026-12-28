@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/boat/we-ride-a-boat-on-the-lake.mp3": {
+    "text": "We ride a boat on the lake.",
+    "duration": 2.24,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "ride", "start": 0.27, "end": 0.64, "charStart": 3, "charEnd": 7 },
+      { "text": "a", "start": 0.64, "end": 0.76, "charStart": 8, "charEnd": 9 },
+      { "text": "boat", "start": 0.76, "end": 1.23, "charStart": 10, "charEnd": 14 },
+      { "text": "on", "start": 1.23, "end": 1.46, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.46, "end": 1.6, "charStart": 18, "charEnd": 21 },
+      { "text": "lake.", "start": 1.6, "end": 2.055, "charStart": 22, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/boat/the-boat-is-white.mp3": {
+    "text": "The boat is white.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.08, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "boat", "start": 0.31, "end": 0.82, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.82, "end": 1.11, "charStart": 9, "charEnd": 11 },
+      { "text": "white.", "start": 1.11, "end": 1.655, "charStart": 12, "charEnd": 18 }
+    ]
+  }
+}

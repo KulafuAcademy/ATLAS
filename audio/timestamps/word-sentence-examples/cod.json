@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cod/we-eat-cod-for-dinner.mp3": {
+    "text": "We eat cod for dinner.",
+    "duration": 1.92,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "eat", "start": 0.3, "end": 0.57, "charStart": 3, "charEnd": 6 },
+      { "text": "cod", "start": 0.57, "end": 1.08, "charStart": 7, "charEnd": 10 },
+      { "text": "for", "start": 1.08, "end": 1.29, "charStart": 11, "charEnd": 14 },
+      { "text": "dinner.", "start": 1.29, "end": 1.745, "charStart": 15, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cod/cod-lives-in-cold-seas.mp3": {
+    "text": "Cod lives in cold seas.",
+    "duration": 2.72,
+    "words": [
+      { "text": "Cod", "start": 0.085, "end": 0.61, "charStart": 0, "charEnd": 3 },
+      { "text": "lives", "start": 0.61, "end": 1.05, "charStart": 4, "charEnd": 9 },
+      { "text": "in", "start": 1.05, "end": 1.26, "charStart": 10, "charEnd": 12 },
+      { "text": "cold", "start": 1.26, "end": 1.8, "charStart": 13, "charEnd": 17 },
+      { "text": "seas.", "start": 1.8, "end": 2.505, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

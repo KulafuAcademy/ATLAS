@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crown/the-king-has-a-crown.mp3": {
+    "text": "The king has a crown.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "king", "start": 0.28, "end": 0.75, "charStart": 4, "charEnd": 8 },
+      { "text": "has", "start": 0.75, "end": 1.1, "charStart": 9, "charEnd": 12 },
+      { "text": "a", "start": 1.1, "end": 1.22, "charStart": 13, "charEnd": 14 },
+      { "text": "crown.", "start": 1.22, "end": 1.805, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/crown/her-crown-is-gold.mp3": {
+    "text": "Her crown is gold.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Her", "start": 0.1, "end": 0.33, "charStart": 0, "charEnd": 3 },
+      { "text": "crown", "start": 0.33, "end": 0.93, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.93, "end": 1.2, "charStart": 10, "charEnd": 12 },
+      { "text": "gold.", "start": 1.2, "end": 1.805, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

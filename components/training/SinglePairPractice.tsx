@@ -17,7 +17,7 @@ import { gradeKeyOf } from "@/lib/pronunciation/grades";
 import { getPronunciations } from "@/lib/pronunciations";
 import type { MinimalPair } from "@/types/training";
 
-import { getPublicAudioPath } from "./audio";
+import { audioUrl } from "./audio";
 import {
   playCorrectSound,
   playIncorrectSound,
@@ -46,6 +46,8 @@ import { getTongueTwister } from "./pairPractice/tongueTwister";
 import { useAnswerCountdown } from "./pairPractice/useAnswerCountdown";
 import { usePairAudio } from "./pairPractice/usePairAudio";
 import { stopPronunciationCheckEvent } from "./pronunciationCheckEvent";
+import { SpokenText } from "./SpokenText";
+import { useSpokenWord, useTwisterTimings } from "./useSpokenWord";
 
 // Random selection happens only in response to the user's quiz-start action.
 function pickQuizTarget(): QuizTarget {
@@ -79,6 +81,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
   const [wordSlow, setWordSlow] = useState(false);
   const [twisterSlow, setTwisterSlow] = useState(false);
   const tongueTwister = getTongueTwister(pair);
+  const twisterAudioPath = audioUrl.twister(pair, tongueTwister.text);
+  const twisterTimings = useTwisterTimings(twisterAudioPath, tongueTwister.text);
+  const spoken = useSpokenWord();
   const assessment = usePronunciationAssessment();
   const answerCountdown = useAnswerCountdown();
   const { countdown } = answerCountdown;
@@ -187,7 +192,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
     setQuizTarget(target);
     showFeedback("listening", "neutral", copy.whichWord);
     void audio.speak(word, "listening", {
-      audioPath: getPublicAudioPath("words", pair.soundFocus, word),
+      audioPath: audioUrl.pairWord(pair, word),
       notify: false,
       slow: wordSlow,
     });
@@ -393,7 +398,7 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
             locked={audio.busy && !audio.isPlaying("listen", word)}
             onClick={() =>
               void audio.speak(word, "listen", {
-                audioPath: getPublicAudioPath("words", pair.soundFocus, word),
+                audioPath: audioUrl.pairWord(pair, word),
                 slow: wordSlow,
               })
             }
@@ -522,11 +527,15 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           >
             {/* Plain text while the learner reads it out, so popovers don't get in the way. */}
             {focusKind === "tongueTwister" ? (
-              tongueTwister.text
+              <SpokenText
+                text={tongueTwister.text}
+                activeWord={spoken.activeWord(twisterAudioPath)}
+              />
             ) : (
               <GlossedSentence
                 sentence={tongueTwister.text}
                 glossary={twisterGlossary[pair.id] ?? {}}
+                activeWord={spoken.activeWord(twisterAudioPath)}
               />
             )}
           </p>
@@ -546,12 +555,9 @@ export function SinglePairPractice({ pair }: { pair: MinimalPair }) {
           }
           onClick={() =>
             void audio.speak(tongueTwister.text, "tongueTwisterPlayback", {
-              audioPath: getPublicAudioPath(
-                "twisters",
-                pair.soundFocus,
-                pair.id,
-              ),
+              audioPath: twisterAudioPath,
               slow: twisterSlow,
+              onStart: spoken.follow(twisterAudioPath, twisterTimings),
             })
           }
         >

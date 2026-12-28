@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vile/this-medicine-tastes-vile.mp3": {
+    "text": "This medicine tastes vile.",
+    "duration": 2.8,
+    "words": [
+      { "text": "This", "start": 0.07, "end": 0.45, "charStart": 0, "charEnd": 4 },
+      { "text": "medicine", "start": 0.45, "end": 1.1, "charStart": 5, "charEnd": 13 },
+      { "text": "tastes", "start": 1.1, "end": 1.69, "charStart": 14, "charEnd": 20 },
+      { "text": "vile.", "start": 1.69, "end": 2.51, "charStart": 21, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/vile/what-a-vile-smell.mp3": {
+    "text": "What a vile smell.",
+    "duration": 2.16,
+    "words": [
+      { "text": "What", "start": 0.085, "end": 0.34, "charStart": 0, "charEnd": 4 },
+      { "text": "a", "start": 0.34, "end": 0.54, "charStart": 5, "charEnd": 6 },
+      { "text": "vile", "start": 0.54, "end": 1.15, "charStart": 7, "charEnd": 11 },
+      { "text": "smell.", "start": 1.15, "end": 1.99, "charStart": 12, "charEnd": 18 }
+    ]
+  }
+}

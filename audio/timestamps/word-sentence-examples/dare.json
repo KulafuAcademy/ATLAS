@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dare/i-don-t-dare-to-jump.mp3": {
+    "text": "I don't dare to jump.",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.105, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "don't", "start": 0.29, "end": 0.62, "charStart": 2, "charEnd": 7 },
+      { "text": "dare", "start": 0.62, "end": 1.07, "charStart": 8, "charEnd": 12 },
+      { "text": "to", "start": 1.07, "end": 1.26, "charStart": 13, "charEnd": 15 },
+      { "text": "jump.", "start": 1.26, "end": 1.89, "charStart": 16, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dare/i-dare-you-to-touch-the-frog.mp3": {
+    "text": "I dare you to touch the frog.",
+    "duration": 2.48,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.415, "charStart": 0, "charEnd": 1 },
+      { "text": "dare", "start": 0.525, "end": 0.85, "charStart": 2, "charEnd": 6 },
+      { "text": "you", "start": 0.85, "end": 1.06, "charStart": 7, "charEnd": 10 },
+      { "text": "to", "start": 1.06, "end": 1.25, "charStart": 11, "charEnd": 13 },
+      { "text": "touch", "start": 1.25, "end": 1.58, "charStart": 14, "charEnd": 19 },
+      { "text": "the", "start": 1.58, "end": 1.74, "charStart": 20, "charEnd": 23 },
+      { "text": "frog.", "start": 1.74, "end": 2.275, "charStart": 24, "charEnd": 29 }
+    ]
+  }
+}

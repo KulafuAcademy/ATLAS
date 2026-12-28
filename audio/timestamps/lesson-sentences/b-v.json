@@ -1,0 +1,36 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/bring-a-vest-to-the-beach.mp3": {
+    "text": "Bring a vest to the beach.",
+    "duration": 2.24,
+    "words": [
+      { "text": "Bring", "start": 0.025, "end": 0.35, "charStart": 0, "charEnd": 5 },
+      { "text": "a", "start": 0.35, "end": 0.48, "charStart": 6, "charEnd": 7 },
+      { "text": "vest", "start": 0.48, "end": 0.98, "charStart": 8, "charEnd": 12 },
+      { "text": "to", "start": 0.98, "end": 1.21, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.21, "end": 1.35, "charStart": 16, "charEnd": 19 },
+      { "text": "beach.", "start": 1.35, "end": 1.925, "charStart": 20, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/the-van-is-very-big.mp3": {
+    "text": "The van is very big.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "van", "start": 0.31, "end": 0.83, "charStart": 4, "charEnd": 7 },
+      { "text": "is", "start": 0.83, "end": 1.15, "charStart": 8, "charEnd": 10 },
+      { "text": "very", "start": 1.15, "end": 1.68, "charStart": 11, "charEnd": 15 },
+      { "text": "big.", "start": 1.68, "end": 2.23, "charStart": 16, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/vote-for-the-best-boat.mp3": {
+    "text": "Vote for the best boat.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Vote", "start": 0.03, "end": 0.43, "charStart": 0, "charEnd": 4 },
+      { "text": "for", "start": 0.43, "end": 0.61, "charStart": 5, "charEnd": 8 },
+      { "text": "the", "start": 0.61, "end": 0.8, "charStart": 9, "charEnd": 12 },
+      { "text": "best", "start": 0.8, "end": 1.25, "charStart": 13, "charEnd": 17 },
+      { "text": "boat.", "start": 1.25, "end": 1.745, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

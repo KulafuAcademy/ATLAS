@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curve/slow-down-at-the-curve.mp3": {
+    "text": "Slow down at the curve.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Slow", "start": 0.06, "end": 0.56, "charStart": 0, "charEnd": 4 },
+      { "text": "down", "start": 0.56, "end": 1.01, "charStart": 5, "charEnd": 9 },
+      { "text": "at", "start": 1.01, "end": 1.14, "charStart": 10, "charEnd": 12 },
+      { "text": "the", "start": 1.14, "end": 1.27, "charStart": 13, "charEnd": 16 },
+      { "text": "curve.", "start": 1.27, "end": 1.96, "charStart": 17, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curve/draw-a-curve-on-the-paper.mp3": {
+    "text": "Draw a curve on the paper.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Draw", "start": 0.065, "end": 0.51, "charStart": 0, "charEnd": 4 },
+      { "text": "a", "start": 0.51, "end": 0.68, "charStart": 5, "charEnd": 6 },
+      { "text": "curve", "start": 0.68, "end": 1.26, "charStart": 7, "charEnd": 12 },
+      { "text": "on", "start": 1.26, "end": 1.43, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.43, "end": 1.57, "charStart": 16, "charEnd": 19 },
+      { "text": "paper.", "start": 1.57, "end": 2.12, "charStart": 20, "charEnd": 26 }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/worthy/she-is-worthy-of-the-prize.mp3": {
+    "text": "She is worthy of the prize.",
+    "duration": 2.56,
+    "words": [
+      { "text": "She", "start": 0.05, "end": 0.43, "charStart": 0, "charEnd": 3 },
+      { "text": "is", "start": 0.43, "end": 0.7, "charStart": 4, "charEnd": 6 },
+      { "text": "worthy", "start": 0.7, "end": 1.34, "charStart": 7, "charEnd": 13 },
+      { "text": "of", "start": 1.34, "end": 1.51, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.51, "end": 1.67, "charStart": 17, "charEnd": 20 },
+      { "text": "prize.", "start": 1.67, "end": 2.355, "charStart": 21, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/worthy/the-hero-is-worthy-of-thanks.mp3": {
+    "text": "The hero is worthy of thanks.",
+    "duration": 2.72,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "hero", "start": 0.28, "end": 0.86, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.86, "end": 1.16, "charStart": 9, "charEnd": 11 },
+      { "text": "worthy", "start": 1.16, "end": 1.72, "charStart": 12, "charEnd": 18 },
+      { "text": "of", "start": 1.72, "end": 1.86, "charStart": 19, "charEnd": 21 },
+      { "text": "thanks.", "start": 1.86, "end": 2.51, "charStart": 22, "charEnd": 29 }
+    ]
+  }
+}

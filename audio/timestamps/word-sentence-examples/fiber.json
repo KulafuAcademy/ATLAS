@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiber/vegetables-have-a-lot-of-fiber.mp3": {
+    "text": "Vegetables have a lot of fiber.",
+    "duration": 2.88,
+    "words": [
+      { "text": "Vegetables", "start": 0.085, "end": 0.87, "charStart": 0, "charEnd": 10 },
+      { "text": "have", "start": 0.87, "end": 1.19, "charStart": 11, "charEnd": 15 },
+      { "text": "a", "start": 1.19, "end": 1.41, "charStart": 16, "charEnd": 17 },
+      { "text": "lot", "start": 1.41, "end": 1.84, "charStart": 18, "charEnd": 21 },
+      { "text": "of", "start": 1.84, "end": 1.99, "charStart": 22, "charEnd": 24 },
+      { "text": "fiber.", "start": 1.99, "end": 2.57, "charStart": 25, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fiber/fiber-is-good-for-you.mp3": {
+    "text": "Fiber is good for you.",
+    "duration": 1.76,
+    "words": [
+      { "text": "Fiber", "start": 0.065, "end": 0.59, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.59, "end": 0.81, "charStart": 6, "charEnd": 8 },
+      { "text": "good", "start": 0.81, "end": 1.08, "charStart": 9, "charEnd": 13 },
+      { "text": "for", "start": 1.08, "end": 1.25, "charStart": 14, "charEnd": 17 },
+      { "text": "you.", "start": 1.25, "end": 1.6, "charStart": 18, "charEnd": 22 }
+    ]
+  }
+}

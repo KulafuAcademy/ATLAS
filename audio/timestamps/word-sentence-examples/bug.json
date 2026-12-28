@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bug/there-is-a-bug-on-my-arm.mp3": {
+    "text": "There is a bug on my arm.",
+    "duration": 2.16,
+    "words": [
+      { "text": "There", "start": 0.09, "end": 0.38, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.38, "end": 0.52, "charStart": 6, "charEnd": 8 },
+      { "text": "a", "start": 0.52, "end": 0.705, "charStart": 9, "charEnd": 10 },
+      { "text": "bug", "start": 0.815, "end": 1.08, "charStart": 11, "charEnd": 14 },
+      { "text": "on", "start": 1.08, "end": 1.22, "charStart": 15, "charEnd": 17 },
+      { "text": "my", "start": 1.22, "end": 1.49, "charStart": 18, "charEnd": 20 },
+      { "text": "arm.", "start": 1.49, "end": 1.97, "charStart": 21, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bug/look-at-the-bug.mp3": {
+    "text": "Look at the bug.",
+    "duration": 1.52,
+    "words": [
+      { "text": "Look", "start": 0.035, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "at", "start": 0.36, "end": 0.47, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.47, "end": 0.64, "charStart": 8, "charEnd": 11 },
+      { "text": "bug.", "start": 0.64, "end": 1.21, "charStart": 12, "charEnd": 16 }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cart/put-the-milk-in-the-cart.mp3": {
+    "text": "Put the milk in the cart.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Put", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.3, "end": 0.46, "charStart": 4, "charEnd": 7 },
+      { "text": "milk", "start": 0.46, "end": 0.86, "charStart": 8, "charEnd": 12 },
+      { "text": "in", "start": 0.86, "end": 1.06, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.06, "end": 1.19, "charStart": 16, "charEnd": 19 },
+      { "text": "cart.", "start": 1.19, "end": 1.735, "charStart": 20, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cart/can-i-push-the-cart.mp3": {
+    "text": "Can I push the cart?",
+    "duration": 1.52,
+    "words": [
+      { "text": "Can", "start": 0.08, "end": 0.25, "charStart": 0, "charEnd": 3 },
+      { "text": "I", "start": 0.25, "end": 0.37, "charStart": 4, "charEnd": 5 },
+      { "text": "push", "start": 0.37, "end": 0.67, "charStart": 6, "charEnd": 10 },
+      { "text": "the", "start": 0.67, "end": 0.83, "charStart": 11, "charEnd": 14 },
+      { "text": "cart?", "start": 0.83, "end": 1.35, "charStart": 15, "charEnd": 20 }
+    ]
+  }
+}

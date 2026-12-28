@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beer/my-dad-drinks-beer.mp3": {
+    "text": "My dad drinks beer.",
+    "duration": 2.0,
+    "words": [
+      { "text": "My", "start": 0.11, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "dad", "start": 0.37, "end": 0.87, "charStart": 3, "charEnd": 6 },
+      { "text": "drinks", "start": 0.87, "end": 1.31, "charStart": 7, "charEnd": 13 },
+      { "text": "beer.", "start": 1.31, "end": 1.83, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/beer/beer-is-for-adults.mp3": {
+    "text": "Beer is for adults.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Beer", "start": 0.025, "end": 0.61, "charStart": 0, "charEnd": 4 },
+      { "text": "is", "start": 0.61, "end": 0.89, "charStart": 5, "charEnd": 7 },
+      { "text": "for", "start": 0.89, "end": 1.13, "charStart": 8, "charEnd": 11 },
+      { "text": "adults.", "start": 1.13, "end": 1.84, "charStart": 12, "charEnd": 19 }
+    ]
+  }
+}

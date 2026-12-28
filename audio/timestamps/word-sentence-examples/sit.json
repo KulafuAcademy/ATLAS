@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sit/please-sit-down.mp3": {
+    "text": "Please sit down.",
+    "duration": 1.44,
+    "words": [
+      { "text": "Please", "start": 0.055, "end": 0.45, "charStart": 0, "charEnd": 6 },
+      { "text": "sit", "start": 0.45, "end": 0.71, "charStart": 7, "charEnd": 10 },
+      { "text": "down.", "start": 0.71, "end": 1.235, "charStart": 11, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sit/sit-on-the-chair.mp3": {
+    "text": "Sit on the chair.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Sit", "start": 0.07, "end": 0.5, "charStart": 0, "charEnd": 3 },
+      { "text": "on", "start": 0.5, "end": 0.68, "charStart": 4, "charEnd": 6 },
+      { "text": "the", "start": 0.68, "end": 0.84, "charStart": 7, "charEnd": 10 },
+      { "text": "chair.", "start": 0.84, "end": 1.375, "charStart": 11, "charEnd": 17 }
+    ]
+  }
+}

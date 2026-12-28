@@ -1,0 +1,47 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/i-am-so-happy.mp3": {
+    "text": "I am so happy!",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.28, "charStart": 0, "charEnd": 1 },
+      { "text": "am", "start": 0.28, "end": 0.55, "charStart": 2, "charEnd": 4 },
+      { "text": "so", "start": 0.55, "end": 1.01, "charStart": 5, "charEnd": 7 },
+      { "text": "happy!", "start": 1.01, "end": 1.8, "charStart": 8, "charEnd": 14 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/it-is-so-cold-today.mp3": {
+    "text": "It is so cold today.",
+    "duration": 2.24,
+    "words": [
+      { "text": "It", "start": 0.11, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "is", "start": 0.27, "end": 0.5, "charStart": 3, "charEnd": 5 },
+      { "text": "so", "start": 0.5, "end": 0.96, "charStart": 6, "charEnd": 8 },
+      { "text": "cold", "start": 0.96, "end": 1.5, "charStart": 9, "charEnd": 13 },
+      { "text": "today.", "start": 1.5, "end": 2.11, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/i-was-hungry-so-i-ate.mp3": {
+    "text": "I was hungry, so I ate.",
+    "duration": 2.72,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "was", "start": 0.26, "end": 0.49, "charStart": 2, "charEnd": 5 },
+      { "text": "hungry,", "start": 0.49, "end": 1.1, "charStart": 6, "charEnd": 13 },
+      { "text": "so", "start": 1.36, "end": 1.83, "charStart": 14, "charEnd": 16 },
+      { "text": "I", "start": 1.83, "end": 2.14, "charStart": 17, "charEnd": 18 },
+      { "text": "ate.", "start": 2.14, "end": 2.535, "charStart": 19, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/so/it-s-raining-so-take-an-umbrella.mp3": {
+    "text": "It's raining, so take an umbrella.",
+    "duration": 2.72,
+    "words": [
+      { "text": "It's", "start": 0.03, "end": 0.26, "charStart": 0, "charEnd": 4 },
+      { "text": "raining,", "start": 0.26, "end": 0.89, "charStart": 5, "charEnd": 13 },
+      { "text": "so", "start": 1.12, "end": 1.49, "charStart": 14, "charEnd": 16 },
+      { "text": "take", "start": 1.49, "end": 1.83, "charStart": 17, "charEnd": 21 },
+      { "text": "an", "start": 1.83, "end": 1.93, "charStart": 22, "charEnd": 24 },
+      { "text": "umbrella.", "start": 1.93, "end": 2.555, "charStart": 25, "charEnd": 34 }
+    ]
+  }
+}

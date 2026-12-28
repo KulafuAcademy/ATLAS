@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dog/my-dog-likes-to-run.mp3": {
+    "text": "My dog likes to run.",
+    "duration": 2.08,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.38, "charStart": 0, "charEnd": 2 },
+      { "text": "dog", "start": 0.38, "end": 0.86, "charStart": 3, "charEnd": 6 },
+      { "text": "likes", "start": 0.86, "end": 1.21, "charStart": 7, "charEnd": 12 },
+      { "text": "to", "start": 1.21, "end": 1.39, "charStart": 13, "charEnd": 15 },
+      { "text": "run.", "start": 1.39, "end": 1.885, "charStart": 16, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/dog/the-dog-barks-at-the-cat.mp3": {
+    "text": "The dog barks at the cat.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.11, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "dog", "start": 0.31, "end": 0.85, "charStart": 4, "charEnd": 7 },
+      { "text": "barks", "start": 0.85, "end": 1.44, "charStart": 8, "charEnd": 13 },
+      { "text": "at", "start": 1.44, "end": 1.6, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.6, "end": 1.73, "charStart": 17, "charEnd": 20 },
+      { "text": "cat.", "start": 1.73, "end": 2.24, "charStart": 21, "charEnd": 25 }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pray/we-pray-before-we-eat.mp3": {
+    "text": "We pray before we eat.",
+    "duration": 2.16,
+    "words": [
+      { "text": "We", "start": 0.105, "end": 0.34, "charStart": 0, "charEnd": 2 },
+      { "text": "pray", "start": 0.34, "end": 0.85, "charStart": 3, "charEnd": 7 },
+      { "text": "before", "start": 0.85, "end": 1.33, "charStart": 8, "charEnd": 14 },
+      { "text": "we", "start": 1.33, "end": 1.55, "charStart": 15, "charEnd": 17 },
+      { "text": "eat.", "start": 1.55, "end": 1.995, "charStart": 18, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pray/i-pray-for-sunny-weather.mp3": {
+    "text": "I pray for sunny weather.",
+    "duration": 2.24,
+    "words": [
+      { "text": "I", "start": 0.11, "end": 0.32, "charStart": 0, "charEnd": 1 },
+      { "text": "pray", "start": 0.32, "end": 0.81, "charStart": 2, "charEnd": 6 },
+      { "text": "for", "start": 0.81, "end": 1.12, "charStart": 7, "charEnd": 10 },
+      { "text": "sunny", "start": 1.12, "end": 1.57, "charStart": 11, "charEnd": 16 },
+      { "text": "weather.", "start": 1.57, "end": 2.11, "charStart": 17, "charEnd": 25 }
+    ]
+  }
+}

@@ -170,7 +170,7 @@ export const rVsLPairs: MinimalPair[] = [
     id: "pray-play",
     soundFocus: "R vs L",
     tongueTwister: {
-      text: "Please play, then pray before practice.",
+      text: "Please pray first before you play during practice.",
       note: {
         en: "Separate PR and PL clusters clearly.",
         ja: "PR と PL の子音連結をはっきり分けます。",
@@ -383,7 +383,8 @@ export const bVsVPairs: MinimalPair[] = [
     id: "boat-vote",
     soundFocus: "B vs V",
     tongueTwister: {
-      text: "Vote for the boat, then boat to the vote.",
+      text: "Vote on the best boat, then board the boat you voted for.",
+      pronunciations: { voted: "/ˈvoʊtɪd/" },
       note: {
         en: "Do not let the V in vote turn into B. Keep the long vowel in both words.",
         ja: "vote のVがBにならないようにし、両方の長い母音も保ちます。",
@@ -458,7 +459,7 @@ export const bVsVPairs: MinimalPair[] = [
     id: "bolt-volt",
     soundFocus: "B vs V",
     tongueTwister: {
-      text: "Bolt the volt box, then check the volts.",
+      text: "Bolt the volt meter, then check the volts.",
       note: {
         en: "Practice B and V before a rounded vowel and a final L.",
         ja: "丸い母音と語末のLの前で、BとVを切り替えます。",
@@ -1095,7 +1096,7 @@ export const shortIVsLongEPairs: MinimalPair[] = [
     id: "grin-green",
     soundFocus: "Short I vs Long E",
     tongueTwister: {
-      text: "He had a green shin with a big grin.",
+      text: "He had a big grin on the green grass.",
       note: {
         en: "Relax your mouth for grin. Smile bright for green.",
         ja: "grinは口の力を抜き、greenは明るく笑顔で言います。",
@@ -1354,7 +1355,8 @@ export const thPairs: MinimalPair[] = [
     id: "thread-shred",
     soundFocus: "TH sounds",
     tongueTwister: {
-      text: "She shred the thin red thread!",
+      text: "She shredded the thin red thread.",
+      pronunciations: { shredded: "/ˈʃɹɛdɪd/" },
       note: {
         en: "Tongue between teeth for TH; round lips for SH.",
         ja: "threadは舌を歯の間に入れ、shredは唇を丸めてSHの音を出します。",
@@ -1429,7 +1431,7 @@ export const thPairs: MinimalPair[] = [
     id: "there-dare",
     soundFocus: "TH sounds",
     tongueTwister: {
-      text: "Do not dare to go over there!",
+      text: "Do not dare to go over there.",
       note: {
         en: "Tongue between teeth for voiced TH; tap tongue for D.",
         ja: "thereは舌を歯の間に入れて声を震わせ、dareは舌先ではじいてDの音を出します。",

@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lab/wear-glasses-in-the-lab.mp3": {
+    "text": "Wear glasses in the lab.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Wear", "start": 0.06, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "glasses", "start": 0.39, "end": 1.08, "charStart": 5, "charEnd": 12 },
+      { "text": "in", "start": 1.08, "end": 1.25, "charStart": 13, "charEnd": 15 },
+      { "text": "the", "start": 1.25, "end": 1.39, "charStart": 16, "charEnd": 19 },
+      { "text": "lab.", "start": 1.39, "end": 1.88, "charStart": 20, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lab/we-do-science-in-the-lab.mp3": {
+    "text": "We do science in the lab.",
+    "duration": 2.32,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.28, "charStart": 0, "charEnd": 2 },
+      { "text": "do", "start": 0.28, "end": 0.53, "charStart": 3, "charEnd": 5 },
+      { "text": "science", "start": 0.53, "end": 1.23, "charStart": 6, "charEnd": 13 },
+      { "text": "in", "start": 1.23, "end": 1.42, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.42, "end": 1.57, "charStart": 17, "charEnd": 20 },
+      { "text": "lab.", "start": 1.57, "end": 2.105, "charStart": 21, "charEnd": 25 }
+    ]
+  }
+}

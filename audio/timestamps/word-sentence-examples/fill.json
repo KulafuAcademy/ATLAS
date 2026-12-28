@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fill/fill-the-cup-with-water.mp3": {
+    "text": "Fill the cup with water.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Fill", "start": 0.095, "end": 0.41, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.41, "end": 0.58, "charStart": 5, "charEnd": 8 },
+      { "text": "cup", "start": 0.58, "end": 0.93, "charStart": 9, "charEnd": 12 },
+      { "text": "with", "start": 0.93, "end": 1.21, "charStart": 13, "charEnd": 17 },
+      { "text": "water.", "start": 1.21, "end": 1.765, "charStart": 18, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/fill/please-fill-in-your-name.mp3": {
+    "text": "Please fill in your name.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Please", "start": 0.04, "end": 0.44, "charStart": 0, "charEnd": 6 },
+      { "text": "fill", "start": 0.44, "end": 0.73, "charStart": 7, "charEnd": 11 },
+      { "text": "in", "start": 0.73, "end": 0.86, "charStart": 12, "charEnd": 14 },
+      { "text": "your", "start": 0.86, "end": 1.05, "charStart": 15, "charEnd": 19 },
+      { "text": "name.", "start": 1.05, "end": 1.52, "charStart": 20, "charEnd": 25 }
+    ]
+  }
+}

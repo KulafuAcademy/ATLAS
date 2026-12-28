@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/three/i-am-three-years-old.mp3": {
+    "text": "I am three years old.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.11, "end": 0.31, "charStart": 0, "charEnd": 1 },
+      { "text": "am", "start": 0.31, "end": 0.55, "charStart": 2, "charEnd": 4 },
+      { "text": "three", "start": 0.55, "end": 1.02, "charStart": 5, "charEnd": 10 },
+      { "text": "years", "start": 1.02, "end": 1.44, "charStart": 11, "charEnd": 16 },
+      { "text": "old.", "start": 1.44, "end": 1.875, "charStart": 17, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/three/i-have-three-cats.mp3": {
+    "text": "I have three cats.",
+    "duration": 1.92,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.28, "charStart": 0, "charEnd": 1 },
+      { "text": "have", "start": 0.28, "end": 0.605, "charStart": 2, "charEnd": 6 },
+      { "text": "three", "start": 0.73, "end": 1.05, "charStart": 7, "charEnd": 12 },
+      { "text": "cats.", "start": 1.05, "end": 1.725, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

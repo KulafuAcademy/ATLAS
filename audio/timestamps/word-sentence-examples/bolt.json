@@ -1,0 +1,48 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/dad-turns-the-bolt.mp3": {
+    "text": "Dad turns the bolt.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Dad", "start": 0.005, "end": 0.48, "charStart": 0, "charEnd": 3 },
+      { "text": "turns", "start": 0.48, "end": 0.95, "charStart": 4, "charEnd": 9 },
+      { "text": "the", "start": 0.95, "end": 1.12, "charStart": 10, "charEnd": 13 },
+      { "text": "bolt.", "start": 1.12, "end": 1.645, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/this-bolt-holds-the-chair-together.mp3": {
+    "text": "This bolt holds the chair together.",
+    "duration": 2.8,
+    "words": [
+      { "text": "This", "start": 0.04, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "bolt", "start": 0.39, "end": 0.94, "charStart": 5, "charEnd": 9 },
+      { "text": "holds", "start": 0.94, "end": 1.41, "charStart": 10, "charEnd": 15 },
+      { "text": "the", "start": 1.41, "end": 1.59, "charStart": 16, "charEnd": 19 },
+      { "text": "chair", "start": 1.59, "end": 1.91, "charStart": 20, "charEnd": 25 },
+      { "text": "together.", "start": 1.91, "end": 2.5, "charStart": 26, "charEnd": 35 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/i-see-a-bolt-of-lightning.mp3": {
+    "text": "I see a bolt of lightning.",
+    "duration": 2.24,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.28, "charStart": 0, "charEnd": 1 },
+      { "text": "see", "start": 0.28, "end": 0.61, "charStart": 2, "charEnd": 5 },
+      { "text": "a", "start": 0.61, "end": 0.77, "charStart": 6, "charEnd": 7 },
+      { "text": "bolt", "start": 0.77, "end": 1.19, "charStart": 8, "charEnd": 12 },
+      { "text": "of", "start": 1.19, "end": 1.37, "charStart": 13, "charEnd": 15 },
+      { "text": "lightning.", "start": 1.37, "end": 2.075, "charStart": 16, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bolt/the-bolt-lights-up-the-sky.mp3": {
+    "text": "The bolt lights up the sky.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "bolt", "start": 0.28, "end": 0.86, "charStart": 4, "charEnd": 8 },
+      { "text": "lights", "start": 0.86, "end": 1.42, "charStart": 9, "charEnd": 15 },
+      { "text": "up", "start": 1.42, "end": 1.58, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.58, "end": 1.74, "charStart": 19, "charEnd": 22 },
+      { "text": "sky.", "start": 1.74, "end": 2.33, "charStart": 23, "charEnd": 27 }
+    ]
+  }
+}

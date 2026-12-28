@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thumb/show-me-your-thumb.mp3": {
+    "text": "Show me your thumb.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Show", "start": 0.065, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "me", "start": 0.38, "end": 0.52, "charStart": 5, "charEnd": 7 },
+      { "text": "your", "start": 0.52, "end": 0.77, "charStart": 8, "charEnd": 12 },
+      { "text": "thumb.", "start": 0.77, "end": 1.29, "charStart": 13, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thumb/i-hurt-my-thumb.mp3": {
+    "text": "I hurt my thumb.",
+    "duration": 1.76,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "hurt", "start": 0.27, "end": 0.58, "charStart": 2, "charEnd": 6 },
+      { "text": "my", "start": 0.58, "end": 0.79, "charStart": 7, "charEnd": 9 },
+      { "text": "thumb.", "start": 0.79, "end": 1.43, "charStart": 10, "charEnd": 16 }
+    ]
+  }
+}

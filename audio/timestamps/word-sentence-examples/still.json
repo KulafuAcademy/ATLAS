@@ -1,0 +1,42 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/i-am-still-hungry.mp3": {
+    "text": "I am still hungry.",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.085, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "am", "start": 0.27, "end": 0.51, "charStart": 2, "charEnd": 4 },
+      { "text": "still", "start": 0.51, "end": 1.06, "charStart": 5, "charEnd": 10 },
+      { "text": "hungry.", "start": 1.06, "end": 1.81, "charStart": 11, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/is-it-still-raining.mp3": {
+    "text": "Is it still raining?",
+    "duration": 1.76,
+    "words": [
+      { "text": "Is", "start": 0.195, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "it", "start": 0.35, "end": 0.54, "charStart": 3, "charEnd": 5 },
+      { "text": "still", "start": 0.54, "end": 0.98, "charStart": 6, "charEnd": 11 },
+      { "text": "raining?", "start": 0.98, "end": 1.63, "charStart": 12, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/please-sit-still.mp3": {
+    "text": "Please sit still.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Please", "start": 0.03, "end": 0.48, "charStart": 0, "charEnd": 6 },
+      { "text": "sit", "start": 0.48, "end": 0.81, "charStart": 7, "charEnd": 10 },
+      { "text": "still.", "start": 0.81, "end": 1.435, "charStart": 11, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/still/the-lake-is-very-still.mp3": {
+    "text": "The lake is very still.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "lake", "start": 0.31, "end": 0.82, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.82, "end": 1.11, "charStart": 9, "charEnd": 11 },
+      { "text": "very", "start": 1.11, "end": 1.66, "charStart": 12, "charEnd": 16 },
+      { "text": "still.", "start": 1.66, "end": 2.33, "charStart": 17, "charEnd": 23 }
+    ]
+  }
+}

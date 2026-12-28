@@ -145,7 +145,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "something you see", ja: "ながめ、光景" },
         examples: [
           { en: "The snow is a pretty sight.", ja: "雪はきれいなながめです。" },
-          { en: "What a sight!", ja: "なんてながめだ！" },
+          { en: "What a sight.", ja: "なんてながめだ。" },
         ],
       },
     ],
@@ -281,7 +281,7 @@ export const thWords: WordDetail[] = [
   },
   {
     word: "shred",
-    forms: ["shreds"],
+    forms: ["shreds", "shredded"],
     senses: [
       {
         type: "verb",
@@ -405,7 +405,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "sleep lightly for a short time", ja: "うとうとする、いねむりする" },
         examples: [
           { en: "Grandpa likes to doze on the sofa.", ja: "おじいちゃんはソファでうとうとするのが好きです。" },
-          { en: "Don't doze in class!", ja: "授業中にいねむりしないで！" },
+          { en: "Don't doze in class.", ja: "授業中にいねむりしないで。" },
         ],
       },
     ],
@@ -431,7 +431,7 @@ export const thWords: WordDetail[] = [
         meaning: { en: "be brave enough to do something scary", ja: "思いきって〜する、〜する勇気がある" },
         examples: [
           { en: "I don't dare to jump.", ja: "こわくてとべません。" },
-          { en: "I dare you to touch the frog!", ja: "カエルにさわれるもんならさわってみて！" },
+          { en: "I dare you to touch the frog.", ja: "カエルにさわれるもんならさわってみて。" },
         ],
       },
     ],

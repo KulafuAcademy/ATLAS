@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sell/i-sell-my-old-toys.mp3": {
+    "text": "I sell my old toys.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "sell", "start": 0.27, "end": 0.6, "charStart": 2, "charEnd": 6 },
+      { "text": "my", "start": 0.6, "end": 0.86, "charStart": 7, "charEnd": 9 },
+      { "text": "old", "start": 0.86, "end": 1.17, "charStart": 10, "charEnd": 13 },
+      { "text": "toys.", "start": 1.17, "end": 1.88, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sell/let-s-sell-lemonade.mp3": {
+    "text": "Let's sell lemonade.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Let's", "start": 0.065, "end": 0.41, "charStart": 0, "charEnd": 5 },
+      { "text": "sell", "start": 0.41, "end": 0.69, "charStart": 6, "charEnd": 10 },
+      { "text": "lemonade.", "start": 0.69, "end": 1.355, "charStart": 11, "charEnd": 20 }
+    ]
+  }
+}

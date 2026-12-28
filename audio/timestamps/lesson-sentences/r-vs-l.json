@@ -1,0 +1,34 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/laura-likes-rice.mp3": {
+    "text": "Laura likes rice.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Laura", "start": 0.04, "end": 0.54, "charStart": 0, "charEnd": 5 },
+      { "text": "likes", "start": 0.54, "end": 1, "charStart": 6, "charEnd": 11 },
+      { "text": "rice.", "start": 1, "end": 1.63, "charStart": 12, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/the-red-light-is-on.mp3": {
+    "text": "The red light is on.",
+    "duration": 1.84,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "red", "start": 0.3, "end": 0.62, "charStart": 4, "charEnd": 7 },
+      { "text": "light", "start": 0.62, "end": 1.04, "charStart": 8, "charEnd": 13 },
+      { "text": "is", "start": 1.04, "end": 1.3, "charStart": 14, "charEnd": 16 },
+      { "text": "on.", "start": 1.3, "end": 1.65, "charStart": 17, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/turn-right-on-the-long-road.mp3": {
+    "text": "Turn right on the long road.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Turn", "start": 0.035, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "right", "start": 0.39, "end": 0.95, "charStart": 5, "charEnd": 10 },
+      { "text": "on", "start": 0.95, "end": 1.18, "charStart": 11, "charEnd": 13 },
+      { "text": "the", "start": 1.18, "end": 1.35, "charStart": 14, "charEnd": 17 },
+      { "text": "long", "start": 1.35, "end": 1.74, "charStart": 18, "charEnd": 22 },
+      { "text": "road.", "start": 1.74, "end": 2.21, "charStart": 23, "charEnd": 28 }
+    ]
+  }
+}

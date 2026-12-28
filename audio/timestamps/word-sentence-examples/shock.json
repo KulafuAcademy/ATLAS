@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shock/the-news-was-a-shock.mp3": {
+    "text": "The news was a shock.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.32, "charStart": 0, "charEnd": 3 },
+      { "text": "news", "start": 0.32, "end": 0.81, "charStart": 4, "charEnd": 8 },
+      { "text": "was", "start": 0.81, "end": 1.04, "charStart": 9, "charEnd": 12 },
+      { "text": "a", "start": 1.04, "end": 1.2, "charStart": 13, "charEnd": 14 },
+      { "text": "shock.", "start": 1.2, "end": 1.87, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shock/i-jumped-in-shock.mp3": {
+    "text": "I jumped in shock.",
+    "duration": 2.0,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.32, "charStart": 0, "charEnd": 1 },
+      { "text": "jumped", "start": 0.32, "end": 0.93, "charStart": 2, "charEnd": 8 },
+      { "text": "in", "start": 0.93, "end": 1.17, "charStart": 9, "charEnd": 11 },
+      { "text": "shock.", "start": 1.17, "end": 1.835, "charStart": 12, "charEnd": 18 }
+    ]
+  }
+}

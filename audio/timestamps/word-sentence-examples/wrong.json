@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wrong/that-answer-is-wrong.mp3": {
+    "text": "That answer is wrong.",
+    "duration": 2.16,
+    "words": [
+      { "text": "That", "start": 0.085, "end": 0.46, "charStart": 0, "charEnd": 4 },
+      { "text": "answer", "start": 0.46, "end": 1.02, "charStart": 5, "charEnd": 11 },
+      { "text": "is", "start": 1.02, "end": 1.32, "charStart": 12, "charEnd": 14 },
+      { "text": "wrong.", "start": 1.32, "end": 2.005, "charStart": 15, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/wrong/oops-wrong-way.mp3": {
+    "text": "Oops, wrong way.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Oops,", "start": 0.04, "end": 0.54, "charStart": 0, "charEnd": 5 },
+      { "text": "wrong", "start": 0.8, "end": 1.16, "charStart": 6, "charEnd": 11 },
+      { "text": "way.", "start": 1.16, "end": 1.655, "charStart": 12, "charEnd": 16 }
+    ]
+  }
+}

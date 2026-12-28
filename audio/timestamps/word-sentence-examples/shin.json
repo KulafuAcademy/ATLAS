@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shin/my-shin-hurts.mp3": {
+    "text": "My shin hurts.",
+    "duration": 1.84,
+    "words": [
+      { "text": "My", "start": 0.08, "end": 0.36, "charStart": 0, "charEnd": 2 },
+      { "text": "shin", "start": 0.36, "end": 0.83, "charStart": 3, "charEnd": 7 },
+      { "text": "hurts.", "start": 0.83, "end": 1.51, "charStart": 8, "charEnd": 14 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shin/i-hit-my-shin-on-the-table.mp3": {
+    "text": "I hit my shin on the table.",
+    "duration": 2.32,
+    "words": [
+      { "text": "I", "start": 0.085, "end": 0.23, "charStart": 0, "charEnd": 1 },
+      { "text": "hit", "start": 0.23, "end": 0.52, "charStart": 2, "charEnd": 5 },
+      { "text": "my", "start": 0.52, "end": 0.76, "charStart": 6, "charEnd": 8 },
+      { "text": "shin", "start": 0.76, "end": 1.16, "charStart": 9, "charEnd": 13 },
+      { "text": "on", "start": 1.16, "end": 1.28, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.28, "end": 1.43, "charStart": 17, "charEnd": 20 },
+      { "text": "table.", "start": 1.43, "end": 2.15, "charStart": 21, "charEnd": 27 }
+    ]
+  }
+}

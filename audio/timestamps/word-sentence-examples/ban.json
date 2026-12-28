@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ban/we-ban-phones-in-class.mp3": {
+    "text": "We ban phones in class.",
+    "duration": 2.4,
+    "words": [
+      { "text": "We", "start": 0.055, "end": 0.32, "charStart": 0, "charEnd": 2 },
+      { "text": "ban", "start": 0.32, "end": 0.78, "charStart": 3, "charEnd": 6 },
+      { "text": "phones", "start": 0.78, "end": 1.27, "charStart": 7, "charEnd": 13 },
+      { "text": "in", "start": 1.27, "end": 1.41, "charStart": 14, "charEnd": 16 },
+      { "text": "class.", "start": 1.41, "end": 2.085, "charStart": 17, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ban/they-ban-dogs-in-this-park.mp3": {
+    "text": "They ban dogs in this park.",
+    "duration": 2.32,
+    "words": [
+      { "text": "They", "start": 0.06, "end": 0.35, "charStart": 0, "charEnd": 4 },
+      { "text": "ban", "start": 0.35, "end": 0.78, "charStart": 5, "charEnd": 8 },
+      { "text": "dogs", "start": 0.78, "end": 1.3, "charStart": 9, "charEnd": 13 },
+      { "text": "in", "start": 1.3, "end": 1.41, "charStart": 14, "charEnd": 16 },
+      { "text": "this", "start": 1.41, "end": 1.63, "charStart": 17, "charEnd": 21 },
+      { "text": "park.", "start": 1.63, "end": 2.175, "charStart": 22, "charEnd": 27 }
+    ]
+  }
+}

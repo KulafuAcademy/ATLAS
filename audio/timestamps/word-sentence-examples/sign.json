@@ -1,0 +1,43 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/the-sign-says-stop.mp3": {
+    "text": "The sign says \"Stop\".",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.03, "end": 0.21, "charStart": 0, "charEnd": 3 },
+      { "text": "sign", "start": 0.21, "end": 0.63, "charStart": 4, "charEnd": 8 },
+      { "text": "says", "start": 0.63, "end": 1.195, "charStart": 9, "charEnd": 13 },
+      { "text": "\"Stop\".", "start": 1.405, "end": 2.095, "charStart": 14, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/look-at-the-sign.mp3": {
+    "text": "Look at the sign.",
+    "duration": 1.52,
+    "words": [
+      { "text": "Look", "start": 0.12, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "at", "start": 0.39, "end": 0.5, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.5, "end": 0.64, "charStart": 8, "charEnd": 11 },
+      { "text": "sign.", "start": 0.64, "end": 1.2, "charStart": 12, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/please-sign-here.mp3": {
+    "text": "Please sign here.",
+    "duration": 1.52,
+    "words": [
+      { "text": "Please", "start": 0.055, "end": 0.39, "charStart": 0, "charEnd": 6 },
+      { "text": "sign", "start": 0.39, "end": 0.74, "charStart": 7, "charEnd": 11 },
+      { "text": "here.", "start": 0.74, "end": 1.225, "charStart": 12, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sign/sign-your-name-on-the-card.mp3": {
+    "text": "Sign your name on the card.",
+    "duration": 2.24,
+    "words": [
+      { "text": "Sign", "start": 0.07, "end": 0.48, "charStart": 0, "charEnd": 4 },
+      { "text": "your", "start": 0.48, "end": 0.71, "charStart": 5, "charEnd": 9 },
+      { "text": "name", "start": 0.71, "end": 1.17, "charStart": 10, "charEnd": 14 },
+      { "text": "on", "start": 1.17, "end": 1.35, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.35, "end": 1.48, "charStart": 18, "charEnd": 21 },
+      { "text": "card.", "start": 1.48, "end": 2.035, "charStart": 22, "charEnd": 27 }
+    ]
+  }
+}

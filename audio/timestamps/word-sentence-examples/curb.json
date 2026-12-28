@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curb/stop-at-the-curb.mp3": {
+    "text": "Stop at the curb.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Stop", "start": 0.045, "end": 0.55, "charStart": 0, "charEnd": 4 },
+      { "text": "at", "start": 0.55, "end": 0.71, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.71, "end": 0.85, "charStart": 8, "charEnd": 11 },
+      { "text": "curb.", "start": 0.85, "end": 1.385, "charStart": 12, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/curb/the-car-is-next-to-the-curb.mp3": {
+    "text": "The car is next to the curb.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "car", "start": 0.26, "end": 0.77, "charStart": 4, "charEnd": 7 },
+      { "text": "is", "start": 0.77, "end": 1.06, "charStart": 8, "charEnd": 10 },
+      { "text": "next", "start": 1.06, "end": 1.41, "charStart": 11, "charEnd": 15 },
+      { "text": "to", "start": 1.41, "end": 1.55, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.55, "end": 1.69, "charStart": 19, "charEnd": 22 },
+      { "text": "curb.", "start": 1.69, "end": 2.225, "charStart": 23, "charEnd": 28 }
+    ]
+  }
+}

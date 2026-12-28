@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/steel/this-bridge-is-made-of-steel.mp3": {
+    "text": "This bridge is made of steel.",
+    "duration": 2.48,
+    "words": [
+      { "text": "This", "start": 0.055, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "bridge", "start": 0.38, "end": 0.98, "charStart": 5, "charEnd": 11 },
+      { "text": "is", "start": 0.98, "end": 1.21, "charStart": 12, "charEnd": 14 },
+      { "text": "made", "start": 1.21, "end": 1.53, "charStart": 15, "charEnd": 19 },
+      { "text": "of", "start": 1.53, "end": 1.67, "charStart": 20, "charEnd": 22 },
+      { "text": "steel.", "start": 1.67, "end": 2.325, "charStart": 23, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/steel/steel-is-hard-and-strong.mp3": {
+    "text": "Steel is hard and strong.",
+    "duration": 2.96,
+    "words": [
+      { "text": "Steel", "start": 0.065, "end": 0.64, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.64, "end": 0.92, "charStart": 6, "charEnd": 8 },
+      { "text": "hard", "start": 0.92, "end": 1.58, "charStart": 9, "charEnd": 13 },
+      { "text": "and", "start": 1.58, "end": 1.9, "charStart": 14, "charEnd": 17 },
+      { "text": "strong.", "start": 1.9, "end": 2.65, "charStart": 18, "charEnd": 25 }
+    ]
+  }
+}

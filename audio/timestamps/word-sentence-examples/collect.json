@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/collect/we-collect-shells-at-the-beach.mp3": {
+    "text": "We collect shells at the beach.",
+    "duration": 2.32,
+    "words": [
+      { "text": "We", "start": 0.095, "end": 0.29, "charStart": 0, "charEnd": 2 },
+      { "text": "collect", "start": 0.29, "end": 0.76, "charStart": 3, "charEnd": 10 },
+      { "text": "shells", "start": 0.76, "end": 1.33, "charStart": 11, "charEnd": 17 },
+      { "text": "at", "start": 1.33, "end": 1.47, "charStart": 18, "charEnd": 20 },
+      { "text": "the", "start": 1.47, "end": 1.61, "charStart": 21, "charEnd": 24 },
+      { "text": "beach.", "start": 1.61, "end": 2.165, "charStart": 25, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/collect/i-collect-stickers.mp3": {
+    "text": "I collect stickers.",
+    "duration": 1.76,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "collect", "start": 0.29, "end": 0.78, "charStart": 2, "charEnd": 9 },
+      { "text": "stickers.", "start": 0.78, "end": 1.57, "charStart": 10, "charEnd": 19 }
+    ]
+  }
+}

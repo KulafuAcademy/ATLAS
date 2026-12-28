@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/price/what-is-the-price.mp3": {
+    "text": "What is the price?",
+    "duration": 1.68,
+    "words": [
+      { "text": "What", "start": 0.135, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "is", "start": 0.38, "end": 0.54, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.54, "end": 0.69, "charStart": 8, "charEnd": 11 },
+      { "text": "price?", "start": 0.69, "end": 1.355, "charStart": 12, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/price/the-price-is-100-yen.mp3": {
+    "text": "The price is 100 yen.",
+    "duration": 2.48,
+    "words": [
+      { "text": "The", "start": 0.105, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "price", "start": 0.28, "end": 0.83, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.83, "end": 1.15, "charStart": 10, "charEnd": 12 },
+      { "text": "100", "start": 1.15, "end": 1.85, "charStart": 13, "charEnd": 16 },
+      { "text": "yen.", "start": 1.85, "end": 2.295, "charStart": 17, "charEnd": 21 }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cub/the-bear-cub-is-cute.mp3": {
+    "text": "The bear cub is cute.",
+    "duration": 2.24,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "bear", "start": 0.31, "end": 0.63, "charStart": 4, "charEnd": 8 },
+      { "text": "cub", "start": 0.63, "end": 1.02, "charStart": 9, "charEnd": 12 },
+      { "text": "is", "start": 1.02, "end": 1.29, "charStart": 13, "charEnd": 15 },
+      { "text": "cute.", "start": 1.29, "end": 2.055, "charStart": 16, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/cub/the-lion-cub-plays-with-its-mom.mp3": {
+    "text": "The lion cub plays with its mom.",
+    "duration": 2.64,
+    "words": [
+      { "text": "The", "start": 0.055, "end": 0.24, "charStart": 0, "charEnd": 3 },
+      { "text": "lion", "start": 0.24, "end": 0.68, "charStart": 4, "charEnd": 8 },
+      { "text": "cub", "start": 0.68, "end": 1.06, "charStart": 9, "charEnd": 12 },
+      { "text": "plays", "start": 1.06, "end": 1.55, "charStart": 13, "charEnd": 18 },
+      { "text": "with", "start": 1.55, "end": 1.76, "charStart": 19, "charEnd": 23 },
+      { "text": "its", "start": 1.76, "end": 1.96, "charStart": 24, "charEnd": 27 },
+      { "text": "mom.", "start": 1.96, "end": 2.465, "charStart": 28, "charEnd": 32 }
+    ]
+  }
+}

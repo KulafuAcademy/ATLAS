@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thank/thank-you-for-the-gift.mp3": {
+    "text": "Thank you for the gift.",
+    "duration": 1.68,
+    "words": [
+      { "text": "Thank", "start": 0.175, "end": 0.42, "charStart": 0, "charEnd": 5 },
+      { "text": "you", "start": 0.42, "end": 0.6, "charStart": 6, "charEnd": 9 },
+      { "text": "for", "start": 0.6, "end": 0.78, "charStart": 10, "charEnd": 13 },
+      { "text": "the", "start": 0.78, "end": 0.91, "charStart": 14, "charEnd": 17 },
+      { "text": "gift.", "start": 0.91, "end": 1.525, "charStart": 18, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thank/i-thank-my-teacher.mp3": {
+    "text": "I thank my teacher.",
+    "duration": 1.84,
+    "words": [
+      { "text": "I", "start": 0.095, "end": 0.3, "charStart": 0, "charEnd": 1 },
+      { "text": "thank", "start": 0.3, "end": 0.7, "charStart": 2, "charEnd": 7 },
+      { "text": "my", "start": 0.7, "end": 0.92, "charStart": 8, "charEnd": 10 },
+      { "text": "teacher.", "start": 0.92, "end": 1.53, "charStart": 11, "charEnd": 19 }
+    ]
+  }
+}

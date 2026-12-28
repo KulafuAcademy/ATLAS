@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shed/the-bikes-are-in-the-shed.mp3": {
+    "text": "The bikes are in the shed.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.105, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "bikes", "start": 0.31, "end": 0.85, "charStart": 4, "charEnd": 9 },
+      { "text": "are", "start": 0.85, "end": 1.1, "charStart": 10, "charEnd": 13 },
+      { "text": "in", "start": 1.1, "end": 1.23, "charStart": 14, "charEnd": 16 },
+      { "text": "the", "start": 1.23, "end": 1.37, "charStart": 17, "charEnd": 20 },
+      { "text": "shed.", "start": 1.37, "end": 1.86, "charStart": 21, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shed/dad-keeps-his-tools-in-the-shed.mp3": {
+    "text": "Dad keeps his tools in the shed.",
+    "duration": 2.48,
+    "words": [
+      { "text": "Dad", "start": 0.03, "end": 0.43, "charStart": 0, "charEnd": 3 },
+      { "text": "keeps", "start": 0.43, "end": 0.75, "charStart": 4, "charEnd": 9 },
+      { "text": "his", "start": 0.75, "end": 0.96, "charStart": 10, "charEnd": 13 },
+      { "text": "tools", "start": 0.96, "end": 1.53, "charStart": 14, "charEnd": 19 },
+      { "text": "in", "start": 1.53, "end": 1.7, "charStart": 20, "charEnd": 22 },
+      { "text": "the", "start": 1.7, "end": 1.84, "charStart": 23, "charEnd": 26 },
+      { "text": "shed.", "start": 1.84, "end": 2.335, "charStart": 27, "charEnd": 32 }
+    ]
+  }
+}

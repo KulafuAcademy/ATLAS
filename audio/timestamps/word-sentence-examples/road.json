@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/road/look-before-you-cross-the-road.mp3": {
+    "text": "Look before you cross the road.",
+    "duration": 2.48,
+    "words": [
+      { "text": "Look", "start": 0.11, "end": 0.5, "charStart": 0, "charEnd": 4 },
+      { "text": "before", "start": 0.5, "end": 1.02, "charStart": 5, "charEnd": 11 },
+      { "text": "you", "start": 1.02, "end": 1.2, "charStart": 12, "charEnd": 15 },
+      { "text": "cross", "start": 1.2, "end": 1.6, "charStart": 16, "charEnd": 21 },
+      { "text": "the", "start": 1.6, "end": 1.77, "charStart": 22, "charEnd": 25 },
+      { "text": "road.", "start": 1.77, "end": 2.245, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/road/the-road-is-long.mp3": {
+    "text": "The road is long.",
+    "duration": 2.08,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "road", "start": 0.31, "end": 0.79, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.79, "end": 1.06, "charStart": 9, "charEnd": 11 },
+      { "text": "long.", "start": 1.06, "end": 1.8, "charStart": 12, "charEnd": 17 }
+    ]
+  }
+}

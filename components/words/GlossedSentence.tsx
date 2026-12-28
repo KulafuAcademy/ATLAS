@@ -5,12 +5,14 @@ import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import type { FocusEvent, KeyboardEvent, MouseEvent, PointerEvent } from "react";
 
 import { useLanguage } from "@/components/language/LanguageProvider";
+import { spokenWordClassName } from "@/components/training/useSpokenWord";
 import { WordPicture } from "@/components/words/WordPicture";
 import { lessonGlossary } from "@/data/words/lessonGlossary";
 import { wordTypeLabels } from "@/data/words/types";
 import type { GlossaryEntry } from "@/data/words/types";
 import { rememberWordOrigin, restoreWordOriginScroll } from "@/lib/words/origin";
 import { getWordHrefForForm } from "@/lib/words/pages";
+import { splitWords } from "@/lib/wordTimings";
 
 const TAP_POPOVER_MS = 4000;
 const VIEWPORT_GUTTER_PX = 16;
@@ -25,12 +27,16 @@ let closeOpenPopover: (() => void) | null = null;
 
 // Defaults to the lesson sentence glossary. A tongue twister passes its own, where
 // "word#2" is the entry for the second time that word appears.
+// `activeWord` highlights the word being spoken in a recording, counting words
+// only (sentenceWords in lib/wordTimings.ts).
 export function GlossedSentence({
   sentence,
   glossary = lessonGlossary,
+  activeWord = null,
 }: {
   sentence: string;
   glossary?: Record<string, GlossaryEntry>;
+  activeWord?: number | null;
 }) {
   const seen = new Map<string, number>();
 
@@ -39,14 +45,29 @@ export function GlossedSentence({
     restoreWordOriginScroll();
   }, []);
 
-  return sentence.split(/([A-Za-z']+)/).map((part, index) => {
+  // Part 2n + 1 is word n.
+  return splitWords(sentence).map((part, index) => {
+    const spoken = index % 2 === 1 && (index - 1) / 2 === activeWord;
     const key = part.toLowerCase();
     const count = (seen.get(key) ?? 0) + 1;
     seen.set(key, count);
     const entry = (count > 1 ? glossary[`${key}#${count}`] : undefined) ?? glossary[key];
 
-    return entry ? (
-      <GlossedWord key={index} word={part} entry={entry} href={getWordHrefForForm(part)} />
+    if (entry) {
+      return (
+        <GlossedWord
+          key={index}
+          word={part}
+          entry={entry}
+          href={getWordHrefForForm(part)}
+          spoken={spoken}
+        />
+      );
+    }
+    return spoken ? (
+      <span key={index} className={spokenWordClassName}>
+        {part}
+      </span>
     ) : (
       part
     );
@@ -59,10 +80,12 @@ function GlossedWord({
   word,
   entry,
   href,
+  spoken,
 }: {
   word: string;
   entry: GlossaryEntry;
   href: string | null;
+  spoken: boolean;
 }) {
   const { text } = useLanguage();
   const [open, setOpen] = useState(false);
@@ -176,7 +199,11 @@ function GlossedWord({
       }
     },
     className: `${href ? "cursor-pointer" : "cursor-help"} select-none underline! decoration-dotted! underline-offset-4! transition [-webkit-touch-callout:none] focus:outline-none ${
-      open ? "bg-white/10 decoration-white!" : "decoration-white/50!"
+      spoken
+        ? `${spokenWordClassName} decoration-white!`
+        : open
+          ? "bg-white/10 decoration-white!"
+          : "decoration-white/50!"
     }`,
   };
 

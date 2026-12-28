@@ -8,33 +8,7 @@ import {
 
 import { speakWord } from "@/components/sounds/speak";
 
-// Builds the public MP3 path for a word, tongue-twister or sentence audio file.
-// Files are fetched under /public/(folder)/(soundFocus)/(filename).mp3
-// Example: /public/words/R vs L/alive.mp3
-export function getPublicAudioPath(
-  folder: "words" | "twisters" | "sentences",
-  soundFocus: string,
-  filename: string,
-) {
-  return `/${folder}/${encodeURIComponent(soundFocus)}/${encodeURIComponent(filename)}.mp3`;
-}
-
-// Builds the public MP3 path for a sound page example word.
-// Files are fetched under /public/sound-examples/(vowel|consonant)/(word).mp3
-// Example: /public/sound-examples/vowel/see.mp3
-export function getSoundAudioPath(category: "vowel" | "consonant", word: string) {
-  return `/sound-examples/${category}/${encodeURIComponent(word)}.mp3`;
-}
-
-// Turns a sentence into its audio file name.
-// Example: "Sit on the ship's seat." -> "sit-on-the-ships-seat"
-export function getSentenceFilename(sentence: string) {
-  return sentence
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-}
+export { audioUrl } from "@/lib/audioPaths";
 
 type PlayOptions = {
   // Speech synthesis rate for the spoken fallback.
@@ -45,6 +19,9 @@ type PlayOptions = {
   onEnd?: () => void;
   // Runs when the MP3 failed and the browser has no speech synthesis.
   onUnsupported?: () => void;
+  // Runs once the MP3 starts playing (not the spoken fallback), with its
+  // audio element, so the page can follow its playback position.
+  onStart?: (audio: HTMLAudioElement) => void;
 };
 
 // Plays a recorded MP3, falling back to speech synthesis when the file is
@@ -58,7 +35,7 @@ export function useRecordedAudio() {
   return function play(
     path: string | null,
     fallbackText: string,
-    { rate = 0.72, playbackRate = 1, onEnd, onUnsupported }: PlayOptions = {},
+    { rate = 0.72, playbackRate = 1, onEnd, onUnsupported, onStart }: PlayOptions = {},
   ) {
     audioRef.current?.pause();
     audioRef.current = null;
@@ -107,7 +84,9 @@ export function useRecordedAudio() {
       finish();
     };
     audio.onerror = fallbackToTts;
-    audio.play().catch(fallbackToTts);
+    audio.play().then(() => {
+      if (audioRef.current === audio) onStart?.(audio);
+    }, fallbackToTts);
   };
 }
 

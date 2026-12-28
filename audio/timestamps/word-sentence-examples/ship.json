@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ship/we-go-on-a-ship.mp3": {
+    "text": "We go on a ship.",
+    "duration": 1.68,
+    "words": [
+      { "text": "We", "start": 0.065, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "go", "start": 0.3, "end": 0.66, "charStart": 3, "charEnd": 5 },
+      { "text": "on", "start": 0.66, "end": 0.9, "charStart": 6, "charEnd": 8 },
+      { "text": "a", "start": 0.9, "end": 1.01, "charStart": 9, "charEnd": 10 },
+      { "text": "ship.", "start": 1.01, "end": 1.56, "charStart": 11, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/ship/the-ship-is-big.mp3": {
+    "text": "The ship is big.",
+    "duration": 2.16,
+    "words": [
+      { "text": "The", "start": 0.08, "end": 0.33, "charStart": 0, "charEnd": 3 },
+      { "text": "ship", "start": 0.33, "end": 0.81, "charStart": 4, "charEnd": 8 },
+      { "text": "is", "start": 0.81, "end": 1.155, "charStart": 9, "charEnd": 11 },
+      { "text": "big.", "start": 1.295, "end": 1.855, "charStart": 12, "charEnd": 16 }
+    ]
+  }
+}

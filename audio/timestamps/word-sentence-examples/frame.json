@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/frame/the-frame-is-blue.mp3": {
+    "text": "The frame is blue.",
+    "duration": 1.92,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "frame", "start": 0.3, "end": 0.87, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.87, "end": 1.15, "charStart": 10, "charEnd": 12 },
+      { "text": "blue.", "start": 1.15, "end": 1.735, "charStart": 13, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/frame/put-the-picture-in-the-frame.mp3": {
+    "text": "Put the picture in the frame.",
+    "duration": 2.24,
+    "words": [
+      { "text": "Put", "start": 0.08, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.31, "end": 0.48, "charStart": 4, "charEnd": 7 },
+      { "text": "picture", "start": 0.48, "end": 1.09, "charStart": 8, "charEnd": 15 },
+      { "text": "in", "start": 1.09, "end": 1.34, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.34, "end": 1.48, "charStart": 19, "charEnd": 22 },
+      { "text": "frame.", "start": 1.48, "end": 2.045, "charStart": 23, "charEnd": 29 }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lice/lice-live-in-hair.mp3": {
+    "text": "Lice live in hair.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Lice", "start": 0.09, "end": 0.76, "charStart": 0, "charEnd": 4 },
+      { "text": "live", "start": 0.76, "end": 1.17, "charStart": 5, "charEnd": 9 },
+      { "text": "in", "start": 1.17, "end": 1.32, "charStart": 10, "charEnd": 12 },
+      { "text": "hair.", "start": 1.32, "end": 1.875, "charStart": 13, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lice/lice-are-very-small.mp3": {
+    "text": "Lice are very small.",
+    "duration": 2.24,
+    "words": [
+      { "text": "Lice", "start": 0.055, "end": 0.65, "charStart": 0, "charEnd": 4 },
+      { "text": "are", "start": 0.65, "end": 0.98, "charStart": 5, "charEnd": 8 },
+      { "text": "very", "start": 0.98, "end": 1.46, "charStart": 9, "charEnd": 13 },
+      { "text": "small.", "start": 1.46, "end": 2.05, "charStart": 14, "charEnd": 20 }
+    ]
+  }
+}

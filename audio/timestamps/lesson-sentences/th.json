@@ -1,0 +1,35 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/i-think-the-ship-sank.mp3": {
+    "text": "I think the ship sank.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "think", "start": 0.29, "end": 0.64, "charStart": 2, "charEnd": 7 },
+      { "text": "the", "start": 0.64, "end": 0.87, "charStart": 8, "charEnd": 11 },
+      { "text": "ship", "start": 0.87, "end": 1.26, "charStart": 12, "charEnd": 16 },
+      { "text": "sank.", "start": 1.26, "end": 1.93, "charStart": 17, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/thank-you-for-the-thin-book.mp3": {
+    "text": "Thank you for the thin book.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Thank", "start": 0.135, "end": 0.38, "charStart": 0, "charEnd": 5 },
+      { "text": "you", "start": 0.38, "end": 0.59, "charStart": 6, "charEnd": 9 },
+      { "text": "for", "start": 0.59, "end": 0.79, "charStart": 10, "charEnd": 13 },
+      { "text": "the", "start": 0.79, "end": 0.94, "charStart": 14, "charEnd": 17 },
+      { "text": "thin", "start": 0.94, "end": 1.23, "charStart": 18, "charEnd": 22 },
+      { "text": "book.", "start": 1.23, "end": 1.745, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/lesson-sentences/three-thick-sandwiches-please.mp3": {
+    "text": "Three thick sandwiches, please.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Three", "start": 0.09, "end": 0.53, "charStart": 0, "charEnd": 5 },
+      { "text": "thick", "start": 0.53, "end": 0.91, "charStart": 6, "charEnd": 11 },
+      { "text": "sandwiches,", "start": 0.91, "end": 1.64, "charStart": 12, "charEnd": 23 },
+      { "text": "please.", "start": 1.64, "end": 2.225, "charStart": 24, "charEnd": 31 }
+    ]
+  }
+}

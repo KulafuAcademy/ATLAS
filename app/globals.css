@@ -10,6 +10,7 @@
   --theme-text: #ffffff;
   --theme-accent: #ffffff;
   --theme-on-accent: #000000;
+  --theme-spoken-tint: 25%;
   --score-text-lightness: 65%;
   --practice-color: #fbbf24;
   --petal-color: #ffb3cf;
@@ -27,6 +28,12 @@
   --color-black: var(--theme-background);
   --color-accent: var(--theme-accent);
   --color-on-accent: var(--theme-on-accent);
+  /* The spoken-word highlight: the accent, tinted per theme (spokenTint). */
+  --color-spoken: color-mix(
+    in oklab,
+    var(--theme-accent) var(--theme-spoken-tint),
+    transparent
+  );
   --color-background: var(--theme-background);
   --color-foreground: var(--theme-text);
   /* Andika first, so English letters use it and Japanese falls through. */

@@ -1,0 +1,47 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/i-don-t-like-the-summer-heat.mp3": {
+    "text": "I don't like the summer heat.",
+    "duration": 2.56,
+    "words": [
+      { "text": "I", "start": 0.085, "end": 0.32, "charStart": 0, "charEnd": 1 },
+      { "text": "don't", "start": 0.32, "end": 0.74, "charStart": 2, "charEnd": 7 },
+      { "text": "like", "start": 0.74, "end": 1.07, "charStart": 8, "charEnd": 12 },
+      { "text": "the", "start": 1.07, "end": 1.26, "charStart": 13, "charEnd": 16 },
+      { "text": "summer", "start": 1.26, "end": 1.66, "charStart": 17, "charEnd": 23 },
+      { "text": "heat.", "start": 1.66, "end": 2.28, "charStart": 24, "charEnd": 29 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/feel-the-heat-from-the-fire.mp3": {
+    "text": "Feel the heat from the fire.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Feel", "start": 0.13, "end": 0.47, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.47, "end": 0.71, "charStart": 5, "charEnd": 8 },
+      { "text": "heat", "start": 0.71, "end": 1.14, "charStart": 9, "charEnd": 13 },
+      { "text": "from", "start": 1.14, "end": 1.39, "charStart": 14, "charEnd": 18 },
+      { "text": "the", "start": 1.39, "end": 1.55, "charStart": 19, "charEnd": 22 },
+      { "text": "fire.", "start": 1.55, "end": 2.17, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/heat-the-soup-please.mp3": {
+    "text": "Heat the soup, please.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Heat", "start": 0.085, "end": 0.35, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.35, "end": 0.53, "charStart": 5, "charEnd": 8 },
+      { "text": "soup,", "start": 0.53, "end": 0.97, "charStart": 9, "charEnd": 14 },
+      { "text": "please.", "start": 0.97, "end": 1.64, "charStart": 15, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/heat/mom-will-heat-the-milk.mp3": {
+    "text": "Mom will heat the milk.",
+    "duration": 1.84,
+    "words": [
+      { "text": "Mom", "start": 0.11, "end": 0.51, "charStart": 0, "charEnd": 3 },
+      { "text": "will", "start": 0.51, "end": 0.78, "charStart": 4, "charEnd": 8 },
+      { "text": "heat", "start": 0.78, "end": 1.05, "charStart": 9, "charEnd": 13 },
+      { "text": "the", "start": 1.05, "end": 1.21, "charStart": 14, "charEnd": 17 },
+      { "text": "milk.", "start": 1.21, "end": 1.66, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/my-hair-is-short.mp3": {
+    "text": "My hair is short.",
+    "duration": 2.0,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "hair", "start": 0.37, "end": 0.86, "charStart": 3, "charEnd": 7 },
+      { "text": "is", "start": 0.86, "end": 1.12, "charStart": 8, "charEnd": 10 },
+      { "text": "short.", "start": 1.12, "end": 1.655, "charStart": 11, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/it-is-a-short-story.mp3": {
+    "text": "It is a short story.",
+    "duration": 1.76,
+    "words": [
+      { "text": "It", "start": 0.05, "end": 0.21, "charStart": 0, "charEnd": 2 },
+      { "text": "is", "start": 0.21, "end": 0.36, "charStart": 3, "charEnd": 5 },
+      { "text": "a", "start": 0.36, "end": 0.5, "charStart": 6, "charEnd": 7 },
+      { "text": "short", "start": 0.5, "end": 0.86, "charStart": 8, "charEnd": 13 },
+      { "text": "story.", "start": 0.86, "end": 1.47, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/my-brother-is-short.mp3": {
+    "text": "My brother is short.",
+    "duration": 2.0,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.38, "charStart": 0, "charEnd": 2 },
+      { "text": "brother", "start": 0.38, "end": 0.97, "charStart": 3, "charEnd": 10 },
+      { "text": "is", "start": 0.97, "end": 1.24, "charStart": 11, "charEnd": 13 },
+      { "text": "short.", "start": 1.24, "end": 1.85, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/short/grandma-is-short.mp3": {
+    "text": "Grandma is short.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Grandma", "start": 0.065, "end": 0.84, "charStart": 0, "charEnd": 7 },
+      { "text": "is", "start": 0.84, "end": 1.13, "charStart": 8, "charEnd": 10 },
+      { "text": "short.", "start": 1.13, "end": 1.775, "charStart": 11, "charEnd": 17 }
+    ]
+  }
+}
