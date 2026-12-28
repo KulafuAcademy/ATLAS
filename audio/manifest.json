@@ -47,10 +47,9 @@
         "buck-bug"
       ],
       "source": "manual",
-      "file": "Downloads/ElevenLabs_2026-12-23T08_06_47_STJL_ivc_s100_sim85_v4 _STJL_uh.mp3",
-      "textSent": "[unstressed] a",
-      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) with the [unstressed] audio tag, so it is the weak form (\"uh\") like QMJ's \"a\"; replaced the generated clip, which came out \"ay\".",
-      "date": "2026-12-23"
+      "file": "Downloads/ElevenLabs_2026-12-28T03_15_20_STJL_ivc_s100_sim85_v4_a.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) for a better weak form (\"uh\"); replaced the earlier [unstressed] take.",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/again.mp3": {
       "kind": "twister word",
@@ -5458,10 +5457,9 @@
         "cup-cub"
       ],
       "source": "manual",
-      "file": "Downloads/ElevenLabs_2026-12-23T08_23_34_QMJ_ivc_s100_sim85_v4_QMJ_a.mp3",
-      "textSent": "[unstressed short] a",
-      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) with the [unstressed short] audio tag, so it is the weak form (\"uh\"); replaced the generated clip.",
-      "date": "2026-12-23"
+      "file": "Downloads/ElevenLabs_2026-12-28T04_19_58_QMJ_ivc_s100_sim85_v4_a.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4) for a better weak form (\"uh\"); replaced the earlier [unstressed short] take.",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/add.mp3": {
       "kind": "twister word",
@@ -6003,8 +6001,10 @@
       "twisters": [
         "cup-cub"
       ],
-      "textSent": "cute.",
-      "date": "2026-12-23"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-28T04_32_55_QMJ_ivc_s100_sim85_v4_cute.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip.",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/dan.mp3": {
       "kind": "twister word",
@@ -7778,8 +7778,10 @@
       "twisters": [
         "than-dan"
       ],
-      "textSent": "van.",
-      "date": "2026-12-23"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-28T04_08_44_QMJ_ivc_s100_sim85_v4._van.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip.",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/vase.mp3": {
       "kind": "twister word",
