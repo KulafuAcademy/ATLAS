@@ -1829,8 +1829,10 @@
       "twisters": [
         "buck-bug"
       ],
-      "textSent": "sat.",
-      "date": "2026-12-23"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-28T02_48_36_STJL_ivc_s100_sim85_v4_sat.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip, because \"sat.\" came out \"Saturday\".",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/bogMFSxAKjeEosUPiisN/twister-words/save.mp3": {
       "kind": "twister word",
@@ -6236,8 +6238,10 @@
       "twisters": [
         "save-shave"
       ],
-      "textSent": "gel.",
-      "date": "2026-12-23"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-28T02_44_11_QMJ_ivc_s100_sim85_v4_gel.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip.",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/get.mp3": {
       "kind": "twister word",
@@ -7103,8 +7107,10 @@
       "twisters": [
         "bat-vat"
       ],
-      "textSent": "sat.",
-      "date": "2026-12-23"
+      "source": "manual",
+      "file": "Downloads/ElevenLabs_2026-12-28T02_48_07_QMJ_ivc_s100_sim85_v4_sat.mp3",
+      "note": "Regenerated in the ElevenLabs app (stability 1, similarity 0.85, eleven_v4); replaced the generated clip, because \"sat.\" came out \"Saturday\".",
+      "date": "2026-12-28"
     },
     "public/audio/tts/v1/XkY1xtFlFYLoanDtqiJm/twister-words/save.mp3": {
       "kind": "twister word",
