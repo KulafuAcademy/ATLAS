@@ -3,6 +3,7 @@
 // Files are grouped by the ElevenLabs voice that spoke them, then by kind:
 //   /public/audio/tts/(version)/(voice id)/words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/twisters/(twister).mp3
+//   /public/audio/tts/(version)/(voice id)/twister-words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/word-page-words/(word).mp3
 //   /public/audio/tts/(version)/(voice id)/word-examples/(word)/(sentence).mp3
 //   /public/audio/tts/(version)/(voice id)/lesson-words/(word).mp3
@@ -84,6 +85,15 @@ export const audioUrl = {
   /** A pair's tongue twister, in that pair's voice. */
   twister: (pair: Pick<MinimalPair, "id">, text: string) =>
     file(pairVoice(pair), "twisters", text),
+  /**
+   * One word of a pair's tongue twister, said on its own in that pair's
+   * voice, for playing the words one at a time ("Word by word" in a
+   * pronunciation result). Each voice's twister-words/ holds every word its
+   * twisters need, shared between twisters ("the"); a word already recorded
+   * as a pair word in that voice was copied in rather than recorded again.
+   */
+  twisterWord: (pair: Pick<MinimalPair, "id">, word: string) =>
+    file(pairVoice(pair), "twister-words", word),
   /** The word at the top of its word page. */
   wordPageWord: (word: string) => file(VOICES.sample, "word-page-words", word),
   /** An example sentence on a word page. */

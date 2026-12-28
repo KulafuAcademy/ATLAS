@@ -26,6 +26,7 @@ export const panelCopy = {
     aiAssessment: "ATLAS Assessment",
     wordByWord: "Word by word",
     tapWord: "Tap a word to see how it should sound.",
+    tapWordToHear: "Tap a word to hear it and see how it should sound.",
     wordStatusLabels: {
       great: "said perfectly",
       ok: "okay",
@@ -91,6 +92,7 @@ export const panelCopy = {
     aiAssessment: "ATLAS評価",
     wordByWord: "単語ごと",
     tapWord: "単語をタップすると、正しい音が見られます。",
+    tapWordToHear: "単語をタップすると、正しい音が聞けて、見られます。",
     wordStatusLabels: {
       great: "かんぺき",
       ok: "OK",
