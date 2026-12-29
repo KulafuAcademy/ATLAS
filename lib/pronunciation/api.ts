@@ -21,8 +21,8 @@ const healthTimeoutMs = 8000;
 /**
  * Decided by the server, never recomputed here:
  * - "perfect": no wrong, added, missing or skipped sound, whatever the score.
- * - "good": at least one mistake, score >= 50.
- * - "tryAgain": at least one mistake, score < 50.
+ * - "good": at least one mistake, score >= 65.
+ * - "tryAgain": at least one mistake, score < 65.
  */
 export type GradeKey = "perfect" | "good" | "tryAgain";
 

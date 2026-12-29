@@ -136,7 +136,7 @@ Do not set `Content-Type` yourself. The browser adds the multipart boundary.
 **Child-facing fields.** The child view uses these, never `issues` or any number:
 
 - `praise`: shown first, as the headline (`messageJa` in Japanese mode).
-- `grade`: decided by the server, never recomputed in the app. `key` is `"perfect"` (no wrong, added, missing or skipped sound, whatever the score), `"good"` (at least one mistake, score ≥ 50) or `"tryAgain"` (at least one mistake, score < 50). `label` / `labelJa` are shown as the grade text. Don't use `allWordsCorrect` to decide "perfect". `/analyze-word` `attempts[].grade` has the same shape.
+- `grade`: decided by the server, never recomputed in the app. `key` is `"perfect"` (no wrong, added, missing or skipped sound, whatever the score), `"good"` (at least one mistake, score ≥ 65) or `"tryAgain"` (at least one mistake, score < 65). `label` / `labelJa` are shown as the grade text. Don't use `allWordsCorrect` to decide "perfect". `/analyze-word` `attempts[].grade` has the same shape.
 - `focus`: at most one sound to practise, with `message` and `tip` (and `...Ja` versions, both ≤ 80 chars). Empty when `grade.key` is `"perfect"`, exactly one item otherwise.
 - `feedback`: praise only (no tip) when `grade.key` is `"perfect"`.
 - `moreCount`: practice items left out of `focus`. **Not shown**, so children only see what to work on now.

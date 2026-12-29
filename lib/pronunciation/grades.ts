@@ -7,7 +7,7 @@ import type {
 /**
  * The three grades the server sends in `grade.key`. The server decides the
  * grade (perfect = no wrong, added, missing or skipped sound; good = a
- * mistake but score >= 50; tryAgain = a mistake and score < 50): never
+ * mistake but score >= 65; tryAgain = a mistake and score < 65): never
  * recompute it here.
  */
 export const gradeKeys = ["perfect", "good", "tryAgain"] as const satisfies readonly GradeKey[];
