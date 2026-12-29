@@ -55,7 +55,7 @@ export const lessonGlossary: Record<string, GlossaryEntry> = {
   bag: { type: "noun", image: "/images/words/bag.svg", meaning: { en: "something for carrying things", ja: "かばん" } },
   cat: { type: "noun", image: "/images/words/cat.svg", meaning: { en: "a small furry pet", ja: "猫" } },
   sat: { type: "verb", image: "/images/words/sit.svg", meaning: { en: "rested on something (past of sit)", ja: "座った" } },
-  bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
+  bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
   lock: { type: "verb", image: "/images/words/lock.svg", meaning: { en: "close with a key", ja: "鍵をかける" } },
   back: { type: "adjective", meaning: { en: "at the rear", ja: "後ろの" } },
   door: { type: "noun", image: "/images/words/door.svg", meaning: { en: "what you open to enter a room", ja: "ドア" } },

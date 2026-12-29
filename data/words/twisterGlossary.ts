@@ -595,7 +595,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     bade: { type: "verb", meaning: { en: "told someone to do something (past of bid)", ja: "命じた" } },
     bathe: { type: "verb", meaning: { en: "wash your body", ja: "入浴する" } },
     went: { type: "verb", meaning: { en: "moved to a place (past of go)", ja: "行った" } },
-    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
+    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
   },
   "other-udder": {
     cow: { type: "noun", image: "/images/words/cow.svg", meaning: { en: "a large farm animal that gives milk", ja: "牛" } },
@@ -643,7 +643,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     love: { type: "verb", meaning: { en: "like very much", ja: "大好きである" } },
     warm: { type: "adjective", meaning: { en: "a little hot, in a nice way", ja: "暖かい" } },
     cozy: { type: "adjective", meaning: { en: "warm and comfortable", ja: "居心地の良い" } },
-    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "a thing you sleep on", ja: "ベッド" } },
+    bed: { type: "noun", image: "/images/words/bed.svg", meaning: { en: "furniture you sleep on", ja: "ベッド" } },
   },
   "leaf-leave": {
     look: { type: "verb", meaning: { en: "turn your eyes toward something", ja: "見る" } },
