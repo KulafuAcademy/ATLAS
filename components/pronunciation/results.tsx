@@ -40,6 +40,17 @@ import {
 // The pieces of a pronunciation result, shared by PronunciationPanel and
 // WordAssessmentModal.
 
+/**
+ * Plays a word of the result when its "Word by word" chip is tapped.
+ * `playing` is the chip whose word is playing; `busy` is true while any
+ * clip on the page plays, when the other chips are locked.
+ */
+export type WordByWordAudio = {
+  play: (index: number) => void;
+  playing: number | null;
+  busy: boolean;
+};
+
 // Plays the learner's own recording, locked like every other audio button.
 // There is no spoken fallback: if the recording won't play, nothing does.
 export function PlaybackButton({ url, copy }: { url: string; copy: PanelCopy }) {
@@ -118,11 +129,14 @@ export function AssessmentResults({
   target,
   copy,
   language,
+  wordAudio,
 }: {
   result: AnalyzeSuccess;
   target: string | null;
   copy: PanelCopy;
   language: Language;
+  /** Without it, tapping a word only shows how it should sound. */
+  wordAudio?: WordByWordAudio;
 }) {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const selectedWord =
@@ -152,7 +166,9 @@ export function AssessmentResults({
       ) : null}
 
       <ResultSection title={copy.wordByWord}>
-        <p className="text-sm text-white/75">{copy.tapWord}</p>
+        <p className="text-sm text-white/75">
+          {wordAudio ? copy.tapWordToHear : copy.tapWord}
+        </p>
         <div className="flex flex-wrap gap-2">
           {result.words.map((word, index) => (
             <WordChip
@@ -160,9 +176,19 @@ export function AssessmentResults({
               word={word}
               copy={copy}
               selected={index === selectedIndex}
-              onClick={() =>
-                setSelectedIndex((current) => (current === index ? null : index))
-              }
+              playing={index === wordAudio?.playing}
+              locked={Boolean(wordAudio?.busy) && index !== wordAudio?.playing}
+              onClick={() => {
+                // Taps wait until the clip playing on the page ends.
+                if (wordAudio?.busy) return;
+                // Tapping the open word again only closes it.
+                if (index === selectedIndex) {
+                  setSelectedIndex(null);
+                  return;
+                }
+                setSelectedIndex(index);
+                wordAudio?.play(index);
+              }}
             />
           ))}
         </div>
@@ -320,11 +346,17 @@ function WordChip({
   word,
   copy,
   selected,
+  playing,
+  locked,
   onClick,
 }: {
   word: PronunciationWord;
   copy: PanelCopy;
   selected: boolean;
+  /** Its word is playing: a pulsing speaker, like other audio buttons. */
+  playing: boolean;
+  /** Another clip is playing on the page, so it can't be tapped. */
+  locked: boolean;
   onClick: () => void;
 }) {
   const colors = wordColors(word);
@@ -339,12 +371,20 @@ function WordChip({
       type="button"
       aria-pressed={selected}
       aria-label={statusLabel ? `${word.word}: ${statusLabel}` : undefined}
+      disabled={locked}
       onClick={onClick}
-      className={`min-h-11 border border-b-4 px-3 text-xl font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
-        selected ? "bg-white/[0.09]" : "bg-black hover:bg-white/[0.04]"
+      className={`inline-flex min-h-11 items-center gap-2 border border-b-4 px-3 text-xl font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${
+        playing
+          ? "bg-white/[0.16]"
+          : selected
+            ? "bg-white/[0.09]"
+            : `bg-black ${locked ? "" : "hover:bg-white/[0.04]"}`
       }`}
       style={{ color: colors.text, borderColor: colors.border }}
     >
+      {playing ? (
+        <SpeakerIcon className="h-4 w-4 shrink-0 animate-pulse" />
+      ) : null}
       {word.word}
     </button>
   );
