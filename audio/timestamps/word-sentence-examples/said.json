@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/said/she-said-hello-to-me.mp3": {
+    "text": "She said \"hello\" to me.",
+    "duration": 2.0,
+    "words": [
+      { "text": "She", "start": 0.055, "end": 0.34, "charStart": 0, "charEnd": 3 },
+      { "text": "said", "start": 0.34, "end": 0.71, "charStart": 4, "charEnd": 8 },
+      { "text": "\"hello\"", "start": 0.71, "end": 1.23, "charStart": 9, "charEnd": 16 },
+      { "text": "to", "start": 1.23, "end": 1.46, "charStart": 17, "charEnd": 19 },
+      { "text": "me.", "start": 1.46, "end": 1.825, "charStart": 20, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/said/mom-said-no.mp3": {
+    "text": "Mom said no.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Mom", "start": 0.115, "end": 0.52, "charStart": 0, "charEnd": 3 },
+      { "text": "said", "start": 0.52, "end": 0.88, "charStart": 4, "charEnd": 8 },
+      { "text": "no.", "start": 0.88, "end": 1.41, "charStart": 9, "charEnd": 12 }
+    ]
+  }
+}

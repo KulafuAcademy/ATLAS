@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/drivel/stop-talking-drivel.mp3": {
+    "text": "Stop talking drivel.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Stop", "start": 0.06, "end": 0.53, "charStart": 0, "charEnd": 4 },
+      { "text": "talking", "start": 0.53, "end": 1.04, "charStart": 5, "charEnd": 12 },
+      { "text": "drivel.", "start": 1.04, "end": 1.77, "charStart": 13, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/drivel/that-story-is-drivel.mp3": {
+    "text": "That story is drivel.",
+    "duration": 2.16,
+    "words": [
+      { "text": "That", "start": 0.065, "end": 0.4, "charStart": 0, "charEnd": 4 },
+      { "text": "story", "start": 0.4, "end": 0.96, "charStart": 5, "charEnd": 10 },
+      { "text": "is", "start": 0.96, "end": 1.19, "charStart": 11, "charEnd": 13 },
+      { "text": "drivel.", "start": 1.19, "end": 2.03, "charStart": 14, "charEnd": 21 }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/put-the-dishes-in-the-sink.mp3": {
+    "text": "Put the dishes in the sink.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Put", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 3 },
+      { "text": "the", "start": 0.3, "end": 0.45, "charStart": 4, "charEnd": 7 },
+      { "text": "dishes", "start": 0.45, "end": 1.0, "charStart": 8, "charEnd": 14 },
+      { "text": "in", "start": 1.0, "end": 1.2, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.2, "end": 1.34, "charStart": 18, "charEnd": 21 },
+      { "text": "sink.", "start": 1.34, "end": 1.84, "charStart": 22, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/wash-your-hands-at-the-sink.mp3": {
+    "text": "Wash your hands at the sink.",
+    "duration": 2.08,
+    "words": [
+      { "text": "Wash", "start": 0.06, "end": 0.41, "charStart": 0, "charEnd": 4 },
+      { "text": "your", "start": 0.41, "end": 0.62, "charStart": 5, "charEnd": 9 },
+      { "text": "hands", "start": 0.62, "end": 1.1, "charStart": 10, "charEnd": 15 },
+      { "text": "at", "start": 1.1, "end": 1.27, "charStart": 16, "charEnd": 18 },
+      { "text": "the", "start": 1.27, "end": 1.42, "charStart": 19, "charEnd": 22 },
+      { "text": "sink.", "start": 1.42, "end": 1.885, "charStart": 23, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/a-rock-will-sink-in-water.mp3": {
+    "text": "A rock will sink in water.",
+    "duration": 2.48,
+    "words": [
+      { "text": "A", "start": 0.1, "end": 0.25, "charStart": 0, "charEnd": 1 },
+      { "text": "rock", "start": 0.25, "end": 0.76, "charStart": 2, "charEnd": 6 },
+      { "text": "will", "start": 0.76, "end": 1.13, "charStart": 7, "charEnd": 11 },
+      { "text": "sink", "start": 1.13, "end": 1.57, "charStart": 12, "charEnd": 16 },
+      { "text": "in", "start": 1.57, "end": 1.8, "charStart": 17, "charEnd": 19 },
+      { "text": "water.", "start": 1.8, "end": 2.32, "charStart": 20, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sink/wood-does-not-sink.mp3": {
+    "text": "Wood does not sink.",
+    "duration": 2.16,
+    "words": [
+      { "text": "Wood", "start": 0.08, "end": 0.61, "charStart": 0, "charEnd": 4 },
+      { "text": "does", "start": 0.61, "end": 1.0, "charStart": 5, "charEnd": 9 },
+      { "text": "not", "start": 1.0, "end": 1.39, "charStart": 10, "charEnd": 13 },
+      { "text": "sink.", "start": 1.39, "end": 1.975, "charStart": 14, "charEnd": 19 }
+    ]
+  }
+}

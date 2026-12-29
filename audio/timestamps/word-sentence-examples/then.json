@@ -1,0 +1,45 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/wash-your-hands-then-eat.mp3": {
+    "text": "Wash your hands, then eat.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Wash", "start": 0.06, "end": 0.4, "charStart": 0, "charEnd": 4 },
+      { "text": "your", "start": 0.4, "end": 0.6, "charStart": 5, "charEnd": 9 },
+      { "text": "hands,", "start": 0.6, "end": 1.165, "charStart": 10, "charEnd": 16 },
+      { "text": "then", "start": 1.42, "end": 1.78, "charStart": 17, "charEnd": 21 },
+      { "text": "eat.", "start": 1.78, "end": 2.225, "charStart": 22, "charEnd": 26 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/first-we-swim-then-we-have-lunch.mp3": {
+    "text": "First we swim, then we have lunch.",
+    "duration": 3.36,
+    "words": [
+      { "text": "First", "start": 0.155, "end": 0.47, "charStart": 0, "charEnd": 5 },
+      { "text": "we", "start": 0.47, "end": 0.68, "charStart": 6, "charEnd": 8 },
+      { "text": "swim,", "start": 0.68, "end": 1.235, "charStart": 9, "charEnd": 14 },
+      { "text": "then", "start": 1.645, "end": 2.1, "charStart": 15, "charEnd": 19 },
+      { "text": "we", "start": 2.1, "end": 2.39, "charStart": 20, "charEnd": 22 },
+      { "text": "have", "start": 2.39, "end": 2.62, "charStart": 23, "charEnd": 27 },
+      { "text": "lunch.", "start": 2.62, "end": 3.16, "charStart": 28, "charEnd": 34 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/i-was-five-then.mp3": {
+    "text": "I was five then.",
+    "duration": 1.6,
+    "words": [
+      { "text": "I", "start": 0.125, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "was", "start": 0.26, "end": 0.51, "charStart": 2, "charEnd": 5 },
+      { "text": "five", "start": 0.64, "end": 0.98, "charStart": 6, "charEnd": 10 },
+      { "text": "then.", "start": 0.98, "end": 1.43, "charStart": 11, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/then/see-you-then.mp3": {
+    "text": "See you then!",
+    "duration": 1.2,
+    "words": [
+      { "text": "See", "start": 0.085, "end": 0.36, "charStart": 0, "charEnd": 3 },
+      { "text": "you", "start": 0.36, "end": 0.47, "charStart": 4, "charEnd": 7 },
+      { "text": "then!", "start": 0.47, "end": 0.9, "charStart": 8, "charEnd": 13 }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-// Normalizes every .mp3 under public/words and public/twisters to one loudness.
+// Normalizes every .mp3 under public/audio/tts to one loudness.
 // Usage: node scripts/normalize-audio.mjs [--force]
 // Needs ffmpeg + ffprobe on PATH. Files are rewritten in place (git has the originals).
 // Already-normalized files are tagged in their metadata and skipped on later runs.
@@ -7,7 +7,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { readdirSync, renameSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
 
-const ROOTS = ["public/words", "public/twisters"];
+const ROOTS = ["public/audio/tts"];
 const TARGET_LUFS = -20;
 const TRUE_PEAK = -1.5;
 const LRA = 11;

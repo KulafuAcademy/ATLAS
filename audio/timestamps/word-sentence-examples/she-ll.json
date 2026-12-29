@@ -1,0 +1,21 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she-ll/she-ll-come-tomorrow.mp3": {
+    "text": "She'll come tomorrow.",
+    "duration": 1.44,
+    "words": [
+      { "text": "She'll", "start": 0.06, "end": 0.4, "charStart": 0, "charEnd": 6 },
+      { "text": "come", "start": 0.4, "end": 0.64, "charStart": 7, "charEnd": 11 },
+      { "text": "tomorrow.", "start": 0.64, "end": 1.27, "charStart": 12, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/she-ll/she-ll-be-here-soon.mp3": {
+    "text": "She'll be here soon.",
+    "duration": 1.6,
+    "words": [
+      { "text": "She'll", "start": 0.075, "end": 0.4, "charStart": 0, "charEnd": 6 },
+      { "text": "be", "start": 0.4, "end": 0.54, "charStart": 7, "charEnd": 9 },
+      { "text": "here", "start": 0.54, "end": 0.79, "charStart": 10, "charEnd": 14 },
+      { "text": "soon.", "start": 0.79, "end": 1.29, "charStart": 15, "charEnd": 20 }
+    ]
+  }
+}

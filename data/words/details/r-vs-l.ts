@@ -160,7 +160,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "run away from danger", ja: "にげる" },
         examples: [
           { en: "The birds flee from the cat.", ja: "鳥たちはネコからにげます。" },
-          { en: "Flee from the fire!", ja: "火からにげて！" },
+          { en: "Flee from the fire.", ja: "火からにげて。" },
         ],
       },
     ],
@@ -465,7 +465,7 @@ export const rVsLWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "a small bug with wings", ja: "ハエ" },
         examples: [
-          { en: "A fly is on my cake!", ja: "ケーキにハエがいる！" },
+          { en: "A fly is on my cake.", ja: "ケーキにハエがいる。" },
           { en: "The fly is small.", ja: "そのハエは小さいです。" },
         ],
       },
@@ -523,7 +523,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "the hot, bright part of a fire", ja: "ほのお" },
         examples: [
           { en: "The flame is hot.", ja: "ほのおは熱いです。" },
-          { en: "Don't touch the flame!", ja: "ほのおにさわらないで！" },
+          { en: "Don't touch the flame.", ja: "ほのおにさわらないで。" },
         ],
       },
     ],
@@ -562,7 +562,7 @@ export const rVsLWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "when two things hit hard, with a loud noise", ja: "ガシャン(ぶつかること)" },
         examples: [
-          { en: "I hear a crash!", ja: "ガシャンという音が聞こえる！" },
+          { en: "I hear a crash.", ja: "ガシャンという音が聞こえる。" },
           { en: "The car crash was loud.", ja: "車がぶつかる音は大きかったです。" },
         ],
       },
@@ -589,7 +589,7 @@ export const rVsLWords: WordDetail[] = [
         meaning: { en: "not right; not correct", ja: "まちがった" },
         examples: [
           { en: "That answer is wrong.", ja: "その答えはまちがいです。" },
-          { en: "Oops, wrong way!", ja: "おっと、道をまちがえた！" },
+          { en: "Oops, wrong way.", ja: "おっと、道をまちがえた。" },
         ],
       },
     ],

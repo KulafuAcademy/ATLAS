@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/other/play-with-the-other-kids.mp3": {
+    "text": "Play with the other kids.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Play", "start": 0.025, "end": 0.35, "charStart": 0, "charEnd": 4 },
+      { "text": "with", "start": 0.35, "end": 0.55, "charStart": 5, "charEnd": 9 },
+      { "text": "the", "start": 0.55, "end": 0.73, "charStart": 10, "charEnd": 13 },
+      { "text": "other", "start": 0.73, "end": 1.03, "charStart": 14, "charEnd": 19 },
+      { "text": "kids.", "start": 1.03, "end": 1.6, "charStart": 20, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/other/where-is-my-other-sock.mp3": {
+    "text": "Where is my other sock?",
+    "duration": 2.0,
+    "words": [
+      { "text": "Where", "start": 0.19, "end": 0.5, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.5, "end": 0.64, "charStart": 6, "charEnd": 8 },
+      { "text": "my", "start": 0.64, "end": 0.88, "charStart": 9, "charEnd": 11 },
+      { "text": "other", "start": 0.88, "end": 1.22, "charStart": 12, "charEnd": 17 },
+      { "text": "sock?", "start": 1.22, "end": 1.885, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

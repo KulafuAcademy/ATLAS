@@ -47,7 +47,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "win against someone", ja: "(試合で)勝つ、負かす" },
         examples: [
-          { en: "Our team beat them!", ja: "ぼくたちのチームが勝った！" },
+          { en: "Our team beat them.", ja: "ぼくたちのチームが勝った。" },
           { en: "Can you beat me in a race?", ja: "かけっこで私に勝てる？" },
         ],
       },
@@ -279,7 +279,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "slide by accident and almost fall", ja: "すべる" },
         examples: [
-          { en: "Don't slip on the ice!", ja: "氷ですべらないでね！" },
+          { en: "Don't slip on the ice.", ja: "氷ですべらないでね。" },
           { en: "I slip on the wet floor.", ja: "ぬれたゆかですべります。" },
         ],
       },
@@ -344,7 +344,7 @@ export const shortIVsLongEWords: WordDetail[] = [
         meaning: { en: "a big smile that shows your teeth", ja: "(歯を見せた)にっこり笑顔" },
         examples: [
           { en: "He has a big grin.", ja: "彼はにっこり笑っています。" },
-          { en: "Give me a big grin!", ja: "にっこり笑って！" },
+          { en: "Give me a big grin.", ja: "にっこり笑って。" },
         ],
       },
     ],

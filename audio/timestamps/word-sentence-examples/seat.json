@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seat/please-take-a-seat.mp3": {
+    "text": "Please take a seat.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Please", "start": 0.055, "end": 0.42, "charStart": 0, "charEnd": 6 },
+      { "text": "take", "start": 0.42, "end": 0.68, "charStart": 7, "charEnd": 11 },
+      { "text": "a", "start": 0.68, "end": 0.77, "charStart": 12, "charEnd": 13 },
+      { "text": "seat.", "start": 0.77, "end": 1.265, "charStart": 14, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seat/is-this-seat-free.mp3": {
+    "text": "Is this seat free?",
+    "duration": 1.44,
+    "words": [
+      { "text": "Is", "start": 0.11, "end": 0.28, "charStart": 0, "charEnd": 2 },
+      { "text": "this", "start": 0.28, "end": 0.51, "charStart": 3, "charEnd": 7 },
+      { "text": "seat", "start": 0.51, "end": 0.82, "charStart": 8, "charEnd": 12 },
+      { "text": "free?", "start": 0.82, "end": 1.305, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/lock-the-door-please.mp3": {
+    "text": "Lock the door, please.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Lock", "start": 0.05, "end": 0.36, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.36, "end": 0.54, "charStart": 5, "charEnd": 8 },
+      { "text": "door,", "start": 0.54, "end": 0.975, "charStart": 9, "charEnd": 14 },
+      { "text": "please.", "start": 1.1, "end": 1.655, "charStart": 15, "charEnd": 22 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/i-lock-my-bike.mp3": {
+    "text": "I lock my bike.",
+    "duration": 1.52,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "lock", "start": 0.26, "end": 0.6, "charStart": 2, "charEnd": 6 },
+      { "text": "my", "start": 0.6, "end": 0.81, "charStart": 7, "charEnd": 9 },
+      { "text": "bike.", "start": 0.81, "end": 1.3, "charStart": 10, "charEnd": 15 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/my-bike-lock-is-blue.mp3": {
+    "text": "My bike lock is blue.",
+    "duration": 2.08,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "bike", "start": 0.35, "end": 0.71, "charStart": 3, "charEnd": 7 },
+      { "text": "lock", "start": 0.71, "end": 1.11, "charStart": 8, "charEnd": 12 },
+      { "text": "is", "start": 1.11, "end": 1.36, "charStart": 13, "charEnd": 15 },
+      { "text": "blue.", "start": 1.36, "end": 1.9, "charStart": 16, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/lock/the-door-has-a-lock.mp3": {
+    "text": "The door has a lock.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "door", "start": 0.27, "end": 0.76, "charStart": 4, "charEnd": 8 },
+      { "text": "has", "start": 0.76, "end": 1.1, "charStart": 9, "charEnd": 12 },
+      { "text": "a", "start": 1.1, "end": 1.23, "charStart": 13, "charEnd": 14 },
+      { "text": "lock.", "start": 1.23, "end": 1.57, "charStart": 15, "charEnd": 20 }
+    ]
+  }
+}

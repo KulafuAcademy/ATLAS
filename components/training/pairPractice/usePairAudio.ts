@@ -2,7 +2,7 @@
 
 import { useExclusiveAudio } from "../audio";
 
-import { slowPlaybackRate, type FeedbackType } from "./copy";
+import { playbackSpeed, type FeedbackType } from "./copy";
 
 /**
  * Plays a recorded MP3 when there is one, otherwise falls back to browser
@@ -29,18 +29,18 @@ export function usePairAudio({
   function speak(
     text: string,
     type: FeedbackType,
-    { audioPath, notify = true, slow = false }: {
+    { audioPath, notify = true, slow = false, onStart }: {
       audioPath?: string;
       notify?: boolean;
       slow?: boolean;
+      onStart?: (audio: HTMLAudioElement) => void;
     } = {},
   ) {
     const started = play(`${type}:${text}`, audioPath ?? null, text, {
-      rate: slow ? 0.85 * slowPlaybackRate : 0.85,
-      // MP3 files in the public folder are recorded at normal speed.
-      playbackRate: slow ? slowPlaybackRate : 1,
+      ...playbackSpeed(slow),
       onEnd: notify ? onEnded : undefined,
       onUnsupported: () => onUnsupported(type),
+      onStart,
     });
 
     if (started && notify) {

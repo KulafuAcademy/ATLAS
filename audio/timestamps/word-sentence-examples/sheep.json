@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheep/the-sheep-has-soft-wool.mp3": {
+    "text": "The sheep has soft wool.",
+    "duration": 2.32,
+    "words": [
+      { "text": "The", "start": 0.03, "end": 0.24, "charStart": 0, "charEnd": 3 },
+      { "text": "sheep", "start": 0.24, "end": 0.73, "charStart": 4, "charEnd": 9 },
+      { "text": "has", "start": 0.73, "end": 1.09, "charStart": 10, "charEnd": 13 },
+      { "text": "soft", "start": 1.09, "end": 1.63, "charStart": 14, "charEnd": 18 },
+      { "text": "wool.", "start": 1.63, "end": 2.145, "charStart": 19, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sheep/sheep-eat-grass.mp3": {
+    "text": "Sheep eat grass.",
+    "duration": 1.92,
+    "words": [
+      { "text": "Sheep", "start": 0.075, "end": 0.635, "charStart": 0, "charEnd": 5 },
+      { "text": "eat", "start": 0.735, "end": 0.99, "charStart": 6, "charEnd": 9 },
+      { "text": "grass.", "start": 0.99, "end": 1.75, "charStart": 10, "charEnd": 16 }
+    ]
+  }
+}

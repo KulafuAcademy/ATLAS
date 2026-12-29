@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rent/can-we-rent-bikes-here.mp3": {
+    "text": "Can we rent bikes here?",
+    "duration": 1.76,
+    "words": [
+      { "text": "Can", "start": 0.08, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "we", "start": 0.27, "end": 0.46, "charStart": 4, "charEnd": 6 },
+      { "text": "rent", "start": 0.46, "end": 0.77, "charStart": 7, "charEnd": 11 },
+      { "text": "bikes", "start": 0.895, "end": 1.23, "charStart": 12, "charEnd": 17 },
+      { "text": "here?", "start": 1.23, "end": 1.63, "charStart": 18, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rent/we-rent-a-boat.mp3": {
+    "text": "We rent a boat.",
+    "duration": 1.6,
+    "words": [
+      { "text": "We", "start": 0.065, "end": 0.32, "charStart": 0, "charEnd": 2 },
+      { "text": "rent", "start": 0.32, "end": 0.72, "charStart": 3, "charEnd": 7 },
+      { "text": "a", "start": 0.72, "end": 0.88, "charStart": 8, "charEnd": 9 },
+      { "text": "boat.", "start": 0.88, "end": 1.435, "charStart": 10, "charEnd": 15 }
+    ]
+  }
+}

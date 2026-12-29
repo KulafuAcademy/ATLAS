@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/log/we-sit-on-a-log.mp3": {
+    "text": "We sit on a log.",
+    "duration": 1.92,
+    "words": [
+      { "text": "We", "start": 0.11, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "sit", "start": 0.35, "end": 0.83, "charStart": 3, "charEnd": 6 },
+      { "text": "on", "start": 0.83, "end": 1.06, "charStart": 7, "charEnd": 9 },
+      { "text": "a", "start": 1.06, "end": 1.16, "charStart": 10, "charEnd": 11 },
+      { "text": "log.", "start": 1.16, "end": 1.755, "charStart": 12, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/log/put-a-log-on-the-fire.mp3": {
+    "text": "Put a log on the fire.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Put", "start": 0.05, "end": 0.32, "charStart": 0, "charEnd": 3 },
+      { "text": "a", "start": 0.32, "end": 0.46, "charStart": 4, "charEnd": 5 },
+      { "text": "log", "start": 0.46, "end": 0.96, "charStart": 6, "charEnd": 9 },
+      { "text": "on", "start": 0.96, "end": 1.13, "charStart": 10, "charEnd": 12 },
+      { "text": "the", "start": 1.13, "end": 1.27, "charStart": 13, "charEnd": 16 },
+      { "text": "fire.", "start": 1.27, "end": 1.805, "charStart": 17, "charEnd": 22 }
+    ]
+  }
+}

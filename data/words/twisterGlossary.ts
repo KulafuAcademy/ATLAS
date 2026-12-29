@@ -75,8 +75,9 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     result: { type: "noun", meaning: { en: "what you get at the end", ja: "結果" } },
   },
   "pray-play": {
-    play: { type: "verb", image: "/images/words/ball.svg", meaning: { en: "do a game or sport", ja: "(スポーツなどを)する" } },
     pray: { type: "verb", meaning: { en: "speak to a god", ja: "祈る" } },
+    first: { type: "adverb", meaning: { en: "before anything else", ja: "まず、最初に" } },
+    play: { type: "verb", image: "/images/words/ball.svg", meaning: { en: "do a game or sport", ja: "(スポーツなどを)する" } },
     practice: { type: "noun", meaning: { en: "doing something again to get better", ja: "練習" } },
   },
   "price-place": {
@@ -163,10 +164,11 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     victor: { type: "noun", meaning: { en: "a person's name", ja: "人の名前(ビクター)" } },
   },
   "boat-vote": {
-    vote: { type: "verb", meaning: { en: "show your choice in an election", ja: "投票する" } },
+    vote: { type: "verb", meaning: { en: "choose by voting", ja: "投票する" } },
+    best: { type: "adjective", meaning: { en: "better than all the others", ja: "最高の、一番よい" } },
     boat: { type: "noun", image: "/images/words/boat.svg", meaning: { en: "a small ship", ja: "ボート" } },
-    "boat#2": { type: "verb", image: "/images/words/boat.svg", meaning: { en: "travel by boat", ja: "ボートで行く" } },
-    "vote#2": { type: "noun", meaning: { en: "an event where people choose", ja: "投票" } },
+    board: { type: "verb", meaning: { en: "get on a boat, train or plane", ja: "乗り込む" } },
+    voted: { type: "verb", meaning: { en: "chose by voting", ja: "投票した" } },
   },
   "bow-vow": {
     bow: { type: "verb", meaning: { en: "bend your body forward", ja: "お辞儀する" } },
@@ -192,7 +194,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "bolt-volt": {
     bolt: { type: "verb", image: "/images/words/bolt.svg", meaning: { en: "fasten with a metal pin", ja: "ボルトで留める" } },
     volt: { type: "noun", meaning: { en: "a unit of electricity", ja: "ボルト(電圧の単位)" } },
-    box: { type: "noun", image: "/images/words/box.svg", meaning: { en: "a container with flat sides", ja: "箱" } },
+    meter: { type: "noun", meaning: { en: "a tool that measures something", ja: "計器、メーター" } },
     check: { type: "verb", meaning: { en: "look to make sure", ja: "確認する" } },
     volts: { type: "noun", meaning: { en: "units of electricity", ja: "ボルト(電圧の単位)" } },
   },
@@ -440,10 +442,10 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     chip: { type: "noun", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
   },
   "grin-green": {
-    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
-    shin: { type: "noun", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
     grin: { type: "noun", image: "/images/words/grin.svg", meaning: { en: "a wide smile", ja: "にっこりした笑顔" } },
+    green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
+    grass: { type: "noun", image: "/images/words/grass.svg", meaning: { en: "short green plants that cover the ground", ja: "草、芝生" } },
   },
   "lick-leak": {
     lick: { type: "verb", meaning: { en: "touch with your tongue", ja: "なめる" } },
@@ -541,7 +543,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     flee: { type: "verb", meaning: { en: "run away from danger", ja: "逃げる" } },
   },
   "thread-shred": {
-    shred: { type: "verb", meaning: { en: "tore into small pieces", ja: "細かく引き裂いた" } },
+    shredded: { type: "verb", meaning: { en: "tore into small pieces", ja: "細かく引き裂いた" } },
     thin: { type: "adjective", meaning: { en: "narrow; not thick", ja: "細い" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
     thread: { type: "noun", image: "/images/words/thread.svg", meaning: { en: "a long, thin string for sewing", ja: "糸" } },

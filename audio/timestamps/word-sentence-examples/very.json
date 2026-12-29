@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/very/this-cake-is-very-good.mp3": {
+    "text": "This cake is very good.",
+    "duration": 2.48,
+    "words": [
+      { "text": "This", "start": 0.075, "end": 0.4, "charStart": 0, "charEnd": 4 },
+      { "text": "cake", "start": 0.4, "end": 0.93, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 0.93, "end": 1.23, "charStart": 10, "charEnd": 12 },
+      { "text": "very", "start": 1.23, "end": 1.76, "charStart": 13, "charEnd": 17 },
+      { "text": "good.", "start": 1.76, "end": 2.305, "charStart": 18, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/very/i-am-very-happy-today.mp3": {
+    "text": "I am very happy today.",
+    "duration": 2.4,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.32, "charStart": 0, "charEnd": 1 },
+      { "text": "am", "start": 0.32, "end": 0.59, "charStart": 2, "charEnd": 4 },
+      { "text": "very", "start": 0.59, "end": 1.15, "charStart": 5, "charEnd": 9 },
+      { "text": "happy", "start": 1.15, "end": 1.57, "charStart": 10, "charEnd": 15 },
+      { "text": "today.", "start": 1.57, "end": 2.085, "charStart": 16, "charEnd": 22 }
+    ]
+  }
+}

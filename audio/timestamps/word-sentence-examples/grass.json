@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grass/we-sit-on-the-grass.mp3": {
+    "text": "We sit on the grass.",
+    "duration": 2.0,
+    "words": [
+      { "text": "We", "start": 0.11, "end": 0.34, "charStart": 0, "charEnd": 2 },
+      { "text": "sit", "start": 0.34, "end": 0.71, "charStart": 3, "charEnd": 6 },
+      { "text": "on", "start": 0.71, "end": 0.9, "charStart": 7, "charEnd": 9 },
+      { "text": "the", "start": 0.9, "end": 1.03, "charStart": 10, "charEnd": 13 },
+      { "text": "grass.", "start": 1.03, "end": 1.7, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/grass/the-grass-is-soft.mp3": {
+    "text": "The grass is soft.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.09, "end": 0.29, "charStart": 0, "charEnd": 3 },
+      { "text": "grass", "start": 0.29, "end": 0.9, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.9, "end": 1.1, "charStart": 10, "charEnd": 12 },
+      { "text": "soft.", "start": 1.1, "end": 1.855, "charStart": 13, "charEnd": 18 }
+    ]
+  }
+}

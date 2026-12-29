@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shave/dad-has-to-shave-every-morning.mp3": {
+    "text": "Dad has to shave every morning.",
+    "duration": 2.64,
+    "words": [
+      { "text": "Dad", "start": 0.03, "end": 0.42, "charStart": 0, "charEnd": 3 },
+      { "text": "has", "start": 0.42, "end": 0.67, "charStart": 4, "charEnd": 7 },
+      { "text": "to", "start": 0.67, "end": 0.86, "charStart": 8, "charEnd": 10 },
+      { "text": "shave", "start": 0.86, "end": 1.355, "charStart": 11, "charEnd": 16 },
+      { "text": "every", "start": 1.475, "end": 1.89, "charStart": 17, "charEnd": 22 },
+      { "text": "morning.", "start": 1.89, "end": 2.46, "charStart": 23, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shave/dad-uses-a-razor-to-shave.mp3": {
+    "text": "Dad uses a razor to shave.",
+    "duration": 2.56,
+    "words": [
+      { "text": "Dad", "start": 0.03, "end": 0.48, "charStart": 0, "charEnd": 3 },
+      { "text": "uses", "start": 0.48, "end": 0.9, "charStart": 4, "charEnd": 8 },
+      { "text": "a", "start": 0.9, "end": 1.05, "charStart": 9, "charEnd": 10 },
+      { "text": "razor", "start": 1.05, "end": 1.58, "charStart": 11, "charEnd": 16 },
+      { "text": "to", "start": 1.58, "end": 1.78, "charStart": 17, "charEnd": 19 },
+      { "text": "shave.", "start": 1.78, "end": 2.235, "charStart": 20, "charEnd": 26 }
+    ]
+  }
+}

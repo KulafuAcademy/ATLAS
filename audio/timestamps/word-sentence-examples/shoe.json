@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shoe/put-on-your-shoe.mp3": {
+    "text": "Put on your shoe.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Put", "start": 0.06, "end": 0.34, "charStart": 0, "charEnd": 3 },
+      { "text": "on", "start": 0.34, "end": 0.53, "charStart": 4, "charEnd": 6 },
+      { "text": "your", "start": 0.53, "end": 0.77, "charStart": 7, "charEnd": 11 },
+      { "text": "shoe.", "start": 0.77, "end": 1.275, "charStart": 12, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shoe/my-shoe-is-wet.mp3": {
+    "text": "My shoe is wet.",
+    "duration": 1.76,
+    "words": [
+      { "text": "My", "start": 0.11, "end": 0.39, "charStart": 0, "charEnd": 2 },
+      { "text": "shoe", "start": 0.39, "end": 0.81, "charStart": 3, "charEnd": 7 },
+      { "text": "is", "start": 0.81, "end": 1.01, "charStart": 8, "charEnd": 10 },
+      { "text": "wet.", "start": 1.01, "end": 1.59, "charStart": 11, "charEnd": 15 }
+    ]
+  }
+}

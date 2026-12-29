@@ -218,7 +218,7 @@ export const sVsShWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "a sad thing; too bad (What a shame!)", ja: "残念なこと" },
         examples: [
-          { en: "It's raining. What a shame!", ja: "雨だ。残念だね！" },
+          { en: "It's raining. What a shame.", ja: "雨だ。残念だね。" },
           { en: "It's a shame you can't come.", ja: "きみが来られないのは残念です。" },
         ],
       },

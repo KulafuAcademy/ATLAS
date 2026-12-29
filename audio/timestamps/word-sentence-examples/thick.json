@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thick/this-bread-is-thick.mp3": {
+    "text": "This bread is thick.",
+    "duration": 2.24,
+    "words": [
+      { "text": "This", "start": 0.06, "end": 0.42, "charStart": 0, "charEnd": 4 },
+      { "text": "bread", "start": 0.42, "end": 0.98, "charStart": 5, "charEnd": 10 },
+      { "text": "is", "start": 0.98, "end": 1.335, "charStart": 11, "charEnd": 13 },
+      { "text": "thick.", "start": 1.47, "end": 1.98, "charStart": 14, "charEnd": 20 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/thick/this-book-is-thick.mp3": {
+    "text": "This book is thick.",
+    "duration": 2.16,
+    "words": [
+      { "text": "This", "start": 0.06, "end": 0.44, "charStart": 0, "charEnd": 4 },
+      { "text": "book", "start": 0.44, "end": 0.93, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 0.93, "end": 1.225, "charStart": 10, "charEnd": 12 },
+      { "text": "thick.", "start": 1.485, "end": 1.99, "charStart": 13, "charEnd": 19 }
+    ]
+  }
+}

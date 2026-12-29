@@ -1,0 +1,27 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bail/bail-the-water-out-of-the-boat.mp3": {
+    "text": "Bail the water out of the boat.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Bail", "start": 0.02, "end": 0.44, "charStart": 0, "charEnd": 4 },
+      { "text": "the", "start": 0.44, "end": 0.63, "charStart": 5, "charEnd": 8 },
+      { "text": "water", "start": 0.63, "end": 1.17, "charStart": 9, "charEnd": 14 },
+      { "text": "out", "start": 1.17, "end": 1.45, "charStart": 15, "charEnd": 18 },
+      { "text": "of", "start": 1.45, "end": 1.55, "charStart": 19, "charEnd": 21 },
+      { "text": "the", "start": 1.55, "end": 1.69, "charStart": 22, "charEnd": 25 },
+      { "text": "boat.", "start": 1.69, "end": 2.16, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/bail/we-bail-with-a-small-bucket.mp3": {
+    "text": "We bail with a small bucket.",
+    "duration": 2.48,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.3, "charStart": 0, "charEnd": 2 },
+      { "text": "bail", "start": 0.3, "end": 0.82, "charStart": 3, "charEnd": 7 },
+      { "text": "with", "start": 0.82, "end": 1.11, "charStart": 8, "charEnd": 12 },
+      { "text": "a", "start": 1.11, "end": 1.22, "charStart": 13, "charEnd": 14 },
+      { "text": "small", "start": 1.22, "end": 1.68, "charStart": 15, "charEnd": 20 },
+      { "text": "bucket.", "start": 1.68, "end": 2.295, "charStart": 21, "charEnd": 28 }
+    ]
+  }
+}

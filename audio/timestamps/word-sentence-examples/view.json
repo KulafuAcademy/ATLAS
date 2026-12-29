@@ -1,0 +1,29 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/view/the-view-from-the-hill-is-nice.mp3": {
+    "text": "The view from the hill is nice.",
+    "duration": 2.4,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "view", "start": 0.26, "end": 0.52, "charStart": 4, "charEnd": 8 },
+      { "text": "from", "start": 0.52, "end": 0.76, "charStart": 9, "charEnd": 13 },
+      { "text": "the", "start": 0.76, "end": 0.92, "charStart": 14, "charEnd": 17 },
+      { "text": "hill", "start": 0.92, "end": 1.35, "charStart": 18, "charEnd": 22 },
+      { "text": "is", "start": 1.35, "end": 1.59, "charStart": 23, "charEnd": 25 },
+      { "text": "nice.", "start": 1.59, "end": 2.255, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/view/my-room-has-a-view-of-the-sea.mp3": {
+    "text": "My room has a view of the sea.",
+    "duration": 2.56,
+    "words": [
+      { "text": "My", "start": 0.08, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "room", "start": 0.37, "end": 0.77, "charStart": 3, "charEnd": 7 },
+      { "text": "has", "start": 0.77, "end": 1.07, "charStart": 8, "charEnd": 11 },
+      { "text": "a", "start": 1.07, "end": 1.19, "charStart": 12, "charEnd": 13 },
+      { "text": "view", "start": 1.19, "end": 1.52, "charStart": 14, "charEnd": 18 },
+      { "text": "of", "start": 1.52, "end": 1.66, "charStart": 19, "charEnd": 21 },
+      { "text": "the", "start": 1.66, "end": 1.84, "charStart": 22, "charEnd": 25 },
+      { "text": "sea.", "start": 1.84, "end": 2.38, "charStart": 26, "charEnd": 30 }
+    ]
+  }
+}

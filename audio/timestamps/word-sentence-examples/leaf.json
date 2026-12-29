@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leaf/a-leaf-falls-from-the-tree.mp3": {
+    "text": "A leaf falls from the tree.",
+    "duration": 2.4,
+    "words": [
+      { "text": "A", "start": 0.105, "end": 0.26, "charStart": 0, "charEnd": 1 },
+      { "text": "leaf", "start": 0.26, "end": 0.79, "charStart": 2, "charEnd": 6 },
+      { "text": "falls", "start": 1.01, "end": 1.33, "charStart": 7, "charEnd": 12 },
+      { "text": "from", "start": 1.33, "end": 1.55, "charStart": 13, "charEnd": 17 },
+      { "text": "the", "start": 1.55, "end": 1.71, "charStart": 18, "charEnd": 21 },
+      { "text": "tree.", "start": 1.71, "end": 2.18, "charStart": 22, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leaf/the-leaf-turns-red-in-fall.mp3": {
+    "text": "The leaf turns red in fall.",
+    "duration": 2.56,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.29, "charStart": 0, "charEnd": 3 },
+      { "text": "leaf", "start": 0.29, "end": 0.65, "charStart": 4, "charEnd": 8 },
+      { "text": "turns", "start": 0.65, "end": 1.11, "charStart": 9, "charEnd": 14 },
+      { "text": "red", "start": 1.11, "end": 1.61, "charStart": 15, "charEnd": 18 },
+      { "text": "in", "start": 1.61, "end": 1.83, "charStart": 19, "charEnd": 21 },
+      { "text": "fall.", "start": 1.83, "end": 2.375, "charStart": 22, "charEnd": 27 }
+    ]
+  }
+}

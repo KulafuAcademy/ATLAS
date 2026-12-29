@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sought/they-sought-the-lost-cat.mp3": {
+    "text": "They sought the lost cat.",
+    "duration": 2.08,
+    "words": [
+      { "text": "They", "start": 0.065, "end": 0.33, "charStart": 0, "charEnd": 4 },
+      { "text": "sought", "start": 0.33, "end": 0.685, "charStart": 5, "charEnd": 11 },
+      { "text": "the", "start": 0.795, "end": 0.94, "charStart": 12, "charEnd": 15 },
+      { "text": "lost", "start": 0.94, "end": 1.33, "charStart": 16, "charEnd": 20 },
+      { "text": "cat.", "start": 1.33, "end": 1.9, "charStart": 21, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sought/the-king-sought-a-brave-knight.mp3": {
+    "text": "The king sought a brave knight.",
+    "duration": 2.64,
+    "words": [
+      { "text": "The", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 3 },
+      { "text": "king", "start": 0.27, "end": 0.66, "charStart": 4, "charEnd": 8 },
+      { "text": "sought", "start": 0.66, "end": 1.13, "charStart": 9, "charEnd": 15 },
+      { "text": "a", "start": 1.13, "end": 1.3, "charStart": 16, "charEnd": 17 },
+      { "text": "brave", "start": 1.3, "end": 1.89, "charStart": 18, "charEnd": 23 },
+      { "text": "knight.", "start": 1.89, "end": 2.43, "charStart": 24, "charEnd": 31 }
+    ]
+  }
+}

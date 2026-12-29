@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/royal/we-see-the-royal-family.mp3": {
+    "text": "We see the royal family.",
+    "duration": 2.16,
+    "words": [
+      { "text": "We", "start": 0.11, "end": 0.33, "charStart": 0, "charEnd": 2 },
+      { "text": "see", "start": 0.33, "end": 0.64, "charStart": 3, "charEnd": 6 },
+      { "text": "the", "start": 0.64, "end": 0.85, "charStart": 7, "charEnd": 10 },
+      { "text": "royal", "start": 0.85, "end": 1.31, "charStart": 11, "charEnd": 16 },
+      { "text": "family.", "start": 1.31, "end": 1.995, "charStart": 17, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/royal/this-is-a-royal-castle.mp3": {
+    "text": "This is a royal castle.",
+    "duration": 2.4,
+    "words": [
+      { "text": "This", "start": 0.06, "end": 0.57, "charStart": 0, "charEnd": 4 },
+      { "text": "is", "start": 0.57, "end": 0.83, "charStart": 5, "charEnd": 7 },
+      { "text": "a", "start": 0.83, "end": 0.99, "charStart": 8, "charEnd": 9 },
+      { "text": "royal", "start": 0.99, "end": 1.49, "charStart": 10, "charEnd": 15 },
+      { "text": "castle.", "start": 1.49, "end": 2.235, "charStart": 16, "charEnd": 23 }
+    ]
+  }
+}

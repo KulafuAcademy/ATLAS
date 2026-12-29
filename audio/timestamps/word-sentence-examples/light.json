@@ -1,0 +1,42 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/a-feather-is-light.mp3": {
+    "text": "A feather is light.",
+    "duration": 2.0,
+    "words": [
+      { "text": "A", "start": 0.115, "end": 0.27, "charStart": 0, "charEnd": 1 },
+      { "text": "feather", "start": 0.27, "end": 0.89, "charStart": 2, "charEnd": 9 },
+      { "text": "is", "start": 0.89, "end": 1.22, "charStart": 10, "charEnd": 12 },
+      { "text": "light.", "start": 1.22, "end": 1.85, "charStart": 13, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/turn-on-the-light.mp3": {
+    "text": "Turn on the light.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Turn", "start": 0.035, "end": 0.38, "charStart": 0, "charEnd": 4 },
+      { "text": "on", "start": 0.38, "end": 0.56, "charStart": 5, "charEnd": 7 },
+      { "text": "the", "start": 0.56, "end": 0.72, "charStart": 8, "charEnd": 11 },
+      { "text": "light.", "start": 0.72, "end": 1.27, "charStart": 12, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/the-light-is-red.mp3": {
+    "text": "The light is red.",
+    "duration": 1.76,
+    "words": [
+      { "text": "The", "start": 0.085, "end": 0.31, "charStart": 0, "charEnd": 3 },
+      { "text": "light", "start": 0.31, "end": 0.78, "charStart": 4, "charEnd": 9 },
+      { "text": "is", "start": 0.78, "end": 1.04, "charStart": 10, "charEnd": 12 },
+      { "text": "red.", "start": 1.04, "end": 1.575, "charStart": 13, "charEnd": 17 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/light/my-bag-is-light.mp3": {
+    "text": "My bag is light.",
+    "duration": 1.76,
+    "words": [
+      { "text": "My", "start": 0.115, "end": 0.37, "charStart": 0, "charEnd": 2 },
+      { "text": "bag", "start": 0.37, "end": 0.78, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.78, "end": 1.0, "charStart": 7, "charEnd": 9 },
+      { "text": "light.", "start": 1.0, "end": 1.61, "charStart": 10, "charEnd": 16 }
+    ]
+  }
+}

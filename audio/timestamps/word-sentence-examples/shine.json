@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shine/the-sun-will-shine-today.mp3": {
+    "text": "The sun will shine today.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.08, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "sun", "start": 0.28, "end": 0.59, "charStart": 4, "charEnd": 7 },
+      { "text": "will", "start": 0.59, "end": 0.89, "charStart": 8, "charEnd": 12 },
+      { "text": "shine", "start": 0.89, "end": 1.26, "charStart": 13, "charEnd": 18 },
+      { "text": "today.", "start": 1.26, "end": 1.79, "charStart": 19, "charEnd": 25 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/shine/the-stars-shine-at-night.mp3": {
+    "text": "The stars shine at night.",
+    "duration": 2.32,
+    "words": [
+      { "text": "The", "start": 0.03, "end": 0.22, "charStart": 0, "charEnd": 3 },
+      { "text": "stars", "start": 0.22, "end": 0.85, "charStart": 4, "charEnd": 9 },
+      { "text": "shine", "start": 0.85, "end": 1.45, "charStart": 10, "charEnd": 15 },
+      { "text": "at", "start": 1.45, "end": 1.64, "charStart": 16, "charEnd": 18 },
+      { "text": "night.", "start": 1.64, "end": 2.16, "charStart": 19, "charEnd": 25 }
+    ]
+  }
+}

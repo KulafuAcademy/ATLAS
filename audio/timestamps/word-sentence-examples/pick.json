@@ -1,0 +1,44 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/pick-a-card.mp3": {
+    "text": "Pick a card.",
+    "duration": 1.28,
+    "words": [
+      { "text": "Pick", "start": 0.09, "end": 0.3, "charStart": 0, "charEnd": 4 },
+      { "text": "a", "start": 0.3, "end": 0.39, "charStart": 5, "charEnd": 6 },
+      { "text": "card.", "start": 0.39, "end": 0.96, "charStart": 7, "charEnd": 12 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/i-pick-the-red-one.mp3": {
+    "text": "I pick the red one.",
+    "duration": 1.6,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.28, "charStart": 0, "charEnd": 1 },
+      { "text": "pick", "start": 0.28, "end": 0.6, "charStart": 2, "charEnd": 6 },
+      { "text": "the", "start": 0.6, "end": 0.81, "charStart": 7, "charEnd": 10 },
+      { "text": "red", "start": 0.81, "end": 1.11, "charStart": 11, "charEnd": 14 },
+      { "text": "one.", "start": 1.11, "end": 1.435, "charStart": 15, "charEnd": 19 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/we-pick-apples-in-the-fall.mp3": {
+    "text": "We pick apples in the fall.",
+    "duration": 2.16,
+    "words": [
+      { "text": "We", "start": 0.06, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "pick", "start": 0.27, "end": 0.61, "charStart": 3, "charEnd": 7 },
+      { "text": "apples", "start": 0.61, "end": 1.2, "charStart": 8, "charEnd": 14 },
+      { "text": "in", "start": 1.2, "end": 1.36, "charStart": 15, "charEnd": 17 },
+      { "text": "the", "start": 1.36, "end": 1.5, "charStart": 18, "charEnd": 21 },
+      { "text": "fall.", "start": 1.5, "end": 1.99, "charStart": 22, "charEnd": 27 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/pick/don-t-pick-the-flowers.mp3": {
+    "text": "Don't pick the flowers.",
+    "duration": 2.0,
+    "words": [
+      { "text": "Don't", "start": 0.03, "end": 0.45, "charStart": 0, "charEnd": 5 },
+      { "text": "pick", "start": 0.45, "end": 0.7, "charStart": 6, "charEnd": 10 },
+      { "text": "the", "start": 0.7, "end": 0.85, "charStart": 11, "charEnd": 14 },
+      { "text": "flowers.", "start": 0.85, "end": 1.69, "charStart": 15, "charEnd": 23 }
+    ]
+  }
+}

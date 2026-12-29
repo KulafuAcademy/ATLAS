@@ -169,7 +169,7 @@ export const bVsVWords: WordDetail[] = [
   },
   {
     word: "vote",
-    forms: ["votes"],
+    forms: ["votes", "voted"],
     senses: [
       {
         type: "verb",
@@ -216,7 +216,7 @@ export const bVsVWords: WordDetail[] = [
         type: "verb",
         meaning: { en: "throw water out of a boat with a bucket", ja: "(ボートから水を)かき出す" },
         examples: [
-          { en: "Bail the water out of the boat!", ja: "ボートから水をかき出して！" },
+          { en: "Bail the water out of the boat.", ja: "ボートから水をかき出して。" },
           { en: "We bail with a small bucket.", ja: "小さなバケツで水をかき出します。" },
         ],
       },
@@ -308,7 +308,7 @@ export const bVsVWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "a line of light in the sky in a storm (lightning bolt)", ja: "いなずま" },
         examples: [
-          { en: "I see a bolt of lightning!", ja: "いなずまが見えた！" },
+          { en: "I see a bolt of lightning.", ja: "いなずまが見えた。" },
           { en: "The bolt lights up the sky.", ja: "いなずまが空を明るくします。" },
         ],
       },
@@ -344,7 +344,7 @@ export const bVsVWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "one of the four places a runner touches in baseball", ja: "(野球の)ベース、塁" },
         examples: [
-          { en: "Run to first base!", ja: "一塁まで走って！" },
+          { en: "Run to first base.", ja: "一塁まで走って。" },
           { en: "She is safe on base.", ja: "彼女は塁でセーフです。" },
         ],
       },
@@ -547,8 +547,8 @@ export const bVsVWords: WordDetail[] = [
         type: "adjective",
         meaning: { en: "very bad or very unpleasant", ja: "とてもひどい、とてもいやな" },
         examples: [
-          { en: "This medicine tastes vile!", ja: "この薬はひどい味！" },
-          { en: "What a vile smell!", ja: "なんてひどいにおい！" },
+          { en: "This medicine tastes vile.", ja: "この薬はひどい味。" },
+          { en: "What a vile smell.", ja: "なんてひどいにおい。" },
         ],
       },
     ],
@@ -582,7 +582,7 @@ export const bVsVWords: WordDetail[] = [
         type: "noun",
         meaning: { en: "silly talk that makes no sense", ja: "くだらない話、ばかげた話" },
         examples: [
-          { en: "Stop talking drivel!", ja: "くだらない話はやめて！" },
+          { en: "Stop talking drivel.", ja: "くだらない話はやめて。" },
           { en: "That story is drivel.", ja: "その話はばかげています。" },
         ],
       },

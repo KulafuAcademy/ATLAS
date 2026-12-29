@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/udder/the-farmer-cleans-the-udder.mp3": {
+    "text": "The farmer cleans the udder.",
+    "duration": 2.32,
+    "words": [
+      { "text": "The", "start": 0.075, "end": 0.28, "charStart": 0, "charEnd": 3 },
+      { "text": "farmer", "start": 0.28, "end": 0.87, "charStart": 4, "charEnd": 10 },
+      { "text": "cleans", "start": 0.97, "end": 1.47, "charStart": 11, "charEnd": 17 },
+      { "text": "the", "start": 1.47, "end": 1.7, "charStart": 18, "charEnd": 21 },
+      { "text": "udder.", "start": 1.7, "end": 2.125, "charStart": 22, "charEnd": 28 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/udder/milk-comes-from-the-cow-s-udder.mp3": {
+    "text": "Milk comes from the cow's udder.",
+    "duration": 2.4,
+    "words": [
+      { "text": "Milk", "start": 0.06, "end": 0.47, "charStart": 0, "charEnd": 4 },
+      { "text": "comes", "start": 0.47, "end": 0.9, "charStart": 5, "charEnd": 10 },
+      { "text": "from", "start": 0.9, "end": 1.1, "charStart": 11, "charEnd": 15 },
+      { "text": "the", "start": 1.1, "end": 1.24, "charStart": 16, "charEnd": 19 },
+      { "text": "cow's", "start": 1.24, "end": 1.77, "charStart": 20, "charEnd": 25 },
+      { "text": "udder.", "start": 1.77, "end": 2.255, "charStart": 26, "charEnd": 32 }
+    ]
+  }
+}

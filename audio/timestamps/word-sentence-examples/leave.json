@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leave/we-leave-home-at-eight.mp3": {
+    "text": "We leave home at eight.",
+    "duration": 2.0,
+    "words": [
+      { "text": "We", "start": 0.065, "end": 0.27, "charStart": 0, "charEnd": 2 },
+      { "text": "leave", "start": 0.27, "end": 0.63, "charStart": 3, "charEnd": 8 },
+      { "text": "home", "start": 0.63, "end": 1.09, "charStart": 9, "charEnd": 13 },
+      { "text": "at", "start": 1.09, "end": 1.36, "charStart": 14, "charEnd": 16 },
+      { "text": "eight.", "start": 1.36, "end": 1.845, "charStart": 17, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/leave/it-s-time-to-leave.mp3": {
+    "text": "It's time to leave.",
+    "duration": 1.6,
+    "words": [
+      { "text": "It's", "start": 0.095, "end": 0.32, "charStart": 0, "charEnd": 4 },
+      { "text": "time", "start": 0.32, "end": 0.67, "charStart": 5, "charEnd": 9 },
+      { "text": "to", "start": 0.67, "end": 0.82, "charStart": 10, "charEnd": 12 },
+      { "text": "leave.", "start": 0.82, "end": 1.43, "charStart": 13, "charEnd": 19 }
+    ]
+  }
+}

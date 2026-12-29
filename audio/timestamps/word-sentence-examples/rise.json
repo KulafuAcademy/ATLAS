@@ -1,0 +1,23 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rise/the-sun-will-rise-soon.mp3": {
+    "text": "The sun will rise soon.",
+    "duration": 2.0,
+    "words": [
+      { "text": "The", "start": 0.02, "end": 0.23, "charStart": 0, "charEnd": 3 },
+      { "text": "sun", "start": 0.23, "end": 0.53, "charStart": 4, "charEnd": 7 },
+      { "text": "will", "start": 0.53, "end": 0.8, "charStart": 8, "charEnd": 12 },
+      { "text": "rise", "start": 0.8, "end": 1.15, "charStart": 13, "charEnd": 17 },
+      { "text": "soon.", "start": 1.15, "end": 1.66, "charStart": 18, "charEnd": 23 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/rise/watch-the-balloon-rise.mp3": {
+    "text": "Watch the balloon rise.",
+    "duration": 2.32,
+    "words": [
+      { "text": "Watch", "start": 0.065, "end": 0.51, "charStart": 0, "charEnd": 5 },
+      { "text": "the", "start": 0.51, "end": 0.69, "charStart": 6, "charEnd": 9 },
+      { "text": "balloon", "start": 0.69, "end": 1.29, "charStart": 10, "charEnd": 17 },
+      { "text": "rise.", "start": 1.29, "end": 2.15, "charStart": 18, "charEnd": 23 }
+    ]
+  }
+}

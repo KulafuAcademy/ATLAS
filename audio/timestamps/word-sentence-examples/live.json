@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/live/i-live-in-tokyo.mp3": {
+    "text": "I live in Tokyo.",
+    "duration": 1.52,
+    "words": [
+      { "text": "I", "start": 0.11, "end": 0.31, "charStart": 0, "charEnd": 1 },
+      { "text": "live", "start": 0.31, "end": 0.55, "charStart": 2, "charEnd": 6 },
+      { "text": "in", "start": 0.55, "end": 0.69, "charStart": 7, "charEnd": 9 },
+      { "text": "Tokyo.", "start": 0.69, "end": 1.36, "charStart": 10, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/live/fish-live-in-water.mp3": {
+    "text": "Fish live in water.",
+    "duration": 1.76,
+    "words": [
+      { "text": "Fish", "start": 0.13, "end": 0.55, "charStart": 0, "charEnd": 4 },
+      { "text": "live", "start": 0.55, "end": 0.88, "charStart": 5, "charEnd": 9 },
+      { "text": "in", "start": 0.88, "end": 1.01, "charStart": 10, "charEnd": 12 },
+      { "text": "water.", "start": 1.01, "end": 1.595, "charStart": 13, "charEnd": 19 }
+    ]
+  }
+}

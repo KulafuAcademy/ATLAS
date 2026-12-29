@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sick/i-am-sick-today.mp3": {
+    "text": "I am sick today.",
+    "duration": 1.92,
+    "words": [
+      { "text": "I", "start": 0.1, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "am", "start": 0.29, "end": 0.53, "charStart": 2, "charEnd": 4 },
+      { "text": "sick", "start": 0.53, "end": 0.93, "charStart": 5, "charEnd": 9 },
+      { "text": "today.", "start": 0.93, "end": 1.55, "charStart": 10, "charEnd": 16 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/sick/my-dog-is-sick.mp3": {
+    "text": "My dog is sick.",
+    "duration": 1.84,
+    "words": [
+      { "text": "My", "start": 0.1, "end": 0.35, "charStart": 0, "charEnd": 2 },
+      { "text": "dog", "start": 0.35, "end": 0.75, "charStart": 3, "charEnd": 6 },
+      { "text": "is", "start": 0.75, "end": 0.92, "charStart": 7, "charEnd": 9 },
+      { "text": "sick.", "start": 0.92, "end": 1.51, "charStart": 10, "charEnd": 15 }
+    ]
+  }
+}

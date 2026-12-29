@@ -1,0 +1,26 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/it/it-is-my-pen.mp3": {
+    "text": "It is my pen.",
+    "duration": 1.44,
+    "words": [
+      { "text": "It", "start": 0.13, "end": 0.29, "charStart": 0, "charEnd": 2 },
+      { "text": "is", "start": 0.29, "end": 0.44, "charStart": 3, "charEnd": 5 },
+      { "text": "my", "start": 0.44, "end": 0.66, "charStart": 6, "charEnd": 8 },
+      { "text": "pen.", "start": 0.66, "end": 1.27, "charStart": 9, "charEnd": 13 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/it/where-is-my-ball-i-can-t-find-it.mp3": {
+    "text": "Where is my ball? I can't find it.",
+    "duration": 2.96,
+    "words": [
+      { "text": "Where", "start": 0.07, "end": 0.4, "charStart": 0, "charEnd": 5 },
+      { "text": "is", "start": 0.4, "end": 0.54, "charStart": 6, "charEnd": 8 },
+      { "text": "my", "start": 0.54, "end": 0.74, "charStart": 9, "charEnd": 11 },
+      { "text": "ball?", "start": 0.74, "end": 1.34, "charStart": 12, "charEnd": 17 },
+      { "text": "I", "start": 1.64, "end": 1.75, "charStart": 18, "charEnd": 19 },
+      { "text": "can't", "start": 1.75, "end": 2.09, "charStart": 20, "charEnd": 25 },
+      { "text": "find", "start": 2.09, "end": 2.47, "charStart": 26, "charEnd": 30 },
+      { "text": "it.", "start": 2.47, "end": 2.785, "charStart": 31, "charEnd": 34 }
+    ]
+  }
+}

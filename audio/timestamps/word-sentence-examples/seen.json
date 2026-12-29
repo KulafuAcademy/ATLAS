@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seen/have-you-seen-my-bag.mp3": {
+    "text": "Have you seen my bag?",
+    "duration": 1.6,
+    "words": [
+      { "text": "Have", "start": 0.08, "end": 0.33, "charStart": 0, "charEnd": 4 },
+      { "text": "you", "start": 0.33, "end": 0.48, "charStart": 5, "charEnd": 8 },
+      { "text": "seen", "start": 0.48, "end": 0.72, "charStart": 9, "charEnd": 13 },
+      { "text": "my", "start": 0.72, "end": 0.91, "charStart": 14, "charEnd": 16 },
+      { "text": "bag?", "start": 0.91, "end": 1.445, "charStart": 17, "charEnd": 21 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/seen/i-have-seen-this-movie.mp3": {
+    "text": "I have seen this movie.",
+    "duration": 1.92,
+    "words": [
+      { "text": "I", "start": 0.115, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "have", "start": 0.29, "end": 0.53, "charStart": 2, "charEnd": 6 },
+      { "text": "seen", "start": 0.53, "end": 0.83, "charStart": 7, "charEnd": 11 },
+      { "text": "this", "start": 0.83, "end": 1.07, "charStart": 12, "charEnd": 16 },
+      { "text": "movie.", "start": 1.07, "end": 1.6, "charStart": 17, "charEnd": 23 }
+    ]
+  }
+}

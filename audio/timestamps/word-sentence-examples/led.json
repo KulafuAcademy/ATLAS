@@ -1,0 +1,25 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/led/the-teacher-led-us-to-the-park.mp3": {
+    "text": "The teacher led us to the park.",
+    "duration": 2.32,
+    "words": [
+      { "text": "The", "start": 0.065, "end": 0.26, "charStart": 0, "charEnd": 3 },
+      { "text": "teacher", "start": 0.26, "end": 0.8, "charStart": 4, "charEnd": 11 },
+      { "text": "led", "start": 0.8, "end": 1.14, "charStart": 12, "charEnd": 15 },
+      { "text": "us", "start": 1.14, "end": 1.29, "charStart": 16, "charEnd": 18 },
+      { "text": "to", "start": 1.29, "end": 1.47, "charStart": 19, "charEnd": 21 },
+      { "text": "the", "start": 1.47, "end": 1.6, "charStart": 22, "charEnd": 25 },
+      { "text": "park.", "start": 1.6, "end": 2.115, "charStart": 26, "charEnd": 31 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/led/mom-led-the-way.mp3": {
+    "text": "Mom led the way.",
+    "duration": 1.6,
+    "words": [
+      { "text": "Mom", "start": 0.085, "end": 0.53, "charStart": 0, "charEnd": 3 },
+      { "text": "led", "start": 0.53, "end": 0.86, "charStart": 4, "charEnd": 7 },
+      { "text": "the", "start": 0.86, "end": 1.01, "charStart": 8, "charEnd": 11 },
+      { "text": "way.", "start": 1.01, "end": 1.43, "charStart": 12, "charEnd": 16 }
+    ]
+  }
+}

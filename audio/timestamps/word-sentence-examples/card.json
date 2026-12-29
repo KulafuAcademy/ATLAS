@@ -1,0 +1,24 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/card/i-write-a-birthday-card.mp3": {
+    "text": "I write a birthday card.",
+    "duration": 2.08,
+    "words": [
+      { "text": "I", "start": 0.11, "end": 0.29, "charStart": 0, "charEnd": 1 },
+      { "text": "write", "start": 0.29, "end": 0.64, "charStart": 2, "charEnd": 7 },
+      { "text": "a", "start": 0.64, "end": 0.76, "charStart": 8, "charEnd": 9 },
+      { "text": "birthday", "start": 0.76, "end": 1.29, "charStart": 10, "charEnd": 18 },
+      { "text": "card.", "start": 1.29, "end": 1.75, "charStart": 19, "charEnd": 24 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/card/this-card-is-from-grandma.mp3": {
+    "text": "This card is from Grandma.",
+    "duration": 2.0,
+    "words": [
+      { "text": "This", "start": 0.06, "end": 0.35, "charStart": 0, "charEnd": 4 },
+      { "text": "card", "start": 0.35, "end": 0.78, "charStart": 5, "charEnd": 9 },
+      { "text": "is", "start": 0.78, "end": 0.95, "charStart": 10, "charEnd": 12 },
+      { "text": "from", "start": 0.95, "end": 1.16, "charStart": 13, "charEnd": 17 },
+      { "text": "Grandma.", "start": 1.16, "end": 1.84, "charStart": 18, "charEnd": 26 }
+    ]
+  }
+}

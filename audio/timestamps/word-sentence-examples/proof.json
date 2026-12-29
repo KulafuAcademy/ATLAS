@@ -1,0 +1,22 @@
+{
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/proof/do-you-have-proof.mp3": {
+    "text": "Do you have proof?",
+    "duration": 1.44,
+    "words": [
+      { "text": "Do", "start": 0.025, "end": 0.23, "charStart": 0, "charEnd": 2 },
+      { "text": "you", "start": 0.23, "end": 0.41, "charStart": 3, "charEnd": 6 },
+      { "text": "have", "start": 0.41, "end": 0.69, "charStart": 7, "charEnd": 11 },
+      { "text": "proof?", "start": 0.69, "end": 1.33, "charStart": 12, "charEnd": 18 }
+    ]
+  },
+  "public/audio/tts/v1/CnZQyXA32iJumppXxZqn/word-examples/proof/this-photo-is-proof.mp3": {
+    "text": "This photo is proof.",
+    "duration": 2.08,
+    "words": [
+      { "text": "This", "start": 0.035, "end": 0.39, "charStart": 0, "charEnd": 4 },
+      { "text": "photo", "start": 0.495, "end": 0.97, "charStart": 5, "charEnd": 10 },
+      { "text": "is", "start": 0.97, "end": 1.25, "charStart": 11, "charEnd": 13 },
+      { "text": "proof.", "start": 1.25, "end": 1.905, "charStart": 14, "charEnd": 20 }
+    ]
+  }
+}
