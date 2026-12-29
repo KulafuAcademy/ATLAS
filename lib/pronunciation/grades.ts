@@ -81,8 +81,10 @@ export const wordStatusColors: Record<WordStatus, string> = {
 export const practiceColor = wordStatusColors.practice;
 
 /**
- * A word's colour, from its server `status` only (never its score). A
- * missing or unknown status falls back to the theme text colour.
+ * The colour for a word's server `status`. Word chips use it only for
+ * skipped words and older servers without `phonemeScores`; otherwise they
+ * use `scoreToColor()`. A missing or unknown status falls back to the theme
+ * text colour.
  */
 export function wordStatusColor(status: string | undefined): string {
   return status && Object.hasOwn(wordStatusColors, status)

@@ -446,7 +446,7 @@ export function IssueItem({
   );
 }
 
-// The AI coach's feedback, labelled so it's clear it comes from the AI.
+// The server's `feedback` text, built from ready-made sentences (no AI coach).
 function AiAssessmentBox({ label, text }: { label: string; text: string }) {
   return (
     <div className="rounded-lg border border-white/10 bg-white/[0.04] p-4">
