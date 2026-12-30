@@ -7,7 +7,7 @@ import type {
 /**
  * The three grades the server sends in `grade.key`. The server decides the
  * grade (perfect = no wrong, added, missing or skipped sound; good = a
- * mistake but score >= 50; tryAgain = a mistake and score < 50): never
+ * mistake but score >= 65; tryAgain = a mistake and score < 65): never
  * recompute it here.
  */
 export const gradeKeys = ["perfect", "good", "tryAgain"] as const satisfies readonly GradeKey[];
@@ -81,8 +81,10 @@ export const wordStatusColors: Record<WordStatus, string> = {
 export const practiceColor = wordStatusColors.practice;
 
 /**
- * A word's colour, from its server `status` only (never its score). A
- * missing or unknown status falls back to the theme text colour.
+ * The colour for a word's server `status`. Word chips use it only for
+ * skipped words and older servers without `phonemeScores`; otherwise they
+ * use `scoreToColor()`. A missing or unknown status falls back to the theme
+ * text colour.
  */
 export function wordStatusColor(status: string | undefined): string {
   return status && Object.hasOwn(wordStatusColors, status)

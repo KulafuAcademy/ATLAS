@@ -21,8 +21,8 @@ const healthTimeoutMs = 8000;
 /**
  * Decided by the server, never recomputed here:
  * - "perfect": no wrong, added, missing or skipped sound, whatever the score.
- * - "good": at least one mistake, score >= 50.
- * - "tryAgain": at least one mistake, score < 50.
+ * - "good": at least one mistake, score >= 65.
+ * - "tryAgain": at least one mistake, score < 65.
  */
 export type GradeKey = "perfect" | "good" | "tryAgain";
 
@@ -63,8 +63,9 @@ export type PronunciationWord = {
    */
   extras?: PhonemeExtra[];
   /**
-   * Child-facing judgement from the word's sound-by-sound alignment. The
-   * only thing that colours the word (see `wordStatusColor()`).
+   * Child-facing judgement from the word's sound-by-sound alignment. A
+   * "skipped" word is white; otherwise it colours the word chip only when
+   * there are no `phonemeScores` (see `wordColors()` in results.tsx).
    */
   status?: WordStatus;
 };
@@ -154,17 +155,22 @@ export type AnalyzeSuccess = {
   /** Further practice items left out of `focus`. */
   moreCount?: number;
   /**
-   * AI coach feedback; null when the coach is offline. Praise only (no tip)
-   * when `grade.key` is "perfect".
+   * Built by the server from ready-made sentences, in English, and always
+   * sent with a scored result. Praise only (no tip) when `grade.key` is
+   * "perfect". The box is hidden if there is no text.
    */
   feedback: string | null;
-  /** Japanese version of `feedback`. Missing on older servers. */
+  /**
+   * Japanese version of `feedback`. Not sent by the current server, so
+   * Japanese mode shows `feedback`.
+   */
   feedbackJa?: string | null;
 };
 
 /** Returned with HTTP 200 when the audio couldn't be scored. */
 export type AnalyzeRejected = {
   ok: false;
+  /** Also "cannot_score": the text has a word the server can't score yet. */
   error: "too_short_or_quiet" | (string & {});
   message: string;
 };
