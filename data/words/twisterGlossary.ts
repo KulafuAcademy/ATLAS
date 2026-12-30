@@ -9,13 +9,13 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "right-light": {
     right: { type: "adverb", meaning: { en: "exactly; just", ja: "ちょうど、すぐ" } },
     light: { type: "noun", image: "/images/words/light.svg", meaning: { en: "something that makes a place bright", ja: "明かり" } },
-    read: { type: "verb", image: "/images/words/book.svg", meaning: { en: "look at words and understand them", ja: "読む" } },
+    read: { type: "verb", image: "/images/words/read.svg", meaning: { en: "look at words and understand them", ja: "読む" } },
     "right#2": { type: "adverb", meaning: { en: "correctly", ja: "正しく" } },
   },
   "rice-lice": {
     rice: { type: "noun", image: "/images/words/rice.svg", meaning: { en: "small white grains you cook and eat", ja: "米、ごはん" } },
     left: { type: "noun", meaning: { en: "the side opposite the right", ja: "左" } },
-    lice: { type: "noun", meaning: { en: "tiny insects that live in hair", ja: "シラミ" } },
+    lice: { type: "noun", image: "/images/words/lice.svg", meaning: { en: "tiny insects that live in hair", ja: "シラミ" } },
     right: { type: "noun", meaning: { en: "the side opposite the left", ja: "右" } },
   },
   "road-load": {
@@ -69,7 +69,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "correct-collect": {
     correct: { type: "verb", meaning: { en: "fix the mistakes in something", ja: "訂正する" } },
-    list: { type: "noun", meaning: { en: "names or things written one after another", ja: "リスト、一覧" } },
+    list: { type: "noun", image: "/images/words/list.svg", meaning: { en: "names or things written one after another", ja: "リスト、一覧" } },
     collect: { type: "verb", meaning: { en: "gather things together", ja: "集める" } },
     right: { type: "adjective", meaning: { en: "correct", ja: "正しい" } },
     result: { type: "noun", meaning: { en: "what you get at the end", ja: "結果" } },
@@ -82,7 +82,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "price-place": {
     place: { type: "verb", meaning: { en: "put something somewhere", ja: "置く" } },
-    price: { type: "noun", meaning: { en: "how much money something costs", ja: "値段" } },
+    price: { type: "noun", image: "/images/words/price.svg", meaning: { en: "how much money something costs", ja: "値段" } },
     proper: { type: "adjective", meaning: { en: "right for the purpose", ja: "適切な" } },
     "place#2": { type: "noun", meaning: { en: "a certain position or area", ja: "場所" } },
   },
@@ -90,7 +90,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     clown: { type: "noun", image: "/images/words/clown.svg", meaning: { en: "a funny performer with a painted face", ja: "ピエロ" } },
     wore: { type: "verb", meaning: { en: "had on the body (past of wear)", ja: "身につけていた" } },
     crown: { type: "noun", image: "/images/words/crown.svg", meaning: { en: "what a king or queen wears on the head", ja: "王冠" } },
-    crowd: { type: "noun", meaning: { en: "a large group of people", ja: "群衆、人混み" } },
+    crowd: { type: "noun", image: "/images/words/crowd.svg", meaning: { en: "a large group of people", ja: "群衆、人混み" } },
   },
   "fry-fly": {
     fresh: { type: "adjective", meaning: { en: "just made", ja: "出来たての" } },
@@ -122,7 +122,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     clash: { type: "noun", meaning: { en: "the loud noise of metal things hitting", ja: "ぶつかり合う音" } },
     crossed: { type: "verb", meaning: { en: "went from one side to the other", ja: "横切った" } },
     clear: { type: "adjective", meaning: { en: "with nothing in the way", ja: "何もない" } },
-    room: { type: "noun", meaning: { en: "a space inside a building", ja: "部屋" } },
+    room: { type: "noun", image: "/images/words/room.svg", meaning: { en: "a space inside a building", ja: "部屋" } },
   },
   "wrong-long": {
     wrong: { type: "adjective", meaning: { en: "not correct", ja: "間違った" } },
@@ -147,7 +147,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "bet-vet": {
     bet: { type: "verb", meaning: { en: "feel very sure", ja: "きっと~だと思う" } },
-    vet: { type: "noun", meaning: { en: "a doctor for animals", ja: "獣医" } },
+    vet: { type: "noun", image: "/images/words/vet.svg", meaning: { en: "a doctor for animals", ja: "獣医" } },
     back: { type: "adverb", meaning: { en: "returned to a place", ja: "戻って" } },
     seven: { type: "noun", meaning: { en: "the number 7; here, 7 o'clock", ja: "7、7時" } },
   },
@@ -171,7 +171,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     voted: { type: "verb", meaning: { en: "chose by voting", ja: "投票した" } },
   },
   "bow-vow": {
-    bow: { type: "verb", meaning: { en: "bend your body forward", ja: "お辞儀する" } },
+    bow: { type: "verb", image: "/images/words/bow.svg", meaning: { en: "bend your body forward", ja: "お辞儀する" } },
     vow: { type: "verb", meaning: { en: "make a serious promise", ja: "誓う" } },
   },
   "bail-veil": {
@@ -187,7 +187,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "bent-vent": {
     bent: { type: "adjective", meaning: { en: "not straight", ja: "曲がった" } },
-    vent: { type: "noun", meaning: { en: "a hole that lets air in or out", ja: "通気口" } },
+    vent: { type: "noun", image: "/images/words/vent.svg", meaning: { en: "a hole that lets air in or out", ja: "通気口" } },
     blew: { type: "verb", image: "/images/words/breeze.svg", meaning: { en: "pushed with moving air (past of blow)", ja: "吹き飛ばした" } },
     bolt: { type: "noun", image: "/images/words/bolt.svg", meaning: { en: "a metal pin that holds things together", ja: "ボルト(留め具)" } },
   },
@@ -245,7 +245,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     brew: { type: "noun", meaning: { en: "a drink made by boiling", ja: "煎じた飲み物" } },
   },
   "dribble-drivel": {
-    dribble: { type: "verb", meaning: { en: "let liquid fall slowly from the mouth", ja: "(よだれなどを)垂らす" } },
+    dribble: { type: "verb", image: "/images/words/dribble-milk.svg", meaning: { en: "let liquid fall slowly from the mouth", ja: "(よだれなどを)垂らす" } },
     drivel: { type: "noun", meaning: { en: "liquid from the mouth; also, silly talk", ja: "よだれ、たわごと" } },
     table: { type: "noun", image: "/images/words/table.svg", meaning: { en: "furniture with a flat top", ja: "テーブル" } },
   },
@@ -258,7 +258,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     wants: { type: "verb", meaning: { en: "would like to have or do", ja: "~したい" } },
   },
   "sip-ship": {
-    sip: { type: "verb", meaning: { en: "drink a little at a time", ja: "少しずつ飲む" } },
+    sip: { type: "verb", image: "/images/words/sip.svg", meaning: { en: "drink a little at a time", ja: "少しずつ飲む" } },
     soup: { type: "noun", image: "/images/words/soup.svg", meaning: { en: "hot liquid food", ja: "スープ" } },
     ship: { type: "noun", image: "/images/words/ship.svg", meaning: { en: "a large boat", ja: "船" } },
   },
@@ -278,7 +278,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     sake: { type: "noun", meaning: { en: "\"for my sake\": to help me", ja: "(for my sake で)私のため" } },
   },
   "save-shave": {
-    shave: { type: "verb", meaning: { en: "cut hair off the skin", ja: "ひげをそる" } },
+    shave: { type: "verb", image: "/images/words/shave.svg", meaning: { en: "cut hair off the skin", ja: "ひげをそる" } },
     well: { type: "adverb", meaning: { en: "in a good way", ja: "上手に" } },
     save: { type: "verb", meaning: { en: "use less of something", ja: "節約する" } },
     gel: { type: "noun", meaning: { en: "a thick, soft liquid", ja: "ジェル" } },
@@ -309,7 +309,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     shock: { type: "noun", meaning: { en: "a sudden, strong surprise", ja: "衝撃" } },
   },
   "sew-show": {
-    sew: { type: "verb", meaning: { en: "make or fix clothes with a needle and thread", ja: "縫う" } },
+    sew: { type: "verb", image: "/images/words/sew.svg", meaning: { en: "make or fix clothes with a needle and thread", ja: "縫う" } },
     dress: { type: "noun", image: "/images/words/dress.svg", meaning: { en: "one-piece clothing for a woman", ja: "ドレス、ワンピース" } },
     show: { type: "verb", meaning: { en: "let people see something", ja: "見せる" } },
     "show#2": { type: "noun", meaning: { en: "an event for people to watch", ja: "ショー" } },
@@ -362,11 +362,11 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "sin-shin": {
     sin: { type: "noun", meaning: { en: "something very wrong to do", ja: "罪" } },
     kick: { type: "verb", meaning: { en: "hit with your foot", ja: "蹴る" } },
-    shin: { type: "noun", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
+    shin: { type: "noun", image: "/images/words/shin.svg", meaning: { en: "the front of your leg below the knee", ja: "すね" } },
   },
   "sigh-shy": {
     shy: { type: "adjective", meaning: { en: "nervous around other people", ja: "恥ずかしがりの" } },
-    girl: { type: "noun", meaning: { en: "a young female person", ja: "女の子" } },
+    girl: { type: "noun", image: "/images/words/girl.svg", meaning: { en: "a young female person", ja: "女の子" } },
     let: { type: "verb", meaning: { en: "\"let out\": make a sound", ja: "(let out で)声を出す" } },
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
     sad: { type: "adjective", meaning: { en: "not happy", ja: "悲しい" } },
@@ -388,7 +388,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "bit-beat": {
     bug: { type: "noun", image: "/images/words/bug.svg", meaning: { en: "a small insect", ja: "虫" } },
     bit: { type: "verb", meaning: { en: "cut with teeth (past of bite)", ja: "かんだ、刺した" } },
-    boy: { type: "noun", meaning: { en: "a young male person", ja: "男の子" } },
+    boy: { type: "noun", image: "/images/words/boy.svg", meaning: { en: "a young male person", ja: "男の子" } },
     beat: { type: "verb", meaning: { en: "hit many times; also, won against (past of beat)", ja: "たたいた、打ち負かした" } },
   },
   "live-leave": {
@@ -410,7 +410,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "rid-read": {
     get: { type: "verb", meaning: { en: "\"get rid of\": throw away", ja: "(get rid of で)処分する" } },
     rid: { type: "adjective", meaning: { en: "free of something you do not want", ja: "(get rid of で)~を取り除く" } },
-    read: { type: "verb", image: "/images/words/book.svg", meaning: { en: "look at words and understand them", ja: "読む" } },
+    read: { type: "verb", image: "/images/words/read.svg", meaning: { en: "look at words and understand them", ja: "読む" } },
   },
   "fill-feel": {
     fill: { type: "verb", meaning: { en: "make something full", ja: "満たす" } },
@@ -427,19 +427,19 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     stand: { type: "verb", meaning: { en: "be on your feet", ja: "立つ" } },
     still: { type: "adjective", meaning: { en: "not moving", ja: "じっとした" } },
     strong: { type: "adjective", meaning: { en: "hard to break", ja: "頑丈な" } },
-    steel: { type: "noun", meaning: { en: "a very hard metal", ja: "鋼鉄" } },
+    steel: { type: "noun", image: "/images/words/steel.svg", meaning: { en: "a very hard metal", ja: "鋼鉄" } },
     gate: { type: "noun", image: "/images/words/gate.svg", meaning: { en: "a door in a fence or wall", ja: "門" } },
   },
   "slip-sleep": {
     sheep: { type: "noun", image: "/images/words/sheep.svg", meaning: { en: "a farm animal with wool", ja: "羊" } },
-    slip: { type: "verb", meaning: { en: "slide and almost fall", ja: "滑る" } },
-    sleep: { type: "verb", image: "/images/words/bed.svg", meaning: { en: "rest with your eyes closed", ja: "眠る" } },
+    slip: { type: "verb", image: "/images/words/slip.svg", meaning: { en: "slide and almost fall", ja: "滑る" } },
+    sleep: { type: "verb", image: "/images/words/sleep.svg", meaning: { en: "rest with your eyes closed", ja: "眠る" } },
   },
   "chip-cheap": {
     cheap: { type: "adjective", meaning: { en: "low in price", ja: "安い" } },
     cup: { type: "noun", image: "/images/words/cup.svg", meaning: { en: "a small container for drinks", ja: "カップ" } },
     small: { type: "adjective", meaning: { en: "not big", ja: "小さい" } },
-    chip: { type: "noun", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
+    chip: { type: "noun", image: "/images/words/chip-cup.svg", meaning: { en: "a small broken part on the edge", ja: "欠けた部分" } },
   },
   "grin-green": {
     big: { type: "adjective", meaning: { en: "large in size", ja: "大きい" } },
@@ -448,12 +448,12 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     grass: { type: "noun", image: "/images/words/grass.svg", meaning: { en: "short green plants that cover the ground", ja: "草、芝生" } },
   },
   "lick-leak": {
-    lick: { type: "verb", meaning: { en: "touch with your tongue", ja: "なめる" } },
+    lick: { type: "verb", image: "/images/words/lick.svg", meaning: { en: "touch with your tongue", ja: "なめる" } },
     water: { type: "noun", image: "/images/words/water.svg", meaning: { en: "the clear liquid we drink", ja: "水" } },
     leak: { type: "noun", image: "/images/words/water.svg", meaning: { en: "a hole where liquid comes out", ja: "水漏れ" } },
   },
   "pick-peak": {
-    pick: { type: "verb", meaning: { en: "take from a plant", ja: "摘む" } },
+    pick: { type: "verb", image: "/images/words/pick-fruit.svg", meaning: { en: "take from a plant", ja: "摘む" } },
     berry: { type: "noun", image: "/images/words/berry.svg", meaning: { en: "a small round fruit", ja: "ベリー" } },
     peak: { type: "noun", image: "/images/words/peak.svg", meaning: { en: "the very top of a hill or mountain", ja: "頂上" } },
     hill: { type: "noun", image: "/images/words/hill.svg", meaning: { en: "high land, smaller than a mountain", ja: "丘" } },
@@ -478,12 +478,12 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "it-eat": {
     see: { type: "verb", meaning: { en: "look at with your eyes", ja: "見る" } },
     it: { type: "pronoun", meaning: { en: "the thing already talked about", ja: "それ" } },
-    eat: { type: "verb", image: "/images/words/meal.svg", meaning: { en: "put food in your mouth and swallow it", ja: "食べる" } },
+    eat: { type: "verb", image: "/images/words/eat.svg", meaning: { en: "put food in your mouth and swallow it", ja: "食べる" } },
     hot: { type: "adjective", meaning: { en: "very warm", ja: "熱い" } },
     cold: { type: "adjective", meaning: { en: "not warm", ja: "冷たい" } },
   },
   "hit-heat": {
-    hit: { type: "verb", meaning: { en: "touch with force", ja: "たたく" } },
+    hit: { type: "verb", image: "/images/words/hit.svg", meaning: { en: "touch with force", ja: "たたく" } },
     glass: { type: "noun", image: "/images/words/glass.svg", meaning: { en: "a cup for drinking, made of glass", ja: "コップ、グラス" } },
     heat: { type: "noun", image: "/images/words/sun.svg", meaning: { en: "high temperature", ja: "暑さ、熱" } },
   },
@@ -500,7 +500,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   },
   "thank-sank": {
     thank: { type: "verb", meaning: { en: "say you are grateful", ja: "感謝する" } },
-    diver: { type: "noun", meaning: { en: "a person who works under water", ja: "潜水士、ダイバー" } },
+    diver: { type: "noun", image: "/images/words/diver.svg", meaning: { en: "a person who works under water", ja: "潜水士、ダイバー" } },
     treasure: { type: "noun", image: "/images/words/treasure.svg", meaning: { en: "gold and other valuable things", ja: "宝物" } },
     sank: { type: "verb", meaning: { en: "went down under water", ja: "沈んだ" } },
   },
@@ -515,7 +515,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "thigh-sight": {
     run: { type: "verb", meaning: { en: "move fast on your feet", ja: "走る" } },
     strong: { type: "adjective", meaning: { en: "having a lot of power", ja: "強い" } },
-    thighs: { type: "noun", meaning: { en: "the top parts of your legs", ja: "太もも" } },
+    thighs: { type: "noun", image: "/images/words/thigh.svg", meaning: { en: "the top parts of your legs", ja: "太もも" } },
     wonderful: { type: "adjective", meaning: { en: "very good", ja: "すばらしい" } },
     sight: { type: "noun", meaning: { en: "something you see", ja: "光景" } },
   },
@@ -536,7 +536,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     sum: { type: "noun", meaning: { en: "the total of numbers added", ja: "合計" } },
   },
   "three-free": {
-    three: { type: "noun", meaning: { en: "the number 3", ja: "3" } },
+    three: { type: "noun", image: "/images/words/three.svg", meaning: { en: "the number 3", ja: "3" } },
     green: { type: "adjective", image: "/images/words/green.svg", meaning: { en: "the color of leaves", ja: "緑の" } },
     frogs: { type: "noun", image: "/images/words/frog.svg", meaning: { en: "small green animals that jump", ja: "カエル" } },
     free: { type: "adjective", meaning: { en: "able to do what you want", ja: "自由な" } },
@@ -557,11 +557,11 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     hen: { type: "noun", image: "/images/words/hen.svg", meaning: { en: "a female chicken", ja: "めんどり" } },
     then: { type: "adverb", meaning: { en: "after that", ja: "それから" } },
     ran: { type: "verb", meaning: { en: "moved fast on feet (past of run)", ja: "走った" } },
-    den: { type: "noun", meaning: { en: "the home of a wild animal", ja: "(動物の)巣穴" } },
+    den: { type: "noun", image: "/images/words/den.svg", meaning: { en: "the home of a wild animal", ja: "(動物の)巣穴" } },
   },
   "though-dough": {
     though: { type: "conjunction", meaning: { en: "even if; despite the fact that", ja: "~だけれども" } },
-    dough: { type: "noun", meaning: { en: "a soft mix for making bread", ja: "パン生地" } },
+    dough: { type: "noun", image: "/images/words/dough.svg", meaning: { en: "a soft mix for making bread", ja: "パン生地" } },
     thaw: { type: "verb", meaning: { en: "stop being frozen", ja: "解ける" } },
     oven: { type: "noun", image: "/images/words/oven.svg", meaning: { en: "a machine that bakes food", ja: "オーブン" } },
     goes: { type: "verb", meaning: { en: "moves to a place", ja: "行く" } },
@@ -588,7 +588,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "breathe-breed": {
     breathe: { type: "verb", meaning: { en: "take air in and out", ja: "呼吸する" } },
     rare: { type: "adjective", meaning: { en: "not often found", ja: "珍しい" } },
-    dragon: { type: "noun", meaning: { en: "a large imaginary animal that breathes fire", ja: "竜、ドラゴン" } },
+    dragon: { type: "noun", image: "/images/words/dragon.svg", meaning: { en: "a large imaginary animal that breathes fire", ja: "竜、ドラゴン" } },
     breed: { type: "noun", meaning: { en: "a certain kind of animal", ja: "品種" } },
   },
   "bathe-bade": {
@@ -621,17 +621,17 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     carry: { type: "verb", meaning: { en: "hold something while moving", ja: "運ぶ" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
     bag: { type: "noun", image: "/images/words/bag.svg", meaning: { en: "something for carrying things", ja: "かばん" } },
-    back: { type: "noun", meaning: { en: "the part of your body behind you", ja: "背中" } },
+    back: { type: "noun", image: "/images/words/back.svg", meaning: { en: "the part of your body behind you", ja: "背中" } },
   },
   "rice-rise": {
     watch: { type: "verb", meaning: { en: "look at for some time", ja: "眺める" } },
     sun: { type: "noun", image: "/images/words/sun.svg", meaning: { en: "the bright star in the sky by day", ja: "太陽" } },
     rise: { type: "verb", image: "/images/words/sun.svg", meaning: { en: "come up in the sky", ja: "昇る" } },
-    eat: { type: "verb", image: "/images/words/meal.svg", meaning: { en: "put food in your mouth and swallow it", ja: "食べる" } },
+    eat: { type: "verb", image: "/images/words/eat.svg", meaning: { en: "put food in your mouth and swallow it", ja: "食べる" } },
     rice: { type: "noun", image: "/images/words/rice.svg", meaning: { en: "small white grains you cook and eat", ja: "米、ごはん" } },
   },
   "pick-pig": {
-    pick: { type: "verb", meaning: { en: "choose and take", ja: "摘む、選ぶ" } },
+    pick: { type: "verb", image: "/images/words/pick-fruit.svg", meaning: { en: "choose and take", ja: "摘む、選ぶ" } },
     sweet: { type: "adjective", meaning: { en: "tasting like sugar", ja: "甘い" } },
     red: { type: "adjective", image: "/images/words/red.svg", meaning: { en: "the color of blood", ja: "赤い" } },
     apple: { type: "noun", image: "/images/words/apple.svg", meaning: { en: "a round red or green fruit", ja: "りんご" } },
@@ -693,7 +693,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     bug: { type: "noun", image: "/images/words/bug.svg", meaning: { en: "a small insect", ja: "虫" } },
     sat: { type: "verb", image: "/images/words/sit.svg", meaning: { en: "rested on something (past of sit)", ja: "とまった" } },
     brave: { type: "adjective", meaning: { en: "not afraid", ja: "勇敢な" } },
-    buck: { type: "noun", meaning: { en: "a male deer", ja: "オスの鹿" } },
+    buck: { type: "noun", image: "/images/words/buck.svg", meaning: { en: "a male deer", ja: "オスの鹿" } },
   },
   "bat-bad": {
     little: { type: "adjective", meaning: { en: "small", ja: "小さい" } },
@@ -702,7 +702,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     bad: { type: "adjective", meaning: { en: "not good", ja: "悪い" } },
   },
   "hit-hid": {
-    hit: { type: "verb", image: "/images/words/ball.svg", meaning: { en: "touch with force (past of hit)", ja: "打った" } },
+    hit: { type: "verb", image: "/images/words/hit.svg", meaning: { en: "touch with force (past of hit)", ja: "打った" } },
     ball: { type: "noun", image: "/images/words/ball.svg", meaning: { en: "a round thing used in games", ja: "ボール" } },
     hid: { type: "verb", meaning: { en: "went where no one can see (past of hide)", ja: "隠れた" } },
     tree: { type: "noun", image: "/images/words/tree.svg", meaning: { en: "a tall plant with a wooden trunk", ja: "木" } },
@@ -721,7 +721,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
   "cup-cub": {
     cute: { type: "adjective", meaning: { en: "small and nice to look at", ja: "かわいい" } },
     bear: { type: "noun", image: "/images/words/bear.svg", meaning: { en: "a large, furry wild animal", ja: "クマ" } },
-    cub: { type: "noun", image: "/images/words/bear.svg", meaning: { en: "a baby bear", ja: "(クマなどの)子" } },
+    cub: { type: "noun", image: "/images/words/cub.svg", meaning: { en: "a baby bear", ja: "(クマなどの)子" } },
     cup: { type: "noun", image: "/images/words/cup.svg", meaning: { en: "a small container for drinks", ja: "カップ" } },
   },
   "lap-lab": {
@@ -729,7 +729,7 @@ export const twisterGlossary: Record<string, Record<string, GlossaryEntry>> = {
     computer: { type: "noun", image: "/images/words/computer.svg", meaning: { en: "a machine that works with information", ja: "コンピューター" } },
     lab: { type: "noun", image: "/images/words/computer.svg", meaning: { en: "a room with equipment for study", ja: "実習室" } },
     laptop: { type: "noun", image: "/images/words/laptop.svg", meaning: { en: "a small computer you can carry", ja: "ノートパソコン" } },
-    lap: { type: "noun", meaning: { en: "the top of your legs when you sit", ja: "ひざの上" } },
+    lap: { type: "noun", image: "/images/words/lap.svg", meaning: { en: "the top of your legs when you sit", ja: "ひざの上" } },
   },
   "proof-prove": {
     show: { type: "verb", meaning: { en: "let people see something", ja: "見せる" } },

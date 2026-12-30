@@ -23,6 +23,7 @@ export const thWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/sink.svg",
         meaning: { en: "the place in a kitchen or bathroom where you wash things", ja: "流し、洗面台" },
         examples: [
           { en: "Put the dishes in the sink.", ja: "お皿を流しに入れてね。" },
@@ -119,6 +120,7 @@ export const thWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/thigh.svg",
         meaning: { en: "the top part of your leg, above the knee", ja: "太もも" },
         examples: [
           { en: "I hurt my thigh.", ja: "太ももをいためました。" },
@@ -211,6 +213,7 @@ export const thWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/saw.svg",
         meaning: { en: "a tool with sharp teeth for cutting wood", ja: "のこぎり" },
         examples: [
           { en: "Dad cuts the wood with a saw.", ja: "お父さんはのこぎりで木を切ります。" },
@@ -252,6 +255,7 @@ export const thWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/three.svg",
         meaning: { en: "the number 3", ja: "3、三つ" },
         examples: [
           { en: "I am three years old.", ja: "私は3さいです。" },
@@ -343,6 +347,7 @@ export const thWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/den.svg",
         meaning: { en: "the home of a wild animal, like a fox or bear", ja: "(動物の)巣穴" },
         examples: [
           { en: "The fox sleeps in its den.", ja: "キツネは巣穴でねむります。" },
@@ -369,6 +374,7 @@ export const thWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/dough.svg",
         meaning: { en: "a soft mix of flour and water for making bread", ja: "(パンなどの)生地" },
         examples: [
           { en: "We make pizza dough.", ja: "ピザの生地を作ります。" },

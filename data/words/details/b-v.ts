@@ -46,6 +46,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/baseball-bat.svg",
         meaning: { en: "a stick for hitting the ball in baseball", ja: "(野球の)バット" },
         examples: [
           { en: "I hit the ball with a bat.", ja: "バットでボールを打ちます。" },
@@ -88,6 +89,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/vet.svg",
         meaning: { en: "a doctor for animals", ja: "じゅうい(動物のお医者さん)" },
         examples: [
           { en: "My cat is sick, so we go to the vet.", ja: "ねこが病気なので、じゅういさんに行きます。" },
@@ -187,6 +189,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/bow.svg",
         meaning: { en: "bend your body forward to say hello or thank you", ja: "おじぎする" },
         examples: [
           { en: "We bow to the teacher.", ja: "先生におじぎをします。" },
@@ -283,6 +286,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/vent.svg",
         meaning: { en: "a hole that lets air in or out", ja: "通気口(空気が出入りする穴)" },
         examples: [
           { en: "Cold air comes out of the vent.", ja: "通気口から冷たい空気が出てきます。" },
@@ -306,6 +310,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/lightning.svg",
         meaning: { en: "a line of light in the sky in a storm (lightning bolt)", ja: "いなずま" },
         examples: [
           { en: "I see a bolt of lightning.", ja: "いなずまが見えた。" },
@@ -342,6 +347,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/baseball-base.svg",
         meaning: { en: "one of the four places a runner touches in baseball", ja: "(野球の)ベース、塁" },
         examples: [
           { en: "Run to first base.", ja: "一塁まで走って。" },
@@ -559,6 +565,7 @@ export const bVsVWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/dribble-ball.svg",
         meaning: { en: "bounce or kick a ball as you move with it", ja: "ドリブルする" },
         examples: [
           { en: "He can dribble the ball fast.", ja: "彼は速くドリブルできます。" },
@@ -567,6 +574,7 @@ export const bVsVWords: WordDetail[] = [
       },
       {
         type: "verb",
+        image: "/images/words/dribble-milk.svg",
         meaning: { en: "let liquid fall slowly from your mouth", ja: "よだれ(水)をたらす" },
         examples: [
           { en: "Babies dribble milk.", ja: "赤ちゃんはミルクをたらします。" },

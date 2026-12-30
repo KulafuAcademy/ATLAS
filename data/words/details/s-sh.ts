@@ -36,6 +36,7 @@ export const sVsShWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/sip.svg",
         meaning: { en: "drink a very small amount at a time", ja: "少しずつ飲む、ちびちび飲む" },
         examples: [
           { en: "Sip the hot tea slowly.", ja: "あついお茶はゆっくり少しずつ飲んでね。" },
@@ -118,6 +119,7 @@ export const sVsShWords: WordDetail[] = [
       },
       {
         type: "noun",
+        image: "/images/words/paper.svg",
         meaning: { en: "one flat piece of paper", ja: "(紙)1まい" },
         examples: [
           { en: "Take a sheet of paper.", ja: "紙を1まいとってね。" },
@@ -190,6 +192,7 @@ export const sVsShWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/shave.svg",
         meaning: { en: "cut hair off your face or body with a razor", ja: "(ひげなどを)そる" },
         examples: [
           { en: "Dad has to shave every morning.", ja: "お父さんは毎朝ひげをそらないといけません。" },
@@ -346,6 +349,7 @@ export const sVsShWords: WordDetail[] = [
     senses: [
       {
         type: "verb",
+        image: "/images/words/sew.svg",
         meaning: { en: "join cloth with a needle and thread", ja: "ぬう" },
         examples: [
           { en: "Grandma can sew.", ja: "おばあちゃんはぬいものができます。" },
@@ -571,6 +575,7 @@ export const sVsShWords: WordDetail[] = [
     senses: [
       {
         type: "noun",
+        image: "/images/words/shin.svg",
         meaning: { en: "the front of your leg below the knee", ja: "すね" },
         examples: [
           { en: "I hit my shin on the table.", ja: "テーブルにすねをぶつけました。" },
